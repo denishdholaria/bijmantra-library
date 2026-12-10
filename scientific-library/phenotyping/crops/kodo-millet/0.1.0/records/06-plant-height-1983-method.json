@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0250001-0000-4000-8000-000000000006",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-kodo-millet-m025",
+ "local_code": "plant-height-1983-method",
+ "label": "Plant height (kodo, IBPGR 1983) \u2014 method",
+ "definition": "Measure in cm per descriptor 4.1.2 (printed p.11); sampling unstated.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0250000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 025 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1983) Kodo millet descriptors, \u00a74.1.2, printed p.11",
+  "source_release": "1983"
+ },
+ "scope": {
+  "taxon": "Paspalum scrobiculatum L."
+ },
+ "details": {
+  "procedure": "Measure in cm per descriptor 4.1.2 (printed p.11); sampling unstated.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Sampling basis unstated."
+  ]
+ }
+}
