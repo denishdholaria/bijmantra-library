@@ -14,4 +14,4 @@
 
 S01 printed source descriptors and S03 taxonomic synonyms are primary reference anchors. S13 confirmed only ontology collection `CO_327`; individual IDs are not fabricated. PDF/original-article rights remain unresolved. Documentation D0–D2, independent experimental execution **none**. The research pack must stop at an independent scientific review gate. Recommended next mission: **011 — Pearl Millet independent scientific method audit**, subject to fresh coordination preflight; alternatively a new crop mission only after this review.
 
-**Validation evidence:** pending GitHub Actions confirmation; structural checks alone cannot imply scientific accuracy.
+**Validation evidence:** GitHub Actions scientific library validation passed on complete source and candidate commit `0c8a6a0613e663629c6c57579917c696dd8948fa`, push workflow run [48521846389](https://github.com/denishdholaria/bijmantra-library/actions/runs/48521846389). This covers schema, internal-reference and record-lock integrity plus existing repository tests. Structural checks alone cannot imply scientific accuracy. The report-only follow-up commit is subject to its own validation run.

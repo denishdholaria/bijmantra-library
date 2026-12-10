@@ -40,8 +40,8 @@
     "Identical labels across maize and sorghum do not establish observation-variable equivalence."
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Pending repository continuous integration after candidate push. No independent experimental validation."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions Scientific library validation passed on complete candidate commit 0c8a6a0613e663629c6c57579917c696dd8948fa (push run 48521846389, validate job 149066324418). This evaluates JSON schema, internal references, candidate status, SHA-256 locks and test suite; no independent original scientific reproducibility, field/laboratory validation or rights approval. Final report-only update is subject to a further workflow run."
   }
 }
