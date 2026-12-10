@@ -1,0 +1,374 @@
+{
+  "schema": "gss009-inherited-findings-v1",
+  "as_of": "2026-12-10",
+  "predecessor_007": "gss-007/evidence/CONFLICT-REGISTER.json",
+  "predecessor_008": "gss-008/evidence/REMEDIATION-REGISTER.json",
+  "open_findings": 12,
+  "closed_findings": 0,
+  "records": [
+    {
+      "finding_id": "GSS007-C001",
+      "remediation_id": "GSS008-R001",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS005-IN-HY-GC",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-IN-HY-GF",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-A",
+        "GSS009-REQ-B"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "scientific_interpretation_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Official amendments/corrigenda, publication dates, TNAU source version, qualified certification review",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C002",
+      "remediation_id": "GSS008-R002",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS005-IN-HY-OTC",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-A"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "scientific_interpretation_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Edition, production-system scope, correction notices, official approval",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C003",
+      "remediation_id": "GSS008-R003",
+      "priority": "P1",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS005-IN-HY-GEN",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-A",
+        "GSS009-REQ-E"
+      ],
+      "triage_conditions": [
+        "scientific_interpretation_required",
+        "source_acquisition_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Original procedural interpretation, off-type categories, acceptance counting rule, expert protocol",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C004",
+      "remediation_id": "GSS008-R004",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS006-REQ-IN23-COT-SV7",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+        },
+        {
+          "record_id": "GSS006-R-IN23-COT-BLIGHT",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        },
+        {
+          "record_id": "GSS006-R-IN23-COT-WEEVIL",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-B",
+        "GSS009-REQ-F"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Authenticated full amendment chain, live current importer schedule, permit and authorised National Plant Protection Organization review",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C005",
+      "remediation_id": "GSS008-R005",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "EU-PRM",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-D"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Parliament stage, Official Journal publication, start of application, transition and member-state measures",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C006",
+      "remediation_id": "GSS008-R006",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS005-BR-G-B",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-C1",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-C2",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-S12",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-C"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Portuguese amendment and consolidation analysis by authorised specialist",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C007",
+      "remediation_id": "GSS008-R007",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS003-M001",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        },
+        {
+          "record_id": "GSS003-M002",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        },
+        {
+          "record_id": "GSS003-LINK-001",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-E"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "scientific_interpretation_required",
+        "rights_decision_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Licensed method edition, sample/seedling endpoint/timing, laboratory and regulatory recognition",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C008",
+      "remediation_id": "GSS008-R008",
+      "priority": "P1",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [],
+      "review_requests": [
+        "GSS009-REQ-F"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Authoritative later Commission on Phytosanitary Measures adoption notice if any",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C009",
+      "remediation_id": "GSS008-R009",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [],
+      "review_requests": [
+        "GSS009-REQ-G"
+      ],
+      "triage_conditions": [
+        "rights_decision_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Licence matrix, text/data mining and redistribution review, permission where required",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C010",
+      "remediation_id": "GSS008-R010",
+      "priority": "P1",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "IN-IMSC-2013",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "record_id": "IN-IMSC-2013",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        },
+        {
+          "record_id": "DE-SAATV",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "record_id": "DE-SAATV",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-H"
+      ],
+      "triage_conditions": [
+        "identity_reconciliation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Source-equivalence and source-version signoff",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C011",
+      "remediation_id": "GSS008-R011",
+      "priority": "P1",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS006-REQ-IN23-COT-SV7",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-C",
+        "GSS009-REQ-F"
+      ],
+      "triage_conditions": [
+        "scientific_interpretation_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Treatment method review and live importer acceptance",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    },
+    {
+      "finding_id": "GSS007-C012",
+      "remediation_id": "GSS008-R012",
+      "priority": "P0",
+      "source_evidence_register": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+      "remediation_register": "scientific-library/seed-standards/missions/gss-008/evidence/REMEDIATION-REGISTER.json",
+      "original_records": [
+        {
+          "record_id": "GSS006-TRADE-1",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-2",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-3",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-4",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        }
+      ],
+      "review_requests": [
+        "GSS009-REQ-B",
+        "GSS009-REQ-F"
+      ],
+      "triage_conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "original_status": "open",
+      "current_status": "open",
+      "finding_acceptance_unmet": "Exact importer, taxon, intended use, origin, live pest/permit/certificate rules",
+      "publication_eligible": false,
+      "independent_approvals": 0
+    }
+  ]
+}
