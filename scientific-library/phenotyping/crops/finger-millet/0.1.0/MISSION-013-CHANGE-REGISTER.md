@@ -2,18 +2,18 @@
 
 **Original baseline:** Mission 011 `9249f82014ebbc1ed0d5c7596d2211ad682df526`; **independent audit:** Mission 012 `f5a1bd19ebdcca5da5b3c22c2c25fb6c1753ea2b`. Each new version-2 record retains its stable `id`, `local_code`, `kind`, `namespace`, source identity and an explicit `predecessor` pointer to version 1. Old records remain unchanged.
 
-| Affected record suffix | Original record | Correction | History |
-|---|---|---|---|
-| 29 | `records/029-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 30 | `records/030-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 31 | `records/031-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 32 | `records/032-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 42 | `records/042-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 46 | `records/046-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 47 | `records/047-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 49 | `records/049-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 51 | `records/051-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
-| 57 | `records/057-*.json` version 1 retained | Version 2 appended at same source-scoped scientific identity | Original Git history and old lock preserved |
+| Original identifier | Exact original record at commit `9249f82014ebbc1ed0d5c7596d2211ad682df526` | New candidate | Material ambiguity / change | Mission 012 audit and decisive original-source locator | Remaining gate |
+|---|---|---|---|---|---|
+| `91100001-0000-4000-8000-000000000029` | `records/029-neck-blast-lesion-class-2012.json`, version 1 | `records/029-neck-blast-lesion-class-2012-v2.json`, version 2 | Visual score anatomy and stage | BLAST-SCREENING-SCIENTIFIC-AUDIT.md / ICRISAT 2012 abstract; 2013 Discussion | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000030` | `records/030-neck-blast-lesion-class-2012-method.json`, version 1 | `records/030-neck-blast-lesion-class-2012-method-v2.json`, version 2 | Ordinal visual procedure, 2012 stage contradiction | BLAST-SCREENING-SCIENTIFIC-AUDIT.md / original 2012 abstract and 2013 Methods | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000031` | `records/031-neck-blast-lesion-class-2012-scale.json`, version 1 | `records/031-neck-blast-lesion-class-2012-scale-v2.json`, version 2 | 1–5 class guidance is nonliteral | LEAF-NECK-FINGER-BLAST-COMPARABILITY.md / original 2013 Discussion | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000032` | `records/032-neck-blast-lesion-class-2012-variable.json`, version 1 | `records/032-neck-blast-lesion-class-2012-variable-v2.json`, version 2 | Variable must link corrected v2 trait/method/scale | MISSION-011-CANDIDATE-REVIEW.md / 2012 abstract and 2013 original postprint | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000042` | `records/042-ear-head-length-dus.json`, version 1 | `records/042-ear-head-length-dus-v2.json`, version 2 | Ear-head length origin is thumb-finger base | FINGER-AND-EAR-ANATOMICAL-METHODS.md / Indian DUS Section VIII | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000046` | `records/046-grain-iron-concentration.json`, version 1 | `records/046-grain-iron-concentration-v2.json`, version 2 | Iron source year and assay-specific meaning | CALCIUM-AND-MINERAL-ASSAY-VERIFICATION.md / 2024 Scientific Reports Methods | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000047` | `records/047-grain-zinc-concentration.json`, version 1 | `records/047-grain-zinc-concentration-v2.json`, version 2 | Zinc source year and assay-specific meaning | CALCIUM-AND-MINERAL-ASSAY-VERIFICATION.md / 2024 Scientific Reports Methods | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000049` | `records/049-mineral-bioaccessibility.json`, version 1 | `records/049-mineral-bioaccessibility-v2.json`, version 2 | Proxy versus measured bioaccessibility evidence | PHYTATE-AND-BIOACCESSIBILITY-VERIFICATION.md / CFTRI 2012 abstract | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000051` | `records/051-finger-blast-percent.json`, version 1 | `records/051-finger-blast-percent-v2.json`, version 2 | 2012 denominator unknown; original stage | LEAF-NECK-FINGER-BLAST-COMPARABILITY.md / 2012 abstract | Candidate; independent review and experiments outstanding |
+| `91100001-0000-4000-8000-000000000057` | `records/057-neck-blast-field-score-skeleton.json`, version 1 | `records/057-neck-blast-field-score-skeleton-v2.json`, version 2 | Protocol must link v2 disease variable and stage | BLAST-SCREENING-SCIENTIFIC-AUDIT.md / ICRISAT 2012 abstract | Candidate; independent review and experiments outstanding |
 
 ## Before and after decisions
 
