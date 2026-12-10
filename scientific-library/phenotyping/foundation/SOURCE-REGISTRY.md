@@ -28,3 +28,13 @@
 **Intentionally excluded from ingestion:** unpublished internal reports, arbitrary blog score tables, copyrighted manuals without explicit permissions, ontology ids guessed from examples.
 
 **Audit needs before any crop pack:** timestamped retrieval, checksums, authoritative term IDs, conflicts, DOI release lock, data licence evidence and legal conditions for public deployment.
+
+## Mission 001B — selective authoritative source recheck (2026-12-10)
+
+This is not item-level licensing approval. The Crop Ontology About page states Creative Commons Attribution 4.0 for crop ontologies (https://cropontology.org/about); confirm the exact term/release before import. The Planteome Plant Trait Ontology repository advertises the same licence (https://github.com/Planteome/plant-trait-ontology); the underlying release remains to be pinned.
+
+The MIAPPE releases page reports version 1.2 (October 2024, https://www.miappe.org/releases/) while the MIAPPE GitHub repository advertises Creative Commons Attribution-ShareAlike 4.0 (https://github.com/MIAPPE/MIAPPE). Those are distinct claims about release status and repository licence.
+
+The IRRI library catalogue identifies the Standard Evaluation System for Rice fifth edition, 2014 (https://library.irri.org/bib/80812), but does not establish rights to redistribute its actual score tables or images. CottonGen publicly exposes trait ontology references (https://www.cottongen.org/data/trait_ontology) and downloads (https://www.cottongen.org/data/download/); a public download does not by itself demonstrate a blanket content licence.
+
+Unverified rights for Plant Ontology files, UPOV guideline excerpts, Bioversity manuals, institutional publications and individual crop-specific scoring sources remain unresolved. Record only the edition and verified permission that apply to each actual candidate record.

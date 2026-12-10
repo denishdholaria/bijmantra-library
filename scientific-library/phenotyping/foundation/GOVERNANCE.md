@@ -13,3 +13,11 @@ Release policy: append-only immutable (id,version) records; releases pin exact s
 Organization scopes: researcher-defined candidate terms are tenant/organization-scoped and cannot be exported as global without independent review; licence/privacy gates apply. Repository should not store field data, organization secrets, or personally identifiable observation data.
 
 Decision recording: record option, evidence, relation to W1 decisions, status and owner. An architectural unresolved item is never silently inferred to be accepted.
+
+## Candidate-versus-release enforcement (Mission 001B)
+
+The machine-readable candidate-pack validator treats any self-written approval field, approved/published/deprecated record status or purported completed review as unauthorized. This protects the candidate pipeline, not an authenticated scientific release.
+
+The minimal separately proposed publication mechanism is: a protected release branch, an independent scientific reviewer, a terminology curator and rights steward, recorded evidence and item-level redistribution decisions, then an immutable release manifest over the exact commit and SHA-256 record/source digests signed by a publication identity unavailable to research agents. Review of a changed digest lock must happen in the pull-request diff. Release/tag and reviewer authorization are NOT implemented by this mission, and must not be claimed.
+
+A candidate agent must always be able to complete its scientific research pack and draft PR even when review staff or release credentials are not yet available. Scientific and legal approval are human-controlled gates, separate from engineering schema checks.
