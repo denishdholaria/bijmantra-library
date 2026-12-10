@@ -1,0 +1,102 @@
+{
+  "schema": "gss008-specialist-review-v1",
+  "records": [
+    {
+      "review_id": "GSS008-REVIEW-cotton-certification",
+      "findings": [
+        "GSS007-C001",
+        "GSS007-C002",
+        "GSS007-C003"
+      ],
+      "question": "Confirm authoritative seed class/production system, pp.141-142, amended 2026 criteria, TNAU source and 44/400 interpretation.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-india-regulatory",
+      "findings": [
+        "GSS007-C001",
+        "GSS007-C004",
+        "GSS007-C012"
+      ],
+      "question": "Authenticate Seeds Act/Rules, cotton certification changes, quarantine Schedule V amendment history and live permitted pathways.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-brazil-regulatory-portuguese",
+      "findings": [
+        "GSS007-C006",
+        "GSS007-C011"
+      ],
+      "question": "Confirm all Portuguese Annex I footnotes, class scope, amendment chronology, current law and delinting purpose.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-eu-regulatory",
+      "findings": [
+        "GSS007-C005"
+      ],
+      "question": "Verify Parliament formal adoption, Official Journal, entry into force, 4-year application and directives/annex changes.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-accredited-seed-lab",
+      "findings": [
+        "GSS007-C003",
+        "GSS007-C007"
+      ],
+      "question": "Evaluate 2026/2027 method editions, crop sample design, endpoints, timing, count rules and national recognition.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-plant-pathologist-nppo",
+      "findings": [
+        "GSS007-C004",
+        "GSS007-C008",
+        "GSS007-C011",
+        "GSS007-C012"
+      ],
+      "question": "Check seed-borne versus transmitted pathogen evidence, diagnostic methods, treatment equivalence and importing authority rules.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-copyright-rights",
+      "findings": [
+        "GSS007-C009"
+      ],
+      "question": "Evaluate actual reuse licences for bibliography, derived numeric facts, tables, translation, commercial machine data.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    },
+    {
+      "review_id": "GSS008-REVIEW-scientific-library-architect",
+      "findings": [
+        "GSS007-C010"
+      ],
+      "question": "Assess provenance-qualified source aliases and non-destructive schema, version and correction/withdrawal policy.",
+      "decision_requirement": "named qualified human reviewer + signed dated source-specific disposition",
+      "approval_status": "not_obtained",
+      "reviewer_identity": null,
+      "approval_date": null
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "schema": "gss008-remediation-v1",
+  "cutoff": "2026-12-10",
+  "parent_commit": "a242272cab482725c596ebbdbe8f394a8b12ee02",
+  "predecessor": "scientific-library/seed-standards/missions/gss-007/evidence/CONFLICT-REGISTER.json",
+  "research_only": true,
+  "records": [
+    {
+      "remediation_id": "GSS008-R001",
+      "audit_conflict_id": "GSS007-C001",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS005-IN-HY-GC",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS005-IN-HY-GF",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "2013 Indian Minimum Seed Certification Standards pp.141–142, hybrid table; Foundation 65%, Certified 75%",
+      "other_original_claim": "TNAU Cotton(Hybrids) webpage seed table: Foundation 65%, Certified 65%",
+      "scientific_or_legal_consequence": "Wrong class-specific certification minimum or incorrect 2026 reliance",
+      "missing_decisive_evidence": "Official amendments/corrigenda, publication dates, TNAU source version, qualified certification review",
+      "new_evidence": "2013 Indian hybrid cotton printed page 142: Foundation germination 65%, Certified 75%; Tamil Nadu Agricultural University (TNAU) hybrid webpage reports 65% and 65%.",
+      "evidence_source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "additional_source_urls": [
+        "https://agritech.tnau.ac.in/seed_certification/seed_fibre_cotton%20hyb.html"
+      ],
+      "evidence_clause": "manual p.142; university Seed Standards",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Official class-specific amendment/erratum and dated TNAU source history missing.",
+      "disposition_recommendation": "conflicting_sources_remain_unresolved",
+      "required_human_reviewer": "Indian cotton certification authority",
+      "scientific_review_required": true,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R002",
+      "audit_conflict_id": "GSS007-C002",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS005-IN-HY-OTC",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "2013 manual p.141 lists Certified off-types 0.50% at/after flowering",
+      "other_original_claim": "TNAU hybrid-cotton page field table lists Certified off-types 0.20%",
+      "scientific_or_legal_consequence": "Inappropriate field rejection criteria",
+      "missing_decisive_evidence": "Edition, production-system scope, correction notices, official approval",
+      "new_evidence": "2013 original printed page 141 has Certified hybrid cotton off-types 0.50% at/after flowering, separately seed parent and pollinator; TNAU webpage lists 0.20%.",
+      "evidence_source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "additional_source_urls": [
+        "https://agritech.tnau.ac.in/seed_certification/seed_fibre_cotton%20hyb.html"
+      ],
+      "evidence_clause": "manual p.141 specific requirements; TNAU specific requirements",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "No demonstrated shared denominator, edition or production system; 2026 applicability unverified.",
+      "disposition_recommendation": "conflicting_sources_remain_unresolved",
+      "required_human_reviewer": "Cotton field certification scientist",
+      "scientific_review_required": true,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R003",
+      "audit_conflict_id": "GSS007-C003",
+      "priority": "P1",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS005-IN-HY-GEN",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "2013 p.141: 90% genetic purity; 400 plants, two 200 or four 100 replicates, 44/400 reject figure; note on selfed versus other off-types",
+      "other_original_claim": "No independent grow-out protocol or statistical acceptance analysis in research portfolio",
+      "scientific_or_legal_consequence": "Misclassification of seed lot by treating 90% as physical purity or ignoring reject-count rules",
+      "missing_decisive_evidence": "Original procedural interpretation, off-type categories, acceptance counting rule, expert protocol",
+      "new_evidence": "2013 original printed page 141: 90% genetic purity in emasculation-produced Certified seed; 400 grow-out plants in 2x200 or 4x100 replicates; 44/400 rejection number; separate non-selfed off-type note.",
+      "evidence_source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "additional_source_urls": [],
+      "evidence_clause": "manual p.141 seed standards §V",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Need official statistical accept/reject interpretation, count of selfed and other off-types and expert method validation.",
+      "disposition_recommendation": "requires_competent_authority",
+      "required_human_reviewer": "Hybrid cotton grow-out scientist",
+      "scientific_review_required": true,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R004",
+      "audit_conflict_id": "GSS007-C004",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS006-REQ-IN23-COT-SV7",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS006-R-IN23-COT-BLIGHT",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS006-R-IN23-COT-WEEVIL",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "IPP-hosted India consolidated Plant Quarantine Order Schedule V row 7, printed p.52; introductory amendment list extends into March 2024 despite '2023' filename",
+      "other_original_claim": "Further 2026 amendment leads identified but complete original 2026 official Gazette reconciliation unavailable",
+      "scientific_or_legal_consequence": "False current import-eligibility/permit/treatment determination",
+      "missing_decisive_evidence": "Authenticated full amendment chain, live current importer schedule, permit and authorised National Plant Protection Organization review",
+      "new_evidence": "India Gazette S.O. 5093(E), 16 September 2026, changes quarantine Schedule VI Taxus entry, not cotton Schedule V; its amendment history confirms numerous notices after July 2024.",
+      "evidence_source_url": "https://egazette.gov.in/WriteReadData/2026/276426.pdf",
+      "additional_source_urls": [
+        "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf"
+      ],
+      "evidence_clause": "Gazette p.4 §2 and amendment note; July 2024 compilation",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Complete current cotton Schedule V text and amendment chain, permit and importing-country authority missing.",
+      "disposition_recommendation": "requires_competent_authority",
+      "required_human_reviewer": "India plant quarantine legal specialist",
+      "scientific_review_required": false,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R005",
+      "audit_conflict_id": "GSS007-C005",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "EU-PRM",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "European Council adopted its first-reading position 7 December 2026; final parliamentary step and publication/application dates not documented as complete",
+      "other_original_claim": "Older directives and dated consolidations continue to require jurisdiction-specific applicability checks",
+      "scientific_or_legal_consequence": "Invalid supersession/current-law flags",
+      "missing_decisive_evidence": "Parliament stage, Official Journal publication, start of application, transition and member-state measures",
+      "new_evidence": "Council 7 December 2026 adopted first-reading position, but formally states European Parliament adoption still needed, Official Journal publication then 20-day entry into force, application four years later.",
+      "evidence_source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/council-adopts-new-rules-to-modernise-eu-legislation-on-plant-reproductive-material/",
+      "additional_source_urls": [],
+      "evidence_clause": "Council press release Next steps, 7 Dec 2026",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "No verified final adopted act, Official Journal publication, transition date or national implementing review.",
+      "disposition_recommendation": "potential_supersession_identified",
+      "required_human_reviewer": "European Union seed law specialist",
+      "scientific_review_required": false,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R006",
+      "audit_conflict_id": "GSS007-C006",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS005-BR-G-B",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS005-BR-G-C1",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS005-BR-G-C2",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS005-BR-G-S12",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "Brazil MAPA 45/2013 original Annex I, 70% Básica and 75% C1/C2/S1/S2 historical germination",
+      "other_original_claim": "Current ministry index still lists instrument, but complete amendments/current 2026 law unverified",
+      "scientific_or_legal_consequence": "Historical categories wrongly asserted binding",
+      "missing_decisive_evidence": "Portuguese amendment and consolidation analysis by authorised specialist",
+      "new_evidence": "Original 2013 Portuguese cotton Annex I: Básica germination 70% with footnote 15 qualified direct-sale exception; C1/C2 75%; delinted-only marketing condition; Ministry still lists IN45/2013.",
+      "evidence_source_url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/publicacoes-sementes-e-mudas/INN45de17desetembrode2013.pdf",
+      "additional_source_urls": [
+        "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/legislacao"
+      ],
+      "evidence_clause": "Annex I items 5.3 and 6, note 15",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Complete 2013–2026 amendment/repeal analysis, hybrid-scope check and Portuguese legal signoff missing.",
+      "disposition_recommendation": "historical_claim_confirmed",
+      "required_human_reviewer": "Brazilian regulatory specialist",
+      "scientific_review_required": false,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R007",
+      "audit_conflict_id": "GSS007-C007",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS003-M001",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS003-M002",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS003-LINK-001",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json"
+          ]
+        }
+      ],
+      "original_claim": "Official 2026 rules preface effective 1 January 2026; 2027 introduction effective 1 January 2027",
+      "other_original_claim": "Full crop-specific germination methodology and equivalence not independently inspected/validated",
+      "scientific_or_legal_consequence": "Misleading test reproducibility and measurement comparability",
+      "missing_decisive_evidence": "Licensed method edition, sample/seedling endpoint/timing, laboratory and regulatory recognition",
+      "new_evidence": "ISTA publisher separates annual editions and shows 2027 available by subscription/purchase with free sections; 2027 effective 1 January 2027, not 2026.",
+      "evidence_source_url": "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+      "additional_source_urls": [],
+      "evidence_clause": "ISTA publisher rules/access; 2027 Introduction",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Exact crop method, licensed chapters, sample and endpoint, national recognition and cross-method testing absent.",
+      "disposition_recommendation": "method_evidence_insufficient",
+      "required_human_reviewer": "Accredited seed testing analyst",
+      "scientific_review_required": true,
+      "regulatory_review_required": false,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R008",
+      "audit_conflict_id": "GSS007-C008",
+      "priority": "P1",
+      "original_mission_records": [],
+      "original_claim": "IPPC topic 2018-009 labelled Draft ISPM under development; last observed update September 2025",
+      "other_original_claim": "Adopted ISPM 38 exists separately; official adoption of draft annex not found in inspected portal",
+      "scientific_or_legal_consequence": "Invented internationally adopted phytosanitary obligation",
+      "missing_decisive_evidence": "Authoritative later Commission on Phytosanitary Measures adoption notice if any",
+      "new_evidence": "IPPC topic 2018-009 for systems approach annex is explicitly draft in official dated topic page, not proof of adoption into ISPM 38.",
+      "evidence_source_url": "https://www.ippc.int/en/core-activities/standards-setting/list-topics-ippc-standards/design-and-use-of-systems-approaches-for-phytosanitary-certification-of-seeds-annex-to-ispm-38-international-movement-of-seeds-11/",
+      "additional_source_urls": [],
+      "evidence_clause": "topic 2018-009 status, 29 Apr 2025",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Need newest Commission on Phytosanitary Measures adoption/official amendments check.",
+      "disposition_recommendation": "no_corrective_change_justified",
+      "required_human_reviewer": "IPPC standards specialist",
+      "scientific_review_required": true,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R009",
+      "audit_conflict_id": "GSS007-C009",
+      "priority": "P0",
+      "original_mission_records": [],
+      "original_claim": "ISTA licensed technical rules; OECD source conditions; IPPC adopted-standards non-commercial licence signals; heterogeneous national sources",
+      "other_original_claim": "No documented publisher-by-publisher commercial reuse permission or counsel approval",
+      "scientific_or_legal_consequence": "Infringing source use in public/commercial dataset",
+      "missing_decisive_evidence": "Licence matrix, text/data mining and redistribution review, permission where required",
+      "new_evidence": "ISTA publisher requires subscription/purchase for complete Rules; rights to commercially reuse compiled source facts/tables/procedures not established for the selected sources.",
+      "evidence_source_url": "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+      "additional_source_urls": [
+        "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/legislacao"
+      ],
+      "evidence_clause": "publisher access conditions",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Publisher-specific permissions for machine-readable commercial database, translations and text reproduction absent.",
+      "disposition_recommendation": "rights_blocked",
+      "required_human_reviewer": "Copyright licensing counsel",
+      "scientific_review_required": false,
+      "regulatory_review_required": false,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R010",
+      "audit_conflict_id": "GSS007-C010",
+      "priority": "P1",
+      "original_mission_records": [
+        {
+          "original_record_id": "IN-IMSC-2013",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json",
+            "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+          ]
+        },
+        {
+          "original_record_id": "DE-SAATV",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json",
+            "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+          ]
+        }
+      ],
+      "original_claim": "Both identifiers occur in GSS-004 and GSS-005 source registers",
+      "other_original_claim": "Identity may reference same official instrument but editions and source scopes cannot be silently coalesced",
+      "scientific_or_legal_consequence": "Incorrect deduplication or loss of version attribution",
+      "missing_decisive_evidence": "Source-equivalence and source-version signoff",
+      "new_evidence": "GSS-004 and GSS-005 reuse IN-IMSC-2013 for the same India manual URL and DE-SAATV for the same German legal Annex URL; proposed aliases, not record rewriting.",
+      "evidence_source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "additional_source_urls": [
+        "https://www.gesetze-im-internet.de/saatv/anlage_3.html"
+      ],
+      "evidence_clause": "two predecessor source registers",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Exact binary/edition, temporal identity and expert architect signoff missing.",
+      "disposition_recommendation": "evidence_supported_correction_proposed",
+      "required_human_reviewer": "Scientific library architect",
+      "scientific_review_required": false,
+      "regulatory_review_required": false,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R011",
+      "audit_conflict_id": "GSS007-C011",
+      "priority": "P1",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS006-REQ-IN23-COT-SV7",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+          ]
+        }
+      ],
+      "original_claim": "Brazil IN45/2013 Annex I markets delinted seed; India Schedule V historical condition requests acid delinting at origin",
+      "other_original_claim": "No evaluated treatment-equivalence, importer recognition or 2026 route clearance",
+      "scientific_or_legal_consequence": "Commercial processing condition misused as import pest-risk compliance",
+      "missing_decisive_evidence": "Treatment method review and live importer acceptance",
+      "new_evidence": "Brazil 2013 Annex I delinted seed marketing rule and Indian historical Schedule V acid delinting condition are different legal/scientific purposes.",
+      "evidence_source_url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/publicacoes-sementes-e-mudas/INN45de17desetembrode2013.pdf",
+      "additional_source_urls": [
+        "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf"
+      ],
+      "evidence_clause": "Brazil Annex I item 6; India Schedule V cotton row",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "No treatment efficacy, equivalence or importer acceptance evidence.",
+      "disposition_recommendation": "no_corrective_change_justified",
+      "required_human_reviewer": "Seed processor and phytosanitary regulator",
+      "scientific_review_required": true,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    },
+    {
+      "remediation_id": "GSS008-R012",
+      "audit_conflict_id": "GSS007-C012",
+      "priority": "P0",
+      "original_mission_records": [
+        {
+          "original_record_id": "GSS006-TRADE-1",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS006-TRADE-2",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS006-TRADE-3",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+          ]
+        },
+        {
+          "original_record_id": "GSS006-TRADE-4",
+          "original_file_paths": [
+            "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+          ]
+        }
+      ],
+      "original_claim": "All four GSS-006 pathway records have trade_eligibility unverified and lack applicable bilateral importer-specific conditions",
+      "other_original_claim": "No official permit, origin-specific pest schedule or certificate decision obtained",
+      "scientific_or_legal_consequence": "Unlawful trade advice or unsafe pest-risk inference",
+      "missing_decisive_evidence": "Exact importer, taxon, intended use, origin, live pest/permit/certificate rules",
+      "new_evidence": "Four GSS-006 trade scenario records remain trade_eligibility=unverified, lacking specific origin, live importer pest rules, permit and certificate requirements.",
+      "evidence_source_url": "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf",
+      "additional_source_urls": [],
+      "evidence_clause": "GSS-006 four trade pathway records",
+      "evidence_verified_date": "2026-12-10",
+      "evidence_access": "direct original page inspected, authority website, or repository record as scoped; see source checks",
+      "proposed_interpretation": "Historical/qualified research evidence; retain original conflict and do not infer current binding standard or commercial permission.",
+      "remaining_uncertainty": "Need each importing National Plant Protection Organization's current decisions and precise commodity/use context.",
+      "disposition_recommendation": "requires_competent_authority",
+      "required_human_reviewer": "Importing-country plant health authority",
+      "scientific_review_required": false,
+      "regulatory_review_required": true,
+      "rights_review_required": true,
+      "human_approval_status": "not_obtained",
+      "resolution_status": "open",
+      "publication_eligibility_status": "blocked"
+    }
+  ]
+}
