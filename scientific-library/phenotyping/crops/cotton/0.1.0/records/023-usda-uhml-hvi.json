@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cotton-research",
+  "local_code": "usda-uhml-hvi",
+  "label": "United States classing instrument fibre-length test",
+  "definition": "Read upper-half-mean cotton fibre length from calibrated classing instruments.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000003",
+    "e2000000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "INSTRUMENT TESTING and ACCURACY AND CONSISTENCY sections"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "procedure": "Measure upper-half-mean fibre length with the cotton-classing instrument and record native classing units; maintain calibration and laboratory conditions.",
+    "sampling_unit": "conditioned lint sub-sample",
+    "instruments": [
+      "calibrated high-volume cotton fibre-testing instrument"
+    ],
+    "assumptions": [
+      "USDA classing is bale-sample based; not the Indian 2.5-percent span length technique."
+    ]
+  }
+}

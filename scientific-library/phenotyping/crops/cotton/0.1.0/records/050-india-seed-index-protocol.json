@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-research",
+  "local_code": "india-seed-index-protocol",
+  "label": "Indian 100-seed mass protocol",
+  "definition": "Measure seed index with delinted seeds at the final-harvest assessment stage.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001",
+    "e2000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections 3-4; Table of Characteristics 24, 25, 28-33; Chapter 8.2 Ad.24 and Ad.29, printed pp. 3-17"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "c2000000-0000-4000-8000-000000000044",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "sample of 100 delinted seeds",
+      "selection": "Representative seeds at Indian DUS stage 95",
+      "denominator_policy": "Fixed 100-seed count, not raw-seed-cotton mass"
+    },
+    "procedure_steps": [
+      "Prepare and document delinted cotton seeds.",
+      "Count one hundred eligible seeds and determine their mass.",
+      "Record mass in grams with balance precision."
+    ],
+    "quality_requirements": [
+      "Record delinting and moisture conditions if available",
+      "Sample selection remains study-dependent"
+    ],
+    "stage_window": "Final harvest, Indian stage 95"
+  }
+}

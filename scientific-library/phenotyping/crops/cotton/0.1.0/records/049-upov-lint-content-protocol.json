@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000049",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-research",
+  "local_code": "upov-lint-content-protocol",
+  "label": "UPOV boll lint-content weighing protocol",
+  "definition": "Weigh the separated lint from the specified raw cotton sample for each replicate.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections 3-4; Table of Characteristics 24, 25, 28-33; Chapter 8.2 Ad.24 and Ad.29, printed pp. 3-17"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "c2000000-0000-4000-8000-000000000043",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "replicate 500 g raw-cotton specimen",
+      "selection": "Lower fruiting branches, first and second positions along each plot",
+      "denominator_policy": "Mass of raw seed-cotton sample before lint separation"
+    },
+    "procedure_steps": [
+      "Collect 500 g raw cotton for each replication from prescribed fruit positions.",
+      "Separate lint from seed using a documented gin method.",
+      "Report lint mass divided by original raw cotton mass as a percentage."
+    ],
+    "quality_requirements": [
+      "Preserve specimen and gin provenance",
+      "Do not conflate with yield per hectare"
+    ],
+    "stage_window": "At cotton ripeness for UPOV characteristic 29"
+  }
+}

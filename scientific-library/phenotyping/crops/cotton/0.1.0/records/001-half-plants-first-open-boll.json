@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cotton-research",
+  "local_code": "half-plants-first-open-boll",
+  "label": "50 percent of plants with an open boll",
+  "definition": "A plot-level developmental event at which half of assessed plants each bear at least one open boll.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "UPOV TG/88/7 characteristic 24, chapter 8.2 Ad.24",
+    "source_release": "TG/88/7, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_domains": [
+      "boll-development",
+      "phenology"
+    ],
+    "research_purposes": [
+      "cotton-characterization",
+      "breeding-selection"
+    ],
+    "source_characteristic": "UPOV TG/88/7 characteristic 24, chapter 8.2 Ad.24"
+  },
+  "external_origin": {
+    "publisher": "International Union for the Protection of New Varieties of Plants",
+    "original_identifier": "TG/88/7, characteristic 24",
+    "release": "TG/88/7, 2018-10-30",
+    "uri": "https://www.upov.int/documents/d/upov/tg-documents-en-tg088.pdf"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "mission_id": "002-cotton-scientific-knowledge",
+  "crop": "Cotton",
+  "status": "candidate",
+  "sources_checked": 12,
+  "records_candidate": 50,
+  "coverage_domains": [
+    "boll-development",
+    "phenology",
+    "flowering",
+    "yield",
+    "seed",
+    "ginning",
+    "fibre-quality",
+    "morphology",
+    "harvestability",
+    "earliness"
+  ],
+  "unresolved": [
+    "Boll-open denominator, loss/abscission, plant and plot selection, repeated measures and local five-day schedule not standardized.",
+    "Indian DUS guideline issue and release not conclusively pinned.",
+    "Stress, insects and disease candidate protocols need original ICAR-CICR and peer-reviewed evidence.",
+    "Cross-crop and cross-instrument transformations not scientifically verified."
+  ],
+  "licence_blocks": [
+    "External ontology, regulatory manuals and instrument standards do not carry verified republication permissions.",
+    "Full copyrighted tables, figures and scoring rubrics are not redistributed."
+  ],
+  "method_conflicts": [
+    "UPOV 50-percent-plants first open vs India 20-percent-bolls per plant at first picking.",
+    "Indian ordinal semi-open/open vs direct open-boll ratio.",
+    "USDA upper-half-mean vs Indian 2.5-percent span fibre length.",
+    "USDA micronaire vs separately determined maturity or fineness.",
+    "Visual boll opening estimate vs counted bolls vs UAV visible lint pixel ratio."
+  ],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Structural schema and local reference checks passed in GitHub Actions run 48490594198 on initial scientific-pack commit 4a63a5009480882fa9287dae3ca0065b30980eaa. New metadata-only correction to be revalidated. This is NOT biological accuracy, source rights, or publication approval."
+  }
+}

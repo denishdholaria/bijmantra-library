@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cotton-research",
+  "local_code": "fibre-2p5-span-length",
+  "label": "Fibre 2.5-percent span length",
+  "definition": "Fibre length at the 2.5-percent span threshold in the specified Indian fibre-testing procedure.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Indian DUS characteristic 33 and instrument procedure, printed p. 28"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_domains": [
+      "fibre-quality"
+    ],
+    "research_purposes": [
+      "cotton-characterization",
+      "breeding-selection"
+    ],
+    "source_characteristic": "Indian DUS characteristic 33 and instrument procedure, printed p. 28"
+  }
+}
