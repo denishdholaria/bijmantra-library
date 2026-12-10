@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-hundred-seed-mass-scale",
+  "label": "Indian 2007 hundred-seed mass classes",
+  "definition": "Historical Indian DUS ordinal mass categories based on 100 seeds at 10% moisture: <20, 20–25, 26–35, 36–45 and >45 grams.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.6, characteristic 16",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 16 notes",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "1 very small (<20 g); 3 small (20–25 g); 5 medium (26–35 g); 7 large (36–45 g); 9 very large (>45 g). The printed ranges leave fractional-boundary treatment unresolved; do not invent rounding rules.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

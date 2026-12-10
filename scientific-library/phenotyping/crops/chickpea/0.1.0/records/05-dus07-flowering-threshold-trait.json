@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-flowering-threshold-trait",
+  "label": "Time to 50% flowering (2007 Indian DUS)",
+  "definition": "Historic Indian DUS trait measures when at least half the plants have at least one open flower; this is a plant threshold rather than fraction of flowers.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.4, characteristic 3",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "anatomy": "flowers",
+    "stage": "first flowering"
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 3",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "trait_domains": [
+      "reproductive-phenology"
+    ],
+    "research_purposes": [
+      "historical-variety-characterization",
+      "regulatory-method-comparison"
+    ]
+  }
+}

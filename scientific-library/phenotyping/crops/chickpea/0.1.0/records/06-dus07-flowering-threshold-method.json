@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-flowering-threshold-method",
+  "label": "Plot/group flowering threshold visual assessment",
+  "definition": "Historical guideline's visual group assessment at first flowering: classify the time when 50% of plants show at least one open flower; precise daily observation cadence and time origin not specified in the characteristic table.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.4, characteristic 3 and section VI abbreviation VG",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "stage": "first flowering"
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 3 assessment (VG)",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "procedure": "Assess the plot/group for the date on which half the plants have at least one open flower; apply source categories only after confirming the study's time-zero convention.",
+    "sampling_unit": "plant population in plot; visual group assessment",
+    "assumptions": [
+      "The 2007 characteristic states 50% of plants; no daily monitoring frequency is prescribed in its table."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-seed-type-trait",
+  "label": "Chickpea seed type (2007 Indian DUS)",
+  "definition": "Historical Indian DUS categorical seed type includes desi and kabuli; this characteristic omits the intermediate class present in Crop Ontology variety-group scale.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.6, characteristic 20",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "anatomy": "seed",
+    "stage": "30 days after harvest"
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 20",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "trait_domains": [
+      "seed-morphology",
+      "germplasm-characterization"
+    ],
+    "research_purposes": [
+      "historical-variety-characterization",
+      "ontology-comparison"
+    ]
+  }
+}

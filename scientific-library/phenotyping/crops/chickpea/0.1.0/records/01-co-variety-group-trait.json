@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "co-variety-group-trait",
+  "label": "Chickpea variety group (Crop Ontology)",
+  "definition": "Publisher-defined chickpea morphological type, distinguishing desi, kabuli and intermediate categories; not automatically equivalent to Indian seed type grades.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000804"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Crop Ontology trait CO_338:0000053; trait description and synonyms",
+    "source_release": "accessed-2026-12-10-unfrozen"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "anatomy": "whole plant and seed phenotype"
+  },
+  "external_origin": {
+    "publisher": "Crop Ontology",
+    "original_identifier": "CO_338:0000053",
+    "release": "accessed-2026-12-10-unfrozen",
+    "uri": "https://cropontology.org/term/CO_338:0000290"
+  },
+  "details": {
+    "trait_domains": [
+      "germplasm-characterization"
+    ],
+    "research_purposes": [
+      "characterization"
+    ]
+  }
+}

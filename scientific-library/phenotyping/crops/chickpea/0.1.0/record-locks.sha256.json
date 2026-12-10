@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-co-variety-group-trait.json": "5a0470941c8695605a3e5ff10770cdd3e3e4e9ab52ce3446efae0d2beb85eb48",
+    "records/02-co-variety-group-method.json": "2860de8cafd460ad3e79c08ef4de0fb161986e24bcb9c797fb10905912ace63d",
+    "records/03-co-variety-group-scale.json": "5d89bc418d036fbc2df04189be28536f52116c52bdcf54c1bc8f258decbc26b4",
+    "records/04-co-variety-group-variable.json": "819327d1d41099dc20c4793a217b8ec57906197cb9b1712b14e305ffe6bd3067",
+    "records/05-dus07-flowering-threshold-trait.json": "9cdb5bd4021ee687197610cf00d3689177fbd9d682904d00f08e4cc73459d2f5",
+    "records/06-dus07-flowering-threshold-method.json": "077e0764ea0eb182cae7e4118200e70eef6a88a60ed49685919d6ad3cf296529",
+    "records/07-dus07-flowering-time-scale.json": "3a6fd6a0e1a17e13eb6c6380abbf429c8d7c59dc87b984e8d10769cd8319101c",
+    "records/08-dus07-flowering-time-variable.json": "f6d999083b7716127311d5586a2be7df1bc59927d3ce25be62844603bc613b87",
+    "records/09-dus07-hundred-seed-mass-trait.json": "b959c922a45a41d3f7e94bcfdea92e66aeabea99e061c3e3afcc2ad80c3ecffe",
+    "records/10-dus07-hundred-seed-mass-method.json": "2c81589ff1ca8a28d9469b56cc7e33e0ab2df77ab1c13813dc340e22f30e04f8",
+    "records/11-dus07-hundred-seed-mass-scale.json": "cb1589959b6a421016d58e68b041c86a8947b153aa206585bd1c7f9801931653",
+    "records/12-dus07-hundred-seed-mass-variable.json": "8623511915dee53d5a9a63eeeb6422d5b06f1b3f3e506878b195f8b38286becc",
+    "records/13-dus07-seed-type-trait.json": "fc853bca847bb1ab4c9feccee1b5fee563f9a04b46e4ffc974ca059c71fd94ac",
+    "records/14-dus07-seed-type-method.json": "056c73fcf97f84affb662d6480efb664dcf3c83076be49284c5a99c2f03576e5",
+    "records/15-dus07-seed-type-scale.json": "9d1f7662ecd5f73ed2f0ba7f7328e19fe7e1bbcb3d27a73281cbb34a7971c985",
+    "records/16-dus07-seed-type-variable.json": "2d9bf4ccb32d7955598fa48f23e1aff246aa7eda8c340ba2220020600087e367"
+  }
+}

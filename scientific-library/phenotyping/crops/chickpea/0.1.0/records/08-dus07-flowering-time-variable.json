@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000008",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-flowering-time-variable",
+  "label": "Historical DUS 50%-flowering class variable",
+  "definition": "Combination of plant-threshold flowering-time trait, group visual method and the 2007 historical ordinal classes; not a continuous number-of-days variable.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.4, characteristic 3",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 3 variable",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "66060000-0000-4000-8000-000000000005",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "66060000-0000-4000-8000-000000000006",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "66060000-0000-4000-8000-000000000007",
+      "version": 1
+    }
+  }
+}

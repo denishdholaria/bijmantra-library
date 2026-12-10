@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "co-variety-group-variable",
+  "label": "Variety group visual classification variable",
+  "definition": "Publisher-issued combination of variety group trait, visual estimation method and three-category nominal scale.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000804"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Crop Ontology variable CO_338:0000290, VGRP_Est_1to3",
+    "source_release": "accessed-2026-12-10-unfrozen"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "Crop Ontology",
+    "original_identifier": "CO_338:0000290",
+    "release": "accessed-2026-12-10-unfrozen",
+    "uri": "https://cropontology.org/term/CO_338:0000290"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "66060000-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "66060000-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "66060000-0000-4000-8000-000000000003",
+      "version": 1
+    }
+  }
+}

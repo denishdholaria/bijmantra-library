@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "co-variety-group-method",
+  "label": "Variety group visual estimation (Crop Ontology)",
+  "definition": "Publisher method specifies visual assessment of variety group, without a complete sampling or growth-stage protocol.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000804"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Crop Ontology method CO_338:0000129",
+    "source_release": "accessed-2026-12-10-unfrozen"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "Crop Ontology",
+    "original_identifier": "CO_338:0000129",
+    "release": "accessed-2026-12-10-unfrozen",
+    "uri": "https://cropontology.org/term/CO_338:0000290"
+  },
+  "details": {
+    "procedure": "Perform visual assessment to classify the chickpea variety group; numbers of plants, stage and adjudication are not specified on the source method page.",
+    "sampling_unit": "genotype characterization",
+    "assumptions": [
+      "Unspecified scoring observer and number of plants; not an operationally complete protocol."
+    ]
+  }
+}
