@@ -18,3 +18,7 @@ These are descriptive numbers from four synthetic seeds, not independent biologi
 
 ## Missing gates
 The existing BTO-005 grouped calibration can repeat group splits with overlapping training sets; such folds are not independent study replications. New donor-group holdouts, chronological incubation-round holdouts, sensitivity to variance estimation, independent campaign-level uncertainty intervals, and simultaneous batch/donor novel-group predictions are required. Predictions must be calibrated to the scientifically chosen latent-treatment versus next-vessel estimand. Hierarchical Expected Improvement acquisition remains blocked.
+
+
+## Donor-group stress control
+The initial local implementation also supports leave-one-donor-group-out diagnostics, separately from the preparation-batch holdouts. Using the same four seed campaigns per batch regime, the *synthetic exploratory* mean donor-group coverage for nominal 90% new-batch/new-donor prediction was approximately **0.8000** (batch standard deviation 0), **0.8917** (0.35) and **0.9167** (0.60). All five donor folds per seed completed in this local evaluation. These contrasting results are further evidence that calibration depends on both grouping and predictive estimand. The new benchmark runner records donor-fold results explicitly; actual GitHub workflow evidence must be refreshed after this amendment.
