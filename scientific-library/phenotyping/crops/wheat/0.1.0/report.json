@@ -1,0 +1,39 @@
+{
+  "mission_id": "004-wheat-scientific-acquisition",
+  "crop": "Wheat",
+  "status": "candidate",
+  "sources_checked": 8,
+  "records_candidate": 30,
+  "coverage_domains": [
+    "phenology",
+    "yield",
+    "physiology",
+    "disease",
+    "grain-quality lead",
+    "heat-and-drought lead"
+  ],
+  "unresolved": [
+    "No field or laboratory independent replication",
+    "Crop Ontology frozen release and source usage rights",
+    "Full rust challenge method",
+    "Plot sampling definitions and canopy sensor calibration",
+    "India wheat field pilot",
+    "Durum/winter wheat laboratory research"
+  ],
+  "licence_blocks": [
+    "CIMMYT figures and copyrighted visual scales not redistributed",
+    "Original training manuals and laboratory standards need rights assessment"
+  ],
+  "method_conflicts": [
+    "GS55 versus GS59 heading",
+    "GS61 versus GS65 anthesis",
+    "GS87 proxy versus mass plateau",
+    "Dry mass versus commercial moisture yield",
+    "Rust infection reaction versus severity"
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Pending final automated validation; file format does not authorize scientific approval."
+  }
+}

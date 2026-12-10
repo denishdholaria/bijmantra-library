@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "heading-gs55-scale",
+  "label": "Wheat 50% half-spike heading date / scale",
+  "definition": "Measurement scale for Wheat 50% half-spike heading date. Days after recorded emergence",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Zadoks growth stage 55",
+    "anatomy": "Eligible plot culms"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days after recorded emergence",
+      "minimum": 0
+    },
+    "unit": "days after emergence"
+  }
+}

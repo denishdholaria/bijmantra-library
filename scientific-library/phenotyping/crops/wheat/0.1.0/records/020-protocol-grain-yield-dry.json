@@ -1,0 +1,57 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000020",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "grain-yield-dry-protocol",
+  "label": "Wheat cleaned net-plot dry grain yield / protocol",
+  "definition": "CIMMYT chapter 18 Method A: exclude borders, measure area, harvest plot biomass, thresh and clean grain and calculate dry grain mass from a representative fresh/dry subsample. The remaining study-specific choices are: Balance/oven calibration, drying endpoints, sampling representativeness and loss accounting remain trial-specific.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Grain harvest after physiological maturity",
+    "anatomy": "Measured net harvested plot area"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "6e400000-0000-4000-8000-000000000019",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Measured net harvested plot area",
+      "selection": "Exclude plot buffer rows and 50-centimetre ends as in the source procedure and measure actual net area.",
+      "denominator_policy": "Actual net harvested square metre area"
+    },
+    "procedure_steps": [
+      "Exclude plot buffer rows and 50-centimetre ends as in the source procedure and measure actual net area.",
+      "Harvest the net plot aboveground biomass, dry for threshing if necessary, thresh and clean grain.",
+      "Record mass of all cleaned grain from the plot before drying adjustment.",
+      "Measure fresh and oven-dry masses for an approximately 50-gram representative grain subsample under documented conditions.",
+      "Calculate plot dry grain mass by multiplying cleaned plot mass by dried/fresh subsample ratio; divide by net area.",
+      "Record oven and balance calibration, loss accounting, harvested plot geometry, moisture basis and replicate."
+    ],
+    "quality_requirements": [
+      "Unresolved: Balance/oven calibration, drying endpoints, sampling representativeness and loss accounting remain trial-specific.",
+      "Candidate protocol: not physically independently replicated."
+    ],
+    "equipment": [
+      "balance",
+      "drying oven",
+      "thresher"
+    ],
+    "stage_window": "Grain harvest after physiological maturity",
+    "environment_conditions": "Balance/oven calibration, drying endpoints, sampling representativeness and loss accounting remain trial-specific."
+  }
+}

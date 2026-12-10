@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "rust-severity-cobb-trait",
+  "label": "Adult wheat rust severity, modified Cobb visual scale / trait",
+  "definition": "Approximate percentage of declared wheat tissue area affected by named rust pathogen, excluding infection response and incidence.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Original publisher method identifier CO_321:0000324 and common severity anchors 0,5,10,20,40,60,100."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Documented adult-plant wheat stage",
+    "anatomy": "Named wheat organ and disease scoring population"
+  },
+  "details": {
+    "trait_domains": [
+      "disease"
+    ],
+    "research_purposes": [
+      "crop breeding phenotyping",
+      "source-based field observation"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "canopy-temperature-method",
+  "label": "Radiometric temperature of sunlit wheat canopy / method",
+  "definition": "CIMMYT chapter 1 hand-held infrared thermometer two replicate plot sweeps, weather and time controls, fixed viewing geometry.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Documented canopy-covered field growth stage",
+    "anatomy": "Two sunlit canopy sweeps per plot"
+  },
+  "details": {
+    "procedure": "CIMMYT chapter 1 hand-held infrared thermometer two replicate plot sweeps, weather and time controls, fixed viewing geometry.",
+    "sampling_unit": "Two sunlit canopy sweeps per plot",
+    "instruments": [
+      "hand-held infrared thermometer",
+      "temperature and humidity meter"
+    ],
+    "assumptions": [
+      "Emissivity, reference calibration, exact footprint and local solar-time correction must be documented per study."
+    ]
+  }
+}
