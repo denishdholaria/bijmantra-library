@@ -1,0 +1,133 @@
+{
+  "mission": "BTO-005",
+  "status": "preliminary-local-compatibility-shim-only",
+  "source": "synthetic toy functions; local BTO-003-compatible shim; not executed against exact upstream bto003.py",
+  "code_reference": "research/bto-005-replicate-aware-model-validation",
+  "scientific_approval": false,
+  "design": {
+    "seeds": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ],
+    "initial_vessels": 8,
+    "additional_vessels": 5,
+    "vessel_budget": 13,
+    "nominal_future_interval": 0.9,
+    "grouped_holdout_splits": 8,
+    "grouped_splits_independent": false,
+    "noise_std": 0.06,
+    "noise_coupling": "same seed and evaluation ordinal"
+  },
+  "summary": [
+    {
+      "scenario": "smooth",
+      "policy": "random",
+      "mean": 0.9744208738909291,
+      "sd": 0.007426678685206636
+    },
+    {
+      "scenario": "smooth",
+      "policy": "sobol",
+      "mean": 0.983919400392011,
+      "sd": 0.011066599247301539
+    },
+    {
+      "scenario": "smooth",
+      "policy": "lhs",
+      "mean": 0.9730326825365276,
+      "sd": 0.00507873237222345
+    },
+    {
+      "scenario": "smooth",
+      "policy": "gp-ei",
+      "mean": 0.9957834393767602,
+      "sd": 0.0048071317175276025
+    },
+    {
+      "scenario": "rough",
+      "policy": "random",
+      "mean": 0.779651858822985,
+      "sd": 0.15147008370657966
+    },
+    {
+      "scenario": "rough",
+      "policy": "sobol",
+      "mean": 0.8078190240834184,
+      "sd": 0.12234124623848039
+    },
+    {
+      "scenario": "rough",
+      "policy": "lhs",
+      "mean": 0.7820984754484999,
+      "sd": 0.09962886116743612
+    },
+    {
+      "scenario": "rough",
+      "policy": "gp-ei",
+      "mean": 0.8154698730368676,
+      "sd": 0.09741791511264666
+    }
+  ],
+  "negative_policy_examples": [
+    {
+      "scenario": "smooth",
+      "seed": 41,
+      "gp_ei": 0.9873,
+      "sobol": 0.9924
+    },
+    {
+      "scenario": "rough",
+      "seed": 37,
+      "gp_ei": 0.703,
+      "sobol": 0.8569
+    },
+    {
+      "scenario": "rough",
+      "seed": 41,
+      "gp_ei": 0.7572,
+      "sobol": 0.8569
+    },
+    {
+      "scenario": "rough",
+      "seed": 53,
+      "gp_ei": 0.9553,
+      "sobol": 0.9553
+    }
+  ],
+  "calibration": [
+    {
+      "batch_shift_sd": 0,
+      "vessel_coverage90": 0.8541666666666666,
+      "batch_coverage90": 0.8958333333333334,
+      "donor_coverage90": 0.921875
+    },
+    {
+      "batch_shift_sd": 0.2,
+      "vessel_coverage90": 0.3333333333333333,
+      "batch_coverage90": 0.4375,
+      "donor_coverage90": 0.34375
+    },
+    {
+      "batch_shift_sd": 0.6,
+      "vessel_coverage90": 0.08333333333333333,
+      "batch_coverage90": 0.0625,
+      "donor_coverage90": 0.015625
+    }
+  ],
+  "local_checks": {
+    "tests_passed": 26,
+    "tests_failed": 0,
+    "upstream_bto003_source_imported": false,
+    "notes": "Local shim, not fully validated pinned research source"
+  },
+  "limits": [
+    "No biological efficacy",
+    "No cross-language canonical hash",
+    "No hierarchical GP batch covariance",
+    "No valid real-dose recommendations",
+    "No formal statistical significance"
+  ]
+}
