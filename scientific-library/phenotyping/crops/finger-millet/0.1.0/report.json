@@ -1,0 +1,44 @@
+{
+  "mission_id": "011-finger-millet",
+  "crop": "Finger millet",
+  "status": "candidate",
+  "sources_checked": 14,
+  "records_candidate": 57,
+  "coverage_domains": [
+    "taxonomic-germplasm",
+    "reproductive-phenology",
+    "panicle-architecture",
+    "tillering",
+    "blast-pathology",
+    "grain-productivity",
+    "grain-nutrition",
+    "phytate-processing",
+    "abiotic-stress"
+  ],
+  "unresolved": [
+    "Printed 1985 original descriptor figures and page-level comparison",
+    "Current Indian regulatory guideline amendments and exact developmental-stage appendix",
+    "Leaf and finger blast full primary rating/denominator protocol",
+    "Instrument-specific calcium, iron and zinc analytical standard operating procedures and reference materials",
+    "Direct mineral in-vitro bioaccessibility assays vs molar ratio proxies",
+    "Grain/plot yield moisture basis and sampled harvest methods",
+    "Original Crop Ontology CO_328 individual term identifiers and licence",
+    "Independent field/laboratory execution, repeatability, cross-site reproducibility"
+  ],
+  "licence_blocks": [
+    "No item-level original publication or ontology redistribution permission has been verified; source links and short paraphrases only."
+  ],
+  "method_conflicts": [
+    "1985/2010 ear shape codebook is not India's DUS 1,3,5,7,9 score system.",
+    "Sowing to 50 percent main-ear emergence is not stigma emergence, pollen shed or anthesis.",
+    "Finger count, longest finger length and whole-ear length are not equivalent structures.",
+    "Neck lesion extent class is not finger blast percent or leaf blast incidence.",
+    "Grain total calcium concentration is neither fraction-specific concentration nor bioaccessibility, and estimated molar-ratio absorption is not a direct assay.",
+    "Drought exposure, leaf physiological response, and genotype tolerance must be separately measured."
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Research package created with machine-readable candidate records and per-file SHA-256 record locks. Formal repository workflow check pending on final commit; automated checks will not constitute scientific approval."
+  }
+}

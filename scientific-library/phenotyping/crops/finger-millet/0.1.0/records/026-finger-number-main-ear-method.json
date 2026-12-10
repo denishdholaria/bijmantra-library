@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "finger-number-main-ear-method",
+  "label": "Number of fingers on main ear source method",
+  "definition": "Method for Number of fingers on main ear: At dough stage identify the main ear and count the fingers; retain individual-ear counts and source definition.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001",
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.3 parent 6.2.2; 1985 Genesys Finger number",
+    "source_release": "1985/2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "main ear",
+    "stage": "dough stage"
+  },
+  "details": {
+    "procedure": "At dough stage identify the main ear and count the fingers; retain individual-ear counts and source definition.",
+    "sampling_unit": "individual main ear",
+    "assumptions": [
+      "Source did not fully define eligibility of secondary branches or whorls."
+    ]
+  }
+}

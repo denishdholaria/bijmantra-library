@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "plant-height-dough-ear-tip-method",
+  "label": "Plant height to ear tip at dough stage source method",
+  "definition": "Method for Plant height to ear tip at dough stage: At dough stage measure ground-level to the distal tip of inflorescence (ear); capture raw linear length in centimetres.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001",
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1985 Genesys structured descriptor 4.1.2 and 2010 p.2",
+    "source_release": "1985/2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "whole plant and inflorescence tip",
+    "stage": "dough stage"
+  },
+  "details": {
+    "procedure": "At dough stage measure ground-level to the distal tip of inflorescence (ear); capture raw linear length in centimetres.",
+    "sampling_unit": "individual plant",
+    "assumptions": [
+      "Plant selection and bent-ear treatment not fully stated."
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "neck-blast-lesion-class-2012-scale",
+  "label": "Neck blast lesion extent class in 2012 field screening measurement scale",
+  "definition": "2012: 1 absent to pinhead lesions; 2 lesion 0.1-2.0 cm; 3 lesion 2.1-4.0 cm; 4 lesion 4.1-6.0 cm; 5 lesion >6.0 cm. An ordinal class, not measured neck percent.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Kiran Babu et al. 2012 Indian J Plant Protection 40(1):45-51, Materials and Methods pp.45-46",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "inflorescence neck/peduncle region",
+    "stage": "dough stage"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "2012: 1 absent to pinhead lesions; 2 lesion 0.1-2.0 cm; 3 lesion 2.1-4.0 cm; 4 lesion 4.1-6.0 cm; 5 lesion >6.0 cm. An ordinal class, not measured neck percent.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

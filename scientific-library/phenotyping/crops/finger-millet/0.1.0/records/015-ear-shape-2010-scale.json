@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-shape-2010-scale",
+  "label": "Ear shape in 2010 prioritized descriptor measurement scale",
+  "definition": "2010: 1 droopy (lax/drooping); 2 open (straight); 3 semi-compact (finger tips curved); 4 compact (incurved); 5 fist-like (strongly incurved). Does not equal DUS 1,3,5,7,9.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.2, parent 4.2.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "ear/head",
+    "stage": "dough stage"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "2010: 1 droopy (lax/drooping); 2 open (straight); 3 semi-compact (finger tips curved); 4 compact (incurved); 5 fist-like (strongly incurved). Does not equal DUS 1,3,5,7,9.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

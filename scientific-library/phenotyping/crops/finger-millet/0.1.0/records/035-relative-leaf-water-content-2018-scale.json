@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "relative-leaf-water-content-2018-scale",
+  "label": "Leaf relative water content in finger millet drought study measurement scale",
+  "definition": "Relative leaf water content from fresh/turgid/dry mass triplet as percent; denominator must be nonzero.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000010"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Pranusha et al. original journal page Materials and Methods, RWC formula",
+    "source_release": "2018-2019"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "leaf sample",
+    "stage": "panicle initiation to grain filling stress window"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Relative leaf water content from fresh/turgid/dry mass triplet as percent; denominator must be nonzero.",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "unit": "%"
+  }
+}

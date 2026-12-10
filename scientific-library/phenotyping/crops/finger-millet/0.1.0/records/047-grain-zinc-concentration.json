@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "grain-zinc-concentration",
+  "label": "Total zinc concentration in grain",
+  "definition": "Zinc concentration in grain material, not in-vitro bioaccessibility or bioavailability.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000007",
+    "91100000-0000-4000-8000-000000000009"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Scientific Reports 2023 and Crop Science 2023 indexed methods",
+    "source_release": "2023"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "grain",
+    "stage": "harvested grain"
+  },
+  "details": {
+    "trait_domains": [
+      "grain-nutrition"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  }
+}

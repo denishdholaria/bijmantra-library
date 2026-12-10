@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "fifty-percent-main-ear-emergence",
+  "label": "Days to 50 percent main ear emergence",
+  "definition": "Elapsed days from sowing until ears have emerged on half of eligible main tillers; not pollen shedding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.2, parent 4.2.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "main tiller ear",
+    "stage": "ear emergence"
+  },
+  "details": {
+    "trait_domains": [
+      "reproductive-phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

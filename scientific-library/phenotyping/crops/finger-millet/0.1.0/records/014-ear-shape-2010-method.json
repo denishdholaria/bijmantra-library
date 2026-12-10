@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-shape-2010-method",
+  "label": "Ear shape in 2010 prioritized descriptor source method",
+  "definition": "Method for Ear shape in 2010 prioritized descriptor: At dough stage inspect eligible main ear and record the morphology using the five original 2010 key descriptor categories, without averaging codes.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.2, parent 4.2.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "ear/head",
+    "stage": "dough stage"
+  },
+  "details": {
+    "procedure": "At dough stage inspect eligible main ear and record the morphology using the five original 2010 key descriptor categories, without averaging codes.",
+    "sampling_unit": "individual main ear",
+    "assumptions": [
+      "Visual scorer training and agreement not given."
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "finger-blast-percent",
+  "label": "Finger blast percent severity",
+  "definition": "Published percent disease response on finger-like reproductive structures, denominator incomplete in inspected source.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Kiran Babu 2012 ICRISAT field study, Materials and Methods",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "fingers on ear",
+    "stage": "dough stage"
+  },
+  "details": {
+    "trait_domains": [
+      "plant-pathology"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  }
+}

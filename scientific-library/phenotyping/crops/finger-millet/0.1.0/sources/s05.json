@@ -1,0 +1,13 @@
+{
+  "id": "91100000-0000-4000-8000-000000000005",
+  "title": "Finger millet characterization: ICRISAT genebank accession records",
+  "publisher": "International Crops Research Institute for the Semi-Arid Tropics",
+  "url": "https://genebank.icrisat.org/IND/Char_Fingermillet?Crop=Finger+millet",
+  "source_type": "institutional-page",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Accession table columns: race/subrace, tillers, flowering, inflorescence length, width and longest finger",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "live-table-2026-12",
+  "notes": "Passport metadata and institutional trait columns not independently revalidated as a single common protocol"
+}

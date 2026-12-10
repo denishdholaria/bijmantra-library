@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "finger-branching-2010-scale",
+  "label": "Presence of finger branching measurement scale",
+  "definition": "2010: 0 absent, 1 present. Historical 1985 transcription may show a plus sign for present.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.2, parent 4.2.6",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "finger-like ear spike",
+    "stage": "dough stage"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "2010: 0 absent, 1 present. Historical 1985 transcription may show a plus sign for present.",
+      "allowed_values": [
+        0,
+        1
+      ]
+    }
+  }
+}

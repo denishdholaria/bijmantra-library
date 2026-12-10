@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000020",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "finger-branching-2010-variable",
+  "label": "Presence of finger branching observation variable",
+  "definition": "Candidate distinct finger millet trait, method and scale tuple for Presence of finger branching; no official ontology identity or independent execution implied.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.2, parent 4.2.6",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "finger-like ear spike",
+    "stage": "dough stage"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "91100001-0000-4000-8000-000000000017",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "91100001-0000-4000-8000-000000000018",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "91100001-0000-4000-8000-000000000019",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "related but not interchangeable",
+    "study_parameters_pending": [
+      "Branch eligibility and selection of examined ears not detailed."
+    ]
+  }
+}
