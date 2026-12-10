@@ -1,0 +1,106 @@
+{
+ "mission": "032",
+ "note": "Agent candidate audit only \u2014 NOT independent human review.",
+ "packs": [
+  {
+   "branch": "origin/research/soybean-science-029",
+   "pack_id": "bm-soybean-m029",
+   "records": 16,
+   "slug": "soybean",
+   "taxon": "Glycine max (L.) Merr.",
+   "variables": [
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a76.2.2, printed p.33",
+     "id": "f0290001-0000-4000-8000-000000000004",
+     "local_code": "days-to-flowering-r1-1984-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a76.1.6, printed p.32",
+     "id": "f0290001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-at-r1-1984-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.1.1, printed p.28",
+     "id": "f0290001-0000-4000-8000-000000000012",
+     "local_code": "stem-determination-1984-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.3.6, printed p.30",
+     "id": "f0290001-0000-4000-8000-000000000016",
+     "local_code": "hundred-seed-weight-1984-variable",
+     "version": 1
+    }
+   ]
+  },
+  {
+   "branch": "origin/research/sesame-science-030",
+   "pack_id": "bm-sesame-m030",
+   "records": 16,
+   "slug": "sesame",
+   "taxon": "Sesamum indicum L.",
+   "variables": [
+    {
+     "evidence_locator": "IPGRI (2004) Descriptors for sesame, \u00a77.5.2",
+     "id": "f0300001-0000-4000-8000-000000000004",
+     "local_code": "days-to-fifty-percent-flowering-2004-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "IPGRI (2004) Descriptors for sesame, \u00a77.3.1",
+     "id": "f0300001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-at-flower-initiation-2004-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "IPGRI (2004) Descriptors for sesame, \u00a77.6.13",
+     "id": "f0300001-0000-4000-8000-000000000012",
+     "local_code": "capsule-dehiscence-2004-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "IPGRI (2004) Descriptors for sesame, \u00a78.1.2",
+     "id": "f0300001-0000-4000-8000-000000000016",
+     "local_code": "days-to-physiological-maturity-2004-variable",
+     "version": 1
+    }
+   ]
+  },
+  {
+   "branch": "origin/research/rapeseed-mustard-science-031",
+   "pack_id": "bm-indian-mustard-m031",
+   "records": 16,
+   "slug": "indian-mustard",
+   "taxon": "Brassica juncea (L.) Czern. & Coss.",
+   "variables": [
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.8, B. juncea states",
+     "id": "f0310001-0000-4000-8000-000000000004",
+     "local_code": "flowering-time-band-juncea-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.13, B. juncea states",
+     "id": "f0310001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-band-juncea-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.14 states",
+     "id": "f0310001-0000-4000-8000-000000000012",
+     "local_code": "siliqua-length-band-juncea-variable",
+     "version": 1
+    },
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.21, B. juncea states",
+     "id": "f0310001-0000-4000-8000-000000000016",
+     "local_code": "maturity-period-band-juncea-variable",
+     "version": 1
+    }
+   ]
+  }
+ ],
+ "status": "BLOCKED_HUMAN_REVIEW"
+}
