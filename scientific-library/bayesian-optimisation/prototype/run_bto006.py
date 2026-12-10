@@ -41,15 +41,18 @@ def main():
             rows,truth=synthetic_hierarchy(seed,batch_sd=batch_sd)
             hierarchical=grouped_coverage(rows)
             naive=naive_batch_holdout(rows)
+            donor=grouped_coverage(rows,group='donor_id')
             scenarios.append({'seed':seed,'true_variance_components':truth,
                               'batch_sd':batch_sd,'n_independent_vessels':len(rows),
-                              'hierarchical':hierarchical,'naive_independent':naive})
+                              'hierarchical':hierarchical,'donor_grouped':donor,'naive_independent':naive})
     by_strength=[]
     for sd in (0.,.35,.60):
         matched=[r for r in scenarios if r['batch_sd']==sd]
         by_strength.append({'batch_sd':sd,
             'hierarchical_mean_coverage':float(np.mean([r['hierarchical']['coverage'] for r in matched])),
             'naive_mean_coverage':float(np.mean([r['naive_independent']['coverage'] for r in matched])),
+            'donor_group_mean_coverage':float(np.mean([r['donor_grouped']['coverage'] for r in matched])),
+            'donor_failed_folds':sum(r['donor_grouped']['failed_folds'] for r in matched),
             'campaign_repetitions':len(matched),
             'all_folds_succeeded':all(r['hierarchical']['failed_folds']==0 for r in matched)})
     report={'mission':'BTO-006','synthetic_only':True,'calibration_approved':False,
