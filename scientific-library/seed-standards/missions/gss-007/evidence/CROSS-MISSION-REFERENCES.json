@@ -1,0 +1,1455 @@
+{
+  "schema": "gss-007-cross-mission-references-v1",
+  "as_of": "2026-12-10",
+  "records_indexed": 240,
+  "structured_registers": 24,
+  "references_indexed": 94,
+  "broken_count": 0,
+  "ambiguous_reference_count": 0,
+  "source_identifier_overlap_count": 2,
+  "collisions": [
+    {
+      "identifier": "IN-IMSC-2013",
+      "records": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        }
+      ],
+      "type": "cross_register_source_identifier_overlap",
+      "disposition": "keep separately provenance-qualified; scientific identity and edition reconciliation pending"
+    },
+    {
+      "identifier": "DE-SAATV",
+      "records": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        }
+      ],
+      "type": "cross_register_source_identifier_overlap",
+      "disposition": "keep separately provenance-qualified; scientific identity and edition reconciliation pending"
+    }
+  ],
+  "references": [
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-001"
+      },
+      "to_id": "GSS002-INDIA-001",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-001"
+      },
+      "to_id": "GSS002-INDIA-002",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-002"
+      },
+      "to_id": "GSS002-INDIA-003",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-002"
+      },
+      "to_id": "GSS002-INDIA-004",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-002"
+      },
+      "to_id": "GSS002-OECD-001",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-002"
+      },
+      "to_id": "GSS002-OECD-002",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-002"
+      },
+      "to_id": "GSS002-OECD-003",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-003"
+      },
+      "to_id": "GSS002-INDIA-005",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-003"
+      },
+      "to_id": "GSS002-OECD-001",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-004"
+      },
+      "to_id": "GSS002-INDIA-009",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-004"
+      },
+      "to_id": "GSS002-INDIA-010",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-004"
+      },
+      "to_id": "GSS002-INDIA-011",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-004"
+      },
+      "to_id": "GSS002-OECD-004",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-005"
+      },
+      "to_id": "GSS002-INDIA-016",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-005"
+      },
+      "to_id": "GSS002-INDIA-017",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-005"
+      },
+      "to_id": "GSS002-INDIA-018",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-005"
+      },
+      "to_id": "GSS002-OECD-006",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-006"
+      },
+      "to_id": "GSS002-INDIA-019",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-006"
+      },
+      "to_id": "GSS002-OECD-011",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-007"
+      },
+      "to_id": "GSS002-INDIA-020",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-007"
+      },
+      "to_id": "GSS002-INDIA-021",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-007"
+      },
+      "to_id": "GSS002-OECD-015",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-007"
+      },
+      "to_id": "GSS002-OECD-016",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-008"
+      },
+      "to_id": "GSS002-INDIA-023",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-008"
+      },
+      "to_id": "GSS002-OECD-017",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-002",
+        "path": "scientific-library/seed-standards/missions/gss-002/evidence/COMPARABILITY-ASSERTIONS.json",
+        "id": "GSS002-COMP-008"
+      },
+      "to_id": "GSS002-OECD-018",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/OECD-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-001"
+      },
+      "to_id": "GSS003-M001",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-001"
+      },
+      "to_id": "GSS003-M002",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-002"
+      },
+      "to_id": "GSS003-M003",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-002"
+      },
+      "to_id": "GSS003-M014",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-003"
+      },
+      "to_id": "GSS003-M002",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-003"
+      },
+      "to_id": "GSS003-M015",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-004"
+      },
+      "to_id": "GSS003-M004",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-005"
+      },
+      "to_id": "GSS003-M003",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-006"
+      },
+      "to_id": "GSS003-M003",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-007"
+      },
+      "to_id": "GSS003-M010",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-008"
+      },
+      "to_id": "GSS003-M013",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/METHOD-COMPARABILITY.json",
+        "id": "GSS003-CMP-008"
+      },
+      "to_id": "GSS003-M013",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json",
+        "id": "GSS003-LINK-001"
+      },
+      "to_id": "GSS002-INDIA-005",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json",
+        "id": "GSS003-LINK-002"
+      },
+      "to_id": "GSS002-INDIA-015",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json",
+        "id": "GSS003-LINK-003"
+      },
+      "to_id": "GSS002-INDIA-023",
+      "targets": [
+        {
+          "mission": "GSS-002",
+          "path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/SAMPLING-REQUIREMENTS.json",
+        "id": "GSS003-SAMP-001"
+      },
+      "to_id": "GSS003-M002",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/SAMPLING-REQUIREMENTS.json",
+        "id": "GSS003-SAMP-002"
+      },
+      "to_id": "GSS003-M002",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/SAMPLING-REQUIREMENTS.json",
+        "id": "GSS003-SAMP-003"
+      },
+      "to_id": "GSS003-M002",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-003",
+        "path": "scientific-library/seed-standards/missions/gss-003/evidence/SAMPLING-REQUIREMENTS.json",
+        "id": "GSS003-SAMP-004"
+      },
+      "to_id": "GSS003-M002",
+      "targets": [
+        {
+          "mission": "GSS-003",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-001"
+      },
+      "to_id": "GSS004-CA-MZ-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-001"
+      },
+      "to_id": "GSS004-DE-MZ-GERM",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-002"
+      },
+      "to_id": "GSS004-CA-MZ-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-002"
+      },
+      "to_id": "GSS004-CA-MZ-C2",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-003"
+      },
+      "to_id": "GSS004-CA-WH-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-003"
+      },
+      "to_id": "GSS004-CA-DW-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-004"
+      },
+      "to_id": "GSS004-DE-WH-Z1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-004"
+      },
+      "to_id": "GSS004-DE-WH-Z2",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-005"
+      },
+      "to_id": "GSS004-IN-MZ-HIST",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-005"
+      },
+      "to_id": "GSS004-CA-MZ-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-006"
+      },
+      "to_id": "GSS004-EU-RICE-B",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-006"
+      },
+      "to_id": "GSS004-IN-RICE-HIST",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-007"
+      },
+      "to_id": "GSS004-DE-MZ-MOIST",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-004",
+        "path": "scientific-library/seed-standards/missions/gss-004/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "CMP-007"
+      },
+      "to_id": "GSS004-DE-MZ-PUR",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-01"
+      },
+      "to_id": "GSS005-IN-CV-GC",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-01"
+      },
+      "to_id": "GSS005-IN-HY-GC",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-02"
+      },
+      "to_id": "GSS005-IN-HY-GC",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-02"
+      },
+      "to_id": "GSS005-BR-G-C1",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-03"
+      },
+      "to_id": "GSS005-AU-CC-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-03"
+      },
+      "to_id": "GSS005-AZ-C-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-04"
+      },
+      "to_id": "GSS005-AU-CC-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-04"
+      },
+      "to_id": "GSS005-EU-C-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-05"
+      },
+      "to_id": "GSS005-VA-MIN",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-05"
+      },
+      "to_id": "GSS005-AZ-C-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-06"
+      },
+      "to_id": "GSS005-IN-HY-GEN",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-06"
+      },
+      "to_id": "GSS005-IN-HY-P",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-07"
+      },
+      "to_id": "GSS005-BR-G-B",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-07"
+      },
+      "to_id": "GSS005-BR-G-C1",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-08"
+      },
+      "to_id": "GSS005-IN-HY-M",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-08"
+      },
+      "to_id": "GSS005-IN-HY-MVP",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-09"
+      },
+      "to_id": "GSS005-AU-MZ-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-09"
+      },
+      "to_id": "GSS004-CA-MZ-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-10"
+      },
+      "to_id": "GSS004-EU-RICE-B",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-10"
+      },
+      "to_id": "GSS004-IN-RICE-HIST",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-11"
+      },
+      "to_id": "GSS004-CA-WH-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-11"
+      },
+      "to_id": "GSS004-CA-DW-C1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-12"
+      },
+      "to_id": "GSS004-DE-WH-Z1",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-12"
+      },
+      "to_id": "GSS004-DE-WH-Z2",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-13"
+      },
+      "to_id": "GSS005-AU-MZ-G",
+      "targets": [
+        {
+          "mission": "GSS-005",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-005",
+        "path": "scientific-library/seed-standards/missions/gss-005/evidence/INTERNATIONAL-COMPARABILITY.json",
+        "id": "C005-13"
+      },
+      "to_id": "GSS004-IN-MZ-HIST",
+      "targets": [
+        {
+          "mission": "GSS-004",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json",
+        "id": "GSS006-REQ-IN23-COT-SV7"
+      },
+      "to_id": "GSS006-R-IN23-COT-BLIGHT",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json",
+        "id": "GSS006-REQ-IN23-COT-SV7"
+      },
+      "to_id": "GSS006-R-IN23-COT-WEEVIL",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json",
+        "id": "GSS006-R-IN23-COT-BLIGHT"
+      },
+      "to_id": "GSS006-P-COT-XCM",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/SEED-TRANSMISSION-EVIDENCE.json",
+        "id": "T-GSS006-P-COT-XCM"
+      },
+      "to_id": "GSS006-P-COT-XCM",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/SEED-TRANSMISSION-EVIDENCE.json",
+        "id": "T-GSS006-P-MAIZE-PSS"
+      },
+      "to_id": "GSS006-P-MAIZE-PSS",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/SEED-TRANSMISSION-EVIDENCE.json",
+        "id": "T-GSS006-P-RICE-AB"
+      },
+      "to_id": "GSS006-P-RICE-AB",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/SEED-TRANSMISSION-EVIDENCE.json",
+        "id": "T-GSS006-P-WHEAT-TI"
+      },
+      "to_id": "GSS006-P-WHEAT-TI",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/SEED-TRANSMISSION-EVIDENCE.json",
+        "id": "T-GSS006-P-RICE-RYMV"
+      },
+      "to_id": "GSS006-P-RICE-RYMV",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    },
+    {
+      "from": {
+        "mission": "GSS-006",
+        "path": "scientific-library/seed-standards/missions/gss-006/evidence/SEED-TRANSMISSION-EVIDENCE.json",
+        "id": "T-GSS006-P-RICE-CYP"
+      },
+      "to_id": "GSS006-P-RICE-CYP",
+      "targets": [
+        {
+          "mission": "GSS-006",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PEST-CROP-ASSOCIATIONS.json"
+        }
+      ],
+      "status": "target_found"
+    }
+  ],
+  "scope_note": "References extracted from the source ledger only; no implication of domain, legal or methodological equivalence."
+}

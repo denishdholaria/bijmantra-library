@@ -1,0 +1,90 @@
+{
+  "schema": "gss-007-source-rights-v1",
+  "as_of": "2026-12-10",
+  "no_approved_commercial_redistribution": true,
+  "source_families": [
+    {
+      "family": "Indian seed certification manual 2013",
+      "access": "issuer-hosted document",
+      "cite": "reference and link only pending review",
+      "copying": "unresolved",
+      "facts": "short independently supported factual description, counsel review for dataset",
+      "commercial": "unresolved",
+      "source": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf"
+    },
+    {
+      "family": "ISTA 2026/2027 method books",
+      "access": "publisher pages, selected public chapters; complete method access limited",
+      "cite": "bibliographic links",
+      "copying": "no",
+      "facts": "minimal metadata only pending licence",
+      "commercial": "unresolved_or_restricted",
+      "source": "https://www.seedtest.org/en/publications/international-rules-seed-testing.html"
+    },
+    {
+      "family": "OECD 2026 Seed Schemes",
+      "access": "official PDF",
+      "cite": "bibliographic link",
+      "copying": "unapproved",
+      "facts": "short source-attributed factual abstracts pending review",
+      "commercial": "unresolved",
+      "source": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/seeds/rules-and-regulation-eng.pdf"
+    },
+    {
+      "family": "IPPC adopted standards",
+      "access": "public source",
+      "cite": "attributed link",
+      "copying": "subject to source licence",
+      "facts": "restricted reuse analysis",
+      "commercial": "noncommercial licensing notice; clearance required",
+      "source": "https://www.ippc.int/en/core-activities/standards-setting/ispms/"
+    },
+    {
+      "family": "Brazil Ministry IN45/2013",
+      "access": "original Portuguese government PDF",
+      "cite": "official document link",
+      "copying": "unassessed",
+      "facts": "source-attributed historical facts",
+      "commercial": "unresolved",
+      "source": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/publicacoes-sementes-e-mudas/copy_of_INN45de17desetembrode2013.pdf"
+    },
+    {
+      "family": "European Union official legislation",
+      "access": "public official portal",
+      "cite": "CELEX document URL",
+      "copying": "subject to EU reuse notice",
+      "facts": "metadata/factual abstracts",
+      "commercial": "verify notices and exact derivative use",
+      "source": "https://eur-lex.europa.eu/"
+    },
+    {
+      "family": "TNAU seed certification webpages",
+      "access": "university public website",
+      "cite": "link",
+      "copying": "unassessed",
+      "facts": "secondary source conflict notation only",
+      "commercial": "unresolved",
+      "source": "https://agritech.tnau.ac.in/seed_certification/seed_fibre_cotton%20hyb.html"
+    },
+    {
+      "family": "AOSA Rules",
+      "access": "restricted/licensed",
+      "cite": "bibliographic reference",
+      "copying": "unapproved",
+      "facts": "method metadata only",
+      "commercial": "unresolved",
+      "source": null
+    }
+  ],
+  "required_rights_distinctions": [
+    "access",
+    "citation",
+    "fact extraction",
+    "text reproduction",
+    "database redistribution",
+    "derivative machine-readable dataset",
+    "commercial reuse",
+    "attribution",
+    "licence conditions"
+  ]
+}

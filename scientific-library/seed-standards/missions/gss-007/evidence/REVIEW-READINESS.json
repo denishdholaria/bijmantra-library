@@ -1,0 +1,84 @@
+{
+  "schema": "gss-007-readiness-v1",
+  "as_of": "2026-12-10",
+  "research_candidates": 240,
+  "source_passages_reexamined": 15,
+  "independent_scientific_approvals": 0,
+  "independent_regulatory_approvals": 0,
+  "rights_clearances": 0,
+  "publication_authorisations": 0,
+  "publication_eligible": 0,
+  "published": 0,
+  "dimensions": [
+    "source_reliability",
+    "scientific_interpretation",
+    "regulatory_currency",
+    "method_reproducibility",
+    "rights_licensing",
+    "governance"
+  ],
+  "result": "research_candidates_awaiting_source_rights_and_human_review",
+  "note": "Original historical source passage reinspection is not legal currentness, method validation or human approval.",
+  "priority_conflicts": [
+    {
+      "id": "GSS007-C001",
+      "priority": "P0",
+      "status": "open_original_table_confirmed_current_law_unresolved"
+    },
+    {
+      "id": "GSS007-C002",
+      "priority": "P0",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C003",
+      "priority": "P1",
+      "status": "open_method_interpretation"
+    },
+    {
+      "id": "GSS007-C004",
+      "priority": "P0",
+      "status": "open_historical_text_confirmed"
+    },
+    {
+      "id": "GSS007-C005",
+      "priority": "P0",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C006",
+      "priority": "P0",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C007",
+      "priority": "P0",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C008",
+      "priority": "P1",
+      "status": "open_monitor"
+    },
+    {
+      "id": "GSS007-C009",
+      "priority": "P0",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C010",
+      "priority": "P1",
+      "status": "open_identity"
+    },
+    {
+      "id": "GSS007-C011",
+      "priority": "P1",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C012",
+      "priority": "P0",
+      "status": "open"
+    }
+  ]
+}
