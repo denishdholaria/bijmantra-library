@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bijmantra:bto-002:vocabulary:0.1.0",
+  "title": "BTO-002 candidate tissue culture trait method scale records",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "sources",
+    "variables"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "status": {
+      "const": "candidate"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "url",
+          "accessed_date",
+          "rights_status",
+          "redistribution_allowed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 8
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "accessed_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "rights_status": {
+            "enum": [
+              "unverified",
+              "restricted",
+              "verified"
+            ]
+          },
+          "licence_name": {
+            "type": "string"
+          },
+          "licence_evidence": {
+            "type": "string"
+          },
+          "redistribution_allowed": {
+            "type": "boolean"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "revision",
+          "status",
+          "trait",
+          "method",
+          "scale",
+          "culture_stage",
+          "timing_basis",
+          "eligible_population",
+          "numerator_rule",
+          "denominator_rule",
+          "source_ids",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "status": {
+            "const": "candidate"
+          },
+          "trait": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "definition"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 3
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 12
+              }
+            }
+          },
+          "method": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "procedure",
+              "sampling_unit"
+            ],
+            "properties": {
+              "procedure": {
+                "type": "string",
+                "minLength": 15
+              },
+              "sampling_unit": {
+                "enum": [
+                  "vessel",
+                  "explant",
+                  "shoot",
+                  "plantlet"
+                ]
+              }
+            }
+          },
+          "scale": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "unit"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "proportion",
+                  "count",
+                  "binary",
+                  "ordinal"
+                ]
+              },
+              "unit": {
+                "enum": [
+                  "1",
+                  "count",
+                  "score"
+                ]
+              },
+              "minimum": {
+                "type": "number"
+              },
+              "maximum": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0
+              }
+            }
+          },
+          "culture_stage": {
+            "enum": [
+              "initiation",
+              "multiplication",
+              "rooting",
+              "acclimatisation"
+            ]
+          },
+          "timing_basis": {
+            "const": "days-after-inoculation"
+          },
+          "eligible_population": {
+            "type": "string",
+            "minLength": 10
+          },
+          "numerator_rule": {
+            "type": "string",
+            "minLength": 5
+          },
+          "denominator_rule": {
+            "type": "string",
+            "minLength": 5
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minItems": 1
+          },
+          "evidence_status": {
+            "enum": [
+              "terminology-supported-protocol-unreviewed",
+              "research-candidate"
+            ]
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    }
+  }
+}

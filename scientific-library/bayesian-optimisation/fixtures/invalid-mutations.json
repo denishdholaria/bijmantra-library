@@ -1,0 +1,127 @@
+{
+  "description": "Research-only adversarial mutation set; none are real lab data.",
+  "cases": [
+    {
+      "name": "missing-tenant",
+      "artifact": "bundle",
+      "pointer": "/tenant_id",
+      "value": null
+    },
+    {
+      "name": "invalid-dose-unit",
+      "artifact": "bundle",
+      "pointer": "/recipes/1/levels/0/unit",
+      "value": "banana"
+    },
+    {
+      "name": "dose-outside-range",
+      "artifact": "bundle",
+      "pointer": "/recipes/1/levels/0/value",
+      "value": 50
+    },
+    {
+      "name": "duplicate-unit-assignment",
+      "artifact": "bundle",
+      "pointer": "/assignments/1/vessel_id",
+      "value": "bto-vessel-control"
+    },
+    {
+      "name": "count-above-denominator",
+      "artifact": "bundle",
+      "pointer": "/observations/1/numerator",
+      "value": 3
+    },
+    {
+      "name": "negative-observation",
+      "artifact": "bundle",
+      "pointer": "/observations/1/value",
+      "value": -1
+    },
+    {
+      "name": "missing-replicate",
+      "artifact": "bundle",
+      "pointer": "/assignments/1/replicate_id",
+      "value": null
+    },
+    {
+      "name": "culture-stage-mismatch",
+      "artifact": "bundle",
+      "pointer": "/observations/1/culture_stage",
+      "value": "rooting"
+    },
+    {
+      "name": "invalid-correction-link",
+      "artifact": "bundle",
+      "pointer": "/observations/1/correction_of",
+      "value": {
+        "id": "bto-obs-unknown",
+        "revision": 1
+      }
+    },
+    {
+      "name": "missing-provenance",
+      "artifact": "bundle",
+      "pointer": "/observations/1/provenance",
+      "value": null
+    },
+    {
+      "name": "invalid-version-reference",
+      "artifact": "bundle",
+      "pointer": "/assignments/1/recipe_ref/revision",
+      "value": 999
+    },
+    {
+      "name": "prohibited-combination",
+      "artifact": "bundle",
+      "pointer": "/recipes/1/levels",
+      "value": [
+        {
+          "factor_id": "bto-factor-cytokinin",
+          "value": 0.5,
+          "unit": "mg/L"
+        },
+        {
+          "factor_id": "bto-factor-auxin",
+          "value": 0.2,
+          "unit": "mg/L"
+        }
+      ]
+    },
+    {
+      "name": "illegal-category",
+      "artifact": "bundle",
+      "pointer": "/factors/1/kind",
+      "value": "not-a-factor"
+    },
+    {
+      "name": "missing-control",
+      "artifact": "bundle",
+      "pointer": "/assignments/0/role",
+      "value": "treatment"
+    },
+    {
+      "name": "snapshot-digest-tamper",
+      "artifact": "snapshot",
+      "pointer": "/records_sha256",
+      "value": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "snapshot-ref-missing",
+      "artifact": "snapshot",
+      "pointer": "/record_refs/0/observation_id",
+      "value": "bto-obs-nonexistent"
+    },
+    {
+      "name": "vocabulary-approved",
+      "artifact": "vocabulary",
+      "pointer": "/variables/0/status",
+      "value": "published"
+    },
+    {
+      "name": "missing-source-license",
+      "artifact": "vocabulary",
+      "pointer": "/sources/0/rights_status",
+      "value": null
+    }
+  ]
+}
