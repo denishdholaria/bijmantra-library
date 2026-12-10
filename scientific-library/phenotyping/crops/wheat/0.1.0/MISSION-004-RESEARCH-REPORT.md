@@ -2,7 +2,7 @@
 **Research date:** 10 December 2026. **Repository:** denishdholaria/bijmantra-library. **Crop:** principally bread wheat, Triticum aestivum L. **Status:** candidate research; no approval, production ingestion or merge.
 
 ## Outcomes
-A source-led, deduplicated concept inventory spans 24 trait domains; this is broad discovery, NOT an assertion that every name has an original-source measurement method. Six observations were researched deeply: half-spike heading at GS55, onset of anthesis at GS61, yellow-peduncle physiological maturity proxy at GS87, net-plot cleaned grain dry-matter yield, infrared sunlit canopy temperature and adult wheat rust severity by modified Cobb method.
+A source-led inventory records 89 distinct provisional wheat concept labels across 24 trait domains; this is broad discovery, NOT an assertion that every name has an original-source measurement method. Six observations were researched deeply: half-spike heading at GS55, onset of anthesis at GS61, yellow-peduncle physiological maturity proxy at GS87, net-plot cleaned grain dry-matter yield, infrared sunlit canopy temperature and adult wheat rust severity by modified Cobb method.
 
 The foundation Mission 003B independent audit shaped this mission: separate trait discovery from complete observation tuples and actual field/experimental replication; require exact stage, denominator, original source page and rights; do not inflate maturity.
 
