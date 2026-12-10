@@ -1,0 +1,1164 @@
+{
+ "base_commit": "8259a47ceeddcd8b79dc4f41644a4c960d8be255",
+ "counts": {
+  "review_requests": 17,
+  "rights_rows": 9,
+  "risks": 11,
+  "sources": 112
+ },
+ "mission": "019",
+ "note": "Candidate disposition queue only. No rights flipped, no record edited, no approval claimed. All 112 sources remain licence_status=unverified/redistribution_allowed=false until a rights steward acts.",
+ "per_source": [
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000800",
+   "title": "IBPGR/ICRISAT/ICARDA (1993). Descriptors for Chickpea (Cicer arietinum L.). ISBN 92-9043-137-7"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000801",
+   "title": "IBPGR, ICARDA and ICRISAT (1985). Chickpea Descriptors."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000802",
+   "title": "PPV&FR Authority (2007). Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability on Chickpea. SG/06/2007."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000803",
+   "title": "PPV&FR Authority (2026). Public Notice 05 of 2026, dated 31 August 2026."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000804",
+   "title": "Crop Ontology Chickpea CO_338, term pages 0000053, 0000129, 0000130 and 0000290."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000805",
+   "title": "ICRISAT Genebank, Chickpea Characterization, Patancheru."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000806",
+   "title": "ICRISAT Genebank, Chickpea Evaluation, Patancheru."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000807",
+   "title": "Sharma et al. (2019). Exploring the Genetic Cipher of Chickpea Through Identification and Multi-environment Validation of Resistant Sources Against Fusarium Wilt. Frontiers in Sustainable Food Systems 3:78."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000808",
+   "title": "Aydo\u011fan (2024). Comparison of different screening methods for the selection of Ascochyta blight disease on chickpea genotypes. Frontiers in Plant Science 15:1347884."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000809",
+   "title": "Jaba, Agnihotri and Chakravarty (2017). Screening for host plant resistance to Helicoverpa armigera in chickpea using novel techniques. Legume Research 40:955-958."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000810",
+   "title": "Heat-stress-induced reproductive failures in chickpea (Cicer arietinum) are associated with impaired sucrose metabolism in leaves and anthers. Functional Plant Biology (2020)."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000811",
+   "title": "A sick plot\u2013based protocol for dry root rot disease assessment in field-grown chickpea plants (2021)."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "chickpea",
+   "redistribution_allowed": false,
+   "source_id": "66060000-0000-4000-8000-000000000812",
+   "title": "Bioversity International. Key access and utilization descriptors for chickpea genetic resources (priority harmonized list, prepared following June 2009 consultation; exact issued year not independently pinned)."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000001",
+   "title": "TG/88/7 Cotton Test Guidelines"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000002",
+   "title": "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000003",
+   "title": "Cotton Classing Services"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000004",
+   "title": "Calibration Cotton Standards"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000005",
+   "title": "Testing Services - Tests on Fibre"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000006",
+   "title": "Cotton Ontology CO_358 - selected term pages"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000007",
+   "title": "Measuring Maturity in Cotton Cultivar Trials (Bowman, Bourland, Kuraparthy)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000008",
+   "title": "Mapping Cotton Boll Opening at Field-Scale Using UAV Imagery"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000009",
+   "title": "Cotton Plant Development and Plant Mapping"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000010",
+   "title": "Cotton Trait Ontology"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000011",
+   "title": "CottonGen 2025: a knowledgebase for cotton genomics, genetics, and breeding research"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "cotton",
+   "redistribution_allowed": false,
+   "source_id": "e2000000-0000-4000-8000-000000000012",
+   "title": "Growth and Development of a Cotton Plant"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000001",
+   "title": "Descriptors for finger millet (Eleusine coracana (L.) Gaertn.), 1985: publisher-structured transcription"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000002",
+   "title": "Key access and utilization descriptors for finger millet genetic resources"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000003",
+   "title": "Guidelines for the Conduct of Test for Distinctness, Uniformity and Stability on Finger Millet"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000004",
+   "title": "Development of a Field Screening Technique and Identification of Blast Resistance in Finger Millet Core Collection"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000005",
+   "title": "Finger millet characterization: ICRISAT genebank accession records"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000006",
+   "title": "Crop Ontology crop-code registry"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000007",
+   "title": "Differences in the nutritional quality of improved finger millet genotypes in Ethiopia"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000008",
+   "title": "Effect of malting period on physicochemical properties, minerals, and phytic acid of finger millet flour varieties"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000009",
+   "title": "Characterization of finger millet global germplasm diversity panel for grain nutrients content for utilization in biofortification breeding"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000010",
+   "title": "Evaluation of finger millet genotypes for drought tolerance under moisture stress conditions"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000011",
+   "title": "Eleusine coracana (L.) Gaertn. taxonomic treatment"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000012",
+   "title": "Identification of blast resistant finger millet genotype through phenotypic screening and molecular profiling"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000013",
+   "title": "Morpho-physiological and biochemical changes in finger millet under drought stress"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000014",
+   "title": "Resistance to blast (Magnaporthe grisea) in a mini-core collection of finger millet germplasm"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "finger-millet",
+   "redistribution_allowed": false,
+   "source_id": "91100000-0000-4000-8000-000000000015",
+   "title": "Influence of decortication, popping and malting on bioaccessibility of calcium, iron and zinc in finger millet"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000001",
+   "title": "Descriptors for Groundnut (1992)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000002",
+   "title": "Groundnut descriptor list, structured transcription of groundnut descriptors"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000003",
+   "title": "Screening Methods and Sources of Resistance to Rust and Late Leaf Spot of Groundnut (1995)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000004",
+   "title": "Growth Stages of Peanut (1982)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000005",
+   "title": "Phenotypic Variation of Component Traits Affecting Maturity in Cultivated Peanut (2022)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000006",
+   "title": "Original 2013 groundnut flowering, drought and reproductive accounting study"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000007",
+   "title": "Development of a Digital Analysis System to Evaluate Peanut Maturity (2014)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000008",
+   "title": "Exploration of Alternative Approaches to Phenotyping of Late Leaf Spot and Groundnut Rosette Virus Disease for Groundnut Breeding (2022)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000009",
+   "title": "ICRISAT-associated groundnut oil and fatty acid phenotyping original study (2017)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000010",
+   "title": "Groundnut Crop Ontology CO_337 original term pages"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000011",
+   "title": "Crop DUS guidelines index and public notice 05/2026"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000012",
+   "title": "Phenotyping for Groundnut (Arachis hypogaea L.) Improvement"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000013",
+   "title": "Groundnut flowering and reproductive development original field study (2008)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000014",
+   "title": "Bibliographic record of historical groundnut descriptors (1985)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "groundnut",
+   "redistribution_allowed": false,
+   "source_id": "82000000-0000-4000-8000-000000000015",
+   "title": "Original groundnut peg elongation and growth habit research (1971)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000001",
+   "title": "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000002",
+   "title": "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000003",
+   "title": "Phenotyping maize for adaptation to drought"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000004",
+   "title": "Maize Ontology (CO_322) - original term curation pages"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000005",
+   "title": "Guidelines for Conduct of Test for Distinctiveness, Uniformity and Stability on Maize"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000006",
+   "title": "Public Notice 05 of 2026 - amended DUS test guidelines for 36 crop species"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "maize",
+   "redistribution_allowed": false,
+   "source_id": "7a500000-0000-4000-8000-000000000007",
+   "title": "Genetic and Phenotypic Evaluation of European Maize Landraces as a Tool for Conservation and Valorization of Agrobiodiversity"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000001",
+   "title": "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000002",
+   "title": "Descriptors for pearl millet (official 1993 catalog transcription)"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000003",
+   "title": "Cenchrus americanus accepted taxon and Pennisetum glaucum synonyms"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000004",
+   "title": "Pearl Millet Crop Management and Seed Production Manual"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000005",
+   "title": "Management Procedures for Evaluation of Pearl Millet and Sorghum Grain Quality"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000006",
+   "title": "Phenotyping pearl millet for adaptation to drought"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000007",
+   "title": "An improved field screening technique for downy mildew resistance in pearl millet"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000008",
+   "title": "Greenhouse Screening to Combat Downy Mildew in Pearl Millet: An ICRISAT Success Story"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000009",
+   "title": "Ergot Disease of Pearl Millet, Information Bulletin 24"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000010",
+   "title": "Grain iron and zinc density in pearl millet: combining ability, heterosis and association with grain yield and grain size"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000011",
+   "title": "Generation Mean Analysis Reveals the Predominant Gene Effects for Grain Iron and Zinc Contents in Pearl Millet"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000012",
+   "title": "Energy-Dispersive X-ray Fluorescence Spectrometry for Cost-Effective and Rapid Screening of Pearl Millet Germplasm and Breeding Lines for Grain Iron and Zinc Density"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000013",
+   "title": "Pearl Millet Ontology CO_327:ROOT"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000014",
+   "title": "Public Notice 7 of 2019: revised pearl millet and sorghum distinctness uniformity stability guidelines"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000015",
+   "title": "Public Notice 05 of 2026: amended distinctness uniformity stability guidelines for 36 crop species"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pearl-millet",
+   "redistribution_allowed": false,
+   "source_id": "90100000-0000-4000-8000-000000000016",
+   "title": "Studies on Stigma Receptivity and Pollen Viability in Parental Lines of Phule Aadishakti Hybrid of pearlmillet as Affected by Different Seasons"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000901",
+   "title": "IBPGR and ICRISAT (1981). Descriptors of Pigeonpea."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000902",
+   "title": "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000903",
+   "title": "PPV&FR Authority (2007). Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability on Pigeonpea; SG/07/2007."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000904",
+   "title": "PPV&FR Authority. Public Notice 05 of 2026 (31 August 2026), amended DUS test guidelines."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000905",
+   "title": "Crop Ontology Pigeonpea CO_341; original publisher term pages, live catalogue."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000906",
+   "title": "ICRISAT (1981). Pigeonpea diseases: resistance-screening techniques. Information Bulletin No. 9."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000907",
+   "title": "Genesys PGR. Descriptors for pigeonpea digital catalogue (1993 transcription)."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000908",
+   "title": "ICRISAT Genebank pigeonpea germplasm resource."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "pigeonpea",
+   "redistribution_allowed": false,
+   "source_id": "67070000-0000-4000-8000-000000000909",
+   "title": "Alliance of Bioversity International and CIAT. Descriptors for Pigeonpea publication catalogue."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "rice",
+   "redistribution_allowed": false,
+   "source_id": "33000000-0000-4000-8000-000000000701",
+   "title": "Standard Evaluation System for Rice, fifth edition"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "rice",
+   "redistribution_allowed": false,
+   "source_id": "33000000-0000-4000-8000-000000000702",
+   "title": "IRRI catalog: Standard evaluation system for rice"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "rice",
+   "redistribution_allowed": false,
+   "source_id": "33000000-0000-4000-8000-000000000703",
+   "title": "Rice Ontology CO_320 term pages"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "rice",
+   "redistribution_allowed": false,
+   "source_id": "33000000-0000-4000-8000-000000000704",
+   "title": "Rice Breeding Innovations phenotyping protocols"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "rice",
+   "redistribution_allowed": false,
+   "source_id": "33000000-0000-4000-8000-000000000705",
+   "title": "Rice Varieties of National Rice Research Institute"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000001",
+   "title": "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000002",
+   "title": "Techniques to Screen Sorghums for Resistance to Insect Pests"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000003",
+   "title": "Diallel Analysis of the Stay-Green Trait and Its Components in Sorghum"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000004",
+   "title": "Drought adaptation of stay-green sorghum is associated with canopy development, leaf anatomy, root growth, and water uptake"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000005",
+   "title": "High-Throughput Phenotyping of Dynamic Canopy Traits Associated with Stay-Green in Grain Sorghum"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000006",
+   "title": "Development of Sorghum Genotypes for Improved Yield and Resistance to Grain Mold Using Population Breeding Approach"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000007",
+   "title": "Genotypic Variation in Cultivated and Wild Sorghum Genotypes in Response to Striga hermonthica Infestation"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000008",
+   "title": "Sorghum Ontology CO_324; method identities CO_324:0000185 and CO_324:0001092"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000009",
+   "title": "India sorghum revised DUS notice and crop listing"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000010",
+   "title": "Sorghum Grain Mold Information Bulletin No. 72"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000011",
+   "title": "How can field selection for Striga resistance and tolerance in sorghum be improved?"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "sorghum",
+   "redistribution_allowed": false,
+   "source_id": "90090000-0000-4000-8000-000000000012",
+   "title": "Effect of harvesting stages on juice quality and ethanol yield in sweet sorghum cultivars during rabi"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000001",
+   "title": "Physiological Breeding II: A Field Guide to Wheat Phenotyping"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000002",
+   "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Wheat TG/3/12 Rev."
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000003",
+   "title": "Revised Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability on Bread Wheat"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000004",
+   "title": "Wheat Crop Ontology method: Modified cobb scale for severity CO_321:0000324"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000005",
+   "title": "Hands on Training: Coordinated Trial Conduction, Data Recording and Reporting, Training Manual No. 5"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000006",
+   "title": "Considerations When Deploying Canopy Temperature to Select High Yielding Wheat Breeding Lines under Drought and Heat Stress"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000007",
+   "title": "A decimal code for the growth stages of cereals"
+  },
+  {
+   "disposition": "undetermined",
+   "licence_status": "unverified",
+   "pack": "wheat",
+   "redistribution_allowed": false,
+   "source_id": "6e500000-0000-4000-8000-000000000008",
+   "title": "Analytical testing services \u2014 grain protein and moisture"
+  }
+ ],
+ "review_requests": [
+  {
+   "disposition": "undetermined",
+   "role": "principal architecture/science",
+   "state": "not_requested",
+   "subject": "foundation-architecture"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "scientific terminology curator",
+   "state": "not_requested",
+   "subject": "foundation-ontology-ids"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "source-rights steward",
+   "state": "blocked_missing_evidence",
+   "subject": "all-item-rights"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "wheat phenologist",
+   "state": "not_requested",
+   "subject": "wheat"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "maize reproductive biologist",
+   "state": "not_requested",
+   "subject": "maize"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "cotton breeder/fibre scientist",
+   "state": "not_requested",
+   "subject": "cotton"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "rice pathologist/phenologist",
+   "state": "not_requested",
+   "subject": "rice"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "pulse breeder",
+   "state": "not_requested",
+   "subject": "chickpea"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "pulse breeder/pathologist",
+   "state": "not_requested",
+   "subject": "pigeonpea"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "groundnut agronomist",
+   "state": "not_requested",
+   "subject": "groundnut"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "sorghum stress physiologist",
+   "state": "not_requested",
+   "subject": "sorghum"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "millet breeder/pathologist/analyst",
+   "state": "not_requested",
+   "subject": "pearl-millet"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "plant pathologist",
+   "state": "blocked_missing_evidence",
+   "subject": "finger-millet-pathology"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "morphologist/phenologist + nutrient analyst",
+   "state": "not_requested",
+   "subject": "finger-millet-morphology-nutrition"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "repository maintainer",
+   "state": "not_requested",
+   "subject": "foundation-wave1-merge-metadata"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "repository owner",
+   "state": "not_requested",
+   "subject": "staging-authorization"
+  },
+  {
+   "disposition": "undetermined",
+   "role": "publication steward",
+   "state": "not_requested",
+   "subject": "publication-release"
+  }
+ ],
+ "rights_matrix": [
+  {
+   "caveat": "Only for licenced ontology content with attribution/release/exception check per term; not blanket for candidate reproductions.",
+   "disposition": "permission_verified_for_this_use",
+   "source": "Crop Ontology (CC BY 4.0 via maintainer/Zenodo)"
+  },
+  {
+   "caveat": "Conditional: UPOV-authored content only; third-party images/graphics excluded; per-guideline mapping still required.",
+   "disposition": "permission_verified_for_this_use",
+   "source": "UPOV online content (terms 2024-03-12)"
+  },
+  {
+   "caveat": "Bibliographic entry grants no scoring-table reproduction; real tables unresolved.",
+   "disposition": "link_only",
+   "source": "IRRI SES 2014 (5th ed.) library entry"
+  },
+  {
+   "caveat": "Access/citation guidance only; no blanket redistribution licence observed.",
+   "disposition": "undetermined",
+   "source": "CottonGen"
+  },
+  {
+   "caveat": "NonCommercial default + third-party exceptions; document-specific licence required.",
+   "disposition": "undetermined",
+   "source": "Alliance Bioversity/CIAT materials (CC BY-NC 4.0 default)"
+  },
+  {
+   "caveat": "Where no substantial protected text copied; tables/plates/numeric expression unresolved.",
+   "disposition": "independently_authored_summary",
+   "source": "Bioversity descriptor catalogues"
+  },
+  {
+   "caveat": "Derived codebooks/exact text need publisher/legal-status review.",
+   "disposition": "undetermined",
+   "source": "Finger-millet 2012/2013 publications + Indian DUS guideline"
+  },
+  {
+   "caveat": "Do not copy/republish without holder grant; cite/link only.",
+   "disposition": "quarantine_recommended",
+   "source": "Scientific figures/diagrams (general)"
+  },
+  {
+   "caveat": "Authored synthetic; keep non-authoritative labels.",
+   "disposition": "independently_authored_summary",
+   "source": "Foundation synthetic fixtures"
+  }
+ ],
+ "scientific_risks": [
+  {
+   "affected": "records 029-032 (neck-blast-lesion-class-2012, v1+v2), 057",
+   "classification": "scientific_semantics",
+   "crop": "finger-millet",
+   "disposition": "undetermined",
+   "note": "2012 abstract places blast at physiological maturity vs earlier dough-stage interpretation; 2012 full Methods unavailable. Preserve both versions; pathologist must inspect original.",
+   "priority": "P0"
+  },
+  {
+   "affected": "records 051 (2012) vs 058-061 (2013)",
+   "classification": "scientific_semantics",
+   "crop": "finger-millet",
+   "disposition": "undetermined",
+   "note": "2012 finger-blast denominator/method unverified vs 2013 floret-based all-tillers measure. Keep distinct; do not equate.",
+   "priority": "P0"
+  },
+  {
+   "affected": "records 049 (mineral bioaccessibility), 046-047 (Fe/Zn, phytate ratio)",
+   "classification": "scientific_semantics",
+   "crop": "finger-millet",
+   "disposition": "undetermined",
+   "note": "Concentration, phytate-mineral ratio, in-vitro bioaccessibility and human absorption are distinct endpoints; full 2012 dialysis method needed.",
+   "priority": "P0"
+  },
+  {
+   "affected": "open-boll event + boll-opening ratio records",
+   "classification": "scientific_semantics",
+   "crop": "cotton",
+   "disposition": "undetermined",
+   "note": "% plants with first open boll != % of bolls opened. Denominator/threshold/time/sample unit need breeder review.",
+   "priority": "P1"
+  },
+  {
+   "affected": "blast/blight ordinal scales, seed quality records",
+   "classification": "source_locator",
+   "crop": "rice",
+   "disposition": "link_only",
+   "note": "Source/edition-specific rubrics; IRRI SES table reproduction unresolved (see rights rows). Retain context.",
+   "priority": "P1"
+  },
+  {
+   "affected": "flowering/maturity/type/pod/seed records",
+   "classification": "scientific_semantics",
+   "crop": "chickpea+pigeonpea",
+   "disposition": "undetermined",
+   "note": "Different time origins, maturity thresholds (e.g. pigeonpea 75%), codebooks, sampling units, moisture bases.",
+   "priority": "P1"
+  },
+  {
+   "affected": "fruiting/harvest records",
+   "classification": "scientific_semantics",
+   "crop": "groundnut",
+   "disposition": "undetermined",
+   "note": "Cohort flower/peg vs whole-plant denominators; pod-vs-kernel output distinct.",
+   "priority": "P1"
+  },
+  {
+   "affected": "stay-green records",
+   "classification": "scientific_semantics",
+   "crop": "sorghum",
+   "disposition": "undetermined",
+   "note": "Score, green area, senescence and spectral proxies are not one variable.",
+   "priority": "P1"
+  },
+  {
+   "affected": "phenology/disease/mineral records",
+   "classification": "scientific_semantics",
+   "crop": "pearl-millet",
+   "disposition": "undetermined",
+   "note": "Stigma vs anther event; panicle vs whole-plant index; Fe/Zn assay comparability.",
+   "priority": "P1"
+  },
+  {
+   "affected": "GS55/59/61; maize tassel/silk records",
+   "classification": "scientific_semantics",
+   "crop": "wheat+maize",
+   "disposition": "undetermined",
+   "note": "Distinct developmental events; confirm population, stage, day-zero per source.",
+   "priority": "P1"
+  },
+  {
+   "affected": "487 records / 112 sources",
+   "classification": "validation_integrity",
+   "crop": "all-ten-packs",
+   "disposition": "undetermined",
+   "note": "No independent PR approvals exist; structural PASS != biological accuracy or rights. All items BLOCKED_HUMAN_REVIEW.",
+   "priority": "P0"
+  }
+ ],
+ "source_flags_summary": {
+  "evidence_class_records": {
+   "verified-primary": 459,
+   "verified-secondary": 28
+  },
+  "licence_status": {
+   "unverified": 112
+  },
+  "redistribution_allowed": {
+   "False": 112
+  },
+  "sources_total": 112
+ },
+ "status": "BLOCKED_HUMAN_REVIEW"
+}
