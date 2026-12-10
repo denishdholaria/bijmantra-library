@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000041",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "postflowering-green-leaf-area-duration",
+  "label": "Post-flowering green leaf area duration",
+  "definition": "Time-integrated retention of green leaf surface area after flowering, distinct from greenness score and chlorophyll meter output.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Publisher repository abstract: weekly percent green leaf area on 36 leaves per plot, fitted logistic function for GLAD",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "leaf",
+    "stage": "post-flowering"
+  },
+  "details": {
+    "trait_domains": [
+      "senescence",
+      "drought-physiology"
+    ],
+    "research_purposes": [
+      "drought-adaptation-research"
+    ],
+    "documentation_level": "D1",
+    "method_completeness": "Weekly 36-leaf source abstract inspected; fitted logistic equation and original units not independently verified."
+  }
+}

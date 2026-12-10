@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "spectral-canopy-greenness-index",
+  "label": "Spectral canopy greenness proxy",
+  "definition": "Remote-sensing-derived canopy reflectance indicator, potentially related to sorghum green vegetation but not interchangeable with direct green leaf area.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000005"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Indexed abstract and publisher summary; canopy multispectral sensor claims; no full reproducible parameter extraction",
+    "source_release": "2020"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "canopy"
+  },
+  "details": {
+    "trait_domains": [
+      "remote-sensing",
+      "canopy-physiology"
+    ],
+    "research_purposes": [
+      "high-throughput-phenotyping"
+    ],
+    "documentation_level": "D1",
+    "method_completeness": "Original sensor bands, calibration schedule and comparison validation not extracted."
+  }
+}

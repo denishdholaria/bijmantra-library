@@ -1,0 +1,45 @@
+{
+  "mission_id": "009-sorghum",
+  "crop": "Sorghum",
+  "status": "candidate",
+  "sources_checked": 12,
+  "records_candidate": 48,
+  "coverage_domains": [
+    "reproductive-phenology",
+    "morphology",
+    "panicle-architecture",
+    "senescence",
+    "yield-components",
+    "grain-productivity",
+    "insect-response",
+    "disease-response",
+    "drought-physiology",
+    "remote-sensing",
+    "parasitic-weed-response",
+    "sweet-sorghum-juice-quality"
+  ],
+  "unresolved": [
+    "1996 green-leaf-area-duration fitted equation and complete sampling",
+    "2020 multispectral sensor-specific protocol",
+    "1980/1984 descriptor versions",
+    "mould-scale intermediate states",
+    "current India DUS guideline edition and amendments",
+    "sweet-stalk sugar conversion and forage drying",
+    "cross-cereal method equivalence",
+    "independent reproducibility and source rights"
+  ],
+  "licence_blocks": [
+    "No commercial bulk redistribution license verified for source manuals, scales and ontology records."
+  ],
+  "method_conflicts": [
+    "1993 height at flowering is distinct from 2021 maturity height.",
+    "1993 senescence is distinct from GLAD, visual stay-green and instrumental greenness.",
+    "1993 panicle classes combine form and compactness and are not quantitative density.",
+    "Grain mass per plant differs from grain yield per area."
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Validation pending; branch prepared for structural continuous integration. No experimental validation claimed."
+  }
+}

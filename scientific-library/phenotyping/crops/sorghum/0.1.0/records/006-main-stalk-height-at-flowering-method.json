@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "main-stalk-height-at-flowering-method",
+  "label": "Main-stalk height at 50% flowering method",
+  "definition": "Measure main-stalk height in centimetres at 50% flowering on 10 randomly selected plants; report their arithmetic mean, following descriptor 4.1.1 and the original figure.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "main stalk",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "procedure": "Measure main-stalk height in centimetres at 50% flowering on 10 randomly selected plants; report their arithmetic mean, following descriptor 4.1.1 and the original figure.",
+    "sampling_unit": "10 randomly selected main stalks per plot or accession evaluation",
+    "assumptions": [],
+    "original_descriptor": "1993 4.1.1 (formerly 4.4)"
+  }
+}

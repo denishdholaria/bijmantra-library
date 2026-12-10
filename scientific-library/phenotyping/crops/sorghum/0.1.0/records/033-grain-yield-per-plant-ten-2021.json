@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000033",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "grain-yield-per-plant-ten-2021",
+  "label": "Grain mass per plant (2021 study)",
+  "definition": "Mean threshable grain mass per sampled sorghum plant in the cited multi-site grain-mould study.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "grain",
+    "stage": "harvest"
+  },
+  "details": {
+    "trait_domains": [
+      "grain-productivity"
+    ],
+    "research_purposes": [
+      "germplasm-characterization"
+    ],
+    "original_descriptor": "2021 Frontiers Field Monitoring: Grain Yield"
+  }
+}

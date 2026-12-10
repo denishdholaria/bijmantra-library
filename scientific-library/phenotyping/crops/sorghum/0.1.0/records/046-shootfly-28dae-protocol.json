@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "shootfly-28dae-protocol",
+  "label": "Shoot fly field incidence screening at day 28",
+  "definition": "Candidate source-derived procedure for Shoot fly field incidence screening at day 28; scientific and rights approval remain pending.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "printed p. 6, PDF p. 12: shoot-fly 28-day deadheart counts and 21/28-day advanced screening; midge pp. 31-32",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "90090001-0000-4000-8000-000000000032",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "plot",
+      "selection": "count every eligible standing plant in designated screening rows after assessing pest exposure",
+      "denominator_policy": "total counted plants at 28 days after emergence; document missing/removed plants separately"
+    },
+    "procedure_steps": [
+      "Record crop-emergence date per plot.",
+      "Establish and document field shoot-fly exposure and susceptible/resistant checks.",
+      "On day 28 after emergence, record total observed plants and plants with shoot-fly deadhearts separately.",
+      "Calculate incidence for the sampled plot as affected count divided by total count multiplied by 100; do not use a zero denominator.",
+      "Report pest pressure, damage attribution and environmental conditions with the value."
+    ],
+    "quality_requirements": [
+      "Exclude zero-denominator calculation and preserve missingness.",
+      "Never equate deadheart incidence with intrinsic genotype resistance without comparable infestation pressure.",
+      "Document original ICRISAT screen versus any local adaptation."
+    ],
+    "stage_window": "28 days after emergence",
+    "environment_conditions": "shoot fly challenge with documented exposure"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "90090000-0000-4000-8000-000000000008",
+  "title": "Sorghum Ontology CO_324; method identities CO_324:0000185 and CO_324:0001092",
+  "publisher": "Crop Ontology",
+  "url": "https://cropontology.org/term/CO_324:ROOT",
+  "source_type": "institutional-page",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Publisher live term pages /term/CO_324:0000185 and /term/CO_324:0001092",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "live 2026-12-10",
+  "notes": "Two method IDs verified as publisher pages; not mapped as equivalent to IBPGR measurement variables; immutable ontology release unavailable."
+}
