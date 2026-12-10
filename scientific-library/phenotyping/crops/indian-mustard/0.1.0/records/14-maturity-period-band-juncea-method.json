@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000014",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "maturity-period-band-juncea-method",
+ "label": "Maturity period band, B. juncea (PPV&FRA char.21) \u2014 method",
+ "definition": "Group observation (MG) per char.21 B. juncea column at stage 90.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.21, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "procedure": "Group observation (MG) per char.21 B. juncea column at stage 90.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Carinata bands differ; oil-content char.24 not encoded (assay basis needs review)."
+  ]
+ }
+}

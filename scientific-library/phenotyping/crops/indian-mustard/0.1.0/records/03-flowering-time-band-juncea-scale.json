@@ -1,0 +1,42 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000003",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "flowering-time-band-juncea-scale",
+ "label": "Flowering time band, B. juncea (PPV&FRA char.8) \u2014 scale",
+ "definition": "Time of flowering: 50% of plants with at least one open flower \u2014 B. juncea bands: 3 Early (<40 days), 5 Medium (41-<50 days), 7 Late (>50 days); MG at stage 60-62.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.8, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "scale_type": "ordinal",
+  "value_domain": {
+   "description": "Time of flowering: 50% of plants with at least one open flower \u2014 B. juncea bands: 3 Early (<40 days), 5 Medium (41-<50 days), 7 Late (>50 days); MG at stage 60-62.",
+   "allowed_values": [
+    3,
+    5,
+    7
+   ],
+   "value_meanings": [
+    "3 = Early (<40 days)",
+    "5 = Medium (41-<50 days)",
+    "7 = Late (>50 days)"
+   ]
+  }
+ }
+}

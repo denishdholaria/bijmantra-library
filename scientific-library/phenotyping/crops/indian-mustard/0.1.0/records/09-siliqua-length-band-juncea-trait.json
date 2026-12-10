@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000009",
+ "version": 1,
+ "kind": "trait",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "siliqua-length-band-juncea-trait",
+ "label": "Siliqua length band, B. juncea (PPV&FRA char.14)",
+ "definition": "Siliqua length (cm): 3 Short (<4.5), 5 Medium (4.5-5.5), 7 Long (>5.5); MS at stage 85.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.14 states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "trait_domains": [
+   "morphology"
+  ],
+  "research_purposes": [
+   "source-specific fingerprinting and experimental phenotyping"
+  ],
+  "documentation_level": "D2"
+ }
+}

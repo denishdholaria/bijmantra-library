@@ -1,0 +1,44 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000007",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "plant-height-band-juncea-scale",
+ "label": "Plant height band, B. juncea (PPV&FRA char.13) \u2014 scale",
+ "definition": "Plant height (cm) B. juncea bands: 3 Short (<130), 5 Medium (131-<150), 7 Tall (151-<170), 9 Very tall (>170); MS at stage 79.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.13, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "scale_type": "ordinal",
+  "value_domain": {
+   "description": "Plant height (cm) B. juncea bands: 3 Short (<130), 5 Medium (131-<150), 7 Tall (151-<170), 9 Very tall (>170); MS at stage 79.",
+   "allowed_values": [
+    3,
+    5,
+    7,
+    9
+   ],
+   "value_meanings": [
+    "3 = Short (<130 cm)",
+    "5 = Medium (131-<150 cm)",
+    "7 = Tall (151-<170 cm)",
+    "9 = Very tall (>170 cm)"
+   ]
+  }
+ }
+}

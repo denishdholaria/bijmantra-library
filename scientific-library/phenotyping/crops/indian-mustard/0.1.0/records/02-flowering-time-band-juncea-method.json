@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000002",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "flowering-time-band-juncea-method",
+ "label": "Flowering time band, B. juncea (PPV&FRA char.8) \u2014 method",
+ "definition": "Assess per PPV&FRA char.8 B. juncea column: measurement by single observation of group (MG), stages 60-62. Band assigned from days as tabled.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.8, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "procedure": "Assess per PPV&FRA char.8 B. juncea column: measurement by single observation of group (MG), stages 60-62. Band assigned from days as tabled.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "B. juncea bands only; carinata bands differ (<50/51-<60/>60)."
+  ]
+ }
+}
