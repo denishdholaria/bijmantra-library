@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000024",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-rice-m003-protocol",
+  "local_code": "protocol-bacterial-greenhouse",
+  "label": "Rice bacterial greenhouse procedure",
+  "definition": "Candidate source-based observation procedure for bacterial-greenhouse; trial context and missing metadata must be supplied.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 21"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "3-4 kresek, 5-8 leaf blight"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "33000000-0000-4000-8000-000000000023",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Greenhouse leaves, isolate/inoculum unspecified",
+      "selection": "Greenhouse leaves, isolate/inoculum unspecified",
+      "denominator_policy": "Use actual sampled unit; never assume a population denominator."
+    },
+    "procedure_steps": [
+      "Record inoculation treatment",
+      "exclude malformed or previously injured leaves",
+      "apply greenhouse rubric."
+    ],
+    "quality_requirements": [
+      "Document stage, production system and sampling rule.",
+      "Retain original source edition and controls.",
+      "No automatic comparison with different measurement bases."
+    ],
+    "stage_window": "3-4 kresek, 5-8 leaf blight",
+    "environment_conditions": "Trial context required; SES rubric alone does not specify every environmental control."
+  }
+}

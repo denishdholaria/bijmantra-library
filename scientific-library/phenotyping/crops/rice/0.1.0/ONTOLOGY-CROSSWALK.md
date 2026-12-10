@@ -1,0 +1,16 @@
+# Original identifiers verified on Rice Ontology CO_320 term pages
+
+| Identifier | Kind and name | Evidence/interpretation |
+|---|---|---|
+| CO_320:0000173 | Trait: Bacterial blight damage | https://cropontology.org/term/CO_320:0000173 |
+| CO_320:0000060 | Trait: Drought injury | https://cropontology.org/term/CO_320:0000060 |
+| CO_320:0001087 | Trait: Harvest index | https://cropontology.org/term/CO_320:0001087 |
+| CO_320:0001131 | Trait: Total dry matter per plant | https://cropontology.org/term/CO_320:0001131 |
+| CO_320:0000467 | Method: Grain width UPOV estimation | https://cropontology.org/term/CO_320:0000467 |
+| CO_320:0000931 | Scale: Bacterial blight race 1 damage (field) | https://cropontology.org/term/CO_320:0000931 |
+| CO_320:0000405 | Scale: Drought recovery | https://cropontology.org/term/CO_320:0000405 |
+| CO_320:0000323 | Scale: Phenotypic acceptability | https://cropontology.org/term/CO_320:0000323 |
+| CO_320:0001382 | Scale: day | https://cropontology.org/term/CO_320:0001382 |
+| CO_320:0000910 | Scale: percent | https://cropontology.org/term/CO_320:0000910 |
+
+These IDs are verified independently one-by-one on Crop Ontology's own pages; no other IDs are claimed. The mapping relationship is **related / candidate**, not proven exact for the local method-and-scale choices. Ontology release and rights are unverified. Original publisher term identities must never be replaced by locally invented identifiers. Species, method, timing and growth stage are necessary to evaluate crosswalk equivalence.

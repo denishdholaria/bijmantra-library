@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000067",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-rice-m003-protocol",
+  "local_code": "protocol-hundred-grain-weight",
+  "label": "Rice hundred grain weight procedure",
+  "definition": "Candidate source-based observation procedure for hundred-grain-weight; trial context and missing metadata must be supplied.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 45"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "9"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "33000000-0000-4000-8000-000000000066",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Exactly 100 well-developed whole grains",
+      "selection": "Exactly 100 well-developed whole grains",
+      "denominator_policy": "Use actual sampled unit; never assume a population denominator."
+    },
+    "procedure_steps": [
+      "Select 100 whole grains",
+      "condition to 13% moisture",
+      "weigh and record grams."
+    ],
+    "quality_requirements": [
+      "Document stage, production system and sampling rule.",
+      "Retain original source edition and controls.",
+      "No automatic comparison with different measurement bases."
+    ],
+    "stage_window": "9",
+    "environment_conditions": "Trial context required; SES rubric alone does not specify every environmental control."
+  }
+}
