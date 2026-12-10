@@ -196,5 +196,72 @@ class IndependentPacks(unittest.TestCase):
                                  "review_state":"reviewed", "verified_by":"Agent"}), True)
         self.reject()
 
+
+    def make_new_agent_pack(self):
+        """Build a THIRD crop from scratch rather than copying Mission 001 examples."""
+        folder = self.pheno / "crops" / "maize" / "0.1.0"
+        (folder / "records").mkdir(parents=True)
+        source_id = "30000000-0000-4000-8000-000000000090"
+        source = {"id":source_id, "title":"Independent synthetic maize test",
+                  "publisher":"Local validation fixture", "source_type":"synthetic",
+                  "accessed_date":"2026-12-10", "evidence_locator":"Newly constructed agent B candidate fixture",
+                  "licence_status":"not_applicable", "redistribution_allowed":False}
+        (folder / "source.json").write_text(json.dumps(source))
+        details = [
+            ("trait", {"trait_domains":["growth"], "research_purposes":["demonstration"]}),
+            ("method", {"procedure":"Measure synthetic stem length in fixed maize plants.",
+                        "sampling_unit":"plant"}),
+            ("scale", {"scale_type":"continuous", "value_domain":
+                       {"description":"Synthetic length in centimetres","minimum":0,"maximum":250},
+                       "unit":"cm"}),
+            ("variable", {
+                "trait_ref":{"id":"30000000-0000-4000-8000-000000000001","version":1},
+                "method_ref":{"id":"30000000-0000-4000-8000-000000000002","version":1},
+                "scale_ref":{"id":"30000000-0000-4000-8000-000000000003","version":1}
+            })
+        ]
+        record_files = []
+        for i,(kind, detail) in enumerate(details, start=1):
+            record = {"schema_version":"0.1.0",
+                      "id":f"30000000-0000-4000-8000-{i:012d}",
+                      "version":1, "kind":kind,"namespace":"bm-maize-independent",
+                      "local_code":f"maize-{kind}", "label":f"Synthetic maize {kind}",
+                      "definition":"Independent maize engineering-only test for the common candidate contract.",
+                      "status":"candidate", "origin":"bijmantra", "evidence_class":"synthetic",
+                      "source_ids":[source_id],
+                      "provenance":{"created_by_type":"agent","created_by":"Independent test agent",
+                                    "accessed_date":"2026-12-10",
+                                    "evidence_locator":"Independent synthetic crop generation test"},
+                      "scope":{"taxon":"Zea mays L."}, "details":detail}
+            name=f"records/{i:02d}-{kind}.json"
+            (folder / name).write_text(json.dumps(record))
+            record_files.append(name)
+        manifest={"schema_version":"0.1.0","pack_id":"bm-maize-independent-test",
+                  "version":"0.1.0","crop":"Maize","taxon_scientific_name":"Zea mays L.",
+                  "status":"candidate","generated_at":"2026-12-10",
+                  "research_agent":"Independent test agent","record_files":record_files,
+                  "source_files":["source.json"],"dependencies":[],"report_file":"report.json"}
+        report={"mission_id":"001B-maize-independent","crop":"Maize","status":"candidate",
+                "sources_checked":0,"records_candidate":4,"coverage_domains":["growth"],
+                "unresolved":["No scientific validation attempted"],
+                "licence_blocks":[],"method_conflicts":[],
+                "validation":{"schema_passed":True,"semantic_passed":True,
+                              "notes":"Structural fixture only"}}
+        (folder / "manifest.json").write_text(json.dumps(manifest))
+        (folder / "report.json").write_text(json.dumps(report))
+        (folder / "README.md").write_text("# New independent synthetic candidate pack\n")
+        write_pack_locks(folder)
+        return folder
+
+    def test_fresh_agent_pack_not_derived_from_examples(self):
+        self.make_new_agent_pack()
+        self.assertEqual(validate_repository(self.pheno), 3)
+
+    def test_fresh_agent_pack_mutation_rejected(self):
+        folder=self.make_new_agent_pack()
+        self.mutate(folder, "records/04-variable.json",
+                    lambda d:d["details"]["scale_ref"].update(version=9), True)
+        self.reject()
+
 if __name__ == "__main__":
     unittest.main()
