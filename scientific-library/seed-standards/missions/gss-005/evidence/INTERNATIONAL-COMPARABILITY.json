@@ -1,0 +1,150 @@
+{
+  "schema": "gss-005/international-comparability/v1",
+  "research_cutoff": "2026-12-10",
+  "assertions": [
+    {
+      "id": "C005-01",
+      "left": "GSS005-IN-CV-GC",
+      "right": "GSS005-IN-HY-GC",
+      "classification": "not equivalent",
+      "reason": "Both are cotton certified seed in the 2013 manual, but conventional 65% and hybrid 75% apply to different production systems; page-specific classes must be retained.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-02",
+      "left": "GSS005-IN-HY-GC",
+      "right": "GSS005-BR-G-C1",
+      "classification": "conditionally comparable",
+      "reason": "Both show 75% germination in dated sources; Brazil C1 and Indian certified hybrid are not the same seed class; Brazilian original is cultivar seed and delinted-only marketing. Lab methods unverified.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-03",
+      "left": "GSS005-AU-CC-G",
+      "right": "GSS005-AZ-C-G",
+      "classification": "insufficient evidence",
+      "reason": "Both 80% in industry certification standards, but USA state vs Australia scheme classes and method editions unknown.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-04",
+      "left": "GSS005-AU-CC-G",
+      "right": "GSS005-EU-C-G",
+      "classification": "insufficient evidence",
+      "reason": "Both 80% but EU provision was inspected only as indexed original-source text, member-state implementation and laboratory method equivalence incomplete.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-05",
+      "left": "GSS005-VA-MIN",
+      "right": "GSS005-AZ-C-G",
+      "classification": "not legally equivalent",
+      "reason": "Virginia 60% is marketing regulation; Arizona 80% is voluntary/state association seed certification. Neither is United States national cotton minimum.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-06",
+      "left": "GSS005-IN-HY-GEN",
+      "right": "GSS005-IN-HY-P",
+      "classification": "not scientifically equivalent",
+      "reason": "90% genetic purity (grow-out of plants from emasculation production) vs 98% physical pure seed by mass; different measurands, sample basis and assay.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-07",
+      "left": "GSS005-BR-G-B",
+      "right": "GSS005-BR-G-C1",
+      "classification": "related but legally distinct",
+      "reason": "70% Basic vs 75% certified C1 in 2013 Brazilian annex; special direct-sale exception for Basic is not a changed ordinary minimum.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-08",
+      "left": "GSS005-IN-HY-M",
+      "right": "GSS005-IN-HY-MVP",
+      "classification": "conditionally comparable",
+      "reason": "Same crop and seed class but packaging context changes specified moisture maximum from 10% to 6% in original historical manual.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-09",
+      "left": "GSS005-AU-MZ-G",
+      "right": "GSS004-CA-MZ-C1",
+      "classification": "related but legally distinct",
+      "reason": "2018 Australian 85% Certified nominal scheme vs Canadian grade-specific 90%; Australian note says no listed maize certification varieties at its edition.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-10",
+      "left": "GSS004-EU-RICE-B",
+      "right": "GSS004-IN-RICE-HIST",
+      "classification": "insufficient evidence",
+      "reason": "2022 EU snapshot and 2013 India paddy both 80%; no currentness, method or hybrid equivalence established.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-11",
+      "left": "GSS004-CA-WH-C1",
+      "right": "GSS004-CA-DW-C1",
+      "classification": "not scientifically equivalent",
+      "reason": "85% bread wheat vs 80% durum wheat for Canada Certified No.1; taxa differ.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-12",
+      "left": "GSS004-DE-WH-Z1",
+      "right": "GSS004-DE-WH-Z2",
+      "classification": "related but legally distinct",
+      "reason": "92% vs 85% are German wheat generation-specific minima, not an inconsistency.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    },
+    {
+      "id": "C005-13",
+      "left": "GSS005-AU-MZ-G",
+      "right": "GSS004-IN-MZ-HIST",
+      "classification": "insufficient evidence",
+      "reason": "Australian 2018 maize/sweet corn scheme versus historical India hybrid maize 90%; different hybrid specificity, edition and legality.",
+      "method_equivalence_verified": false,
+      "legal_equivalence_verified": false,
+      "approved_equivalent": false,
+      "review": "candidate only"
+    }
+  ],
+  "approved_equivalences": 0
+}

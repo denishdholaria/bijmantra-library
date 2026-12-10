@@ -1,0 +1,64 @@
+{
+  "schema": "gss-005/method-applicability/v1",
+  "research_cutoff": "2026-12-10",
+  "status": "method-specific equivalence not established",
+  "method_gaps": [
+    {
+      "key": "germination",
+      "question": "species-specific sample, substrate, temperature, counting window, tolerance and normal seedling endpoint",
+      "sources": [
+        "ISTA 2026",
+        "AOSA 2026",
+        "Canadian methods",
+        "Brazil RAS",
+        "Indian certification methods"
+      ],
+      "verified": false
+    },
+    {
+      "key": "physical_pure_seed",
+      "question": "definition of pure seed, laboratory separation and mass denominator",
+      "sources": [
+        "ISTA 2026",
+        "Australia ASA 2018 refers to ISTA as amended"
+      ],
+      "verified": false
+    },
+    {
+      "key": "moisture",
+      "question": "species-specific oven regime and tested lot/packaging conditions",
+      "sources": [
+        "ISTA 2026",
+        "Indian 2013 manual"
+      ],
+      "verified": false
+    },
+    {
+      "key": "grow_out_genetic_purity",
+      "question": "field emergence, phenotype denominator, sampling and segregation, parent/pollinator classification",
+      "sources": [
+        "Indian 2013 grow-out appendix"
+      ],
+      "verified": false
+    },
+    {
+      "key": "seed_health",
+      "question": "named regulated pest, assay, seed class, jurisdiction and sanitary/quarantine status",
+      "sources": [
+        "ISTA Chapter 7",
+        "national phytosanitary measures"
+      ],
+      "verified": false
+    },
+    {
+      "key": "field_isolation",
+      "question": "distance, contaminant population, barrier and border-row exception, timing",
+      "sources": [
+        "national certification manuals",
+        "OECD 2026 schemes"
+      ],
+      "verified": false
+    }
+  ],
+  "qualified_analyst_approval": false
+}
