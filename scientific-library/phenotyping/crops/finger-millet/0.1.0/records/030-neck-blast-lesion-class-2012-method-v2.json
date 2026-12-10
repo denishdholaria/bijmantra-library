@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000030",
+  "version": 2,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "neck-blast-lesion-class-2012-method",
+  "label": "Neck blast lesion extent class in 2012 field screening source method",
+  "definition": "Original 2012 source-bound visual ordinal neck response assessment at physiological maturity.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004",
+    "91100000-0000-4000-8000-000000000014"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2012 original ICRISAT institutional abstract https://oar.icrisat.org/6092/ (physiological maturity); 2013 original author manuscript https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf Methods p.8 and Discussion p.14 (visual ordinal clarification, source-specific)",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "inflorescence neck/peduncle region",
+    "stage": "physiological maturity (2012 original institutional abstract)"
+  },
+  "details": {
+    "procedure": "At physiological maturity in the original 2012 field challenge, visually assign a category from 1 to 5 to the neck of selected plants; use original lesion descriptions as illustrative class guidance rather than mandatory measured centimetre thresholds.",
+    "sampling_unit": "neck of selected plant; 2012 original abstract specifies ten plants per row",
+    "assumptions": [
+      "Original 2012 institutional abstract says physiological maturity, conflicting with Mission 012's dough-stage interpretation; the full 2012 published Methods remain inaccessible.",
+      "The later 2013 postprint clarifies that ordinal lesion-size guidance is nonrigid, not continuous measured centimetres.",
+      "Independent scorer agreement and source-specific isolate/challenge reproduction not verified."
+    ]
+  },
+  "predecessor": {
+    "id": "91100001-0000-4000-8000-000000000030",
+    "version": 1
+  }
+}
