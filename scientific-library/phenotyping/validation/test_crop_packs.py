@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Adversarial independent crop-pack regression tests (no external downloads)."""
+import copy
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from crop_packs import PackError, validate_repository, write_pack_locks
+
+SOURCE = Path(__file__).resolve().parents[1]
+
+
+class IndependentPacks(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.pheno = Path(self.temp.name) / "phenotyping"
+        shutil.copytree(SOURCE / "schemas", self.pheno / "schemas")
+        self.cotton = self.pheno / "crops" / "cotton" / "0.1.0"
+        self.rice = self.pheno / "crops" / "rice" / "0.1.0"
+        shutil.copytree(SOURCE / "examples" / "cotton", self.cotton)
+        shutil.copytree(SOURCE / "examples" / "rice", self.rice)
+        # Both independent agent outputs deliberately contain original synthetic
+        # candidate records; this tests the transport/validator, not crop science.
+        for pack in (self.cotton, self.rice):
+            write_pack_locks(pack)
+
+    def mutate(self, folder, filename, change, relock=False):
+        path = folder / filename
+        data = json.loads(path.read_text())
+        change(data)
+        path.write_text(json.dumps(data, indent=2) + "\n")
+        if relock:
+            (folder / "record-locks.sha256.json").unlink()
+            write_pack_locks(folder)
+
+    def reject(self):
+        with self.assertRaises(PackError):
+            validate_repository(self.pheno)
+
+    def test_valid_independent_packs(self):
+        self.assertEqual(validate_repository(self.pheno), 2)
+
+    def test_invalid_record_schema(self):
+        self.mutate(self.cotton, "records/01-opened-boll-count.json",
+                    lambda d: d.pop("definition"), True)
+        self.reject()
+
+    def test_missing_trait_reference(self):
+        self.mutate(self.cotton, "records/08-opened-count-variable.json",
+                    lambda d: d["details"]["trait_ref"].update(id="00000000-0000-4000-8000-000000000001"), True)
+        self.reject()
+
+    def test_wrong_semantic_reference_kind(self):
+        self.mutate(self.cotton, "records/08-opened-count-variable.json",
+                    lambda d: d["details"].update(method_ref=d["details"]["scale_ref"]), True)
+        self.reject()
+
+    def test_duplicate_record_identity(self):
+        self.mutate(self.rice, "records/01-leaf-blast-severity.json",
+                    lambda d: d.update(id="10000000-0000-4000-8000-000000000001"), True)
+        self.reject()
+
+    def test_missing_source_attribution(self):
+        self.mutate(self.cotton, "records/01-opened-boll-count.json",
+                    lambda d: d.update(source_ids=["00000000-0000-4000-8000-000000000001"]), True)
+        self.reject()
+
+    def test_invalid_source_rights(self):
+        self.mutate(self.rice, "irri-reference.json",
+                    lambda d: d.update(redistribution_allowed=True))
+        self.reject()
+
+    def test_source_release_mismatch(self):
+        def external(d):
+            d.update(origin="external", evidence_class="unverified",
+                     external_origin={"publisher": "Cotton Institute", "original_identifier": "T1",
+                                      "release": "v3"})
+        self.mutate(self.cotton, "records/01-opened-boll-count.json", external, True)
+        self.reject()
+
+    def test_missing_dependency(self):
+        self.mutate(self.cotton, "manifest.json",
+                    lambda d: d["dependencies"].append(
+                        {"pack_id": "bm-absent", "version": "1.0.0",
+                         "digest_sha256": "0" * 64}))
+        self.reject()
+
+    def test_unsupported_approval(self):
+        self.mutate(self.cotton, "manifest.json", lambda d: d.update(status="published",
+                    approval={"scientific":"Agent", "licence":"Agent",
+                              "publisher":"Agent", "approved_date":"2026-12-10"}))
+        self.reject()
+
+    def test_unsupported_record_approval(self):
+        self.mutate(self.cotton, "records/01-opened-boll-count.json",
+                    lambda d: d.update(status="approved"), True)
+        self.reject()
+
+    def test_synthetic_impersonation(self):
+        self.mutate(self.cotton, "records/01-opened-boll-count.json",
+                    lambda d: d.update(origin="external",
+                         external_origin={"publisher":"IRRI", "original_identifier":"official", "release":"1"}), True)
+        self.reject()
+
+    def test_changed_locked_definition(self):
+        self.mutate(self.cotton, "records/01-opened-boll-count.json",
+                    lambda d: d.update(definition="Silently altered historical scientific definition"))
+        self.reject()
+
+    def test_invalid_version_edge(self):
+        self.mutate(self.cotton, "records/01-opened-boll-count.json",
+                    lambda d: d.update(predecessor={"id":d["id"],"version":2}), True)
+        self.reject()
+
+    def test_unsafe_path(self):
+        self.mutate(self.cotton, "manifest.json",
+                    lambda d: d["source_files"].append("../../rice/0.1.0/source.json"))
+        self.reject()
+
+    def test_orphan_crop_directory(self):
+        orphan = self.pheno / "crops" / "maize" / "0.1.0"
+        orphan.mkdir(parents=True)
+        (orphan / "report.json").write_text("{}")
+        self.reject()
+
+    def test_empty_or_partial_report(self):
+        self.mutate(self.rice, "report.json", lambda d: d.update(coverage_domains=[]))
+        self.reject()
+
+    def test_invalid_formula_symbols(self):
+        self.mutate(self.cotton, "records/13-boll-opening-ratio.json",
+                    lambda d: d["details"].update(formula="100 * opened / imaginary"), True)
+        self.reject()
+
+    def test_invalid_formula_execution(self):
+        self.mutate(self.cotton, "records/13-boll-opening-ratio.json",
+                    lambda d: d["details"].update(formula="__import__('os').system('echo bad')"), True)
+        self.reject()
+
+    def test_scale_bounds(self):
+        self.mutate(self.cotton, "records/07-percentage-0-100.json",
+                    lambda d: d["details"]["value_domain"].update(minimum=200), True)
+        self.reject()
+
+    def test_workflow_bad_reference(self):
+        self.mutate(self.cotton, "manifest.json",
+                    lambda d: d.update(workflow_files=["workflow.json"]))
+        self.mutate(self.cotton, "workflow.json",
+                    lambda d: d["variables"][0].update(version=999))
+        self.reject()
+
+    def test_dependency_access_pinned(self):
+        from crop_packs import digest
+        self.mutate(self.cotton, "manifest.json", lambda d: d["dependencies"].append(
+            {"pack_id":"bm-rice-architecture-fixture", "version":"0.1.0",
+             "digest_sha256":digest(self.rice / "manifest.json")}))
+        self.assertEqual(validate_repository(self.pheno), 2)
+        self.mutate(self.rice, "manifest.json", lambda d: d.update(crop="Changed"))
+        self.reject()
+
+
+if __name__ == "__main__":
+    unittest.main()

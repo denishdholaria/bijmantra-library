@@ -88,7 +88,8 @@
             "type": "string"
           },
           "digest_sha256": {
-            "type": "string"
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
           }
         }
       }
@@ -119,6 +120,14 @@
           "type": "string",
           "format": "date"
         }
+      }
+    },
+    "workflow_files": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9._/-]+\\.json$"
       }
     }
   },

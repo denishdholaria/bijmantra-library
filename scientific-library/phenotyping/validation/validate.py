@@ -8,6 +8,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
 from jsonschema.exceptions import ValidationError
+from crop_packs import validate_repository
 
 ROOT = Path(__file__).resolve().parents[3]
 PHENO = ROOT / "scientific-library/phenotyping"
@@ -180,8 +181,9 @@ def main():
     cotton=check_pack("cotton")
     rice=check_pack("rice")
     validate_schema("workflow",load(EXAMPLES / "cotton/workflow.json"))
+    independent=validate_repository()
     invalid=check_invalid_mutations(cotton,rice)
-    print(f"PASS: {locked} locked scientific record fixtures; 2 crop packs, 2 source/report sets, cotton workflow; {invalid} deliberately invalid mutations rejected")
+    print(f"PASS: {locked} locked scientific fixtures, 2 synthetic examples, {independent} independent candidate packs, {invalid} legacy mutations")
     print("NOTICE: All scientific definitions are SYNTHETIC candidates. No scientific, licence or architectural publication approval.")
 if __name__=="__main__":
     main()

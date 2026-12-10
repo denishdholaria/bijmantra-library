@@ -16,3 +16,4 @@ jobs:
           python-version: "3.11"
       - run: python -m pip install -r scientific-library/phenotyping/validation/requirements.txt
       - run: python scientific-library/phenotyping/validation/validate.py
+      - run: python -m unittest discover -s scientific-library/phenotyping/validation -p 'test_*.py' -v
