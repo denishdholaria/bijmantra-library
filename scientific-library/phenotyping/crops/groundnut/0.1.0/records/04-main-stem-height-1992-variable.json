@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "main-stem-height-1992-variable",
+  "label": "Main-stem height at descriptor window (variable)",
+  "definition": "Candidate observation variable pairing the source-specific Main-stem height at descriptor window biological concept, method and scale.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "plant or mature pod"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "83000000-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "83000000-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "83000000-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_readiness": "D2; transcribed source, original printed page unverified",
+    "observation_context": "ten sampled plants per source descriptor; plot/selection rules to be specified",
+    "comparison_limitations": "Do not conflate genotype growth habit, main stem height and lateral plant spread."
+  }
+}

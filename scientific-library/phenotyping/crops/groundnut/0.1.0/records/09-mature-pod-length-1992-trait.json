@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000009",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "mature-pod-length-1992-trait",
+  "label": "Mature in-shell pod length (trait)",
+  "definition": "Long-axis physical length of a mature harvested groundnut pod before shelling.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "plant or mature pod"
+  },
+  "details": {
+    "trait_domains": [
+      "pod-morphology"
+    ],
+    "research_purposes": [
+      "breeding-selection",
+      "crop-phenotyping"
+    ],
+    "source_measurement_context": "Pod versus kernel dimension and fresh versus dry sample are distinct."
+  }
+}

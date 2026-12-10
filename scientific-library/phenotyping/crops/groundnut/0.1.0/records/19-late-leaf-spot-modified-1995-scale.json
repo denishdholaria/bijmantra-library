@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "late-leaf-spot-modified-1995-scale",
+  "label": "Late leaf spot modified ordinal disease severity (scale)",
+  "definition": "Permissible ordinal result representation for Late leaf spot modified ordinal disease severity, strictly conditioned by the cited source.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original bulletin printed pages 7-9, reproductive staging Table 1 and disease scale Tables 2-4"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "leaf foliage"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source-modified nine-category ordinal disease scale; numbers are ranked classes not percentages",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "method_specificity": "Ordinal class is not 1-9 percent leaf area and may not transform into another source scoring system."
+  }
+}

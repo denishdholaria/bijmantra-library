@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "hundred-seed-mass-1992-scale",
+  "label": "Mass of 100 mature groundnut seeds (scale)",
+  "definition": "Permissible continuous result representation for Mass of 100 mature groundnut seeds, strictly conditioned by the cited source.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "mature seed"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Source-specific nonnegative physical/result magnitude expressed in grams per 100 kernels",
+      "minimum": 0
+    },
+    "unit": "grams per 100 kernels",
+    "method_specificity": "Moisture unspecified in accessible source: no claim of 10%-moisture standard."
+  }
+}

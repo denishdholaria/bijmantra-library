@@ -1,0 +1,44 @@
+{
+  "mission_id": "008-groundnut-scientific-knowledge",
+  "crop": "Groundnut",
+  "status": "candidate",
+  "sources_checked": 15,
+  "records_candidate": 35,
+  "coverage_domains": [
+    "plant-architecture",
+    "pod-physical-morphology",
+    "seed-physical-quality",
+    "flowering-and-geocarpy",
+    "underground-pod-maturity",
+    "late-leaf-spot",
+    "fungal-contamination-and-aflatoxins-research-leads",
+    "composition-and-oil-quality",
+    "abiotic-stress-and-peg-zone",
+    "roots-and-symbiosis",
+    "cross-legume-comparability"
+  ],
+  "unresolved": [
+    "1981/1985 original descriptor editions and 1992 printed descriptor pages not independently inspected",
+    "Source-verified 2013 full original bibliographic title needs final metadata check",
+    "Harvested tags lost/uncounted; source-specific 2022 tagged and 2013 whole-plant percentages not interchangeable",
+    "Exact underground excavation recovery efficiency, plot sampling and pod moisture not established",
+    "Full aflatoxin assay and nitrogen fixation methods not inspected; no candidate variables issued",
+    "Groundnut Crop Ontology versioned release rights and 2026 India DUS applicability outstanding",
+    "No independent field observations, multi-scorer repeatability, instrument calibration or cross-location validation"
+  ],
+  "licence_blocks": [
+    "Source full-text/category table reuse rights not independently approved; only paraphrased method metadata and links retained",
+    "Complete ICRISAT groundnut phenotyping chapter behind access limitations"
+  ],
+  "method_conflicts": [
+    "2022 tagged cohort versus 2013 all-structure peg-pod conversion definitions",
+    "1995 traditional and modified leaf spot ordinal rubrics distinct",
+    "1992 groundnut flowering time origin emergence versus other legume time origins",
+    "Underground pod maturity board, stage R8 and visual inner-pericarp maturity not automatically identical"
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Initial candidate submission; validation to be checked in repository continuous integration. Documentation D0-D2 is independent of experimental validation and no actual field/laboratory verification occurred."
+  }
+}

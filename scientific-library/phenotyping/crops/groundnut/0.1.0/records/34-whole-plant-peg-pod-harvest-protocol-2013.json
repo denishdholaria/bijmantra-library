@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "whole-plant-peg-pod-harvest-protocol-2013",
+  "label": "Original 2013 all-structure peg to pod harvest count",
+  "definition": "A source-specific documented field protocol candidate for groundnut that retains published sampling boundaries and unresolved study-level controls.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original PDF methods: morning flower counts and source-specific flower-to-peg, peg-to-pod and maturity formulas; final bibliographic title requires verification"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L."
+  },
+  "details": {
+    "variable_ref": {
+      "id": "83000000-0000-4000-8000-000000000028",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Harvested groundnut plants from a defined experimental plot",
+      "selection": "Five plants per plot for field flower observations in the original study; preserve harvest sample identities",
+      "denominator_policy": "Hanging pegs plus immature and mature harvested pods; soil losses recorded"
+    },
+    "procedure_steps": [
+      "At harvest excavate and recover corresponding reproductive structures.",
+      "Separate hanging pegs, immature pods and mature pods without counting a developed pod as a hanging peg.",
+      "Report counts and original source-specific conversion expression with unobservable losses disclosed."
+    ],
+    "quality_requirements": [
+      "Denominator must include both hanging pegs and all counted pods.",
+      "Never interpret the result as the 2022 tagged peg-to-pod fraction."
+    ],
+    "equipment": [
+      "source-appropriate field labels, scoring sheet or observation register"
+    ],
+    "stage_window": "As defined in cited source, not a universal observation interval"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "mature-pod-length-1992-method",
+  "label": "Mature in-shell pod length (method)",
+  "definition": "Measure long-axis pod length of ten mature pods selected from the study's documented harvest sample, following the 1992 descriptor transcription; record individual lengths in millimetres.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "plant or mature pod"
+  },
+  "details": {
+    "procedure": "Measure long-axis pod length of ten mature pods selected from the study's documented harvest sample, following the 1992 descriptor transcription; record individual lengths in millimetres.",
+    "sampling_unit": "ten mature pods; pod-conditioning and detached pod recovery unspecified",
+    "documentary_maturity": "D2; source-specific anatomy and sample count",
+    "source_method_warning": "Pod versus kernel dimension and fresh versus dry sample are distinct."
+  }
+}

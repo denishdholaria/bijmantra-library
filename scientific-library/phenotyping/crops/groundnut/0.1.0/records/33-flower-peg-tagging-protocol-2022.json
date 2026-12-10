@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000033",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "flower-peg-tagging-protocol-2022",
+  "label": "Original 2022 source tagged flower and peg follow-up",
+  "definition": "A source-specific documented field protocol candidate for groundnut that retains published sampling boundaries and unresolved study-level controls.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000005"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original article materials and methods: tagging at 22-57 days after transplant, ten-day peg follow-up and tagged harvest categories"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L."
+  },
+  "details": {
+    "variable_ref": {
+      "id": "83000000-0000-4000-8000-000000000024",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "One tagged flower cohort on a designated source study plant",
+      "selection": "Six tagging dates 22,29,36,43,50,57 days after transplant across different tagged plant sets",
+      "denominator_policy": "Originally tagged flowers for the 10-day resultant peg fraction; losses recorded"
+    },
+    "procedure_steps": [
+      "Mark flowers individually and link identifiers to plant/plot and a single source-defined cohort date.",
+      "After ten days locate and record resultant pegs using the source study's tagging approach.",
+      "Preserve missing tags, plant/date clock, pegging outcome and recovered structures separately."
+    ],
+    "quality_requirements": [
+      "No conversion when eligible flowers count is zero or unavailable.",
+      "Do not pool transferred units, repeated cohorts or lost tags as observed failures."
+    ],
+    "equipment": [
+      "source-appropriate field labels, scoring sheet or observation register"
+    ],
+    "stage_window": "As defined in cited source, not a universal observation interval"
+  }
+}

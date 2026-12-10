@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "plant-spread-1992-trait",
+  "label": "Groundnut lateral plant spread (trait)",
+  "definition": "The maximum horizontal extent of the groundnut plant between its outermost branch tips.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "plant or mature pod"
+  },
+  "details": {
+    "trait_domains": [
+      "architecture"
+    ],
+    "research_purposes": [
+      "breeding-selection",
+      "crop-phenotyping"
+    ],
+    "source_measurement_context": "Distinguish maximum spread from stem length and source-coded erect/procumbent habit."
+  }
+}
