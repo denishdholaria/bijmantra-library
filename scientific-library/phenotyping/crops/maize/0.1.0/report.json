@@ -1,0 +1,46 @@
+{
+  "mission_id": "005-maize-scientific-acquisition",
+  "crop": "Maize",
+  "status": "candidate",
+  "sources_checked": 7,
+  "records_candidate": 56,
+  "coverage_domains": [
+    "reproductive phenology",
+    "architecture",
+    "harvest and kernel components",
+    "grain moisture",
+    "drought response",
+    "heat response",
+    "regulatory edition review",
+    "ontology crosswalk",
+    "cross-crop comparability"
+  ],
+  "unresolved": [
+    "Independent physical replication of all eleven candidate observations",
+    "Current 2026 Indian amended maize DUS characteristic pages not inspected",
+    "Frozen Crop Ontology CO_322 release metadata and rights not secured",
+    "Additional original pathogen- and insect-specific rubrics",
+    "Kernel fertilization and kernel abortion denominators; pollen viability versus pollen germination",
+    "Independent quantification of heat/drought exposure and genotype-by-environment replicability",
+    "Site-specific plant eligibility, calibration, border, negative event and missingness policies"
+  ],
+  "licence_blocks": [
+    "CIMMYT original figures and large manual extracts not redistributed",
+    "Crop Ontology source release reuse licence unverified",
+    "Indian DUS current amended complete guideline not inspected; old 2007 material must not be advertised as current"
+  ],
+  "method_conflicts": [
+    "CIMMYT five-plant height sample versus 2024 EVA 10-plant study and Indian DUS measurement",
+    "Historical 2007 ordinal flowering categories versus current amended 2026 definitions unknown",
+    "Plot 50 percent anthesis versus individual-plant flowering",
+    "Kernels per ear versus fertilized ovules or kernel-set fraction",
+    "Grain mass per plot versus standardized moisture-corrected area yield",
+    "Heat leaf firing versus drought leaf senescence; tassel blast versus green tassel sterility",
+    "Growing-degree-day anthesis variable versus day-after-planting observation"
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "PENDING: structural validator and negative regression workflow must run on the committed branch. Boolean flags intentionally false until confirmed. These checks never prove scientific correctness."
+  }
+}

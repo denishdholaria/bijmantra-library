@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "kernels-per-ear-scale",
+  "label": "Mean counted kernels per sampled ear / scale",
+  "definition": "Measurement scale for Mean counted kernels per sampled ear: kernels/ear.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual printed p.30, number of kernels per ear"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Harvested ears and kernels",
+    "stage": "After harvest",
+    "environment": "yield-components"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Source-defined kernels/ear measurement; preserve raw counts and study timing.",
+      "minimum": 0
+    },
+    "unit": "kernels/ear"
+  }
+}

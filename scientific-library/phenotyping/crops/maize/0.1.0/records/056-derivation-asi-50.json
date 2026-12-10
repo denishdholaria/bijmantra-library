@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "derivation",
+  "namespace": "bm-maize-mission005",
+  "local_code": "asi-50-derivation",
+  "label": "Maize 50 percent ASI derived days",
+  "definition": "Compute signed silking day minus anthesis day for matched plot-level 50 percent events on the same planting-date basis.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2016 drought p.19; heat p.14: ASI = SD - AD"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "Reproductive synchrony"
+  },
+  "details": {
+    "output_variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000014",
+      "version": 1
+    },
+    "expression_language": "bijmantra-arithmetic-v1",
+    "formula": "sd - ad",
+    "input_refs": [
+      {
+        "symbol": "sd",
+        "variable_ref": {
+          "id": "7a400000-0000-4000-8000-000000000009",
+          "version": 1
+        }
+      },
+      {
+        "symbol": "ad",
+        "variable_ref": {
+          "id": "7a400000-0000-4000-8000-000000000004",
+          "version": 1
+        }
+      }
+    ],
+    "zero_policy": "not-computable",
+    "missing_policy": "not-computable",
+    "notes": "Preserve negative differences, matched planting zero and plot cohort; do not impute missing or censored anthesis/silking."
+  }
+}

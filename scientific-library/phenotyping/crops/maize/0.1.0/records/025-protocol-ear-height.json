@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000025",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "ear-height-protocol",
+  "label": "Height of uppermost ear-bearing node / protocol",
+  "definition": "Measure soil to the node bearing the uppermost ear on five representative non-alley plants per plot. The following controls and unresolved study decisions must be retained: Define management of barren or multi-eared plants and measurement of sloped stems before execution.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.20; heat manual p.19; Maize Ontology CO_322:0000017"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Uppermost ear-bearing node",
+    "stage": "After anthesis and before harvest",
+    "environment": "architecture"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000024",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Five representative non-alley plants",
+      "selection": "Five representative non-alley plants",
+      "denominator_policy": "Five measured plants, reporting exclusions"
+    },
+    "procedure_steps": [
+      "Select five representative plants avoiding alley-side specimens.",
+      "Identify the node bearing the uppermost developed ear.",
+      "Measure soil surface to that node, not to husk tip.",
+      "Record individual values, stage and date.",
+      "Calculate plot arithmetic mean and preserve sample count."
+    ],
+    "quality_requirements": [
+      "Define management of barren or multi-eared plants and measurement of sloped stems before execution.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "metric measuring rod"
+    ],
+    "stage_window": "After anthesis and before harvest",
+    "environment_conditions": "An ear-height to plant-height ratio is another derived trait requiring matched methods."
+  }
+}

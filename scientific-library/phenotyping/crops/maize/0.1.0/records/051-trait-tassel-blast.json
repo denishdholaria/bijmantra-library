@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tassel-blast-trait",
+  "label": "Incidence of heat-associated tassel blast / trait",
+  "definition": "Percentage of eligible maize plot plants with completely or mostly dried tassels without pollen dehiscence.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Heat manual printed pp.16-17, tassel blast"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels",
+    "stage": "One to two weeks after tassel emergence",
+    "environment": "heat-response"
+  },
+  "details": {
+    "trait_domains": [
+      "heat-response"
+    ],
+    "research_purposes": [
+      "maize scientific phenotyping",
+      "breeding research"
+    ]
+  }
+}

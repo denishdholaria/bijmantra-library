@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "silking-50-protocol",
+  "label": "Days to 50 percent silking / protocol",
+  "definition": "Observe the whole eligible plot daily from first tassel emergence; tally plants with at least one visible silk and record first date meeting 50 percent. The following controls and unresolved study decisions must be retained: Silk visibility under husk, barren/late plants, split plants or missing ears need advance study policy.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Silks of uppermost reproductive ears",
+    "stage": "Female flowering",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000009",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "All eligible plot plants",
+      "selection": "All eligible plot plants",
+      "denominator_policy": "Eligible plot plants; record visible-silk numerator and denominator"
+    },
+    "procedure_steps": [
+      "Use the same planting date, plot identity, eligible cohort and daily monitoring used for anthesis.",
+      "Inspect ears of eligible plants for the first visibly emerged silk.",
+      "Record daily positive plants and eligible plant denominator.",
+      "Record first plot date when half or more plants have visible silk.",
+      "Retain missing or nonsilking status without fabricating a date."
+    ],
+    "quality_requirements": [
+      "Silk visibility under husk, barren/late plants, split plants or missing ears need advance study policy.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "dated fieldbook",
+      "plot plant tally"
+    ],
+    "stage_window": "Female flowering",
+    "environment_conditions": "Not equivalent to ear emergence, silk receptivity or full silk brush extension."
+  }
+}

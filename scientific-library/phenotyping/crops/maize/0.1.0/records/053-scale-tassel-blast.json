@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tassel-blast-scale",
+  "label": "Incidence of heat-associated tassel blast / scale",
+  "definition": "Measurement scale for Incidence of heat-associated tassel blast: percent of plot plants.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Heat manual printed pp.16-17, tassel blast"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels",
+    "stage": "One to two weeks after tassel emergence",
+    "environment": "heat-response"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Source-defined percent of plot plants measurement; preserve raw counts and study timing.",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "unit": "percent of plot plants"
+  }
+}

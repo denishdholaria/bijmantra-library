@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000020",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "plant-height-protocol",
+  "label": "Plant height to tassel base / protocol",
+  "definition": "Measure soil surface to tassel base, excluding tassel length, on five representative non-alley plants per plot and report their arithmetic mean. The following controls and unresolved study decisions must be retained: Calibrated ruler/tape, representative selection method, and slope/leaning treatment require study specification.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.20; heat manual p.19; Biology 2024 Table 3 alternative 10-plant protocol"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Plant stem to tassel base",
+    "stage": "After anthesis and before harvest",
+    "environment": "architecture"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000019",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Five representative plants from plot; avoid plants near alley (manual version)",
+      "selection": "Five representative plants from plot; avoid plants near alley (manual version)",
+      "denominator_policy": "Five sampled plants for a complete arithmetic mean; report missing specimens"
+    },
+    "procedure_steps": [
+      "Record flowering stage and non-alley plant sampling rule.",
+      "Select five representative plants in each plot.",
+      "Measure each from soil surface to tassel base excluding tassel length.",
+      "Save five individual lengths and measurement dates.",
+      "Report mean in centimetres; do not pool a 10-plant protocol without annotation."
+    ],
+    "quality_requirements": [
+      "Calibrated ruler/tape, representative selection method, and slope/leaning treatment require study specification.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "metric measuring rod"
+    ],
+    "stage_window": "After anthesis and before harvest",
+    "environment_conditions": "Distinct from Indian 2007 'up to flag leaf' regulatory plant-length descriptor."
+  }
+}

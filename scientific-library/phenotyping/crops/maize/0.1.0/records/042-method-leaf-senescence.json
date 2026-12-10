@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaf-senescence-method",
+  "label": "Plot leaf senescence score 0 to 10 / method",
+  "definition": "Beginning two weeks after flowering, estimate whole-plot percentage of dead leaf area once per week; score 0 for no dead tissue and 1-10 for successive 10 percent increments.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual printed p.23, leaf senescence scoring"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Foliage",
+    "stage": "Two weeks after flowering, weekly thereafter",
+    "environment": "drought-response"
+  },
+  "details": {
+    "procedure": "Beginning two weeks after flowering, estimate whole-plot percentage of dead leaf area once per week; score 0 for no dead tissue and 1-10 for successive 10 percent increments.",
+    "sampling_unit": "Whole plot foliage visual area",
+    "instruments": [
+      "original visual training reference",
+      "fieldbook"
+    ],
+    "assumptions": [
+      "Visual estimation between classes, scorer calibration and effects of leaf firing versus senescence must be standardized.",
+      "Not the alternative 0-9 stay-green scale; preserve exact numeric class meanings."
+    ]
+  }
+}

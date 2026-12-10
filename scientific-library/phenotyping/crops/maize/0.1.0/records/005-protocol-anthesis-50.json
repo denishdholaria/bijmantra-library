@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "anthesis-50-protocol",
+  "label": "Days to 50 percent anthesis / protocol",
+  "definition": "Starting with first tassel emergence, examine each plot daily; count plants with at least one extruded anther, then record first date meeting the plot-level 50 percent criterion. The following controls and unresolved study decisions must be retained: Border row eligibility, missing plants, aborted flowering, exact daily observation clock and threshold ties need study rules.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels on plot plants",
+    "stage": "Flowering from first tassel",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000004",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "All eligible plot plants, not just five representative plants",
+      "selection": "All eligible plot plants, not just five representative plants",
+      "denominator_policy": "Number of eligible plot plants; record denominator and positive count; record missing/sterile plants explicitly"
+    },
+    "procedure_steps": [
+      "Record planting date, plot identity, germplasm class and eligible plot cohort.",
+      "Inspect the plot daily after first tassel emergence, including tassels within leaf whorls when necessary.",
+      "Count plants with one or more extruded anthers and the eligible plant count.",
+      "Record first date at which at least 50 percent meet the event, retaining daily numerator and denominator.",
+      "Calculate days from the documented planting date; flag censoring if no qualifying event."
+    ],
+    "quality_requirements": [
+      "Border row eligibility, missing plants, aborted flowering, exact daily observation clock and threshold ties need study rules.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "dated fieldbook",
+      "plot plant tally"
+    ],
+    "stage_window": "Flowering from first tassel",
+    "environment_conditions": "Do not equate tassel emergence or a visible tassel with pollen shedding."
+  }
+}

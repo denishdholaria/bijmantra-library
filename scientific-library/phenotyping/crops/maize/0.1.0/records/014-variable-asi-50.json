@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-maize-mission005",
+  "local_code": "asi-50-variable",
+  "label": "Anthesis-silking interval at 50 percent plot thresholds / variable",
+  "definition": "Signed difference between the matched plot 50 percent silking day and plot 50 percent anthesis day; positive indicates silking later than anthesis. This observation is method- and scale-specific.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual pp.18-19; heat manual pp.13-14; Frontiers 2012 ASI limitations"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Plot flowering population",
+    "stage": "Flowering synchrony",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "7a400000-0000-4000-8000-000000000011",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "7a400000-0000-4000-8000-000000000012",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "7a400000-0000-4000-8000-000000000013",
+      "version": 1
+    }
+  }
+}

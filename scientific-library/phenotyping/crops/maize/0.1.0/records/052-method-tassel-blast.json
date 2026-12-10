@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000052",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tassel-blast-method",
+  "label": "Incidence of heat-associated tassel blast / method",
+  "definition": "One to two weeks after tassel emergence, tally plants bearing dry tassels lacking pollen dehiscence and express incidence as a percent of all eligible plot plants.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Heat manual printed pp.16-17, tassel blast"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels",
+    "stage": "One to two weeks after tassel emergence",
+    "environment": "heat-response"
+  },
+  "details": {
+    "procedure": "One to two weeks after tassel emergence, tally plants bearing dry tassels lacking pollen dehiscence and express incidence as a percent of all eligible plot plants.",
+    "sampling_unit": "Whole plot plants",
+    "instruments": [
+      "fieldbook",
+      "weather logger"
+    ],
+    "assumptions": [
+      "Scorer definitions for partial tassel drying and confounding stress conditions require pilot adjudication.",
+      "Cross-pollination can mask yield consequences; not equivalent to pollen viability or seed set."
+    ]
+  }
+}

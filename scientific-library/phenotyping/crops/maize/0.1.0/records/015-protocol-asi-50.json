@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "asi-50-protocol",
+  "label": "Anthesis-silking interval at 50 percent plot thresholds / protocol",
+  "definition": "Calculate silking days minus anthesis days from both observed 50 percent plot event dates using the same planting-day reference and cohort. The following controls and unresolved study decisions must be retained: Never fill an unobserved date, mix different day zeros, or call a small interval itself heat or drought tolerance.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual pp.18-19; heat manual pp.13-14; Frontiers 2012 ASI limitations"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Plot flowering population",
+    "stage": "Flowering synchrony",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000014",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Matched plot-level anthesis and silking observations",
+      "selection": "Matched plot-level anthesis and silking observations",
+      "denominator_policy": "Both underlying plot definitions and daily counts must be preserved; no independent ASI denominator"
+    },
+    "procedure_steps": [
+      "Verify anthesis and silking observations are from the same plot and planting zero.",
+      "Verify both are measured with matched 50 percent plant thresholds and comparable eligible cohorts.",
+      "Subtract anthesis days from silking days, retaining a signed result.",
+      "Preserve both event dates, raw tallies and the study clock.",
+      "If either event is censored or unobserved, return missing rather than an arbitrary number."
+    ],
+    "quality_requirements": [
+      "Never fill an unobserved date, mix different day zeros, or call a small interval itself heat or drought tolerance.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "fieldbook",
+      "arithmetic calculation"
+    ],
+    "stage_window": "Flowering synchrony",
+    "environment_conditions": "Negative values are scientifically possible under protogyny; underlying date uncertainty propagates."
+  }
+}

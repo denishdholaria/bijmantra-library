@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-maize-mission005",
+  "local_code": "silking-50-trait",
+  "label": "Days to 50 percent silking / trait",
+  "definition": "Days after planting when the first silk is visible on at least half the eligible plants in a maize plot.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Silks of uppermost reproductive ears",
+    "stage": "Female flowering",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "trait_domains": [
+      "reproductive-phenology"
+    ],
+    "research_purposes": [
+      "maize scientific phenotyping",
+      "breeding research"
+    ]
+  }
+}

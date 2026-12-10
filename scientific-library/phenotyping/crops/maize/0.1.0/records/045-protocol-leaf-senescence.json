@@ -1,0 +1,57 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaf-senescence-protocol",
+  "label": "Plot leaf senescence score 0 to 10 / protocol",
+  "definition": "Beginning two weeks after flowering, estimate whole-plot percentage of dead leaf area once per week; score 0 for no dead tissue and 1-10 for successive 10 percent increments. The following controls and unresolved study decisions must be retained: Visual estimation between classes, scorer calibration and effects of leaf firing versus senescence must be standardized.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual printed p.23, leaf senescence scoring"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Foliage",
+    "stage": "Two weeks after flowering, weekly thereafter",
+    "environment": "drought-response"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000044",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Whole plot foliage visual area",
+      "selection": "Whole plot foliage visual area",
+      "denominator_policy": "Estimated total leaf area in the plot, not number of plants"
+    },
+    "procedure_steps": [
+      "Start two weeks after flowering and assess at weekly intervals.",
+      "Estimate proportion of the plot foliage area that is dead rather than incidence of dead plants.",
+      "Assign 0 for zero dead leaf area, 1 for 10 percent, and up to 10 for 100 percent.",
+      "Record date, scorer, flowering anchor and drought exposure.",
+      "Use trained observers, capture uncertainty for values between categorical bands."
+    ],
+    "quality_requirements": [
+      "Visual estimation between classes, scorer calibration and effects of leaf firing versus senescence must be standardized.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "original visual training reference",
+      "fieldbook"
+    ],
+    "stage_window": "Two weeks after flowering, weekly thereafter",
+    "environment_conditions": "Not the alternative 0-9 stay-green scale; preserve exact numeric class meanings."
+  }
+}

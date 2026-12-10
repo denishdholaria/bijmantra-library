@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "anthesis-50-scale",
+  "label": "Days to 50 percent anthesis / scale",
+  "definition": "Measurement scale for Days to 50 percent anthesis: days after planting.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels on plot plants",
+    "stage": "Flowering from first tassel",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Source-defined days after planting measurement; preserve raw counts and study timing.",
+      "minimum": 0
+    },
+    "unit": "days after planting"
+  }
+}

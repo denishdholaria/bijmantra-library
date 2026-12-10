@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "anthesis-50-method",
+  "label": "Days to 50 percent anthesis / method",
+  "definition": "Starting with first tassel emergence, examine each plot daily; count plants with at least one extruded anther, then record first date meeting the plot-level 50 percent criterion.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels on plot plants",
+    "stage": "Flowering from first tassel",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "procedure": "Starting with first tassel emergence, examine each plot daily; count plants with at least one extruded anther, then record first date meeting the plot-level 50 percent criterion.",
+    "sampling_unit": "All eligible plot plants, not just five representative plants",
+    "instruments": [
+      "dated fieldbook",
+      "plot plant tally"
+    ],
+    "assumptions": [
+      "Border row eligibility, missing plants, aborted flowering, exact daily observation clock and threshold ties need study rules.",
+      "Do not equate tassel emergence or a visible tassel with pollen shedding."
+    ]
+  }
+}
