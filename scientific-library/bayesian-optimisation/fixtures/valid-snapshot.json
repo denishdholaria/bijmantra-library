@@ -1,0 +1,43 @@
+{
+  "contract_version": "0.1.0",
+  "status": "candidate",
+  "id": "bto-snapshot-demo",
+  "revision": 1,
+  "tenant_id": "11111111-1111-4111-8111-111111111111",
+  "campaign_ref": {
+    "id": "bto-campaign-demo",
+    "revision": 1
+  },
+  "objective_ref": {
+    "id": "bto-objective-demo",
+    "revision": 1
+  },
+  "vocabulary_version": "0.1.0",
+  "bundle_contract_version": "0.1.0",
+  "frozen_at": "2027-01-08T12:00:00Z",
+  "cutoff_at": "2027-01-08T00:00:00Z",
+  "hash_profile": "bto-python-json-v0.1",
+  "records_sha256": "69eae35cecf6d351fdfae80cfd3eff0f9b3b5e6475e106ed6a2fe5f7f14c9eae",
+  "record_refs": [
+    {
+      "observation_id": "bto-obs-control-1",
+      "revision": 1
+    },
+    {
+      "observation_id": "bto-obs-treatment-1",
+      "revision": 1
+    }
+  ],
+  "source_revision_refs": [
+    {
+      "id": "bto-protocol-demo",
+      "revision": 1
+    },
+    {
+      "id": "bto-var-regeneration",
+      "revision": 1
+    }
+  ],
+  "exclusion_log": [],
+  "created_by": "synthetic-curator"
+}

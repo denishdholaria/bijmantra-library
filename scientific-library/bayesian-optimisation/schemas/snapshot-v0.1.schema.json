@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bijmantra:bto-002:training-snapshot:0.1.0",
+  "title": "BTO-002 immutable candidate model-input snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "status",
+    "id",
+    "revision",
+    "tenant_id",
+    "campaign_ref",
+    "objective_ref",
+    "vocabulary_version",
+    "bundle_contract_version",
+    "frozen_at",
+    "cutoff_at",
+    "hash_profile",
+    "records_sha256",
+    "record_refs",
+    "source_revision_refs",
+    "exclusion_log",
+    "created_by"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "0.1.0"
+    },
+    "status": {
+      "const": "candidate"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "tenant_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "campaign_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "objective_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "vocabulary_version": {
+      "const": "0.1.0"
+    },
+    "bundle_contract_version": {
+      "const": "0.1.0"
+    },
+    "frozen_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "cutoff_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "hash_profile": {
+      "const": "bto-python-json-v0.1"
+    },
+    "records_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "record_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "observation_id",
+          "revision"
+        ],
+        "properties": {
+          "observation_id": {
+            "type": "string",
+            "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "source_revision_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "revision"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "exclusion_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "observation_id",
+          "reason"
+        ],
+        "properties": {
+          "observation_id": {
+            "type": "string",
+            "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 6
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "created_by": {
+      "type": "string",
+      "minLength": 2
+    }
+  }
+}

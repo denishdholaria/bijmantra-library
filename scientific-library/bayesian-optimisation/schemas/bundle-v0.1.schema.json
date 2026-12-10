@@ -1,0 +1,906 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bijmantra:bto-002:experiment-bundle:0.1.0",
+  "title": "BTO-002 provisional experimental bundle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "status",
+    "tenant_id",
+    "campaign",
+    "biological_sources",
+    "factors",
+    "recipes",
+    "batches",
+    "units",
+    "assignments",
+    "observations",
+    "objective",
+    "provenance"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "0.1.0"
+    },
+    "status": {
+      "const": "candidate"
+    },
+    "tenant_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "campaign": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "study_id",
+        "species",
+        "genotype_id",
+        "culture_stage",
+        "protocol_ref",
+        "independent_unit_kind",
+        "randomisation_scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "study_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "species": {
+          "type": "string",
+          "minLength": 3
+        },
+        "genotype_id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "culture_stage": {
+          "enum": [
+            "initiation",
+            "multiplication",
+            "rooting",
+            "acclimatisation"
+          ]
+        },
+        "protocol_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "independent_unit_kind": {
+          "enum": [
+            "vessel",
+            "preparation-batch",
+            "donor"
+          ]
+        },
+        "randomisation_scope": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "biological_sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1
+    },
+    "factors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/factor"
+      },
+      "minItems": 1
+    },
+    "recipes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe"
+      },
+      "minItems": 1
+    },
+    "batches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/batch"
+      },
+      "minItems": 1
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unit"
+      },
+      "minItems": 1
+    },
+    "assignments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assignment"
+      },
+      "minItems": 1
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation"
+      },
+      "minItems": 1
+    },
+    "objective": {
+      "$ref": "#/$defs/objective"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "uuid": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "recorded_by",
+        "recorded_at"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "recorded_by": {
+          "type": "string",
+          "minLength": 2
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "qty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "unit"
+      ],
+      "properties": {
+        "value": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unit": {
+          "enum": [
+            "mg/L",
+            "g/L",
+            "µM",
+            "mM",
+            "mL/L",
+            "1",
+            "count",
+            "cm",
+            "day",
+            "°C"
+          ]
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "species",
+        "genotype_id",
+        "donor_id",
+        "tissue",
+        "passage",
+        "collected_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "species": {
+          "type": "string",
+          "minLength": 3
+        },
+        "genotype_id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "donor_id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "tissue": {
+          "type": "string",
+          "minLength": 3
+        },
+        "passage": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "source_lot": {
+          "type": "string"
+        }
+      }
+    },
+    "factor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "label",
+        "kind",
+        "unit",
+        "evidence_source_id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 3
+        },
+        "kind": {
+          "enum": [
+            "continuous",
+            "integer",
+            "categorical"
+          ]
+        },
+        "unit": {
+          "enum": [
+            "mg/L",
+            "g/L",
+            "µM",
+            "mM",
+            "mL/L",
+            "1",
+            "°C"
+          ]
+        },
+        "minimum": {
+          "type": "number"
+        },
+        "maximum": {
+          "type": "number"
+        },
+        "allowed_values": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "incompatible_with": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "minItems": 0
+        },
+        "evidence_source_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        }
+      }
+    },
+    "level": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "factor_id",
+        "value",
+        "unit"
+      ],
+      "properties": {
+        "factor_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "value": {
+          "oneOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "unit": {
+          "enum": [
+            "mg/L",
+            "g/L",
+            "µM",
+            "mM",
+            "mL/L",
+            "1",
+            "°C"
+          ]
+        }
+      }
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "base_medium_id",
+        "levels",
+        "regulators",
+        "evidence_source_id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "base_medium_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "levels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/level"
+          },
+          "minItems": 0
+        },
+        "regulators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "registry_name",
+              "concentration"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 3
+              },
+              "registry_name": {
+                "type": "string",
+                "minLength": 2
+              },
+              "concentration": {
+                "$ref": "#/$defs/qty"
+              }
+            }
+          },
+          "minItems": 0
+        },
+        "evidence_source_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        }
+      }
+    },
+    "batch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "recipe_ref",
+        "prepared_at",
+        "operator",
+        "reagent_lots",
+        "actual_levels",
+        "sterilisation_method",
+        "measured_ph"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "recipe_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "prepared_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operator": {
+          "type": "string",
+          "minLength": 2
+        },
+        "reagent_lots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "lot_id",
+              "reagent_name"
+            ],
+            "properties": {
+              "lot_id": {
+                "type": "string",
+                "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "reagent_name": {
+                "type": "string",
+                "minLength": 2
+              },
+              "expires_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "actual_levels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/level"
+          },
+          "minItems": 0
+        },
+        "sterilisation_method": {
+          "type": "string",
+          "minLength": 3
+        },
+        "measured_ph": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 14
+        }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "biological_source_id",
+        "batch_id",
+        "culture_stage",
+        "block_id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "kind": {
+          "enum": [
+            "vessel",
+            "explant"
+          ]
+        },
+        "biological_source_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "batch_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "culture_stage": {
+          "enum": [
+            "initiation",
+            "multiplication",
+            "rooting",
+            "acclimatisation"
+          ]
+        },
+        "block_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "parent_vessel_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "position": {
+          "type": "string"
+        },
+        "baseline_eligible_explants": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "assignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "round_id",
+        "vessel_id",
+        "recipe_ref",
+        "block_id",
+        "replicate_id",
+        "role",
+        "randomisation_manifest_sha256",
+        "assigned_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "round_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "vessel_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "recipe_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "block_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "replicate_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "role": {
+          "enum": [
+            "control",
+            "treatment"
+          ]
+        },
+        "randomisation_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "assigned_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "unit_id",
+        "variable_ref",
+        "observed_at",
+        "day_after_inoculation",
+        "culture_stage",
+        "status",
+        "unit",
+        "provenance"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unit_id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "variable_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "day_after_inoculation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "culture_stage": {
+          "enum": [
+            "initiation",
+            "multiplication",
+            "rooting",
+            "acclimatisation"
+          ]
+        },
+        "status": {
+          "enum": [
+            "observed",
+            "missing",
+            "censored",
+            "contaminated",
+            "dead"
+          ]
+        },
+        "unit": {
+          "enum": [
+            "1",
+            "count",
+            "cm",
+            "score"
+          ]
+        },
+        "value": {
+          "type": "number",
+          "minimum": 0
+        },
+        "numerator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "denominator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing_reason": {
+          "type": "string",
+          "minLength": 3
+        },
+        "correction_of": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "correction_reason": {
+          "type": "string",
+          "minLength": 5
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_id",
+            "recorded_by",
+            "recorded_at"
+          ],
+          "properties": {
+            "source_id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "recorded_by": {
+              "type": "string",
+              "minLength": 2
+            },
+            "recorded_at": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        }
+      }
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "variable_ref",
+        "direction",
+        "experimental_unit",
+        "target_day",
+        "aggregation",
+        "denominator_policy",
+        "missing_policy",
+        "contamination_policy",
+        "transform"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "variable_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^bto-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "direction": {
+          "enum": [
+            "maximise",
+            "minimise"
+          ]
+        },
+        "experimental_unit": {
+          "enum": [
+            "vessel",
+            "preparation-batch",
+            "donor"
+          ]
+        },
+        "target_day": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "aggregation": {
+          "enum": [
+            "unit-proportion",
+            "unit-count",
+            "unit-mean",
+            "unit-binary"
+          ]
+        },
+        "denominator_policy": {
+          "type": "string",
+          "minLength": 10
+        },
+        "missing_policy": {
+          "enum": [
+            "retain-exclude-with-audit",
+            "explicit-model",
+            "not-computable"
+          ]
+        },
+        "contamination_policy": {
+          "enum": [
+            "retain-adverse",
+            "explicit-competing-risk",
+            "exclude-with-audit"
+          ]
+        },
+        "transform": {
+          "enum": [
+            "identity",
+            "log1p",
+            "logit"
+          ]
+        }
+      }
+    }
+  }
+}

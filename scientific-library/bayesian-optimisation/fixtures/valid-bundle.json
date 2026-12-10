@@ -1,0 +1,290 @@
+{
+  "contract_version": "0.1.0",
+  "status": "candidate",
+  "tenant_id": "11111111-1111-4111-8111-111111111111",
+  "campaign": {
+    "id": "bto-campaign-demo",
+    "revision": 1,
+    "study_id": "22222222-2222-4222-8222-222222222222",
+    "species": "Example species (synthetic)",
+    "genotype_id": "GENOTYPE-DEMO",
+    "culture_stage": "multiplication",
+    "protocol_ref": {
+      "id": "bto-protocol-demo",
+      "revision": 1
+    },
+    "independent_unit_kind": "vessel",
+    "randomisation_scope": "vessel randomized in block"
+  },
+  "biological_sources": [
+    {
+      "id": "bto-source-explant-one",
+      "species": "Example species (synthetic)",
+      "genotype_id": "GENOTYPE-DEMO",
+      "donor_id": "DONOR-DEMO",
+      "tissue": "nodal explant",
+      "passage": 1,
+      "collected_at": "2026-12-09T08:00:00Z"
+    }
+  ],
+  "factors": [
+    {
+      "id": "bto-factor-cytokinin",
+      "revision": 1,
+      "label": "Illustrative cytokinin A (not a lab prescription)",
+      "kind": "continuous",
+      "unit": "mg/L",
+      "minimum": 0,
+      "maximum": 2,
+      "evidence_source_id": "bto-source-lab",
+      "incompatible_with": [
+        "bto-factor-auxin"
+      ]
+    },
+    {
+      "id": "bto-factor-auxin",
+      "revision": 1,
+      "label": "Illustrative auxin B (not a lab prescription)",
+      "kind": "continuous",
+      "unit": "mg/L",
+      "minimum": 0,
+      "maximum": 2,
+      "evidence_source_id": "bto-source-lab",
+      "incompatible_with": [
+        "bto-factor-cytokinin"
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "bto-recipe-control",
+      "revision": 1,
+      "base_medium_id": "bto-medium-baseline",
+      "levels": [],
+      "regulators": [],
+      "evidence_source_id": "bto-source-lab"
+    },
+    {
+      "id": "bto-recipe-treatment",
+      "revision": 1,
+      "base_medium_id": "bto-medium-baseline",
+      "levels": [
+        {
+          "factor_id": "bto-factor-cytokinin",
+          "value": 0.5,
+          "unit": "mg/L"
+        }
+      ],
+      "regulators": [
+        {
+          "name": "Synthetic test regulator A",
+          "registry_name": "unapproved-demo-identity",
+          "concentration": {
+            "value": 0.5,
+            "unit": "mg/L"
+          }
+        }
+      ],
+      "evidence_source_id": "bto-source-lab"
+    }
+  ],
+  "batches": [
+    {
+      "id": "bto-batch-control",
+      "recipe_ref": {
+        "id": "bto-recipe-control",
+        "revision": 1
+      },
+      "prepared_at": "2026-12-10T07:00:00Z",
+      "operator": "synthetic-operator",
+      "reagent_lots": [
+        {
+          "lot_id": "bto-lot-medium-a",
+          "reagent_name": "Basal medium demo lot"
+        }
+      ],
+      "actual_levels": [],
+      "sterilisation_method": "Synthetic documented method; not a real protocol",
+      "measured_ph": 5.7
+    },
+    {
+      "id": "bto-batch-treatment",
+      "recipe_ref": {
+        "id": "bto-recipe-treatment",
+        "revision": 1
+      },
+      "prepared_at": "2026-12-10T07:00:00Z",
+      "operator": "synthetic-operator",
+      "reagent_lots": [
+        {
+          "lot_id": "bto-lot-medium-a",
+          "reagent_name": "Basal medium demo lot"
+        }
+      ],
+      "actual_levels": [
+        {
+          "factor_id": "bto-factor-cytokinin",
+          "value": 0.5,
+          "unit": "mg/L"
+        }
+      ],
+      "sterilisation_method": "Synthetic documented method; not a real protocol",
+      "measured_ph": 5.7
+    }
+  ],
+  "units": [
+    {
+      "id": "bto-vessel-control",
+      "kind": "vessel",
+      "batch_id": "bto-batch-control",
+      "block_id": "bto-block-one",
+      "biological_source_id": "bto-source-explant-one",
+      "culture_stage": "multiplication",
+      "baseline_eligible_explants": 2,
+      "position": "shelf-A"
+    },
+    {
+      "id": "bto-vessel-treatment",
+      "kind": "vessel",
+      "batch_id": "bto-batch-treatment",
+      "block_id": "bto-block-one",
+      "biological_source_id": "bto-source-explant-one",
+      "culture_stage": "multiplication",
+      "baseline_eligible_explants": 2,
+      "position": "shelf-A"
+    },
+    {
+      "id": "bto-explant-control-a",
+      "kind": "explant",
+      "batch_id": "bto-batch-control",
+      "block_id": "bto-block-one",
+      "biological_source_id": "bto-source-explant-one",
+      "culture_stage": "multiplication",
+      "parent_vessel_id": "bto-vessel-control"
+    },
+    {
+      "id": "bto-explant-control-b",
+      "kind": "explant",
+      "batch_id": "bto-batch-control",
+      "block_id": "bto-block-one",
+      "biological_source_id": "bto-source-explant-one",
+      "culture_stage": "multiplication",
+      "parent_vessel_id": "bto-vessel-control"
+    },
+    {
+      "id": "bto-explant-treatment-a",
+      "kind": "explant",
+      "batch_id": "bto-batch-treatment",
+      "block_id": "bto-block-one",
+      "biological_source_id": "bto-source-explant-one",
+      "culture_stage": "multiplication",
+      "parent_vessel_id": "bto-vessel-treatment"
+    },
+    {
+      "id": "bto-explant-treatment-b",
+      "kind": "explant",
+      "batch_id": "bto-batch-treatment",
+      "block_id": "bto-block-one",
+      "biological_source_id": "bto-source-explant-one",
+      "culture_stage": "multiplication",
+      "parent_vessel_id": "bto-vessel-treatment"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "bto-assignment-control",
+      "round_id": "bto-round-one",
+      "vessel_id": "bto-vessel-control",
+      "recipe_ref": {
+        "id": "bto-recipe-control",
+        "revision": 1
+      },
+      "block_id": "bto-block-one",
+      "replicate_id": "bto-replicate-one",
+      "role": "control",
+      "randomisation_manifest_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "assigned_at": "2026-12-10T07:30:00Z"
+    },
+    {
+      "id": "bto-assignment-treatment",
+      "round_id": "bto-round-one",
+      "vessel_id": "bto-vessel-treatment",
+      "recipe_ref": {
+        "id": "bto-recipe-treatment",
+        "revision": 1
+      },
+      "block_id": "bto-block-one",
+      "replicate_id": "bto-replicate-two",
+      "role": "treatment",
+      "randomisation_manifest_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "assigned_at": "2026-12-10T07:30:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "id": "bto-obs-control-1",
+      "revision": 1,
+      "unit_id": "bto-vessel-control",
+      "variable_ref": {
+        "id": "bto-var-regeneration",
+        "revision": 1
+      },
+      "observed_at": "2027-01-07T08:00:00Z",
+      "day_after_inoculation": 28,
+      "culture_stage": "multiplication",
+      "status": "observed",
+      "unit": "1",
+      "value": 0.5,
+      "numerator": 1,
+      "denominator": 2,
+      "provenance": {
+        "source_id": "bto-source-lab",
+        "recorded_by": "synthetic-fixture",
+        "recorded_at": "2027-01-07T08:15:00Z"
+      }
+    },
+    {
+      "id": "bto-obs-treatment-1",
+      "revision": 1,
+      "unit_id": "bto-vessel-treatment",
+      "variable_ref": {
+        "id": "bto-var-regeneration",
+        "revision": 1
+      },
+      "observed_at": "2027-01-07T08:00:00Z",
+      "day_after_inoculation": 28,
+      "culture_stage": "multiplication",
+      "status": "observed",
+      "unit": "1",
+      "value": 1,
+      "numerator": 2,
+      "denominator": 2,
+      "provenance": {
+        "source_id": "bto-source-lab",
+        "recorded_by": "synthetic-fixture",
+        "recorded_at": "2027-01-07T08:15:00Z"
+      }
+    }
+  ],
+  "objective": {
+    "id": "bto-objective-demo",
+    "revision": 1,
+    "variable_ref": {
+      "id": "bto-var-regeneration",
+      "revision": 1
+    },
+    "direction": "maximise",
+    "experimental_unit": "vessel",
+    "target_day": 28,
+    "aggregation": "unit-proportion",
+    "denominator_policy": "baseline eligible explants per independently assigned vessel",
+    "missing_policy": "retain-exclude-with-audit",
+    "contamination_policy": "retain-adverse",
+    "transform": "identity"
+  },
+  "provenance": {
+    "source_id": "bto-source-lab",
+    "recorded_by": "synthetic-fixture",
+    "recorded_at": "2026-12-10T08:00:00Z"
+  }
+}

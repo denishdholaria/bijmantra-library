@@ -1,0 +1,244 @@
+{
+  "schema_version": "0.1.0",
+  "status": "candidate",
+  "sources": [
+    {
+      "id": "bto-source-sivb",
+      "title": "Society for In Vitro Biology: terminology (1989)",
+      "url": "https://sivb.org/education/terminology.html",
+      "accessed_date": "2026-12-10",
+      "rights_status": "unverified",
+      "redistribution_allowed": false
+    },
+    {
+      "id": "bto-source-miappe",
+      "title": "Minimum Information About a Plant Phenotyping Experiment version 1.2",
+      "url": "https://github.com/MIAPPE/MIAPPE",
+      "accessed_date": "2026-12-10",
+      "rights_status": "unverified",
+      "redistribution_allowed": false
+    },
+    {
+      "id": "bto-source-hyper",
+      "title": "Hyperhydricity in Plant Tissue Culture (review, 2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9738826/",
+      "accessed_date": "2026-12-10",
+      "rights_status": "unverified",
+      "redistribution_allowed": false
+    },
+    {
+      "id": "bto-source-lab",
+      "title": "Synthetic demonstration only — no laboratory protocol or scientific approval",
+      "url": "https://github.com/denishdholaria/bijmantra-library",
+      "accessed_date": "2026-12-10",
+      "rights_status": "unverified",
+      "redistribution_allowed": false
+    }
+  ],
+  "variables": [
+    {
+      "id": "bto-var-regeneration",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Organogenic regeneration fraction",
+        "definition": "Fraction of baseline eligible explants that form protocol-defined organs or shoots."
+      },
+      "method": {
+        "procedure": "At the prespecified day count qualifying regenerated explants using the approved organ criterion; retain all initial eligible explants.",
+        "sampling_unit": "explant"
+      },
+      "scale": {
+        "type": "proportion",
+        "unit": "1",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "culture_stage": "multiplication",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "Initially eligible inoculated explants in each vessel",
+      "numerator_rule": "eligible explants showing qualifying organogenesis",
+      "denominator_rule": "all baseline eligible inoculated explants",
+      "source_ids": [
+        "bto-source-sivb",
+        "bto-source-miappe"
+      ],
+      "evidence_status": "research-candidate"
+    },
+    {
+      "id": "bto-var-multiplication",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Shoot multiplication count",
+        "definition": "Number of viable protocol-qualified shoots arising per culture vessel."
+      },
+      "method": {
+        "procedure": "Count distinct viable shoots of the prespecified minimum size per vessel at one protocol-pinned time point.",
+        "sampling_unit": "vessel"
+      },
+      "scale": {
+        "type": "count",
+        "unit": "count"
+      },
+      "culture_stage": "multiplication",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "All independently allocated culture vessels including failures",
+      "numerator_rule": "qualified shoots (may exceed explant count)",
+      "denominator_rule": "one independently assigned vessel (not a frequency denominator)",
+      "source_ids": [
+        "bto-source-sivb",
+        "bto-source-lab"
+      ],
+      "evidence_status": "research-candidate"
+    },
+    {
+      "id": "bto-var-rooting",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Rooted explant fraction",
+        "definition": "Fraction of baseline eligible shoots or explants attaining protocol-defined rooting."
+      },
+      "method": {
+        "procedure": "At the recorded day classify each originally eligible transfer as rooted only if the root criterion is satisfied.",
+        "sampling_unit": "explant"
+      },
+      "scale": {
+        "type": "proportion",
+        "unit": "1",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "culture_stage": "rooting",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "The transfer cohort defined before treatment assignment",
+      "numerator_rule": "eligible shoots or explants meeting rooting criterion",
+      "denominator_rule": "all initially eligible transferred shoots or explants",
+      "source_ids": [
+        "bto-source-sivb",
+        "bto-source-miappe"
+      ],
+      "evidence_status": "research-candidate"
+    },
+    {
+      "id": "bto-var-survival",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Culture survival fraction",
+        "definition": "Fraction of baseline eligible culture units alive at the specified follow-up."
+      },
+      "method": {
+        "procedure": "At the prespecified follow-up adjudicate viability consistently for eligible original explants, including contamination.",
+        "sampling_unit": "explant"
+      },
+      "scale": {
+        "type": "proportion",
+        "unit": "1",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "culture_stage": "multiplication",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "The prespecified original inoculated explant cohort",
+      "numerator_rule": "alive members of baseline cohort",
+      "denominator_rule": "all original eligible members including failed and lost",
+      "source_ids": [
+        "bto-source-miappe",
+        "bto-source-lab"
+      ],
+      "evidence_status": "research-candidate"
+    },
+    {
+      "id": "bto-var-contamination",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Culture contamination incidence",
+        "definition": "Fraction of monitored baseline culture vessels with observed contamination during the specified period."
+      },
+      "method": {
+        "procedure": "Record first visible or confirmed contamination event under a protocol-pinned assay and surveillance window.",
+        "sampling_unit": "vessel"
+      },
+      "scale": {
+        "type": "proportion",
+        "unit": "1",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "culture_stage": "multiplication",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "All enrolled vessels, not only vessels remaining analyzable",
+      "numerator_rule": "vessels with confirmed contamination",
+      "denominator_rule": "all baseline monitored vessels in the specified window",
+      "source_ids": [
+        "bto-source-miappe",
+        "bto-source-lab"
+      ],
+      "evidence_status": "research-candidate"
+    },
+    {
+      "id": "bto-var-hyperhydricity",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Hyperhydricity-affected culture fraction",
+        "definition": "Fraction of eligible tissues meeting a prespecified hyperhydricity symptom definition."
+      },
+      "method": {
+        "procedure": "Record predefined translucent, swollen or brittle morphology with blinded or documented operator assessment.",
+        "sampling_unit": "explant"
+      },
+      "scale": {
+        "type": "proportion",
+        "unit": "1",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "culture_stage": "multiplication",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "Protocol-defined inspected organs or explants per vessel",
+      "numerator_rule": "eligible tissues satisfying reviewed symptom definition",
+      "denominator_rule": "all eligible tissues examined under a fixed selection rule",
+      "source_ids": [
+        "bto-source-hyper",
+        "bto-source-miappe"
+      ],
+      "evidence_status": "research-candidate"
+    },
+    {
+      "id": "bto-var-morphology",
+      "revision": 1,
+      "status": "candidate",
+      "trait": {
+        "label": "Morphological quality candidate ordinal category",
+        "definition": "Protocol-local morphology grade requiring a validated descriptive rubric and blinded scoring."
+      },
+      "method": {
+        "procedure": "Record a preliminary morphology class against explicit photographic anchors; do not compare across protocols.",
+        "sampling_unit": "plantlet"
+      },
+      "scale": {
+        "type": "ordinal",
+        "unit": "score",
+        "categories": [
+          "unreviewed-0",
+          "unreviewed-1",
+          "unreviewed-2"
+        ]
+      },
+      "culture_stage": "multiplication",
+      "timing_basis": "days-after-inoculation",
+      "eligible_population": "Eligible scored plantlets selected by prespecified sampling rules",
+      "numerator_rule": "not-applicable: ordinal observation",
+      "denominator_rule": "not-applicable: rubric scores have no frequency denominator",
+      "source_ids": [
+        "bto-source-hyper",
+        "bto-source-lab"
+      ],
+      "evidence_status": "research-candidate"
+    }
+  ]
+}
