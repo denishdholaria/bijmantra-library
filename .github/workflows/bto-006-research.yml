@@ -1,0 +1,51 @@
+name: BTO-006 exact-source synthetic integration and calibration
+on:
+  push:
+    branches:
+      - 'research/bto-006-*'
+    paths:
+      - 'scientific-library/bayesian-optimisation/**'
+      - '.github/workflows/bto-006-research.yml'
+  pull_request:
+    branches:
+      - research/bto-005-replicate-aware-model-validation
+    paths:
+      - 'scientific-library/bayesian-optimisation/**'
+      - '.github/workflows/bto-006-research.yml'
+permissions:
+  contents: read
+jobs:
+  exact-upstream-and-synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONWARNINGS: default
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: scientific-library/bayesian-optimisation/prototype/requirements.txt
+      - name: Install pinned numerical environment
+        run: python -m pip install -r scientific-library/bayesian-optimisation/prototype/requirements.txt
+      - name: Validate original BTO-002 synthetic contracts
+        run: python scientific-library/bayesian-optimisation/validation/validate_bto002.py
+      - name: Test all upstream and BTO-006 source modules without shims
+        run: python -m unittest discover -s scientific-library/bayesian-optimisation/tests -v
+      - name: Replay original BTO-005 benchmark with real BTO-003
+        run: python scientific-library/bayesian-optimisation/prototype/run_bto005.py
+      - name: Run independent BTO-006 grouped-holdout stress benchmark
+        run: python scientific-library/bayesian-optimisation/prototype/run_bto006.py
+      - name: Preserve machine-readable synthetic run records
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bto-006-synthetic-research-evidence
+          path: |
+            scientific-library/bayesian-optimisation/prototype/bto005-results.json
+            scientific-library/bayesian-optimisation/prototype/bto006-results.json
+          if-no-files-found: warn
