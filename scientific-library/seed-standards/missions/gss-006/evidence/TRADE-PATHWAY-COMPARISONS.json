@@ -1,0 +1,70 @@
+{
+  "schema": "gss-006/trade-cases/v1",
+  "research_cutoff": "2026-12-10",
+  "records": [
+    {
+      "id": "GSS006-TRADE-1",
+      "exporter": "India",
+      "importer": "Brazil",
+      "taxon": "Gossypium spp.",
+      "crop": "cotton",
+      "intended_use": "planting",
+      "growth_origin": null,
+      "applicable_pest_list_source": null,
+      "live_pest_requirements": null,
+      "permit_required": null,
+      "phytosanitary_certificate_details": null,
+      "legal_effective_date": null,
+      "trade_eligibility": "unverified",
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-TRADE-2",
+      "exporter": "United States",
+      "importer": "India",
+      "taxon": "Zea mays",
+      "crop": "maize",
+      "intended_use": "planting",
+      "growth_origin": null,
+      "applicable_pest_list_source": null,
+      "live_pest_requirements": null,
+      "permit_required": null,
+      "phytosanitary_certificate_details": null,
+      "legal_effective_date": null,
+      "trade_eligibility": "unverified",
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-TRADE-3",
+      "exporter": "India",
+      "importer": "Philippines",
+      "taxon": "Oryza sativa",
+      "crop": "rice",
+      "intended_use": "planting",
+      "growth_origin": null,
+      "applicable_pest_list_source": null,
+      "live_pest_requirements": null,
+      "permit_required": null,
+      "phytosanitary_certificate_details": null,
+      "legal_effective_date": null,
+      "trade_eligibility": "unverified",
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-TRADE-4",
+      "exporter": "Canada",
+      "importer": "India",
+      "taxon": "Triticum spp.",
+      "crop": "wheat",
+      "intended_use": "planting",
+      "growth_origin": null,
+      "applicable_pest_list_source": null,
+      "live_pest_requirements": null,
+      "permit_required": null,
+      "phytosanitary_certificate_details": null,
+      "legal_effective_date": null,
+      "trade_eligibility": "unverified",
+      "review": "candidate"
+    }
+  ]
+}

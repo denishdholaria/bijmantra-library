@@ -1,0 +1,36 @@
+{
+  "schema": "gss-006/requirements/v1",
+  "research_cutoff": "2026-12-10",
+  "records": [
+    {
+      "id": "GSS006-REQ-IN23-COT-SV7",
+      "country": "India",
+      "commodity": "Gossypium spp. seeds for sowing",
+      "authorized_class": "restricted institutional import",
+      "source": "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf",
+      "locator": "Schedule V row 7, printed p.52",
+      "source_version": "consolidated 2023, subsequent amendment review pending",
+      "includes_regulated_pests": [
+        "GSS006-R-IN23-COT-BLIGHT",
+        "GSS006-R-IN23-COT-WEEVIL"
+      ],
+      "additional_pest_names_in_source": [
+        "Colletotrichum gossypii var. cephalosporioides (printed form requires taxonomy review)",
+        "Amblycerus spp.",
+        "Megacerus spp.",
+        "Spermophagus spp."
+      ],
+      "measures": [
+        "acid delinting at origin",
+        "fumigation at origin, endorsement on phytosanitary certificate",
+        "institutional recommendation/supervision/monitoring/testing"
+      ],
+      "dose_and_treatment_parameters": null,
+      "import_permit_current": null,
+      "origin_specific_permission": null,
+      "law_effective_2026": null,
+      "trade_eligible": null,
+      "review": "source-located historical candidate"
+    }
+  ]
+}

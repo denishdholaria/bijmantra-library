@@ -1,0 +1,13 @@
+{
+  "schema": "gss-006/review-status/v1",
+  "research_cutoff": "2026-12-10",
+  "research_pest_examples": 6,
+  "source_located_historical_requirements": 1,
+  "proposed_bilateral_unverified": 4,
+  "independent_scientific_approvals": 0,
+  "independent_regulatory_approvals": 0,
+  "rights_clearances": 0,
+  "publication_approvals": 0,
+  "human_signoffs": [],
+  "known_limitations": "Unknown 2026 country-by-country import condition amendments; named path-specific import authorisation unverified; title-level seed health methods not full assay validation."
+}

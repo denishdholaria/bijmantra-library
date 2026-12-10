@@ -1,0 +1,50 @@
+{
+  "schema": "gss-006/diagnostics/v1",
+  "research_cutoff": "2026-12-10",
+  "records": [
+    {
+      "id": "GSS006-D-RICE-7010",
+      "authority": "ISTA",
+      "index": "7-010",
+      "target": "Bipolaris oryzae",
+      "host": "Oryza sativa",
+      "source": "https://www.seedtest.org/en/international-rules-for-seed-testing/seed-health-methods-product-1071.html",
+      "access": "official index",
+      "method_edition": null,
+      "importer_acceptance": null
+    },
+    {
+      "id": "GSS006-D-RICE-7025",
+      "authority": "ISTA",
+      "index": "7-025",
+      "target": "Aphelenchoides besseyi",
+      "host": "Oryza sativa",
+      "source": "https://www.seedtest.org/en/international-rules-for-seed-testing/seed-health-methods-product-1071.html",
+      "access": "official index",
+      "method_edition": null,
+      "importer_acceptance": null
+    },
+    {
+      "id": "GSS006-D-WHEAT-7014",
+      "authority": "ISTA",
+      "index": "7-014",
+      "target": "Parastagonospora nodorum",
+      "host": "Triticum aestivum subsp. aestivum",
+      "source": "https://www.seedtest.org/en/international-rules-for-seed-testing/seed-health-methods-product-1071.html",
+      "access": "official index",
+      "method_edition": null,
+      "importer_acceptance": null
+    },
+    {
+      "id": "GSS006-D-ISPM-DP17",
+      "authority": "IPPC",
+      "index": "ISPM 27 DP 17 (2016)",
+      "target": "Aphelenchoides besseyi, A. fragariae, A. ritzemabosi",
+      "host": "host-specific",
+      "source": "https://gd.eppo.int/taxon/APLOBE/datasheet",
+      "access": "EPPO citation to original IPPC protocol; original method not inspected",
+      "method_edition": "2016 bibliographic identification only",
+      "importer_acceptance": null
+    }
+  ]
+}
