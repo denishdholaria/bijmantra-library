@@ -1,0 +1,33 @@
+name: Mission 015 disposable phenotyping integration
+on:
+  push:
+    branches:
+      - research/phenotyping-combined-validation-015
+permissions:
+  contents: read
+jobs:
+  combined-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout Mission 015 research code with all history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install Python for existing scientific-library validation
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned repository validator requirements
+        run: python -m pip install -r scientific-library/phenotyping/validation/requirements.txt
+      - name: Execute real merges in disposable worktrees, record all evidence
+        run: python scientific-library/phenotyping/reports/combined-validation-015/run_rehearsal.py
+      - name: Preserve machine-readable results, 14 gate reports and complete logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mission-015-combined-integration-evidence
+          path: .mission015-results/
+          retention-days: 30
+          if-no-files-found: warn
