@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0240001-0000-4000-8000-000000000006",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-barnyard-millet-m024",
+ "local_code": "plant-height-1983-method",
+ "label": "Plant height (Echinochloa, IBPGR 1983) \u2014 method",
+ "definition": "Measure in cm per descriptor 4.1.2; plant number/stage not stated in descriptor text.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0240000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 024 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.1.2",
+  "source_release": "1983"
+ },
+ "scope": {
+  "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis"
+ },
+ "details": {
+  "procedure": "Measure in cm per descriptor 4.1.2; plant number/stage not stated in descriptor text.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Sampling basis unstated in original."
+  ]
+ }
+}

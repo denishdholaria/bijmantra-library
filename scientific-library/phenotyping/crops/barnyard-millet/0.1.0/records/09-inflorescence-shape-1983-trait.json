@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0240001-0000-4000-8000-000000000009",
+ "version": 1,
+ "kind": "trait",
+ "namespace": "bm-barnyard-millet-m024",
+ "local_code": "inflorescence-shape-1983-trait",
+ "label": "Inflorescence shape (Echinochloa, IBPGR 1983)",
+ "definition": "Inflorescence shape per Fig.1: 1 Cylindrical, 2 Pyramidal, 3 Globose to elliptic.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0240000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 024 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.2.6 + Fig.1",
+  "source_release": "1983"
+ },
+ "scope": {
+  "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis"
+ },
+ "details": {
+  "trait_domains": [
+   "morphology"
+  ],
+  "research_purposes": [
+   "source-specific fingerprinting and experimental phenotyping"
+  ],
+  "documentation_level": "D2"
+ }
+}
