@@ -141,7 +141,9 @@ def validate_all(bundle, vocabulary, snapshot):
                 ensure(o["denominator"]>0 and o["numerator"]<=o["denominator"],"invalid numerator/denominator")
                 ensure(o["denominator"]<=vessels[o["unit_id"]]["baseline_eligible_explants"],"denominator beyond eligible cohort")
                 ensure(abs(o["value"]-o["numerator"]/o["denominator"])<1e-10,"ratio does not match counts")
-            if var["scale"]["type"]=="proportion":ensure(0<=o["value"]<=1,"invalid proportion")
+            if var["scale"]["type"]=="proportion":
+                ensure("numerator" in o and "denominator" in o,"proportions require explicit numerator and denominator")
+                ensure(0<=o["value"]<=1,"invalid proportion")
         else:
             ensure("value" not in o and "numerator" not in o and "denominator" not in o,"nonobserved row has misleading value")
             ensure("missing_reason" in o,"missing/censoring/contamination reason required")
@@ -163,7 +165,7 @@ def validate_all(bundle, vocabulary, snapshot):
         ensure(observations[row["observation_id"]]["revision"]==row["revision"],"snapshot revision mismatch")
         ensure(parse_time(observations[row["observation_id"]]["observed_at"]) <= parse_time(snapshot["cutoff_at"]),"observation after snapshot cutoff")
     ensure(parse_time(snapshot["frozen_at"]) >= parse_time(snapshot["cutoff_at"]),"snapshot frozen before cutoff")
-    frozen=json.dumps(refs,sort_keys=True,separators=(",",":"),ensure_ascii=False,allow_nan=False).encode("utf-8")
+    frozen=json.dumps([observations[r["observation_id"]] for r in refs],sort_keys=True,separators=(",",":"),ensure_ascii=False,allow_nan=False).encode("utf-8")
     ensure(hashlib.sha256(frozen).hexdigest()==snapshot["records_sha256"],"immutable snapshot hash mismatch")
     pinned={(r["id"],r["revision"]) for r in snapshot["source_revision_refs"]}
     ensure((campaign["protocol_ref"]["id"],campaign["protocol_ref"]["revision"]) in pinned,"protocol revision not pinned")
