@@ -1,0 +1,189 @@
+{
+  "schema": "gss-007-conflict-register-v1",
+  "as_of": "2026-12-10",
+  "audit_only": true,
+  "priority_terms": {
+    "P0": "critical publication/operational misinterpretation risk",
+    "P1": "significant method or identity ambiguity",
+    "P2": "nonessential enrichment"
+  },
+  "open_conflicts": 12,
+  "conflicts": [
+    {
+      "id": "GSS007-C001",
+      "priority": "P0",
+      "issue": "Indian 2013 hybrid Certified cotton germination 75% versus TNAU hybrid Certified 65%",
+      "records": [
+        "GSS005-IN-HY-GC",
+        "GSS005-IN-HY-GF"
+      ],
+      "original_evidence": "2013 Indian Minimum Seed Certification Standards pp.141–142, hybrid table; Foundation 65%, Certified 75%",
+      "other_evidence": "TNAU Cotton(Hybrids) webpage seed table: Foundation 65%, Certified 65%",
+      "impact": "Wrong class-specific certification minimum or incorrect 2026 reliance",
+      "missing": "Official amendments/corrigenda, publication dates, TNAU source version, qualified certification review",
+      "reviewer": "India cotton seed certification specialist and regulatory lawyer",
+      "status": "open_original_table_confirmed_current_law_unresolved"
+    },
+    {
+      "id": "GSS007-C002",
+      "priority": "P0",
+      "issue": "Hybrid cotton off-type field threshold differs between 2013 manual and TNAU webpage",
+      "records": [
+        "GSS005-IN-HY-OTC"
+      ],
+      "original_evidence": "2013 manual p.141 lists Certified off-types 0.50% at/after flowering",
+      "other_evidence": "TNAU hybrid-cotton page field table lists Certified off-types 0.20%",
+      "impact": "Inappropriate field rejection criteria",
+      "missing": "Edition, production-system scope, correction notices, official approval",
+      "reviewer": "Hybrid cotton field-certification scientist",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C003",
+      "priority": "P1",
+      "issue": "Emasculation-produced Certified hybrid-cotton grow-out purity requires exact statistical and operational reading",
+      "records": [
+        "GSS005-IN-HY-GEN"
+      ],
+      "original_evidence": "2013 p.141: 90% genetic purity; 400 plants, two 200 or four 100 replicates, 44/400 reject figure; note on selfed versus other off-types",
+      "other_evidence": "No independent grow-out protocol or statistical acceptance analysis in research portfolio",
+      "impact": "Misclassification of seed lot by treating 90% as physical purity or ignoring reject-count rules",
+      "missing": "Original procedural interpretation, off-type categories, acceptance counting rule, expert protocol",
+      "reviewer": "Cotton hybrid breeding and grow-out testing specialist",
+      "status": "open_method_interpretation"
+    },
+    {
+      "id": "GSS007-C004",
+      "priority": "P0",
+      "issue": "India cotton planting-seed import source version and current amendment completeness unknown",
+      "records": [
+        "GSS006-REQ-IN23-COT-SV7",
+        "GSS006-R-IN23-COT-BLIGHT",
+        "GSS006-R-IN23-COT-WEEVIL"
+      ],
+      "original_evidence": "IPP-hosted India consolidated Plant Quarantine Order Schedule V row 7, printed p.52; introductory amendment list extends into March 2024 despite '2023' filename",
+      "other_evidence": "Further 2026 amendment leads identified but complete original 2026 official Gazette reconciliation unavailable",
+      "impact": "False current import-eligibility/permit/treatment determination",
+      "missing": "Authenticated full amendment chain, live current importer schedule, permit and authorised National Plant Protection Organization review",
+      "reviewer": "India plant quarantine lawyer and plant-health officer",
+      "status": "open_historical_text_confirmed"
+    },
+    {
+      "id": "GSS007-C005",
+      "priority": "P0",
+      "issue": "European Union plant reproductive material regulation legislative stage must not be conflated with present applicability",
+      "records": [
+        "EU-PRM"
+      ],
+      "original_evidence": "European Council adopted its first-reading position 7 December 2026; final parliamentary step and publication/application dates not documented as complete",
+      "other_evidence": "Older directives and dated consolidations continue to require jurisdiction-specific applicability checks",
+      "impact": "Invalid supersession/current-law flags",
+      "missing": "Parliament stage, Official Journal publication, start of application, transition and member-state measures",
+      "reviewer": "European Union seed regulatory counsel",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C006",
+      "priority": "P0",
+      "issue": "Brazil cotton IN 45/2013 currentness and amendments are not conclusively reconciled",
+      "records": [
+        "GSS005-BR-G-B",
+        "GSS005-BR-G-C1",
+        "GSS005-BR-G-C2",
+        "GSS005-BR-G-S12"
+      ],
+      "original_evidence": "Brazil MAPA 45/2013 original Annex I, 70% Básica and 75% C1/C2/S1/S2 historical germination",
+      "other_evidence": "Current ministry index still lists instrument, but complete amendments/current 2026 law unverified",
+      "impact": "Historical categories wrongly asserted binding",
+      "missing": "Portuguese amendment and consolidation analysis by authorised specialist",
+      "reviewer": "Brazil seed law specialist and Portuguese-language reviewer",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C007",
+      "priority": "P0",
+      "issue": "Current and future-effective ISTA methods must be separated and cannot be inferred from threshold percentages",
+      "records": [
+        "GSS003-M001",
+        "GSS003-M002",
+        "GSS003-LINK-001"
+      ],
+      "original_evidence": "Official 2026 rules preface effective 1 January 2026; 2027 introduction effective 1 January 2027",
+      "other_evidence": "Full crop-specific germination methodology and equivalence not independently inspected/validated",
+      "impact": "Misleading test reproducibility and measurement comparability",
+      "missing": "Licensed method edition, sample/seedling endpoint/timing, laboratory and regulatory recognition",
+      "reviewer": "ISTA-accredited seed testing specialist",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C008",
+      "priority": "P1",
+      "issue": "ISPM 38 systems-approach annex is a draft topic, not a published adopted Annex",
+      "records": [],
+      "original_evidence": "IPPC topic 2018-009 labelled Draft ISPM under development; last observed update September 2025",
+      "other_evidence": "Adopted ISPM 38 exists separately; official adoption of draft annex not found in inspected portal",
+      "impact": "Invented internationally adopted phytosanitary obligation",
+      "missing": "Authoritative later Commission on Phytosanitary Measures adoption notice if any",
+      "reviewer": "IPPC standards and phytosanitary legal specialist",
+      "status": "open_monitor"
+    },
+    {
+      "id": "GSS007-C009",
+      "priority": "P0",
+      "issue": "Commercial source-rights and derived database redistribution not authorised",
+      "records": [],
+      "original_evidence": "ISTA licensed technical rules; OECD source conditions; IPPC adopted-standards non-commercial licence signals; heterogeneous national sources",
+      "other_evidence": "No documented publisher-by-publisher commercial reuse permission or counsel approval",
+      "impact": "Infringing source use in public/commercial dataset",
+      "missing": "Licence matrix, text/data mining and redistribution review, permission where required",
+      "reviewer": "Copyright and information-rights counsel",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C010",
+      "priority": "P1",
+      "issue": "Cross-mission source identifier overlaps require provenance-qualified mapping",
+      "records": [
+        "IN-IMSC-2013",
+        "DE-SAATV"
+      ],
+      "original_evidence": "Both identifiers occur in GSS-004 and GSS-005 source registers",
+      "other_evidence": "Identity may reference same official instrument but editions and source scopes cannot be silently coalesced",
+      "impact": "Incorrect deduplication or loss of version attribution",
+      "missing": "Source-equivalence and source-version signoff",
+      "reviewer": "Scientific library knowledge architect",
+      "status": "open_identity"
+    },
+    {
+      "id": "GSS007-C011",
+      "priority": "P1",
+      "issue": "Cotton delinting is not a single interchangeable seed-quality and phytosanitary standard",
+      "records": [
+        "GSS006-REQ-IN23-COT-SV7"
+      ],
+      "original_evidence": "Brazil IN45/2013 Annex I markets delinted seed; India Schedule V historical condition requests acid delinting at origin",
+      "other_evidence": "No evaluated treatment-equivalence, importer recognition or 2026 route clearance",
+      "impact": "Commercial processing condition misused as import pest-risk compliance",
+      "missing": "Treatment method review and live importer acceptance",
+      "reviewer": "Seed processing scientist plus phytosanitary regulator",
+      "status": "open"
+    },
+    {
+      "id": "GSS007-C012",
+      "priority": "P0",
+      "issue": "Four proposed country-pair import scenarios are not approved trade decisions",
+      "records": [
+        "GSS006-TRADE-1",
+        "GSS006-TRADE-2",
+        "GSS006-TRADE-3",
+        "GSS006-TRADE-4"
+      ],
+      "original_evidence": "All four GSS-006 pathway records have trade_eligibility unverified and lack applicable bilateral importer-specific conditions",
+      "other_evidence": "No official permit, origin-specific pest schedule or certificate decision obtained",
+      "impact": "Unlawful trade advice or unsafe pest-risk inference",
+      "missing": "Exact importer, taxon, intended use, origin, live pest/permit/certificate rules",
+      "reviewer": "Importer National Plant Protection Organization specialist",
+      "status": "open"
+    }
+  ]
+}
