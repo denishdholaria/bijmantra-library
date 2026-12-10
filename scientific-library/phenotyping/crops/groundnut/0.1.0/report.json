@@ -37,8 +37,8 @@
     "Underground pod maturity board, stage R8 and visual inner-pericarp maturity not automatically identical"
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Initial candidate submission; validation to be checked in repository continuous integration. Documentation D0-D2 is independent of experimental validation and no actual field/laboratory verification occurred."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions scientific library validation run 48516227712 passed at commit 5ba7e6f858cf62d8c24810a7c7286c65acb202de: crop-pack JSON Schema/typed-reference, SHA-256 record-lock, repository scientific checks and Python regression/mutation tests succeeded. Engineering validation only; no original field/lab experiment, independent source audit, scientific reproducibility, licensing approval or publication approval."
   }
 }
