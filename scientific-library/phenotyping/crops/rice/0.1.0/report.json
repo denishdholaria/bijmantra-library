@@ -31,8 +31,8 @@
     "Grain moisture and preparation contexts differ"
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Validation results pending CI execution. Numeric fields must not be interpreted as scientific approval."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions scientific-library validation workflow run 48492831483 (2026-12-10) succeeded: JSON Schema, local semantic/reference invariants, source attribution, record-lock checks, synthetic fixtures and regression tests. These are engineering checks only; they do not establish biological/scientific correctness, source redistribution rights or permission to publish."
   }
 }
