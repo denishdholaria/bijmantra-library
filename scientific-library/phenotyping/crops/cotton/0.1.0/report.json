@@ -34,8 +34,8 @@
     "Visual boll opening estimate vs counted bolls vs UAV visible lint pixel ratio."
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Pending repository continuous-integration validation; scientific review not performed."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Structural schema and local reference checks passed in GitHub Actions run 48490594198 on initial scientific-pack commit 4a63a5009480882fa9287dae3ca0065b30980eaa. New metadata-only correction to be revalidated. This is NOT biological accuracy, source rights, or publication approval."
   }
 }
