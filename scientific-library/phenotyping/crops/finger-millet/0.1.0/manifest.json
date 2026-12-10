@@ -64,7 +64,21 @@
     "records/054-spikelet-density-middle-rachis.json",
     "records/055-field-drought-exposure.json",
     "records/056-finger-number-main-ear-protocol.json",
-    "records/057-neck-blast-field-score-skeleton.json"
+    "records/057-neck-blast-field-score-skeleton.json",
+    "records/029-neck-blast-lesion-class-2012-v2.json",
+    "records/030-neck-blast-lesion-class-2012-method-v2.json",
+    "records/031-neck-blast-lesion-class-2012-scale-v2.json",
+    "records/032-neck-blast-lesion-class-2012-variable-v2.json",
+    "records/042-ear-head-length-dus-v2.json",
+    "records/046-grain-iron-concentration-v2.json",
+    "records/047-grain-zinc-concentration-v2.json",
+    "records/049-mineral-bioaccessibility-v2.json",
+    "records/051-finger-blast-percent-v2.json",
+    "records/057-neck-blast-field-score-skeleton-v2.json",
+    "records/058-finger-blast-floret-severity-2013.json",
+    "records/059-finger-blast-visual-florets-2013-method.json",
+    "records/060-finger-blast-visual-florets-2013-scale.json",
+    "records/061-finger-blast-visual-florets-2013-variable.json"
   ],
   "source_files": [
     "sources/s01.json",
@@ -80,7 +94,8 @@
     "sources/s11.json",
     "sources/s12.json",
     "sources/s13.json",
-    "sources/s14.json"
+    "sources/s14.json",
+    "sources/s15.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

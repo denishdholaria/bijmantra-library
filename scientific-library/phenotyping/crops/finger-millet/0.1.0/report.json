@@ -2,8 +2,8 @@
   "mission_id": "011-finger-millet",
   "crop": "Finger millet",
   "status": "candidate",
-  "sources_checked": 14,
-  "records_candidate": 57,
+  "sources_checked": 15,
+  "records_candidate": 71,
   "coverage_domains": [
     "taxonomic-germplasm",
     "reproductive-phenology",
@@ -23,7 +23,10 @@
     "Direct mineral in-vitro bioaccessibility assays vs molar ratio proxies",
     "Grain/plot yield moisture basis and sampled harvest methods",
     "Original Crop Ontology CO_328 individual term identifiers and licence",
-    "Independent field/laboratory execution, repeatability, cross-site reproducibility"
+    "Independent field/laboratory execution, repeatability, cross-site reproducibility",
+    "Original 2012 ICRISAT institutional abstract reports physiological maturity, whereas Mission 012 assumed dough stage; full 2012 paper Methods remain restricted and must be rechecked.",
+    "2012 finger-blast exact biological numerator and denominator; distinct 2013 visual percent blasted florets method must not be retroactively applied.",
+    "Full 2012 original in-vitro equilibrium-dialysis method, independent assay transfer, observer repeatability, applicable regulatory edition and redistribution rights."
   ],
   "licence_blocks": [
     "No item-level original publication or ontology redistribution permission has been verified; source links and short paraphrases only."
@@ -37,8 +40,8 @@
     "Drought exposure, leaf physiological response, and genotype tolerance must be separately measured."
   ],
   "validation": {
-    "schema_passed": true,
-    "semantic_passed": true,
-    "notes": "GitHub Actions scientific library validation passed for complete 57-record candidate pack (push run 48523455845, commit ea809c7da100a00b8dfd73560fa2533952d98d99). This verifies structural JSON Schema, locked record SHA-256 digests, internal references and repository checks only; it does not approve scientific method validity, experimental reproducibility, regulatory applicability or source rights. Subsequent final report-only commit must also pass workflow."
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Mission 013 append-only correction pack compiled: 71 candidate records and 15 sources. Validation must be confirmed from the current commit's GitHub Actions results; no scientific or publication approvals."
   }
 }
