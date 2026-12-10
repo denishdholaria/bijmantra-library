@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "female-flowering-fifty-percent-protocol",
+  "label": "Candidate main-spike stigma-emergence survey skeleton",
+  "definition": "Research-stage implementation skeleton of the 1993 female flowering descriptor; study-specific eligibility, timing and quality criteria remain undeclared.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.17, 4.2.4",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "female flowering threshold",
+    "anatomy": "main spike"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "90100001-0000-4000-8000-000000000004",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "plot population",
+      "selection": "Eligible plants and their main spikes within a named field plot",
+      "denominator_policy": "Declare plant eligibility, stand loss and exclusion criteria before recording."
+    },
+    "procedure_steps": [
+      "Declare emergence day zero and field plot.",
+      "For each observation date, record eligible plant count and plants showing main-spike stigma emergence.",
+      "Capture the first observed time when the affected fraction reaches half.",
+      "Report interval censoring imposed by observation frequency, retaining counts."
+    ],
+    "quality_requirements": [
+      "Do not substitute pollen shedding for stigma emergence.",
+      "Preserve all original counts and observation dates.",
+      "Do not derive an exact biological day from widely spaced visits."
+    ],
+    "stage_window": "female main-spike stigma emergence"
+  }
+}

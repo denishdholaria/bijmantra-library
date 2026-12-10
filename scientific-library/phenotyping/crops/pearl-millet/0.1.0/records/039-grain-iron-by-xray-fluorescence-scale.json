@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "grain-iron-by-xray-fluorescence-scale",
+  "label": "Grain iron concentration by energy dispersive X-ray fluorescence scale",
+  "definition": "Measurement scale for this particular pearl millet method: Iron concentration in milligrams per kilogram of grain",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000011"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "postharvest analytical sample",
+    "anatomy": "grain"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Iron concentration in milligrams per kilogram of grain",
+      "minimum": 0
+    },
+    "unit": "mg/kg"
+  }
+}

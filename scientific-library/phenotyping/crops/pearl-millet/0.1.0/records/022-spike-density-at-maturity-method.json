@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "spike-density-at-maturity-method",
+  "label": "Visual spike density at maturity method",
+  "definition": "Source-associated observation method: At maturity score spike visual compactness with 1993 values 3 loose, 5 intermediate and 7 compact, preserving their categorical meaning.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.19, 4.3.3",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "maturity",
+    "anatomy": "spike"
+  },
+  "details": {
+    "procedure": "At maturity score spike visual compactness with 1993 values 3 loose, 5 intermediate and 7 compact, preserving their categorical meaning.",
+    "sampling_unit": "selected mature spike",
+    "assumptions": [
+      "panicle sampling method",
+      "observer agreement"
+    ]
+  }
+}

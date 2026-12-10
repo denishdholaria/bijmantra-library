@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000024",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "spike-density-at-maturity-variable",
+  "label": "Visual spike density at maturity observation variable",
+  "definition": "Candidate trait-method-scale combination for Visual spike density at maturity; no official ontology identity or cross-crop equivalence is claimed.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.19, 4.3.3",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "maturity",
+    "anatomy": "spike"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90100001-0000-4000-8000-000000000021",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90100001-0000-4000-8000-000000000022",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90100001-0000-4000-8000-000000000023",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence",
+    "study_parameters_pending": [
+      "panicle sampling method",
+      "observer agreement"
+    ]
+  }
+}

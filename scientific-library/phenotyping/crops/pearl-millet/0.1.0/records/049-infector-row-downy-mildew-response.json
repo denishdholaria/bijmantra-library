@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000049",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "infector-row-downy-mildew-response",
+  "label": "Infector-row screened downy mildew response",
+  "definition": "Response of pearl millet entries grown alongside disease infector rows under the original field challenge.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Williams et al. 1981 original study abstract, ICRISAT",
+    "source_release": "1981"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "study specific",
+    "anatomy": "crop"
+  },
+  "details": {
+    "trait_domains": [
+      "disease-response"
+    ],
+    "research_purposes": [
+      "source-first phenotyping research"
+    ],
+    "documentation_level": "D1",
+    "method_gap": "Full original screening paper restricted; no operational protocol"
+  }
+}

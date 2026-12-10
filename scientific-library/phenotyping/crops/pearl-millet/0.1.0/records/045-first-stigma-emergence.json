@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "first-stigma-emergence",
+  "label": "First visible stigma emergence",
+  "definition": "First visible stigma emergence on an identified pearl millet panicle is a reproductive event, not a direct viability or receptivity assay.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000009"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "ICRISAT Ergot Disease of Pearl Millet, printed p.14 Fig.10",
+    "source_release": "Information Bulletin 24"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "study specific",
+    "anatomy": "crop"
+  },
+  "details": {
+    "trait_domains": [
+      "reproductive-phenology"
+    ],
+    "research_purposes": [
+      "source-first phenotyping research"
+    ],
+    "documentation_level": "D1",
+    "method_gap": "Timing and eligibility definition require independent source study"
+  }
+}

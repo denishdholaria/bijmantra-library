@@ -1,0 +1,9 @@
+# Managed drought exposure and terminal adaptation
+
+Vadez and colleagues (2012) distinguish intermittent stress from terminal stress affecting grain filling, and emphasize flowering-time escape and baseline yield potential as confounders [S06, “drought resistance index and its relationship to the panicle harvest index”]. **Three different records:** imposed water limitation (environmental exposure), directly measured plant response, and genotype-by-environment performance inference.
+
+Source-defined **panicle harvest index (PNHI)** is grain yield divided by total panicle yield on the same plot basis [S06]. The study equates the latter with grain plus structural panicle material and describes “threshing index.” Report both numerator and denominator and matched area and mass/moisture basis. It is not whole-plant grain/stover harvest index.
+
+**Minimum experimental context:** irrigation schedule/treatment; rainfall; soil-water profile and measurement depth; crop stage and flowering time at stress onset; duration; temperature and vapor-pressure deficit; stress versus fully irrigated controls; design/replicate/block; genotype population; sampling dates; net harvest area and grain/panicle biomass. Leaf rolling, canopy temperature, transpiration sensitivity, conductance, senescence and roots are potential related responses, not independent proof of terminal-drought tolerance.
+
+S06 explains a **drought resistance index** designed to separate effects of yield potential and flowering time; its fitted residualization and trial-specific statistical method are not fully reconstructed here. Do not generate a numerical index from grain yield alone or equate PNHI with DRI/DTI without model context. Its illustrative PNHI table contains explicitly hypothetical data and MUST NOT be imported as experimental observations.

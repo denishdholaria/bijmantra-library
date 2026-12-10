@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "productive-spikes-at-dough-method",
+  "label": "Productive seed-bearing spike count at dough method",
+  "definition": "Source-associated observation method: Count seed-bearing spikes meeting the original dough-stage definition; exclude younger spikes, and preserve plant sampling identity.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.14, 4.1.6",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "dough stage",
+    "anatomy": "spikes and tillers"
+  },
+  "details": {
+    "procedure": "Count seed-bearing spikes meeting the original dough-stage definition; exclude younger spikes, and preserve plant sampling identity.",
+    "sampling_unit": "plant",
+    "assumptions": [
+      "sample number",
+      "main-stem inclusion",
+      "damage exclusions"
+    ]
+  }
+}

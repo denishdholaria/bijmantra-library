@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "panicle-harvest-index-scale",
+  "label": "Panicle harvest index under drought scale",
+  "definition": "Measurement scale for this particular pearl millet method: Dimensionless ratio grain mass to total panicle mass, 0–1",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Vadez et al. 2012, section drought resistance index and relationship to panicle harvest index",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "harvest under defined stress",
+    "anatomy": "grain and panicle biomass"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Dimensionless ratio grain mass to total panicle mass, 0–1",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "unit": "ratio"
+  }
+}

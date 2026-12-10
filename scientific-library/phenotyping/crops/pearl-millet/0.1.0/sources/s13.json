@@ -1,0 +1,13 @@
+{
+  "id": "90100000-0000-4000-8000-000000000013",
+  "title": "Pearl Millet Ontology CO_327:ROOT",
+  "publisher": "Crop Ontology",
+  "url": "https://cropontology.org/term/CO_327:ROOT",
+  "source_type": "ontology-release",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Only collection root ID inspected, no individual method/scale IDs",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "CO_327",
+  "notes": "Candidate bibliographic source. Link-only citation; copying/distribution requires independent rights review."
+}

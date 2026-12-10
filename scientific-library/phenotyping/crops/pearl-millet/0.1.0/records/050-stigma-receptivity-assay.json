@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "stigma-receptivity-assay",
+  "label": "Stigma receptivity biological assay",
+  "definition": "Biological capacity of a sampled stigma to accept viable pollen; cannot be inferred solely from visible exsertion.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000016"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Jadhav et al. 2025 Seed Research official abstract",
+    "source_release": "2025"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "study specific",
+    "anatomy": "crop"
+  },
+  "details": {
+    "trait_domains": [
+      "reproductive-physiology"
+    ],
+    "research_purposes": [
+      "source-first phenotyping research"
+    ],
+    "documentation_level": "D1",
+    "method_gap": "Full stain/germination and fertilization assay protocol unavailable"
+  }
+}

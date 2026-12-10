@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "protogyny-interval",
+  "label": "Source-defined protogyny timing interval",
+  "definition": "Time between specified female and male milestones on one observed pearl millet panicle; no standard interval is invented.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000009"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "ICRISAT Ergot Disease of Pearl Millet, printed p.14 Fig.10",
+    "source_release": "Information Bulletin 24"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "study specific",
+    "anatomy": "crop"
+  },
+  "details": {
+    "trait_domains": [
+      "hybrid-reproductive-biology"
+    ],
+    "research_purposes": [
+      "source-first phenotyping research"
+    ],
+    "documentation_level": "D1",
+    "method_gap": "Female receptivity and male onset endpoints must be sourced"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "downy-mildew-incidence",
+  "label": "Downy mildew incidence under defined challenge",
+  "definition": "Fraction of plants with diagnostically established Sclerospora graminicola infection among eligible assessed plants under a defined challenge.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Thakur 2003 ICRISAT greenhouse screening leaflet p.1",
+    "source_release": "2003"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "study specific",
+    "anatomy": "crop"
+  },
+  "details": {
+    "trait_domains": [
+      "disease-response"
+    ],
+    "research_purposes": [
+      "source-first phenotyping research"
+    ],
+    "documentation_level": "D1",
+    "method_gap": "Numerator case definition, denominator and isolate details incomplete"
+  }
+}

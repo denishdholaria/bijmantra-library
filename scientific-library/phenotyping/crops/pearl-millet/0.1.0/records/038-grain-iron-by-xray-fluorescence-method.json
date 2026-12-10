@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "grain-iron-by-xray-fluorescence-method",
+  "label": "Grain iron concentration by energy dispersive X-ray fluorescence method",
+  "definition": "Source-associated observation method: Measure pearl millet grain iron by the source-mentioned X-Supreme 8000 energy dispersive X-ray fluorescence spectrometer with source-validated calibration; original sample preparation remains to be recovered.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000011"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "postharvest analytical sample",
+    "anatomy": "grain"
+  },
+  "details": {
+    "procedure": "Measure pearl millet grain iron by the source-mentioned X-Supreme 8000 energy dispersive X-ray fluorescence spectrometer with source-validated calibration; original sample preparation remains to be recovered.",
+    "sampling_unit": "prepared laboratory grain sample",
+    "assumptions": [
+      "grain cleaning, grinding and contamination controls",
+      "dry matter basis",
+      "reference standards",
+      "calibration batch",
+      "detection limits"
+    ]
+  }
+}

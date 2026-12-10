@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "spike-density-at-maturity-scale",
+  "label": "Visual spike density at maturity scale",
+  "definition": "Measurement scale for this particular pearl millet method: 1993 density codes 3 loose, 5 intermediate, 7 compact",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.19, 4.3.3",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "maturity",
+    "anatomy": "spike"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "1993 density codes 3 loose, 5 intermediate, 7 compact",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    },
+    "unit": "categorical code"
+  }
+}
