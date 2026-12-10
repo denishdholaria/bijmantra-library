@@ -63,11 +63,14 @@ def _design(rows):
             raise DesignError("MISSINGNESS: non-observed endpoint requires exclusion policy")
         if any(not r.get(k) for k in ("batch_id","donor_id","treatment_id")):
             raise DesignError("GROUP_ID: batch, donor, treatment identifiers required")
-        z = np.asarray(r.get("factors"), dtype=float)
+        try:
+            z = np.asarray(r.get("factors"), dtype=float)
+        except (TypeError, ValueError) as exc:
+            raise DesignError("FACTOR_DOMAIN: invalid numeric factor encoding") from exc
         value = r.get("y")
         if z.shape != (2,) or not np.isfinite(z).all() or np.any(z<0) or np.any(z>1):
             raise DesignError("FACTOR_DOMAIN: bounded two-dimensional synthetic domain only")
-        if not isinstance(value, (int,float)) or not math.isfinite(value):
+        if isinstance(value, bool) or not isinstance(value, (int,float)) or not math.isfinite(value):
             raise DesignError("OUTCOME: invalid continuous response")
         x.append([1., z[0], z[1], z[0]*z[0], z[1]*z[1], z[0]*z[1]])
         y.append(value); batch.append(r["batch_id"]); donor.append(r["donor_id"])
@@ -204,8 +207,14 @@ def count_baselines(counts, exposures):
     Not a hierarchical count model. Independent-vessel count outcomes only.
     Excess zeros flagged, never silently absorbed as missing or contamination.
     """
-    y=np.asarray(counts)
-    e=np.asarray(exposures,float)
+    try:
+        y=np.asarray(counts,dtype=float)
+    except (TypeError,ValueError) as exc:
+        raise DesignError("COUNT_OUTCOME: numeric integer counts required") from exc
+    try:
+        e=np.asarray(exposures,dtype=float)
+    except (TypeError,ValueError) as exc:
+        raise DesignError("COUNT_EXPOSURE: positive numeric exposure required") from exc
     if y.ndim!=1 or len(y)<5 or e.shape!=y.shape or not np.isfinite(e).all() or np.any(e<=0):
         raise DesignError("COUNT_EXPOSURE: invalid positive exposure")
     if np.any(y<0) or np.any(y!=np.floor(y)) or not np.isfinite(y).all():
@@ -227,8 +236,11 @@ def count_baselines(counts, exposures):
 
 def proportion_baselines(numerators, denominators):
     """Intercept-only binomial and beta-binomial diagnostics; denominators preserved."""
-    k=np.asarray(numerators)
-    n=np.asarray(denominators)
+    try:
+        k=np.asarray(numerators,dtype=float)
+        n=np.asarray(denominators,dtype=float)
+    except (TypeError,ValueError) as exc:
+        raise DesignError("PROPORTION_SHAPE: numeric counts and denominators required") from exc
     if k.ndim!=1 or len(k)<5 or n.shape!=k.shape or not np.isfinite(k).all() or not np.isfinite(n).all():
         raise DesignError("PROPORTION_SHAPE: invalid data")
     if np.any(n<=0) or np.any(k<0) or np.any(k>n) or np.any(k!=np.floor(k)) or np.any(n!=np.floor(n)):
