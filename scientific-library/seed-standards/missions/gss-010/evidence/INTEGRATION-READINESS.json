@@ -1,0 +1,98 @@
+{
+  "schema": "gss-010-readiness-v1",
+  "as_of": "2026-12-10",
+  "research_integration_gate": "A",
+  "authoritative_publication_gate": "B",
+  "gate_a_decision": "conditional_require_rights_and_executable_rehearsal_and_owner_approval",
+  "gate_b_decision": "blocked",
+  "mission_count": 9,
+  "conditionals": 9,
+  "unconditional_ready": 0,
+  "unconditionally_blocked_by_proven_illegal_reproduction": 0,
+  "source_rights_clearances": 0,
+  "independent_decisions": 0,
+  "publication_eligible": 0,
+  "open_findings": 12,
+  "critical_findings": 8,
+  "significant_findings": 4,
+  "review_packages_prepared": 8,
+  "review_packages_sent": 0,
+  "json_files_parsed": 40,
+  "json_parse_failures": 0,
+  "original_source_id_overlaps": [
+    "IN-IMSC-2013",
+    "DE-SAATV"
+  ],
+  "inherited_cross_references": 94,
+  "inherited_broken_references": 0,
+  "inherited_ambiguous_references": 0,
+  "local_merge_rehearsal_executed": false,
+  "remote_git_comparisons_executed": true,
+  "source_rights_file_audit_completed": false,
+  "predecessor_merges_executed": false,
+  "prs": [
+    {
+      "mission": "GSS-001",
+      "pull_request": 10,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "7d1af7a7b6b5ded248eeb0cab25a595d86f86269"
+    },
+    {
+      "mission": "GSS-002",
+      "pull_request": 11,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "7f640544cb31343b3b8483e62c5e3fe24f4e3202"
+    },
+    {
+      "mission": "GSS-003",
+      "pull_request": 13,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "6c611ec555ef87ab8d67f117d27690f01d6a01c9"
+    },
+    {
+      "mission": "GSS-004",
+      "pull_request": 14,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "202c195c8580c7ed939cde6602dd0ac62a6e4ed2"
+    },
+    {
+      "mission": "GSS-005",
+      "pull_request": 17,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "88788bf617908311f80ed1883cc70e4b58d850ee"
+    },
+    {
+      "mission": "GSS-006",
+      "pull_request": 21,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "5fde27b39fefcb824829f696f2a9abb69eb9c3c2"
+    },
+    {
+      "mission": "GSS-007",
+      "pull_request": 24,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "a242272cab482725c596ebbdbe8f394a8b12ee02"
+    },
+    {
+      "mission": "GSS-008",
+      "pull_request": 26,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "mission": "GSS-009",
+      "pull_request": 27,
+      "disposition": "conditionally_ready",
+      "rights": "file_level_public_rights_audit_pending",
+      "head_sha": "e85f38317cf6383c467e3c726547254148686810"
+    }
+  ]
+}
