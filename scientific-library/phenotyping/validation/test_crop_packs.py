@@ -22,6 +22,12 @@ class IndependentPacks(unittest.TestCase):
         self.rice = self.pheno / "crops" / "rice" / "0.1.0"
         shutil.copytree(SOURCE / "examples" / "cotton", self.cotton)
         shutil.copytree(SOURCE / "examples" / "rice", self.rice)
+        # Mission 001 kept the cotton workflow outside its manifest. Candidate
+        # packs must explicitly enumerate every JSON asset; register it here.
+        manifest_file = self.cotton / "manifest.json"
+        manifest = json.loads(manifest_file.read_text())
+        manifest["workflow_files"] = ["workflow.json"]
+        manifest_file.write_text(json.dumps(manifest, indent=2))
         # Both independent agent outputs deliberately contain original synthetic
         # candidate records; this tests the transport/validator, not crop science.
         for pack in (self.cotton, self.rice):
