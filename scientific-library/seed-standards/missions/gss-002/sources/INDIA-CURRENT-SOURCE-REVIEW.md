@@ -1,0 +1,11 @@
+# India — statutory and technical-source review (as of 10 December 2026)
+1. Central Seed Certification Board, *Indian Minimum Seed Certification Standards*, **2013**. [Government-hosted original](https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf). Original printed pages used: general pp12–14; paddy pp29–32; wheat pp35–36; maize hybrid pp48–52. This **is a historical technical source** and has not been proved a complete operative 2026 code.
+2. **Seeds Act, 1966** — [India Code original](https://www.indiacode.nic.in/bitstream/123456789/1712/1/196654.pdf), especially provisions on notification, seed-quality control and certification framework. Need review of consolidated statute and notifications.
+3. **Seeds Rules, 1968** — [India Code published rules](https://upload.indiacode.nic.in/showfile?actid=AC_DL_64_811_00001_00001_1547794056378&filename=seeds_rule_1968.pdf&type=rule), especially Rule 14's class terminology and related certification regulations. Rule text and 2013 stages must not be silently conflated.
+4. **Proposed Seeds Bill, 2025** — [Indian Council of Agricultural Research draft](https://www.icar.org.in/sites/default/files/Circulars/SeedsBill_12112025.pdf). A proposal **is not enacted legislation**. [Press Information Bureau government communication](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308922&lang=1&reg=6) from 10 September 2026 documents ongoing consideration; this does not establish parliamentary enactment.
+
+## Current-law decision
+- **Verified:** original 2013 technical requirements at pinpoint printed pages, plus the original 1966 Act and 1968 Rules exist.
+- **Not independently proven:** later government notifications, crop/variety amendments, current Indian crop-specific thresholds, state certification implementation, litigation, exact effective dates, and statutory status of subsequently proposed rules.
+- **Disposition:** every India record explicitly says historical 2013; `effective_from` and `effective_to` remain null rather than guessed.
+- **Priority investigation:** original Gazette notification index, Central Seed Certification Board amendments, notified species/variety lists, official state seed-certification authority current rules, and subsequent parliamentary Acts.
