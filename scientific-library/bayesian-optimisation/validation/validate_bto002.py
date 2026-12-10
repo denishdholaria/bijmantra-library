@@ -127,6 +127,7 @@ def validate_all(bundle, vocabulary, snapshot):
     ensure(obj["experimental_unit"]==campaign["independent_unit_kind"],"objective unit mismatch")
     for o in observations.values():
         ensure(o["provenance"]["source_id"] in sources,"missing measurement provenance")
+        ensure(parse_time(o["provenance"]["recorded_at"])>=parse_time(o["observed_at"]),"measurement recorded before observation")
         check_ref(o["variable_ref"],variable_map,"observation variable")
         var=variable_map[o["variable_ref"]["id"]]
         ensure(o["culture_stage"]==var["culture_stage"]==campaign["culture_stage"],"variable/campaign stage mismatch")

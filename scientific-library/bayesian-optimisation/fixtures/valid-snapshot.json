@@ -17,7 +17,7 @@
   "frozen_at": "2027-01-08T12:00:00Z",
   "cutoff_at": "2027-01-08T00:00:00Z",
   "hash_profile": "bto-python-json-v0.1",
-  "records_sha256": "c35f1edca6d709235ea17ea4c2daab66c7c005c3147bb8548f42b35b85d7dca5",
+  "records_sha256": "69eae35cecf6d351fdfae80cfd3eff0f9b3b5e6475e106ed6a2fe5f7f14c9eae",
   "record_refs": [
     {
       "observation_id": "bto-obs-control-1",
