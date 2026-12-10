@@ -1,0 +1,10 @@
+# Physical purity and other seed determination
+**Authority leads:** ISTA Rules Chapters 3/4 ([issuer portal](https://www.seedtest.org/en/publications/international-rules-seed-testing.html)), [ISTA purity committee FAQ](https://www.seedtest.org/en/technical-committees/purity-committee/faq-purity-committee.html), 2027 Chapter 2 [Table 2C](https://www.seedtest.org/api/rm/DCXYXRUPCN2J77H/ista-rules-2027-02-sampling-web.pdf).
+
+**Physical purity** describes the separated components of a seed working sample (pure seed, other seeds, inert material) according to *the method's definitions*. This is a mass-based analytical determination where prescribed. **Varietal/genetic purity** describes identity and conformity to a named cultivar/hybrid: not the same analyte, and not inferable from physical purity.
+
+**Other seed determination** is conceptually a search/count for other taxa in a larger or specifically prescribed sample, potentially expressed as counts per tested mass instead of weight percent. The original 2027 sampling Chapter 2 §2.5.2.1 describes purity sample sizing on approximately 2,500 seeds and other-seed sample weights approximately ten times the purity working mass up to 1,000 g; Table 2C provides taxon-specific values. Method-specific exceptions must be read before execution. A percentage cannot be relabelled as a number of undesirable seeds per mass.
+
+**Reproducibility data needed:** lot/sample lineage, taxon identity, seed unit definition, treatment/coating, selected working mass, separation rules (including broken or damaged seeds), weighing resolution, counted other species, balance traceability, calculation, rounding, the authorized nomenclature and report fields. Current Chapters 3 and 4 complete text was **not** read; no exact component fraction, rounding operator or 'trace' threshold is promoted as a binding rule. The [committee FAQ](https://www.seedtest.org/en/technical-committees/purity-committee/faq-purity-committee.html) offers explanatory guidance but is not replacement for the controlled edition.
+
+Avoid presenting an ISTA purity % as proof of hybrid genetic identity, absence of quarantine organisms, or certification.
