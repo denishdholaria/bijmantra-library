@@ -2071,7 +2071,10 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M001",
+        "GSS003-M002"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2095,7 +2098,10 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M003",
+        "GSS003-M014"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2119,7 +2125,10 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M002",
+        "GSS003-M015"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2143,7 +2152,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M004"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2167,7 +2178,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M003"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2191,7 +2204,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M003"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2215,7 +2230,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M010"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2239,7 +2256,10 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M013",
+        "GSS003-M013"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2263,7 +2283,9 @@
       "production_system": "conventional paddy",
       "seed_class": "Foundation Seed / Certified Seed",
       "characteristic": "minimum germination",
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS002-INDIA-005"
+      ],
       "operator": "at_least",
       "numeric_value": 80,
       "unit": "percent",
@@ -2287,7 +2309,9 @@
       "production_system": "conventional wheat",
       "seed_class": "Foundation / Certified",
       "characteristic": "minimum germination",
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS002-INDIA-015"
+      ],
       "operator": "at_least",
       "numeric_value": 85,
       "unit": "percent",
@@ -2311,7 +2335,9 @@
       "production_system": "final hybrid maize Certified Seed",
       "seed_class": "Certified hybrid",
       "characteristic": "minimum germination",
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS002-INDIA-023"
+      ],
       "operator": "at_least",
       "numeric_value": 90,
       "unit": "percent",
@@ -2335,7 +2361,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M002"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2359,7 +2387,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M002"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2383,7 +2413,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M002"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -2407,7 +2439,9 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS003-M002"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
@@ -4043,7 +4077,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4067,7 +4101,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4091,7 +4125,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4163,7 +4197,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4211,7 +4245,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4283,7 +4317,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4307,7 +4341,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4331,7 +4365,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4355,7 +4389,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4379,7 +4413,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4403,7 +4437,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -4427,7 +4461,7 @@
       "original_evidence_state": "original-provision-inspected",
       "current_legal_state": "NOT established as December 2026 universally operative; see source version register",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -5717,7 +5751,7 @@
       "original_evidence_state": "source-located historical candidate",
       "current_legal_state": "unresolved",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -5734,14 +5768,16 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [
+        "GSS006-P-COT-XCM"
+      ],
       "operator": null,
       "numeric_value": null,
       "unit": null,
       "original_evidence_state": "candidate",
       "current_legal_state": "unresolved",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -5758,14 +5794,14 @@
       "production_system": null,
       "seed_class": null,
       "characteristic": null,
-      "comparison_refs": null,
+      "comparison_refs": [],
       "operator": null,
       "numeric_value": null,
       "unit": null,
       "original_evidence_state": "candidate",
       "current_legal_state": "unresolved",
       "rights_state": "unresolved",
-      "independent_audit_state": "not_independently_rechecked",
+      "independent_audit_state": "historical_original_passage_reexamined_specialist_review_pending",
       "publication_authorisation": false
     },
     {
@@ -6030,5 +6066,7 @@
     "GSS-004": 59,
     "GSS-005": 65,
     "GSS-006": 23
-  }
+  },
+  "audited_historical_passage_count": 15,
+  "reference_rule": "Resolve within original claim identifiers; any ambiguity must be disambiguated by mission, file and source edition; this is not a verification of legal or method identity."
 }
