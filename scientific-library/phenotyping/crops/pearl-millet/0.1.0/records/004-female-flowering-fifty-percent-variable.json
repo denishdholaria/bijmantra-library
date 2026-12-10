@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "female-flowering-fifty-percent-variable",
+  "label": "Days to 50 percent female flowering observation variable",
+  "definition": "Candidate trait-method-scale combination for Days to 50 percent female flowering; no official ontology identity or cross-crop equivalence is claimed.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.17, 4.2.4",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "flowering",
+    "anatomy": "main spike"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90100001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90100001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90100001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence",
+    "study_parameters_pending": [
+      "emergence day zero",
+      "plot eligible denominator",
+      "visit frequency and threshold interval censoring"
+    ]
+  }
+}

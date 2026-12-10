@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "grain-zinc-by-xray-fluorescence-method",
+  "label": "Grain zinc concentration by energy dispersive X-ray fluorescence method",
+  "definition": "Source-associated observation method: Measure pearl millet grain zinc by the source-mentioned X-Supreme 8000 spectrometer, preserving zinc-specific reference materials and calibration uncertainties.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000011"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "postharvest analytical sample",
+    "anatomy": "grain"
+  },
+  "details": {
+    "procedure": "Measure pearl millet grain zinc by the source-mentioned X-Supreme 8000 spectrometer, preserving zinc-specific reference materials and calibration uncertainties.",
+    "sampling_unit": "prepared laboratory grain sample",
+    "assumptions": [
+      "grain preparation",
+      "dry matter basis",
+      "zinc reference standards",
+      "calibration and detection limits",
+      "replicate scans"
+    ]
+  }
+}

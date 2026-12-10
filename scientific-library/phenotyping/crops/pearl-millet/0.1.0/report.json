@@ -1,0 +1,47 @@
+{
+  "mission_id": "010-pearl-millet",
+  "crop": "Pearl millet",
+  "status": "candidate",
+  "sources_checked": 16,
+  "records_candidate": 53,
+  "coverage_domains": [
+    "reproductive-phenology",
+    "plant-morphology",
+    "early-vigour",
+    "tillering",
+    "panicle-architecture",
+    "grain-morphology",
+    "grain-micronutrients",
+    "drought-adaptation",
+    "hybrid-reproductive-biology",
+    "disease-response",
+    "grain-productivity",
+    "stress-physiology"
+  ],
+  "unresolved": [
+    "1981 edition primary descriptor crosswalk, 2009 key descriptors",
+    "Individual official Crop Ontology CO_327 trait/method/scale IDs and versions",
+    "Restricted 1981 infector-row downy mildew method and denominator",
+    "Original pollen viability and stigma receptivity assays",
+    "Detailed grain iron/zinc calibration and contamination control",
+    "Matched drought trial environment and PNHI harvest moisture context",
+    "Quantitative yield and forage original harvest methods",
+    "Independent experimental and scientific review",
+    "2026 Indian variety guideline amendment applicability"
+  ],
+  "licence_blocks": [
+    "No independent original manual, analytical study or ontology data redistribution rights clearance; cite links, not wholesale protected text."
+  ],
+  "method_conflicts": [
+    "Main-spike stigma emergence is not male pollen shedding, stigma receptivity or fertilization.",
+    "PNHI grain-to-panicle fraction is not whole-plant harvest index or genotype drought tolerance.",
+    "Disease susceptibility ordinal code is not equivalent to counted downy mildew incidence or resistance.",
+    "Instrumentally measured iron and zinc concentrations do not imply bioavailability or intermethod equivalence.",
+    "Identical labels across maize and sorghum do not establish observation-variable equivalence."
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Pending repository continuous integration after candidate push. No independent experimental validation."
+  }
+}

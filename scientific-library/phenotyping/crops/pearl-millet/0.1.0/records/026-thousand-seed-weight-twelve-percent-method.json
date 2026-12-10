@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "thousand-seed-weight-twelve-percent-method",
+  "label": "Thousand-seed mass at 12 percent moisture method",
+  "definition": "Source-associated observation method: Weigh a counted subsample of 1000 pearl millet seeds on a 12 percent grain-moisture basis; retain raw sample moisture and reference method.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.20, 4.4.5",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "harvested dry seed",
+    "anatomy": "grain"
+  },
+  "details": {
+    "procedure": "Weigh a counted subsample of 1000 pearl millet seeds on a 12 percent grain-moisture basis; retain raw sample moisture and reference method.",
+    "sampling_unit": "1000-grain laboratory sample",
+    "assumptions": [
+      "moisture testing method",
+      "grain cleaning",
+      "balance calibration",
+      "replicate sample count"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "a1-male-sterility-restoration-method",
+  "label": "A1 cytoplasmic male sterility restoration response method",
+  "definition": "Source-associated observation method: In an A1 cytoplasmic male sterility tester cross, classify the progeny at harvest using the original four restoration-response categories.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.18, 4.2.8",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "harvest",
+    "anatomy": "reproductive progeny"
+  },
+  "details": {
+    "procedure": "In an A1 cytoplasmic male sterility tester cross, classify the progeny at harvest using the original four restoration-response categories.",
+    "sampling_unit": "specified tester-cross progeny",
+    "assumptions": [
+      "male-sterile cytoplasm confirmation",
+      "tester progeny sample size",
+      "fertility assessment criterion"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000033",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "panicle-harvest-index",
+  "label": "Panicle harvest index under drought",
+  "definition": "Ratio of harvested grain mass to total harvested panicle mass for a comparable trial plot, a grain-allocation rather than whole-plant yield index.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Vadez et al. 2012, section drought resistance index and relationship to panicle harvest index",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "harvest under defined stress",
+    "anatomy": "grain and panicle biomass"
+  },
+  "details": {
+    "trait_domains": [
+      "drought-adaptation"
+    ],
+    "research_purposes": [
+      "germplasm characterization and research design"
+    ],
+    "documentation_level": "D2"
+  }
+}

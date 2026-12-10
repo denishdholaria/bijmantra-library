@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "plant-height-at-dough",
+  "label": "Plant height to spike tip at dough",
+  "definition": "Distance from ground to spike tip at the dough stage in pearl millet.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.13, 4.1.1",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "dough stage",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "plant-morphology"
+    ],
+    "research_purposes": [
+      "germplasm characterization and research design"
+    ],
+    "documentation_level": "D2"
+  }
+}

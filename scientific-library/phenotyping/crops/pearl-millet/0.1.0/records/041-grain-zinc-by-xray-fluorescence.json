@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000041",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "grain-zinc-by-xray-fluorescence",
+  "label": "Grain zinc concentration by energy dispersive X-ray fluorescence",
+  "definition": "Mass of zinc per unit pearl millet grain mass determined through source-specific X-ray fluorescence analysis.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000011"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "postharvest analytical sample",
+    "anatomy": "grain"
+  },
+  "details": {
+    "trait_domains": [
+      "grain-micronutrients"
+    ],
+    "research_purposes": [
+      "germplasm characterization and research design"
+    ],
+    "documentation_level": "D2"
+  }
+}

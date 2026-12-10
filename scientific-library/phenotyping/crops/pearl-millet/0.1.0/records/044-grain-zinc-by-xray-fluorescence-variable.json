@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000044",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "grain-zinc-by-xray-fluorescence-variable",
+  "label": "Grain zinc concentration by energy dispersive X-ray fluorescence observation variable",
+  "definition": "Candidate trait-method-scale combination for Grain zinc concentration by energy dispersive X-ray fluorescence; no official ontology identity or cross-crop equivalence is claimed.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000011"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "postharvest analytical sample",
+    "anatomy": "grain"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90100001-0000-4000-8000-000000000041",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90100001-0000-4000-8000-000000000042",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90100001-0000-4000-8000-000000000043",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence",
+    "study_parameters_pending": [
+      "grain preparation",
+      "dry matter basis",
+      "zinc reference standards",
+      "calibration and detection limits",
+      "replicate scans"
+    ]
+  }
+}

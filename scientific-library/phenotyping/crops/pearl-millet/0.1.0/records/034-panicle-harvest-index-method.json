@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "panicle-harvest-index-method",
+  "label": "Panicle harvest index under drought method",
+  "definition": "Source-associated observation method: For each matched plot, quantify harvested grain yield and total panicle yield on a common area and mass basis, and derive the grain-to-panicle fraction.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Vadez et al. 2012, section drought resistance index and relationship to panicle harvest index",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "harvest under defined stress",
+    "anatomy": "grain and panicle biomass"
+  },
+  "details": {
+    "procedure": "For each matched plot, quantify harvested grain yield and total panicle yield on a common area and mass basis, and derive the grain-to-panicle fraction.",
+    "sampling_unit": "replicated trial plot",
+    "assumptions": [
+      "grain and panicle dry mass basis",
+      "plot harvest net area",
+      "nongrain spike material",
+      "zero denominator policy"
+    ]
+  }
+}

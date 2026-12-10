@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "maximum-spike-thickness-scale",
+  "label": "Maximum spike thickness excluding bristles scale",
+  "definition": "Measurement scale for this particular pearl millet method: Maximum spike diameter excluding bristles in millimetres",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 010 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 descriptor, printed p.18, 4.3.2",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "dough stage",
+    "anatomy": "spike"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Maximum spike diameter excluding bristles in millimetres",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}
