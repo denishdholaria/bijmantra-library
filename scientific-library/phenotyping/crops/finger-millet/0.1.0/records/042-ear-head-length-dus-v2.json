@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000042",
+  "version": 2,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-head-length-dus",
+  "label": "Ear-head length in Indian DUS test",
+  "definition": "Indian distinctness, uniformity and stability guideline characteristic 14: measure ear-head length from thumb-finger base to the tip of the longest finger, not the individual finger length from its own base to tip (characteristic 15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Original Indian official finger millet DUS guideline Section VIII illustration characteristic 14, Section VII characteristic 14 stage 67; current regulatory edition unverified",
+    "source_release": "edition-unverified"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "whole ear/head",
+    "stage": "stage 67"
+  },
+  "details": {
+    "trait_domains": [
+      "panicle-architecture"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  },
+  "predecessor": {
+    "id": "91100001-0000-4000-8000-000000000042",
+    "version": 1
+  }
+}
