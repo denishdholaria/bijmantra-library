@@ -19,8 +19,8 @@
 | All readiness independent approvals and publication approvals equal zero | **Pass** |
 | Null/unverified current effect not interpreted as current law | **Pass at explicit review-state level; national original amendment completeness not established** |
 | No cross-country equivalence is authorised by internal audit | **Pass at audit-governance level** |
-| No original predecessor candidate files overwritten | **To confirm against final GitHub compare** |
-| Final change path isolation and draft PR base | **To confirm in final repository compare and pull-request response** |
+| No original predecessor candidate files overwritten | **Pass — 29 additions, 0 modified predecessor files** |
+| Final change path isolation and draft PR base | **Pass — all 29 files under GSS-007 only; compare GSS-006 to GSS-007: ahead 10, behind 0**; draft PR metadata to be verified after opening |
 
 The validation was repeated against committed branch evidence files after the last evidence update. It checks internal consistency and reference identity **within extracted structured fields**, not all free-text mentions or current legal authenticity of each original claim. It does **not** supply external reviewers, laboratory test results, original-language legal opinions, commercial source-use permissions or professional regulatory clearance.
 
@@ -34,3 +34,7 @@ The validation was repeated against committed branch evidence files after the la
 - The audit deliberately makes **zero** independent human signature or publication authorisation claims.
 
 Only an authenticated expert reviewer can resolve these deficiencies for a proposed immutable version. No code was run against physical seed-testing equipment or any production application.
+
+## Final source-control integrity
+
+GitHub's direct compare at final inspection returned **29 added files**, no deletions or modified predecessor entries, **10 commits ahead, 0 behind** against exact frozen GSS-006 baseline `5fde27b39fefcb824829f696f2a9abb69eb9c3c2`. Every change is confined to `scientific-library/seed-standards/missions/gss-007/`. The GSS-006 remote branch was rechecked and remained at that baseline. No original GSS-001–006, phenotyping, Bayesian, governance or production code was edited. No independent reviewer approval or merge occurred.
