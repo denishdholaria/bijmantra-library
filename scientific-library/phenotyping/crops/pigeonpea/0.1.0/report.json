@@ -37,8 +37,8 @@
     "Crop Ontology vigour 1-5 is not identical to 1993 3/5/7 vigour"
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Not yet verified by the repository validation workflow. Do not interpret candidate status as scientific approval."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions push workflow 48508046021 on commit 2c21e8b588985e16bf14fa3456adc17b5adda0b9: successful. Its scientific-library validator and independent Python unit/mutation test step passed. These checks establish only schema/structural semantics, NOT biological method reproducibility, original-source rights, regulator approval or publication status. Latest documentation-only commit requires its own workflow result."
   }
 }
