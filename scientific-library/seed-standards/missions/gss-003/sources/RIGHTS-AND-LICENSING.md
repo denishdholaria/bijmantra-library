@@ -1,0 +1,7 @@
+# Rights, access, and redistribution gate
+- ISTA publishes selected 2027 chapters openly, yet [rules access](https://www.seedtest.org/en/publications/international-rules-seed-testing.html) distinguishes full or chapter-specific paid/subscription materials. Public access alone does **not** grant broad reprint, translation, large-scale table extraction, or commercial product ingestion rights. Publisher rights decision outstanding.
+- AOSA [2026 commercial rulebook](https://analyzeseeds.com/2026rules-vol1) imposes purchase/copy licensing. Free [sampling references](https://analyzeseeds.com/rules) should still be assessed for reuse restrictions; 'species without rules' dataset is expressly non-official.
+- CFIA's [regulatory overview](https://inspection.canada.ca/en/plant-health/seeds/seed-testing-and-grading/sampling-and-testing) is public information; licensing, database extraction and third-party manuals require separate checks.
+- Indian original 2013 government manual was treated in GSS-001 and GSS-002 as **historical primary evidence**; the project owner supplied source material, but a copy is **not** committed. Commercial reuse and current law remain undecided.
+- This mission uses small, fact-oriented research candidates and bibliographic links, **not** an official technical standard reproduction.
+- Editorial/legal rights review, scientist validation, issuer editions and allowed distribution must be resolved independently before promotion; no licence or accreditation is granted by repository checks.

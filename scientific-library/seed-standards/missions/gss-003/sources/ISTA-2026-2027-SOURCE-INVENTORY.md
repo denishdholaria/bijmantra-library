@@ -1,0 +1,21 @@
+# ISTA 2026–2027 edition and method inventory
+Research date **2026-12-10**. ISTA = International Seed Testing Association. Chapter availability below is **observed**, not a guarantee for every member or jurisdiction.
+
+| Record | Original publication / locator | Effective | Verified scope | Access as checked |
+|---|---|---|---|---|
+| ISTA-2026-02 | [International Rules 2026, Chapter 2: Sampling](https://www.seedtest.org/api/rm/78H988G6M29D8Q9/ista-rules-2026-02-sampling-web.pdf) | 2026-01-01 | 2.1–2.9, Table 2C lot/sample sizes | Original free public technical chapter; its 2026 table text obtainable, but page-image rendering in this research session was incomplete; independent table-row page check required |
+| ISTA-2026-01 | [Rules portal](https://www.seedtest.org/en/publications/international-rules-seed-testing.html); 2026 certificate chapter historical publisher link | 2026-01-01 | certificate framework | Chapter identified; 2026 original complete text not fully independently re-inspected |
+| ISTA-2027-INTRO | [2027 Introduction](https://www.seedtest.org/api/rm/33ED4233M7RZ9MM/ista-rules-2027-00-introduction-web.pdf) p. I-1 | **2027-01-01, future** | 19 chapters; 17 technical test chapters; methods validated through ISTA programmes | Full original public section inspected |
+| ISTA-2027-CH1 | [2027 Chapter 1](https://www.seedtest.org/api/rm/32Q4KU2938UCV9P/ista-rules-2027-01-certificates-web.pdf) pp. 1-1 onward, §§1.1–1.5 | **future** | orange lot vs blue sample certificates, reporting responsibilities | Full original free public chapter inspected |
+| ISTA-2027-CH2 | [2027 Chapter 2](https://www.seedtest.org/api/rm/DCXYXRUPCN2J77H/ista-rules-2027-02-sampling-web.pdf) §§2.1–2.9; Table 2C pp. 2-22/27/34/35 | **future** | lot/sample definitions, heterogeneity, collection, sample weights | Full original free public chapter inspected, selected rows visually verified |
+| ISTA-2027-CH7 | [2027 Chapter 7](https://www.seedtest.org/api/rm/6645HK9DF2X5J69/ista-rules-2027-07-seedhealth-web.pdf) pp. 7-1–7-6, Table 7A | **future** | seed health testing framework, named method scope and reporting | Full original free public chapter inspected; not the individual method sheets |
+| ISTA-2027-CHANGE | [Official 2027 change preface](https://www.seedtest.org/api/rm/Y28FKRFZR5ND3M4/ista-rules-2027-preface-en-final.pdf) pp. xiii–xvi | **future** | publication-version change log | Original public four-page preface inspected |
+| ISTA-2026/27-OTHER | [Rules portal](https://www.seedtest.org/en/publications/international-rules-seed-testing.html) Chapters 3,4,5,6,9,15 | edition-specific | purity, other seeds, germination, tetrazolium, moisture, vigour | Complete technical rule texts **not inspected**; chapter titles, committee guidance and edition changes only |
+
+## Edition delta, *not currently operative*
+The 2027 preface records: Chapter 2 clarification of sampling units and shipping cartons; Chapter 5 alternating-temperature clarification, new sunflower ethephon option, replicate retesting and added tolerance tables; Chapter 6 tetrazolium solution quality check and soybean staining method; Chapter 7 new cereal *Fusarium* method 7-035; Chapter 9 moisture tolerance and oven-method reporting clarifications; Chapter 15 onion radicle emergence and validated cold test for maize. Refer to [preface](https://www.seedtest.org/api/rm/Y28FKRFZR5ND3M4/ista-rules-2027-preface-en-final.pdf) pp. xiv–xvi. These are **change summaries**, not procedural instructions, and **must not be backdated to 2026**.
+
+The 2027 seed-health Table 7A's “Date approved 2027” metadata must not be used to imply that *all* similarly numbered methods were first introduced in 2027: distinguish listing edition from change-log additions.
+
+## Licence / source control
+The [publisher access page](https://www.seedtest.org/en/publications/international-rules-seed-testing.html) offers subscription or chapter purchases and identifies a subset of free chapters. Link to original documents; avoid copying full chapters, large normative tables, figures or software implementations of restricted rule text. Exact publication date (distinct from effective date) was not independently confirmed for every chapter. Refer to rights register.

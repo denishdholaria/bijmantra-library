@@ -1,0 +1,10 @@
+# Viability and vigour — separate biological questions
+**Sources:** ISTA Chapter 6 tetrazolium and Chapter 15 vigour (edition control via [Rules portal](https://www.seedtest.org/en/publications/international-rules-seed-testing.html)), [ISTA vigour committee](https://www.seedtest.org/en/technical-committees/vigour-committee/VIG.html) and [2027 change preface](https://www.seedtest.org/api/rm/Y28FKRFZR5ND3M4/ista-rules-2027-preface-en-final.pdf).
+
+**Viability** concerns living seed tissue's capacity to remain alive, which may be assessed with a validated tetrazolium staining procedure with species-specific dissection and interpretation. A positive viability category is **not** automatically a normal seedling count or a guarantee of field establishment. Full Chapter 6 species-specific staining, slicing and interpretation were not obtained.
+
+**Vigour** concerns performance-related differences among viable seed lots under specified tests or stressful conditions, potentially distinguishing lots with similar standard germination. The ISTA vigour committee describes developed method families: accelerated ageing, electrical conductivity, controlled deterioration and radicle emergence, with restricted species applicability. Its page identifies *Zea mays* as a radicle-emergence species; a public ISTA laboratory accreditation scope also lists *Triticum aestivum*, but a laboratory scope page is not a substitute for the actual relevant edition's method table.
+
+**2027 future changes:** official preface lists an added maize cold-test method (Chapter 15 §15.8.6), onion radicle-emergence scope and a soybean criterion clarification, plus new soybean tetrazolium method in Chapter 6. Cold testing **cannot be claimed** as 2026-current ISTA standardized merely from this future change log.
+
+Reproducibility metadata needs species, protocol, stress/soak conditions, sample count, replicate layout, test duration, evaluation endpoint and reporting unit. Not all widely used research assays are official ISTA methods. No field emergence prediction formula or transfer across species is inferred.
