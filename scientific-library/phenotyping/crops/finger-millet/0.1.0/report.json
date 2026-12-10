@@ -40,8 +40,8 @@
     "Drought exposure, leaf physiological response, and genotype tolerance must be separately measured."
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Mission 013 append-only correction pack compiled: 71 candidate records and 15 sources. Validation must be confirmed from the current commit's GitHub Actions results; no scientific or publication approvals."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions scientific library validation succeeded on source correction commit fc5a7bc3d5bf5c5840bb36023c6e02ca78f1516e, workflow push run 48527736262: validate.py and unittest discover both successful. These checks cover JSON Schema, identity, relationships and SHA-256 digests only; scientific and original-source experimental review, regulatory and redistribution approval remain blocked. The report-only follow-up commit must be checked separately."
   }
 }

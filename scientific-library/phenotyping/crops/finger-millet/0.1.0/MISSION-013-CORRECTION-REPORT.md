@@ -10,7 +10,7 @@ This is a bounded correction pack, not a general trait acquisition or original-f
 
 ## Required engineering validation
 
-Run `python scientific-library/phenotyping/validation/validate.py` and `python -m unittest discover -s scientific-library/phenotyping/validation -p 'test_*.py' -v` per `.github/workflows/foundation-validation.yml`. Actual result must be recorded from the commit's CI workflow, not assumed from this report. Review changes to lock digests, source provenance and all version pointers.
+Run `python scientific-library/phenotyping/validation/validate.py` and `python -m unittest discover -s scientific-library/phenotyping/validation -p 'test_*.py' -v` per `.github/workflows/foundation-validation.yml`. **Verified:** the GitHub Actions push workflow at source-correction commit `fc5a7bc3d5bf5c5840bb36023c6e02ca78f1516e`, run [48527736262](https://github.com/denishdholaria/bijmantra-library/actions/runs/48527736262), completed **successfully**. Both `validate.py` and the `unittest` discovery step completed with success. This result validates repository structure, record relationships and SHA-256 locks only; it does **not** validate biological methods or grant scientific, legal, rights or publication approval. Verify this final report-only commit's own workflow separately. Review changes to lock digests, source provenance and all version pointers.
 
 ## Independent gate
 
