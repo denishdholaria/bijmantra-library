@@ -39,8 +39,8 @@
     "Growing-degree-day anthesis variable versus day-after-planting observation"
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "PENDING: structural validator and negative regression workflow must run on the committed branch. Boolean flags intentionally false until confirmed. These checks never prove scientific correctness."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions run 48501679352 on commit e806e5d0b8a8ebb169f19332d3001967bfc97838 passed the existing foundation structural validator and adversarial unit suite. These flags indicate only schema, reference and software-invariant validation: NOT maize biological accuracy, independent experimental reproducibility, regulatory interpretation, source-rights clearance or scientific publication approval. Any later head must pass its own workflow."
   }
 }
