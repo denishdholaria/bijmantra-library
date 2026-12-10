@@ -6,6 +6,8 @@ on:
     paths:
       - "scientific-library/**"
       - ".github/workflows/foundation-validation.yml"
+permissions:
+  contents: read
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -17,3 +19,5 @@ jobs:
       - run: python -m pip install -r scientific-library/phenotyping/validation/requirements.txt
       - run: python scientific-library/phenotyping/validation/validate.py
       - run: python -m unittest discover -s scientific-library/phenotyping/validation -p 'test_*.py' -v
+      - name: Post-merge integrity checker (Mission 018, read-only)
+        run: python scientific-library/phenotyping/reports/postmerge-integrity-018/check_postmerge.py --out /tmp/postmerge-inventory.json
