@@ -20,3 +20,11 @@ The tests independently check generalized least squares and restricted-likelihoo
 
 ## Explicit limitations
 This is a parametric quadratic mixed-effects reference, **not** a hierarchical Gaussian-process implementation. A Gaussian process (GP) with treatment-response kernel plus batch/donor kernels remains an exploratory candidate, not a supported predictive interface. There is no validated length-scale/kernel selection, heteroscedastic residual model, repeated-measures model, nested explant model or statistically defensible claim of variance recovery from few independent groups. No experimental control has been randomized by this software. Model selection, uncertainty calibration and laboratory efficacy remain independent gates.
+
+
+## Hierarchical Gaussian-process candidate — mathematical investigation only
+A prospective *separate* GP treatment-response term could use covariance
+
+K_ij = k_Matern-5/2(x_i,x_j) + s_batch^2 I[batch_i=batch_j] + s_donor^2 I[donor_i=donor_j] + s_residual^2 I[i=j].
+
+The treatment kernel captures smooth latent response similarity; the batch and donor kernels encode observational correlation. Predictive uncertainty for a new batch/donor differs from a future vessel in an already observed group. Kernel amplitude, treatment length scales, random-effect variances and treatment noise can be weakly confounded, especially where treatments do not cross batches. Gaussian-process hyperparameters have **not** been fitted or independently validated for this candidate; BTO-006 therefore deliberately restricts the executable reference to a quadratic mixed-effects baseline, and rejects GP-based acquisition claims.
