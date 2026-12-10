@@ -1,0 +1,34 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0290001-0000-4000-8000-000000000015",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-soybean-m029",
+ "local_code": "hundred-seed-weight-1984-scale",
+ "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) \u2014 scale",
+ "definition": "Absolute values in g normally measured at 13-15% moisture content.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0290000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 029 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.3.6, printed p.30",
+  "source_release": "1984"
+ },
+ "scope": {
+  "taxon": "Glycine max (L.) Merr."
+ },
+ "details": {
+  "scale_type": "continuous",
+  "value_domain": {
+   "description": "Absolute values in g normally measured at 13-15% moisture content.",
+   "minimum": 0
+  },
+  "unit": "g"
+ }
+}

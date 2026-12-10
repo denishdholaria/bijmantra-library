@@ -1,0 +1,43 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0290001-0000-4000-8000-000000000012",
+ "version": 1,
+ "kind": "variable",
+ "namespace": "bm-soybean-m029",
+ "local_code": "stem-determination-1984-variable",
+ "label": "Stem determination (soybean, IBPGR 1984) \u2014 variable",
+ "definition": "Source-specific combination of trait, method and scale: Stem determination (soybean, IBPGR 1984).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0290000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 029 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.1.1, printed p.28",
+  "source_release": "1984"
+ },
+ "scope": {
+  "taxon": "Glycine max (L.) Merr."
+ },
+ "details": {
+  "trait_ref": {
+   "id": "f0290001-0000-4000-8000-000000000009",
+   "version": 1
+  },
+  "method_ref": {
+   "id": "f0290001-0000-4000-8000-000000000010",
+   "version": 1
+  },
+  "scale_ref": {
+   "id": "f0290001-0000-4000-8000-000000000011",
+   "version": 1
+  },
+  "documentation_level": "D2",
+  "experimental_verification": "none",
+  "comparability": "insufficient evidence"
+ }
+}

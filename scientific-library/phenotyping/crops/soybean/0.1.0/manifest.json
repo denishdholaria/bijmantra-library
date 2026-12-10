@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-soybean-m029",
+ "version": "0.1.0",
+ "crop": "Soybean",
+ "taxon_scientific_name": "Glycine max (L.) Merr.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 029 original-source acquisition",
+ "record_files": [
+  "records/01-days-to-flowering-r1-1984-trait.json",
+  "records/02-days-to-flowering-r1-1984-method.json",
+  "records/03-days-to-flowering-r1-1984-scale.json",
+  "records/04-days-to-flowering-r1-1984-variable.json",
+  "records/05-plant-height-at-r1-1984-trait.json",
+  "records/06-plant-height-at-r1-1984-method.json",
+  "records/07-plant-height-at-r1-1984-scale.json",
+  "records/08-plant-height-at-r1-1984-variable.json",
+  "records/09-stem-determination-1984-trait.json",
+  "records/10-stem-determination-1984-method.json",
+  "records/11-stem-determination-1984-scale.json",
+  "records/12-stem-determination-1984-variable.json",
+  "records/13-hundred-seed-weight-1984-trait.json",
+  "records/14-hundred-seed-weight-1984-method.json",
+  "records/15-hundred-seed-weight-1984-scale.json",
+  "records/16-hundred-seed-weight-1984-variable.json"
+ ],
+ "source_files": [
+  "sources/ibpgr1984.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}

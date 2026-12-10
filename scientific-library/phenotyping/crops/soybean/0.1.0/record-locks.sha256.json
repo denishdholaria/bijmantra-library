@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-flowering-r1-1984-trait.json": "aa1d01fb7fe9b62e7a0a6a5102eb70a0fc95d91848f2776a58901208b9130e58",
+    "records/02-days-to-flowering-r1-1984-method.json": "63138f1bf56c756fbd8b9761988e27380b094f4a35b0810d8f1e2f9cb9e99286",
+    "records/03-days-to-flowering-r1-1984-scale.json": "7780670b3e32ac421e73ec48126149bbad0b60792158bdf8e4396f017c1ee57f",
+    "records/04-days-to-flowering-r1-1984-variable.json": "8d28d9195dc770ef6edcbdcdf7e78fe0ed4407effd7173661e6e30155bd728c0",
+    "records/05-plant-height-at-r1-1984-trait.json": "4b6410b20520fdf558b0f35c5f2277f29bb3b6492e8948ff051e3dd8acaf1c8b",
+    "records/06-plant-height-at-r1-1984-method.json": "fc3f718751e989b6ae60886151762bbfb5436c818ef274405e4c97391a554915",
+    "records/07-plant-height-at-r1-1984-scale.json": "efe2da3fb14f9e81f64d8670e90f0f5381dfea4ed821f554bb197ce752def142",
+    "records/08-plant-height-at-r1-1984-variable.json": "2db2e25b1437dd5d0105aebdc823b412317b0aef82f12f19266cb55cb0a6204e",
+    "records/09-stem-determination-1984-trait.json": "97dfa690ff703be2a235f5c69287b982f1c8b16ec6f3021b47e53c6ff68f2538",
+    "records/10-stem-determination-1984-method.json": "26b98eacf55d1a49374d30b2700cb588532af2e54725531b4ab5e08f640f7f78",
+    "records/11-stem-determination-1984-scale.json": "9badf2203108906263894d48d4dc02006a6b8e0da18cf3bcdacdb7156a0e8239",
+    "records/12-stem-determination-1984-variable.json": "30ea94b4305e4a560bf4f5cf9f0fab99dfd9d182f07d05b91bbfa8a91f422b84",
+    "records/13-hundred-seed-weight-1984-trait.json": "08bcce43eb67fd599018fab93617e6a89356608d6059308e11aaa4d3e23d0195",
+    "records/14-hundred-seed-weight-1984-method.json": "691ed8d2aa1657643f38a09c47774022e486ff1ced33ad33907482a81c52c109",
+    "records/15-hundred-seed-weight-1984-scale.json": "7f182b3593c0dd8876e6e4a32e25ade90d1325b0083c76f01b2af4f4b515031e",
+    "records/16-hundred-seed-weight-1984-variable.json": "67004303343283779bab9911dadcdd18e262e6c0889b3eb31264ea6ed6c17f7f"
+  }
+}
