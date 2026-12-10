@@ -1,0 +1,9 @@
+# GSS-008 phytosanitary limits — C004, C008, C011, C012
+
+The International Plant Protection Convention (IPPC) has an adopted **International Standard for Phytosanitary Measures (ISPM) 38** on international seed movement. Its proposed systems-approach Annex is a **separate draft** under topic 2018-009, labelled second/subsequent consultation in 29 April 2025 topic status: https://www.ippc.int/en/core-activities/standards-setting/list-topics-ippc-standards/design-and-use-of-systems-approaches-for-phytosanitary-certification-of-seeds-annex-to-ispm-38-international-movement-of-seeds-11/. No later adoption notice established; do not invent an adopted annex obligation.
+
+**Delinting purposes:** Brazil 2013 Annex I delinted marketing seed is a processing/commercial category. The 2024-hosted India quarantine Schedule V restricted seed pathway contains historically different acid-delinting conditions. Mechanical versus acid delinting, pest-risk mitigation, independently demonstrated pest reduction, an approved treatment and live importing authority recognition are **not synonyms**.
+
+**Plant pathology:** original cotton bacterial blight pathogen and historical strain qualifiers must not silently become unverified modern nomenclature. Seed-associated, seed-borne, seed-transmitted, infected and regulated import pest are distinct. Conflicting maize seed transmission studies require actual experimental infection/propagation designs; no inferred biological equivalence or pest catalogue expansion.
+
+**Four trade examples:** `GSS006-TRADE-1` to `GSS006-TRADE-4` all remain `trade_eligibility=unverified`. Require importing-country National Plant Protection Organization official source, exporter/origin, taxon, intended use, specific pests, permit/certificate conditions, treatment efficacy/recognition and date. This dossier does **not** authorize any import/export transaction.

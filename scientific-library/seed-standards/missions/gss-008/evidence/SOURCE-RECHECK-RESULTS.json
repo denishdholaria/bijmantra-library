@@ -1,0 +1,135 @@
+{
+  "schema": "gss008-original-source-rechecks-v1",
+  "records": [
+    {
+      "id": "2013_IN_COT_FIELD",
+      "source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "locator": "2013 printed p.141, PDF 0-based page 140",
+      "access_level": "visual-original-inspected",
+      "conclusion": "Certified off-types 0.50%, grow-out 90%, 400 plants and rejection 44/400; additional off-type qualifier",
+      "related_findings": [
+        "GSS007-C002",
+        "GSS007-C003"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "2013_IN_COT_GERM",
+      "source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "locator": "2013 printed p.142, PDF 0-based page 141",
+      "access_level": "visual-original-inspected",
+      "conclusion": "Foundation 65%, Certified 75% hybrid germination",
+      "related_findings": [
+        "GSS007-C001"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "TNAU_COT_HY",
+      "source_url": "https://agritech.tnau.ac.in/seed_certification/seed_fibre_cotton%20hyb.html",
+      "locator": "Specific requirements and Seed Standards; webpage date unknown",
+      "access_level": "university-page-inspected",
+      "conclusion": "Certified off-types 0.20%, germination 65%",
+      "related_findings": [
+        "GSS007-C001",
+        "GSS007-C002"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "BR_IN45",
+      "source_url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/publicacoes-sementes-e-mudas/INN45de17desetembrode2013.pdf",
+      "locator": "2013 Annex I pp.1–2",
+      "access_level": "visual-original-inspected",
+      "conclusion": "70% Básica (note 15 qualified exception), 75% C1/C2, marketing delinted seed",
+      "related_findings": [
+        "GSS007-C006",
+        "GSS007-C011"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "BR_INDEX",
+      "source_url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/legislacao",
+      "locator": "Ministry legislation index IN45/2013",
+      "access_level": "ministry-portal-inspected",
+      "conclusion": "Original IN45 still listed; not complete legal currentness evidence",
+      "related_findings": [
+        "GSS007-C006"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "EU_COUNCIL",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/council-adopts-new-rules-to-modernise-eu-legislation-on-plant-reproductive-material/",
+      "locator": "7 Dec 2026 Next steps",
+      "access_level": "institutional-statement-inspected",
+      "conclusion": "Council first reading; further Parliament adoption and publication required; four-year application delay",
+      "related_findings": [
+        "GSS007-C005"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "IN_PQ_2026",
+      "source_url": "https://egazette.gov.in/WriteReadData/2026/276426.pdf",
+      "locator": "S.O.5093(E) §2, 16 Sep 2026",
+      "access_level": "gazette-text-inspected-screenshot-unavailable",
+      "conclusion": "Schedule VI Taxus only, amendment note lists changes after 2024; cotton unchanged status NOT determined",
+      "related_findings": [
+        "GSS007-C004"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "ISTA_PORTAL",
+      "source_url": "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+      "locator": "Publisher editions and access pages",
+      "access_level": "publisher-portal-inspected",
+      "conclusion": "2027 publication and purchase/subscription, some free chapters; full methods not reviewed",
+      "related_findings": [
+        "GSS007-C007",
+        "GSS007-C009"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    },
+    {
+      "id": "IPPC_DRAFT",
+      "source_url": "https://www.ippc.int/en/core-activities/standards-setting/list-topics-ippc-standards/design-and-use-of-systems-approaches-for-phytosanitary-certification-of-seeds-annex-to-ispm-38-international-movement-of-seeds-11/",
+      "locator": "Topic 2018-009 status dated 29 Apr 2025",
+      "access_level": "official-topic-page-inspected",
+      "conclusion": "Draft annex not authenticated as adopted",
+      "related_findings": [
+        "GSS007-C008"
+      ],
+      "checked_on": "2026-12-10",
+      "full_current_regulatory_coverage": false,
+      "independent_expert_approval": false,
+      "commercial_reuse_cleared": false
+    }
+  ]
+}

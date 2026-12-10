@@ -1,0 +1,35 @@
+{
+  "schema": "gss008-controlled-release-proposal-v1",
+  "created": "2026-12-10",
+  "status": "internal_proposal_only",
+  "parent_commit": "a242272cab482725c596ebbdbe8f394a8b12ee02",
+  "candidate_source_identifiers": [
+    "IN-IMSC-2013",
+    "DE-SAATV",
+    "BR-IN45-2013",
+    "EU-PRM"
+  ],
+  "candidate_record_categories": [
+    "authority identity",
+    "bibliographic metadata",
+    "dated source edition and locator",
+    "qualified historical observations",
+    "provenance-only relationships"
+  ],
+  "proposed_requirement_record_ids": [],
+  "publication_eligible_record_ids": [],
+  "publication_eligible_count": 0,
+  "source_rights_clearances": 0,
+  "independent_scientific_approvals": 0,
+  "independent_regulatory_approvals": 0,
+  "publication_approvals": 0,
+  "release_created": false,
+  "immutable_released_manifest": false,
+  "not_permitted": [
+    "current cotton certification criteria",
+    "current Brazil cotton limits",
+    "seed laboratory procedures and equivalence",
+    "trade eligibility determinations",
+    "licensed copyrighted tables"
+  ]
+}
