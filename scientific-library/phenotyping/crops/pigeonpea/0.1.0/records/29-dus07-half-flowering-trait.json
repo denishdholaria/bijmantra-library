@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000029",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "dus07-half-flowering-trait",
+  "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+  "definition": "Historical Indian variety-testing time-to-flowering class, threshold when at least half of plants each have one or more open flowers.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000903"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 guideline printed p. 4, characteristic 3; historical as amended 2026",
+    "source_release": "SG/07/2007"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "half of plants with an open flower"
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 3",
+    "release": "SG/07/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/gpigeon-pea.pdf"
+  },
+  "details": {
+    "trait_domains": [
+      "historical-regulatory-phenology"
+    ],
+    "research_purposes": [
+      "germplasm-characterization",
+      "source-edition-comparison",
+      "candidate-scientific-phenotyping"
+    ]
+  }
+}

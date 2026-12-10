@@ -1,0 +1,44 @@
+{
+  "mission_id": "007-pigeonpea-scientific-knowledge",
+  "crop": "Pigeonpea",
+  "status": "candidate",
+  "sources_checked": 9,
+  "records_candidate": 36,
+  "coverage_domains": [
+    "germplasm-characterization",
+    "plant-architecture",
+    "reproductive-phenology",
+    "seed-development",
+    "seed-quality",
+    "historical-indian-dus",
+    "ontological-variable-linkage",
+    "disease-screening",
+    "insect-pests",
+    "abiotic-stress",
+    "root-and-nodulation"
+  ],
+  "unresolved": [
+    "Full amended 2026 Indian pigeonpea DUS characteristic table not retrieved",
+    "Complete 1981-1993 descriptor crosswalk not yet exhaustive",
+    "1993 ten-pod / three-plant sampling allocation ambiguous",
+    "2007 historic DUS study replication number contradicts across sections",
+    "CO_341 immutable version and item-level reuse license not verified",
+    "Most disease, insect, root and abiotic stress techniques insufficient for D3",
+    "No independent method repeatability or between-environment calibration"
+  ],
+  "licence_blocks": [
+    "Source manuals, original complete descriptor rubrics and figures not cleared for full republication; only brief original paraphrases and source links included"
+  ],
+  "method_conflicts": [
+    "1981 to 1993 nominal growth habit codes are renumbered",
+    "Historical Indian 2007 categorical flowering classes cannot be pooled with 1993 continuous elapsed days",
+    "Current 2026 amended Indian DUS source uninspected: 2007 is historical only",
+    "Pigeonpea 1993 seed mass lacks chickpea priority descriptor 10%-moisture normalization",
+    "Crop Ontology vigour 1-5 is not identical to 1993 3/5/7 vigour"
+  ],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Not yet verified by the repository validation workflow. Do not interpret candidate status as scientific approval."
+  }
+}

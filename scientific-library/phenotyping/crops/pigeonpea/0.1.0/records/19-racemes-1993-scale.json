@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "racemes-1993-scale",
+  "label": "Mean racemes per plant (scale)",
+  "definition": "Arithmetic mean of raceme counts from three randomly chosen plants; not necessarily an integer.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 original printed p. 17, descriptor 4.2.9 (1981 descriptor 4.3.5)",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "raceme development"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Arithmetic mean of raceme counts from three randomly chosen plants; not necessarily an integer.",
+      "minimum": 0
+    },
+    "unit": "racemes per plant"
+  }
+}

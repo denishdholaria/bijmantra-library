@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "growth-habit-1993-scale",
+  "label": "Growth habit (scale)",
+  "definition": "1993: 1 erect and compact; 2 semi-spreading; 3 spreading; 4 trailing. Categories are nominal identities, not equal-spaced numeric intensities.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 original printed p. 13, descriptor 4.1.1 (1981 descriptor 4.1)",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "vegetative assessment (stage not specified for this descriptor)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "1993: 1 erect and compact; 2 semi-spreading; 3 spreading; 4 trailing. Categories are nominal identities, not equal-spaced numeric intensities.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000033",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "co-plant-vigour-trait",
+  "label": "Crop Ontology CO_341 plant vigour (trait)",
+  "definition": "Whole-plant vigour as a visually assessed agronomic characteristic.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000905"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Original live Crop Ontology pages CO_341:0000132, :0000133, :0000047, :0000241 accessed 2026-12-10",
+    "source_release": "live catalogue (unfrozen) 2026-12-10"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "stage not specified in publisher's linked variable"
+  },
+  "external_origin": {
+    "publisher": "Crop Ontology",
+    "original_identifier": "CO_341:0000132",
+    "release": "live catalogue (unfrozen) 2026-12-10",
+    "uri": "https://cropontology.org/term/CO_341:0000132"
+  },
+  "details": {
+    "trait_domains": [
+      "agronomic-vigour"
+    ],
+    "research_purposes": [
+      "germplasm-characterization",
+      "source-edition-comparison",
+      "candidate-scientific-phenotyping"
+    ]
+  }
+}

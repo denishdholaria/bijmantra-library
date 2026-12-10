@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "growth-habit-1993-method",
+  "label": "Growth habit (method)",
+  "definition": "Visually classify plant architecture using the source's four mutually exclusive habit states; record observer and developmental stage because the item does not specify these operational details.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 original printed p. 13, descriptor 4.1.1 (1981 descriptor 4.1)",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "vegetative assessment (stage not specified for this descriptor)"
+  },
+  "details": {
+    "procedure": "Visually classify plant architecture using the source's four mutually exclusive habit states; record observer and developmental stage because the item does not specify these operational details.",
+    "sampling_unit": "plant or accession; original descriptor does not prescribe sample count",
+    "assumptions": [
+      "Operational repeatability, representative biological units, observation timing and controls may require study-specific decisions; D3 is not claimed."
+    ]
+  }
+}
