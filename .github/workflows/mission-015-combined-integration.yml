@@ -30,4 +30,5 @@ jobs:
           name: mission-015-combined-integration-evidence
           path: .mission015-results/
           retention-days: 30
-          if-no-files-found: warn
+          if-no-files-found: error
+          include-hidden-files: true
