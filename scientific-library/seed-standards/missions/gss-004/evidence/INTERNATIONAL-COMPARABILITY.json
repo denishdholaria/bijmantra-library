@@ -1,0 +1,63 @@
+{
+  "schema": "gss-004/international-comparability/v1",
+  "as_of": "2026-12-10",
+  "status": "unapproved_research",
+  "comparisons": [
+    {
+      "id": "CMP-001",
+      "left": "GSS004-CA-MZ-C1",
+      "right": "GSS004-DE-MZ-GERM",
+      "category": "same characteristic; method unresolved",
+      "finding": "Both require at least 90% germination, but Canadian grade versus German category, production rules and specific accepted germination methods differ or are unverified. No legal or procedural equivalence.",
+      "approved_equivalent": false
+    },
+    {
+      "id": "CMP-002",
+      "left": "GSS004-CA-MZ-C1",
+      "right": "GSS004-CA-MZ-C2",
+      "category": "different regulatory classification",
+      "finding": "One country and crop, but distinct pedigreed grades with 90% versus 80% germination.",
+      "approved_equivalent": false
+    },
+    {
+      "id": "CMP-003",
+      "left": "GSS004-CA-WH-C1",
+      "right": "GSS004-CA-DW-C1",
+      "category": "different taxon",
+      "finding": "Certified No.1 grade has 85% common wheat and 80% durum wheat; never pool species.",
+      "approved_equivalent": false
+    },
+    {
+      "id": "CMP-004",
+      "left": "GSS004-DE-WH-Z1",
+      "right": "GSS004-DE-WH-Z2",
+      "category": "different certification generation",
+      "finding": "German same soft-wheat group requires 92% for first generation and 85% for second; explicit generation controls.",
+      "approved_equivalent": false
+    },
+    {
+      "id": "CMP-005",
+      "left": "GSS004-IN-MZ-HIST",
+      "right": "GSS004-CA-MZ-C1",
+      "category": "different legal period and classification",
+      "finding": "Matching 90% is not current India-Canada legal equivalence: Indian record is from 2013 manual; Canadian record is grade-specific.",
+      "approved_equivalent": false
+    },
+    {
+      "id": "CMP-006",
+      "left": "GSS004-EU-RICE-B",
+      "right": "GSS004-IN-RICE-HIST",
+      "category": "same characteristic; different legal period and method unresolved",
+      "finding": "Numerically both 80%, but EU snapshot is 2022 consolidated directive and India is historical 2013. Not current/comparable pending provenance review.",
+      "approved_equivalent": false
+    },
+    {
+      "id": "CMP-007",
+      "left": "GSS004-DE-MZ-MOIST",
+      "right": "GSS004-DE-MZ-PUR",
+      "category": "different characteristic",
+      "finding": "14% moisture maximum is not comparable with 98% technical physical purity minimum; percentages describe different measurands.",
+      "approved_equivalent": false
+    }
+  ]
+}

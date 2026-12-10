@@ -1,0 +1,40 @@
+{
+  "schema": "gss-004/method-recognition/v1",
+  "as_of": "2026-12-10",
+  "status": "unapproved_research",
+  "claims": [
+    {
+      "id": "MR-CA-001",
+      "jurisdiction": "Canada",
+      "source_id": "CA-METHOD",
+      "legal_locator": "Seeds Regulations subsection 2(2), section 11; CFIA Sampling and testing guidance section Recognized standard method",
+      "recognized_families": [
+        "Canadian Methods and Procedures for Testing Seed",
+        "AOSA Rules for Testing Seeds",
+        "ISTA International Rules for Seed Testing"
+      ],
+      "purpose": "testing for grade/import/sale, subject to section 11 eligibility",
+      "method_edition": null,
+      "laboratory_qualification": "varies by grade/species/purpose; special corn provisions",
+      "certificate_type": null,
+      "procedural_equivalence": false,
+      "review_status": "candidate"
+    },
+    {
+      "id": "MR-AU-001",
+      "jurisdiction": "Australia",
+      "source_id": "AU-IMPORT",
+      "legal_locator": "Department-approved seed purity testing laboratories and BICON import conditions",
+      "recognized_families": [
+        "ISTA accredited laboratories",
+        "Naktuinbouw Authorized Laboratories"
+      ],
+      "purpose": "seed purity testing for regulated import only",
+      "method_edition": null,
+      "laboratory_qualification": "approved listed laboratories; verify scope and BICON",
+      "certificate_type": null,
+      "procedural_equivalence": false,
+      "review_status": "candidate"
+    }
+  ]
+}

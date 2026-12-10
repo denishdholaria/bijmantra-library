@@ -1,0 +1,13 @@
+# Mandatory repository coordination preflight — 2026-12-10
+- Read root `AGENTS.md` from live remote main; all 10 coordination rules acknowledged.
+- Main head: `44fd80155266442cf373aa51d27fb414643bed44`.
+- GSS-001: draft PR #10, base main, head `7d1af7a7b6b5ded248eeb0cab25a595d86f86269`, open/unmerged.
+- GSS-002: draft PR #11, base GSS-001, head `7f640544cb31343b3b8483e62c5e3fe24f4e3202`, open/unmerged.
+- GSS-003: draft PR #13, base GSS-002, head `6c611ec555ef87ab8d67f117d27690f01d6a01c9`, open/unmerged.
+- Open PR inventory at preflight: 13 PRs; research/phenotyping parallel branches cover Missions 001, 002, 003, 003B, 004, 005, 005B, 006, 007 and 007B. Distinct path owner: `scientific-library/phenotyping/` (none touched).
+- The recursive source tree for GSS-003 was complete (`truncated=false`), and `scientific-library/seed-standards/missions/gss-004/` was absent.
+- Rechecked live remote branch heads and open PR list immediately before branch creation: 13 open PRs, GSS-004 unoccupied and GSS-003 head unchanged.
+- Created `research/gss-004-national-seed-standards` from exact GSS-003 head. Source baseline Git tree SHA: `2da96504d1671b48d0fd2e2d61cb14f526c30918`.
+- Read GSS-001/002/003 reports and gaps, GSS-003 GSS-004 research brief, Indian law status note and GSS-003 method access register; inherited all unresolved constraints.
+- Allowed path only: `scientific-library/seed-standards/missions/gss-004/`. Explicitly exclude main, other GSS missions, phenotyping, runtime and migrations.
+- Draft PR target is `research/gss-003-international-seed-testing`, never main. No merges authorised.
