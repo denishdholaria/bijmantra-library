@@ -1,0 +1,10 @@
+# Groundnut Crop Ontology — candidate concept links only
+
+**Collection:** CO_337. **Authority:** Crop Ontology, https://cropontology.org/page/CropCodes . Only identifiers observed on original live term pages are reproduced; this is **not a frozen release**. Reuse rights, release digest and version of the exposed term graph are unverified.
+
+| Publisher-issued term | Live original page | Identified type and meaning | Status |
+|---|---|---|---|
+| `CO_337:0000608` | https://cropontology.org/term/CO_337:0000608 | Groundnut **root galling severity scale** (live page; categorical range presentation requires verification) | Original issued ID observed; numerical range/class text has a potential inconsistency, no mapping into machine records |
+| `CO_337:0000703` | https://cropontology.org/term/CO_337:0000703 | Groundnut **branch number variable** assessed around 40–60 days | Original issued ID observed; page contains a future-dated metadata field relative to 2026-12-10; not accepted as frozen current release |
+
+**Crosswalk policy:** local trait concepts may be marked *related* to the ontology's source terms when anatomical context and method match; no `sameAs`, exact score recoding, guessed CO_337 identifiers, or unverified author-assigned dates. Branch count 40–60 days is a different measured feature from 1992 main-stem height or maximum spread. Check the primary ontology's method and scale identifier, issue date and URI before producing a publisher-origin machine mapping. An external live term can be updated: obtain release archive/digest before declaring release identity.
