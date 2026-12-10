@@ -5,7 +5,7 @@
   "authority": "India; historical Indian Minimum Seed Certification Standards",
   "edition": "2013",
   "source_url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
-  "upstream_register": "../gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+  "upstream_register": "../../gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
   "notes": "Upstream GSS-002 clause citations, not an additional independent legal review. Method applicability unknown; no 2026 force-of-law claim.",
   "links": [
     {
