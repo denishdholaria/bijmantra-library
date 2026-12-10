@@ -27,3 +27,7 @@ Outputs per group: vessel count, observed nominal 90% coverage, root-mean-square
 
 ## Scope boundaries
 BTO-005's toy random/Sobol/Latin-hypercube/Expected-Improvement policies are replayed only as the upstream regression benchmark. No calibrated hierarchical acquisition or comparative value-of-replication policy has been implemented; equal-budget sequential optimisation claims remain unsupported. Count/proportion likelihoods are checked mathematically, not compared for biological predictive performance. A hierarchical Gaussian process and independent campaign-bootstrap uncertainty remain future work.
+
+
+## Independent donor-group sensitivity (candidate amendment)
+The runner also evaluates leave-one-donor-group-out calibration for each of the same 12 simulated campaigns, reporting donor-specific fold failures and successful-fold coverage separately from batch holdouts. This is an additional sensitivity check, **not** a fully crossed new-batch/new-donor holdout because preparation batches can recur across training and donor-held-out validation folds. Do not interpret donor and batch holdouts as independent campaigns or as evidence for deployment.
