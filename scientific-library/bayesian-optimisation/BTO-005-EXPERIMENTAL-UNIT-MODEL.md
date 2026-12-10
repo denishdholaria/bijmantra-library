@@ -4,10 +4,10 @@
 
 ## Authority and basis
 
-- Direct predecessor: BTO-003 draft pull request #22, head \`3a64fc8bc2268a1833b79dc331200754436a2610\`.
-- Candidate scientific contract: BTO-002 draft pull request #19, head \`1d5666830cd1eecda03d473d0b574f9d86886e43\`.
-- Architecture: BTO-004 AuMatiKaya draft pull request #1, commit \`490ad85bf1276afcdceca3de86b05d4de15650fb\`. Its production integration gate remains blocked.
-- Current prototype: \`prototype/bto005.py\` imported from BTO-003's \`Domain\`, \`InvalidExperiment\`, \`candidates\` and \`acquisition\` interfaces. This is additive; the BTO-002 schemas and BTO-003 code remain unchanged.
+- Direct predecessor: BTO-003 draft pull request #22, head `3a64fc8bc2268a1833b79dc331200754436a2610`.
+- Candidate scientific contract: BTO-002 draft pull request #19, head `1d5666830cd1eecda03d473d0b574f9d86886e43`.
+- Architecture: BTO-004 AuMatiKaya draft pull request #1, commit `490ad85bf1276afcdceca3de86b05d4de15650fb`. Its production integration gate remains blocked.
+- Current prototype: `prototype/bto005.py` imported from BTO-003's `Domain`, `InvalidExperiment`, `candidates` and `acquisition` interfaces. This is additive; the BTO-002 schemas and BTO-003 code remain unchanged.
 
 ## Identity and hierarchy
 
@@ -40,7 +40,7 @@ Default accounting: 24 vessels, 48 explants, 48 observations, 24 selected respon
 
 ## BTO-002 adaptation
 
-This code consumes a **synthetic projected research structure** rather than changing the BTO-002 bundle. Future mapping must preserve campaign protocol and observation revisions, study authorization, objective and variable versions, frozen cutoff, correction lineage, and explicitly authorized source readback. Synthetic \`toy_x*\` names are dimensionless mathematical parameters only. The existing BTO-002 validator and fixtures retain authority over the candidate schema; no new production identity, vocabulary or cross-language hash is claimed.
+This code consumes a **synthetic projected research structure** rather than changing the BTO-002 bundle. Future mapping must preserve campaign protocol and observation revisions, study authorization, objective and variable versions, frozen cutoff, correction lineage, and explicitly authorized source readback. Synthetic `toy_x*` names are dimensionless mathematical parameters only. The existing BTO-002 validator and fixtures retain authority over the candidate schema; no new production identity, vocabulary or cross-language hash is claimed.
 
 ## Explicit unsupported cases
 
