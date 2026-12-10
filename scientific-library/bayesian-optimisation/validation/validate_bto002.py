@@ -9,7 +9,7 @@ from pathlib import Path
 from datetime import datetime
 from jsonschema import Draft202012Validator, FormatChecker, ValidationError
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 CHECKER = FormatChecker()
 def read(name):
     return json.loads((ROOT / name).read_text(encoding="utf-8"))
