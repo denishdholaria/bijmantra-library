@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000044",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaf-senescence-variable",
+  "label": "Plot leaf senescence score 0 to 10 / variable",
+  "definition": "Visual estimate of the proportion of total maize leaf area that is dead, reported in 10 percentage-point classes from zero to ten. This observation is method- and scale-specific.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual printed p.23, leaf senescence scoring"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Foliage",
+    "stage": "Two weeks after flowering, weekly thereafter",
+    "environment": "drought-response"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "7a400000-0000-4000-8000-000000000041",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "7a400000-0000-4000-8000-000000000042",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "7a400000-0000-4000-8000-000000000043",
+      "version": 1
+    }
+  }
+}

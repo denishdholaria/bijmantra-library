@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "ear-height-method",
+  "label": "Height of uppermost ear-bearing node / method",
+  "definition": "Measure soil to the node bearing the uppermost ear on five representative non-alley plants per plot.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.20; heat manual p.19; Maize Ontology CO_322:0000017"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Uppermost ear-bearing node",
+    "stage": "After anthesis and before harvest",
+    "environment": "architecture"
+  },
+  "details": {
+    "procedure": "Measure soil to the node bearing the uppermost ear on five representative non-alley plants per plot.",
+    "sampling_unit": "Five representative non-alley plants",
+    "instruments": [
+      "metric measuring rod"
+    ],
+    "assumptions": [
+      "Define management of barren or multi-eared plants and measurement of sloped stems before execution.",
+      "An ear-height to plant-height ratio is another derived trait requiring matched methods."
+    ]
+  }
+}

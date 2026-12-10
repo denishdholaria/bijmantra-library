@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-maize-mission005",
+  "local_code": "plant-height-variable",
+  "label": "Plant height to tassel base / variable",
+  "definition": "Distance in centimetres from soil surface to the base of the tassel excluding tassel length, averaged across representative plants in a plot. This observation is method- and scale-specific.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual p.20; heat manual p.19; Biology 2024 Table 3 alternative 10-plant protocol"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Plant stem to tassel base",
+    "stage": "After anthesis and before harvest",
+    "environment": "architecture"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "7a400000-0000-4000-8000-000000000016",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "7a400000-0000-4000-8000-000000000017",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "7a400000-0000-4000-8000-000000000018",
+      "version": 1
+    }
+  }
+}

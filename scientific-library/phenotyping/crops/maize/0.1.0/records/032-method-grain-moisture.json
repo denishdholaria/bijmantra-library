@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000032",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "grain-moisture-method",
+  "label": "Grain moisture on meter wet-mass basis / method",
+  "definition": "Bulk kernels from several ears within each plot and measure moisture immediately after shelling with a grain-moisture meter.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual pp.27-29; heat manual pp.24-25"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Shelled grain sample",
+    "stage": "Immediately after harvest or shelling",
+    "environment": "grain-quality"
+  },
+  "details": {
+    "procedure": "Bulk kernels from several ears within each plot and measure moisture immediately after shelling with a grain-moisture meter.",
+    "sampling_unit": "Composite kernels from multiple ears in plot; not a single ear",
+    "instruments": [
+      "grain moisture meter"
+    ],
+    "assumptions": [
+      "Meter make, calibration, moisture convention (wet mass/dry mass), sample temperature and every-plot completeness remain trial-specific.",
+      "CIMMYT manual adopts 15 percent reference moisture for final grain yield; raw mass cannot be compared across moisture without correction."
+    ]
+  }
+}

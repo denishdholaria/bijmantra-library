@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaf-senescence-scale",
+  "label": "Plot leaf senescence score 0 to 10 / scale",
+  "definition": "Measurement scale for Plot leaf senescence score 0 to 10: score 0-10.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual printed p.23, leaf senescence scoring"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Foliage",
+    "stage": "Two weeks after flowering, weekly thereafter",
+    "environment": "drought-response"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Score code 0 means 0% dead leaf area; integers 1-10 mean approximately 10%-100% dead leaf area, respectively.",
+      "minimum": 0,
+      "maximum": 10,
+      "allowed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "unit": "score 0-10"
+  }
+}

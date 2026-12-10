@@ -1,0 +1,57 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tassel-blast-protocol",
+  "label": "Incidence of heat-associated tassel blast / protocol",
+  "definition": "One to two weeks after tassel emergence, tally plants bearing dry tassels lacking pollen dehiscence and express incidence as a percent of all eligible plot plants. The following controls and unresolved study decisions must be retained: Scorer definitions for partial tassel drying and confounding stress conditions require pilot adjudication.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Heat manual printed pp.16-17, tassel blast"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels",
+    "stage": "One to two weeks after tassel emergence",
+    "environment": "heat-response"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000054",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Whole plot plants",
+      "selection": "Whole plot plants",
+      "denominator_policy": "All eligible plot plants, separately counted dry non-shedding tassel plants"
+    },
+    "procedure_steps": [
+      "Log plot population and heat exposure during tassel emergence.",
+      "Examine tassels one to two weeks after emergence.",
+      "Identify dried mostly or completely tassels without pollen shedding.",
+      "Count affected and total eligible plants, calculate percent incidence.",
+      "Separate tassel blast from green tassel sterility and pollen shedding that completed normally."
+    ],
+    "quality_requirements": [
+      "Scorer definitions for partial tassel drying and confounding stress conditions require pilot adjudication.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "fieldbook",
+      "weather logger"
+    ],
+    "stage_window": "One to two weeks after tassel emergence",
+    "environment_conditions": "Cross-pollination can mask yield consequences; not equivalent to pollen viability or seed set."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "asi-50-scale",
+  "label": "Anthesis-silking interval at 50 percent plot thresholds / scale",
+  "definition": "Measurement scale for Anthesis-silking interval at 50 percent plot thresholds: days.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual pp.18-19; heat manual pp.13-14; Frontiers 2012 ASI limitations"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Plot flowering population",
+    "stage": "Flowering synchrony",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Source-defined days measurement; preserve raw counts and study timing."
+    },
+    "unit": "days"
+  }
+}

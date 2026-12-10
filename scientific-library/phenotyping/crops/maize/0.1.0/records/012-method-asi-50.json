@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000012",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "asi-50-method",
+  "label": "Anthesis-silking interval at 50 percent plot thresholds / method",
+  "definition": "Calculate silking days minus anthesis days from both observed 50 percent plot event dates using the same planting-day reference and cohort.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual pp.18-19; heat manual pp.13-14; Frontiers 2012 ASI limitations"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Plot flowering population",
+    "stage": "Flowering synchrony",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "procedure": "Calculate silking days minus anthesis days from both observed 50 percent plot event dates using the same planting-day reference and cohort.",
+    "sampling_unit": "Matched plot-level anthesis and silking observations",
+    "instruments": [
+      "fieldbook",
+      "arithmetic calculation"
+    ],
+    "assumptions": [
+      "Never fill an unobserved date, mix different day zeros, or call a small interval itself heat or drought tolerance.",
+      "Negative values are scientifically possible under protogyny; underlying date uncertainty propagates."
+    ]
+  }
+}

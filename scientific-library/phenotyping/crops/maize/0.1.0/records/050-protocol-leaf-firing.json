@@ -1,0 +1,57 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaf-firing-protocol",
+  "label": "Incidence of heat-induced leaf firing / protocol",
+  "definition": "One to two weeks after anthesis, count plot plants with immature upper leaf burning and divide by total eligible plants times 100. The following controls and unresolved study decisions must be retained: Diagnostic separation from normal senescence and other tissue injury; control environment and scorer consistency not independently demonstrated.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Heat manual printed p.15 (leaf firing)"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Upper younger leaves",
+    "stage": "One to two weeks after anthesis",
+    "environment": "heat-response"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000049",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Whole plot plants",
+      "selection": "Whole plot plants",
+      "denominator_policy": "Total eligible plot plants, numerator plants displaying leaf firing"
+    },
+    "procedure_steps": [
+      "Measure environmental temperature history and define monitored plot plants.",
+      "At one to two weeks after anthesis, examine youngest upper leaves for firing.",
+      "Count symptomatic plants and total eligible plants.",
+      "Report 100 times symptomatic count divided by total eligible count.",
+      "Record uncertainty from co-occurring disease, senescence or drought injury."
+    ],
+    "quality_requirements": [
+      "Diagnostic separation from normal senescence and other tissue injury; control environment and scorer consistency not independently demonstrated.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "fieldbook",
+      "weather logger"
+    ],
+    "stage_window": "One to two weeks after anthesis",
+    "environment_conditions": "A response incidence is not a genotype heat-tolerance classification."
+  }
+}

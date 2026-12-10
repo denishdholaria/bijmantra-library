@@ -1,0 +1,13 @@
+{
+  "id": "7a500000-0000-4000-8000-000000000004",
+  "title": "Maize Ontology (CO_322) - original term curation pages",
+  "publisher": "Crop Ontology",
+  "source_type": "ontology-release",
+  "release": "Live term pages created in 2023; frozen full release not verified as of 2026-12-10",
+  "url": "https://cropontology.org/ontology/CO_322/Maize",
+  "evidence_locator": "Individual source-issued term pages for CO_322:0000030, :0000031, :0000017, :0000012 and :0000794",
+  "notes": "Official original term pages visited individually. An immutable ontology snapshot and individual rights have NOT been captured.",
+  "accessed_date": "2026-12-10",
+  "licence_status": "unverified",
+  "redistribution_allowed": false
+}

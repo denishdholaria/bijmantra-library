@@ -1,0 +1,57 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-maize-mission005",
+  "local_code": "grain-moisture-protocol",
+  "label": "Grain moisture on meter wet-mass basis / protocol",
+  "definition": "Bulk kernels from several ears within each plot and measure moisture immediately after shelling with a grain-moisture meter. The following controls and unresolved study decisions must be retained: Meter make, calibration, moisture convention (wet mass/dry mass), sample temperature and every-plot completeness remain trial-specific.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 005 maize scientific acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Drought manual pp.27-29; heat manual pp.24-25"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Shelled grain sample",
+    "stage": "Immediately after harvest or shelling",
+    "environment": "grain-quality"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000034",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Composite kernels from multiple ears in plot; not a single ear",
+      "selection": "Composite kernels from multiple ears in plot; not a single ear",
+      "denominator_policy": "Moisture percentage reported by instrument; preserve meter convention and sample plot identifier"
+    },
+    "procedure_steps": [
+      "Sample kernels from several representative ears within each plot.",
+      "Combine the kernels and measure moisture using an appropriate calibrated meter.",
+      "Measure immediately following shelling when direct shelled yield is used.",
+      "Record percent, calibration, date and instrument method.",
+      "Mark measurements on every fifth plot as subsampling only, not plot-specific values for other plots."
+    ],
+    "quality_requirements": [
+      "Meter make, calibration, moisture convention (wet mass/dry mass), sample temperature and every-plot completeness remain trial-specific.",
+      "Record instrument, operator, date, management, plot, germplasm and treatment context.",
+      "No independent physical replication conducted."
+    ],
+    "equipment": [
+      "grain moisture meter"
+    ],
+    "stage_window": "Immediately after harvest or shelling",
+    "environment_conditions": "CIMMYT manual adopts 15 percent reference moisture for final grain yield; raw mass cannot be compared across moisture without correction."
+  }
+}
