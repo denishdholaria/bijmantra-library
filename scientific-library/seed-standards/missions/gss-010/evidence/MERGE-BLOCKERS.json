@@ -1,0 +1,60 @@
+{
+  "schema": "gss-010-merge-blockers-v1",
+  "as_of": "2026-12-10",
+  "items": [
+    {
+      "id": "GSS010-B001",
+      "class": "rights",
+      "severity": "gate_a_condition",
+      "scope": "GSS-001 to GSS-009",
+      "reason": "Repository public; no completed source-derived excerpt/rights audit for public display, source tables and translations",
+      "action": "Perform publisher-by-publisher/file-level counsel-reviewed rights assessment and minimal correction or exclusion as needed",
+      "verified_violation": false
+    },
+    {
+      "id": "GSS010-B002",
+      "class": "technical",
+      "severity": "gate_a_condition",
+      "scope": "GSS-001 to GSS-009",
+      "reason": "No executable disposable Git merge rehearsal or combined-tree tests; github.com DNS unavailable in current environment",
+      "action": "Run isolated Git rehearsal from current main and test cross-stream combined tree",
+      "verified_violation": false
+    },
+    {
+      "id": "GSS010-B003",
+      "class": "governance",
+      "severity": "gate_a_condition",
+      "scope": "GSS-001 to GSS-009",
+      "reason": "No owner authorisation for any PR merge",
+      "action": "Require individually scoped signed-off approval for each PR",
+      "verified_violation": false
+    },
+    {
+      "id": "GSS010-B004",
+      "class": "scientific",
+      "severity": "gate_b_block",
+      "scope": "GSS007-C001 to C012",
+      "reason": "All twelve evidence conflicts remain unresolved; no authenticated independent decisions",
+      "action": "Preserve open findings; obtain separate review and legal rights before publication",
+      "verified_violation": false
+    },
+    {
+      "id": "GSS010-B005",
+      "class": "identity",
+      "severity": "candidate_metadata_condition",
+      "scope": "IN-IMSC-2013, DE-SAATV",
+      "reason": "Cross-register aliases remain unapproved without edition identity signoff",
+      "action": "Preserve original source-qualified identities and proposed, unapproved mappings",
+      "verified_violation": false
+    },
+    {
+      "id": "GSS010-B006",
+      "class": "cross_stream",
+      "severity": "integration_validation_condition",
+      "scope": "phenotyping foundation and Bayesian research",
+      "reason": "No combined-tree executable test; foundation PR #1 still unmerged and diverged from main",
+      "action": "Coordinate with separate programme leads and validate merged tree before changes",
+      "verified_violation": false
+    }
+  ]
+}

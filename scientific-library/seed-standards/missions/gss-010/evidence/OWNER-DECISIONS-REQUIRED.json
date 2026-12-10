@@ -1,0 +1,48 @@
+{
+  "schema": "gss-010-owner-decisions-v1",
+  "as_of": "2026-12-10",
+  "decisions": [
+    {
+      "id": "D01",
+      "question": "Is PUBLIC repository visibility intended for these candidate records?",
+      "status": "pending"
+    },
+    {
+      "id": "D02",
+      "question": "Which source-derived files have lawful public-display and dataset reuse permissions, or must be rewritten/excluded?",
+      "status": "pending"
+    },
+    {
+      "id": "D03",
+      "question": "Approve Gate A candidate containment without scientific status promotion?",
+      "status": "pending"
+    },
+    {
+      "id": "D04",
+      "question": "Select order relative to phenotyping foundation and BTO integration?",
+      "status": "pending"
+    },
+    {
+      "id": "D05",
+      "question": "Require completed local merge rehearsal and validation evidence?",
+      "status": "pending"
+    },
+    {
+      "id": "D06",
+      "question": "Approve preservation of original Git ancestry by merge commit for a scoped first GSS PR?",
+      "status": "pending"
+    },
+    {
+      "id": "D07",
+      "question": "Authorise each subsequent GSS PR individually after revalidation?",
+      "status": "pending"
+    },
+    {
+      "id": "D08",
+      "question": "Reserve and authorise GSS-011 after rechecking mission namespace?",
+      "status": "pending"
+    }
+  ],
+  "no_merge_authorised": true,
+  "no_publication_authorised": true
+}
