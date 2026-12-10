@@ -32,8 +32,8 @@
     "Rust infection reaction versus severity"
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Pending final automated validation; file format does not authorize scientific approval."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions run 48499463177 on 56ee6c3b2a8d86291eabdb250937ec17b6358615: original foundation structural validation and adversarial unit suite both passed. Semantic flag means local reference and invariant checks, NOT correctness of wheat biology, physical reproducibility, source rights or scientific approval."
   }
 }
