@@ -1,0 +1,49 @@
+{
+  "template_id": "cotton-boll-opening-three-hybrids",
+  "schema_version": "0.1.0",
+  "fixture_only": true,
+  "crop": "Cotton",
+  "pack_id": "bm-cotton-architecture-fixture",
+  "variables": [
+    {
+      "id": "10000000-0000-4000-8000-000000000008",
+      "version": 1
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000009",
+      "version": 1
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000010",
+      "version": 1
+    }
+  ],
+  "protocols": [
+    {
+      "id": "10000000-0000-4000-8000-000000000011",
+      "version": 1
+    }
+  ],
+  "schedules": [
+    {
+      "id": "10000000-0000-4000-8000-000000000012",
+      "version": 1
+    }
+  ],
+  "unit_context": {
+    "design": "comparison of three unnamed hybrid entries; replication and plot size must be configured",
+    "replicates": [
+      "Hybrid A",
+      "Hybrid B",
+      "Hybrid C"
+    ]
+  },
+  "researcher_overrides": {
+    "initial_visit_date": null,
+    "plot_ids": [],
+    "replicate_count": null,
+    "sampling_denominator": "requires scientist approval",
+    "observation_interval_days": 5
+  },
+  "observation_sink": "H1-operational-observations-not-library"
+}

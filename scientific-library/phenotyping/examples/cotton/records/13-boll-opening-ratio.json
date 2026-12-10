@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "derivation",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "boll-opening-ratio",
+  "label": "Opening percentage derivation",
+  "definition": "Explicit derived percent of tagged eligible bolls with zero-denominator policy.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "output_variable_ref": {
+      "id": "10000000-0000-4000-8000-000000000010",
+      "version": 1
+    },
+    "expression_language": "bijmantra-arithmetic-v1",
+    "formula": "100 * opened / eligible",
+    "input_refs": [
+      {
+        "symbol": "opened",
+        "variable_ref": {
+          "id": "10000000-0000-4000-8000-000000000008",
+          "version": 1
+        }
+      },
+      {
+        "symbol": "eligible",
+        "variable_ref": {
+          "id": "10000000-0000-4000-8000-000000000009",
+          "version": 1
+        }
+      }
+    ],
+    "zero_policy": "not-computable",
+    "missing_policy": "not-computable",
+    "notes": "Do not infer denominator from a changing count population without approval."
+  }
+}

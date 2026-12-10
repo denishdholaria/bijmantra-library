@@ -1,0 +1,3 @@
+# Candidate crop packs
+
+Approved foundation required before crop-specific research begins. Add each crop at crops/<crop>/<version>/ with manifest.json, small records/*.json, source metadata files, report.json, README.md and optional workflow templates. Pack manifests pin dependencies and scientific source releases. No crop pack is globally publishable solely because validation passes. The examples/ directory holds *synthetic* architecture tests, never authoritative crop packs.

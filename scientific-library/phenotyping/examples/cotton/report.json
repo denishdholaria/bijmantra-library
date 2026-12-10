@@ -1,0 +1,26 @@
+{
+  "mission_id": "001-cotton-stress-test",
+  "crop": "Cotton",
+  "status": "candidate",
+  "sources_checked": 0,
+  "records_candidate": 14,
+  "coverage_domains": [
+    "phenology",
+    "harvest-and-postharvest"
+  ],
+  "unresolved": [
+    "opening threshold",
+    "eligible boll population",
+    "handling boll abscission",
+    "replicate and plant selection",
+    "day-zero basis",
+    "actual scientific protocol source"
+  ],
+  "licence_blocks": [],
+  "method_conflicts": [],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Set to true only once validation has actually run; this fixture is synthetic, not officially approved."
+  }
+}

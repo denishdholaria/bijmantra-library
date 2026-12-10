@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific source metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "publisher",
+    "source_type",
+    "accessed_date",
+    "evidence_locator",
+    "licence_status",
+    "redistribution_allowed"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 4
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 2
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "publication_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_type": {
+      "enum": [
+        "original-publication",
+        "institutional-manual",
+        "ontology-release",
+        "institutional-page",
+        "synthetic"
+      ]
+    },
+    "accessed_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "evidence_locator": {
+      "type": "string",
+      "minLength": 5
+    },
+    "licence_status": {
+      "enum": [
+        "verified",
+        "unverified",
+        "restricted",
+        "not_applicable"
+      ]
+    },
+    "licence_evidence": {
+      "type": "string"
+    },
+    "licence_name": {
+      "type": "string"
+    },
+    "redistribution_allowed": {
+      "type": "boolean"
+    },
+    "release": {
+      "type": "string"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "redistribution_allowed": {
+            "const": true
+          }
+        },
+        "required": [
+          "redistribution_allowed"
+        ]
+      },
+      "then": {
+        "properties": {
+          "licence_status": {
+            "const": "verified"
+          }
+        },
+        "required": [
+          "licence_evidence"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_type": {
+            "const": "synthetic"
+          }
+        },
+        "required": [
+          "source_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "licence_status": {
+            "const": "not_applicable"
+          },
+          "redistribution_allowed": {
+            "const": false
+          }
+        }
+      }
+    }
+  ]
+}

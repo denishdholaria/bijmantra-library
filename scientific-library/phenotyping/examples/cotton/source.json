@@ -1,0 +1,12 @@
+{
+  "id": "10000000-0000-4000-8000-000000000090",
+  "title": "Synthetic cotton boll-opening architecture exercise, BijMantra README-inspired",
+  "publisher": "BijMantra research fixture",
+  "url": "https://github.com/denishdholaria/bijmantra-project",
+  "source_type": "synthetic",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "README scenario: three cotton hybrids every five days; all scientific procedures and values invented for schema testing",
+  "licence_status": "not_applicable",
+  "redistribution_allowed": false,
+  "notes": "Not an externally approved cotton protocol, no asserted official ontology IDs."
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "20000000-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-rice-synthetic",
+  "local_code": "leaf-blast-severity",
+  "label": "Rice leaf blast severity (fixture)",
+  "definition": "Candidate ordinal description of visual leaf blast severity; not a recognized published rubric.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "20000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic rice leaf blast severity scoring stress test, not an IRRI score"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "anatomy": "leaf",
+    "stage": "early vegetative (illustrative)"
+  },
+  "details": {
+    "trait_domains": [
+      "biotic-stress"
+    ],
+    "research_purposes": [
+      "pathology-research",
+      "breeding-selection"
+    ]
+  }
+}

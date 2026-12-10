@@ -1,0 +1,25 @@
+{
+  "mission_id": "001-rice-stress-test",
+  "crop": "Rice",
+  "status": "candidate",
+  "sources_checked": 1,
+  "records_candidate": 6,
+  "coverage_domains": [
+    "biotic-stress"
+  ],
+  "unresolved": [
+    "original IRRI scoring rubric not yet reviewed",
+    "sampling number and time",
+    "leaf blast diagnosis",
+    "reproducible stage/scorer protocol"
+  ],
+  "licence_blocks": [
+    "IRRI full scoring manual rights not verified; nothing copied"
+  ],
+  "method_conflicts": [],
+  "validation": {
+    "schema_passed": false,
+    "semantic_passed": false,
+    "notes": "Synthetic score, no approval. Replace status after actual test run if desired."
+  }
+}

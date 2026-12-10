@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000009",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "eligible-count-variable",
+  "label": "Eligible-boll count variable",
+  "definition": "Trait, method and scale combination for denominator count in a tagged cohort.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "10000000-0000-4000-8000-000000000006",
+      "version": 1
+    }
+  }
+}

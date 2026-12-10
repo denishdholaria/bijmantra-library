@@ -1,0 +1,24 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-rice-architecture-fixture",
+  "version": "0.1.0",
+  "crop": "Rice",
+  "taxon_scientific_name": "Oryza sativa L.",
+  "status": "candidate",
+  "generated_at": "2026-12-10",
+  "research_agent": "Mission 001",
+  "record_files": [
+    "records/01-leaf-blast-severity.json",
+    "records/02-ordinal-leaf-assessment.json",
+    "records/03-ordinal-four-level.json",
+    "records/04-leaf-blast-score.json",
+    "records/05-rice-leaf-assessment.json",
+    "records/06-rice-category-guard.json"
+  ],
+  "source_files": [
+    "source.json",
+    "irri-reference.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

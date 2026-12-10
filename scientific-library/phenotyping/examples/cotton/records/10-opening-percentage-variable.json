@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "opening-percentage-variable",
+  "label": "Opening percentage variable",
+  "definition": "An illustrative derived count-ratio variable, not an endorsed agronomic standard.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "10000000-0000-4000-8000-000000000005",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "10000000-0000-4000-8000-000000000007",
+      "version": 1
+    }
+  }
+}
