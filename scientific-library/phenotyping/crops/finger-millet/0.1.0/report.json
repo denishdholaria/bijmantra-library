@@ -37,8 +37,8 @@
     "Drought exposure, leaf physiological response, and genotype tolerance must be separately measured."
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Research package created with machine-readable candidate records and per-file SHA-256 record locks. Formal repository workflow check pending on final commit; automated checks will not constitute scientific approval."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions scientific library validation passed for complete 57-record candidate pack (push run 48523455845, commit ea809c7da100a00b8dfd73560fa2533952d98d99). This verifies structural JSON Schema, locked record SHA-256 digests, internal references and repository checks only; it does not approve scientific method validity, experimental reproducibility, regulatory applicability or source rights. Subsequent final report-only commit must also pass workflow."
   }
 }
