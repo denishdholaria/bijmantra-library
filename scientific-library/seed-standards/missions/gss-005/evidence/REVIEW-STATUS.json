@@ -1,0 +1,20 @@
+{
+  "schema": "gss-005/review-status/v1",
+  "research_cutoff": "2026-12-10",
+  "new_candidate_count": 35,
+  "source_provision_inspected": 33,
+  "index_excerpt_only": 2,
+  "independent_scientific_approvals": 0,
+  "independent_regulatory_approvals": 0,
+  "rights_clearances": 0,
+  "publication_approvals": 0,
+  "human_signoffs": [],
+  "automated_checks": [
+    "record IDs unique",
+    "each source referenced",
+    "every value/operator/unit/location/qualifier present",
+    "comparability references resolve to new or predecessor records",
+    "all equivalences false"
+  ],
+  "limitations": "No independent qualified scientific, legal, language or rights reviewer acted; no 2026 species-specific laboratory protocol access."
+}
