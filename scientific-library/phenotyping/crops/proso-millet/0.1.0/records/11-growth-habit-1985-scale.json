@@ -1,0 +1,44 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0260001-0000-4000-8000-000000000011",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-proso-millet-m026",
+ "local_code": "growth-habit-1985-scale",
+ "label": "Growth habit (proso, IBPGR 1985) \u2014 scale",
+ "definition": "Growth habit: 1 Erect, 2 Erect geniculate, 3 Decumbent, 4 Prostrate.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0260000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 026 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.1.1, printed p.7",
+  "source_release": "1985"
+ },
+ "scope": {
+  "taxon": "Panicum miliaceum L."
+ },
+ "details": {
+  "scale_type": "nominal",
+  "value_domain": {
+   "description": "Growth habit: 1 Erect, 2 Erect geniculate, 3 Decumbent, 4 Prostrate.",
+   "allowed_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "value_meanings": [
+    "1 = Erect",
+    "2 = Erect geniculate",
+    "3 = Decumbent",
+    "4 = Prostrate"
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0260001-0000-4000-8000-000000000015",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-proso-millet-m026",
+ "local_code": "inflorescence-compactness-1985-scale",
+ "label": "Compactness of inflorescence (proso, IBPGR 1985) \u2014 scale",
+ "definition": "Each inflorescence shape (4.2.7) ranges open to very compact: 3 Open, 5 Intermediate, 7 Compact (Fig.2).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0260000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 026 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.2.8, printed p.9",
+  "source_release": "1985"
+ },
+ "scope": {
+  "taxon": "Panicum miliaceum L."
+ },
+ "details": {
+  "scale_type": "ordinal",
+  "value_domain": {
+   "description": "Each inflorescence shape (4.2.7) ranges open to very compact: 3 Open, 5 Intermediate, 7 Compact (Fig.2).",
+   "allowed_values": [
+    3,
+    5,
+    7
+   ],
+   "value_meanings": [
+    "3 = Open",
+    "5 = Intermediate",
+    "7 = Compact"
+   ]
+  }
+ }
+}

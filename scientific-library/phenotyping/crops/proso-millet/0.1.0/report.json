@@ -1,0 +1,25 @@
+{
+ "mission_id": "026-proso-millet-science",
+ "crop": "Proso millet",
+ "status": "candidate",
+ "sources_checked": 1,
+ "records_candidate": 16,
+ "coverage_domains": [
+  "phenology",
+  "morphology"
+ ],
+ "unresolved": [
+  "Shared 1985 list with P. sumatrense: proso-scoped readings only; verify against proso-specific applications (e.g. Vischi et al. 2021) at review.",
+  "Plant-height sampling unstated; compactness figure-dependent.",
+  "Heading/flowering/maturity and panicle-branching descriptors (4.2.3-4.2.7) read but not encoded in this small candidate set."
+ ],
+ "licence_blocks": [
+  "Original sources not cleared for full-text/figure redistribution; all sources licence_status=unverified, redistribution_allowed=false."
+ ],
+ "method_conflicts": [],
+ "validation": {
+  "schema_passed": true,
+  "semantic_passed": true,
+  "notes": "Generated candidate pack; validate.py run on branch (see PR). Structural pass only \u2014 NOT scientific approval."
+ }
+}

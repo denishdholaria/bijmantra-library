@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-proso-millet-m026",
+ "version": "0.1.0",
+ "crop": "Proso millet",
+ "taxon_scientific_name": "Panicum miliaceum L.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 026 original-source acquisition",
+ "record_files": [
+  "records/01-days-to-flowering-1985-trait.json",
+  "records/02-days-to-flowering-1985-method.json",
+  "records/03-days-to-flowering-1985-scale.json",
+  "records/04-days-to-flowering-1985-variable.json",
+  "records/05-plant-height-1985-trait.json",
+  "records/06-plant-height-1985-method.json",
+  "records/07-plant-height-1985-scale.json",
+  "records/08-plant-height-1985-variable.json",
+  "records/09-growth-habit-1985-trait.json",
+  "records/10-growth-habit-1985-method.json",
+  "records/11-growth-habit-1985-scale.json",
+  "records/12-growth-habit-1985-variable.json",
+  "records/13-inflorescence-compactness-1985-trait.json",
+  "records/14-inflorescence-compactness-1985-method.json",
+  "records/15-inflorescence-compactness-1985-scale.json",
+  "records/16-inflorescence-compactness-1985-variable.json"
+ ],
+ "source_files": [
+  "sources/ibpgr1985.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}
