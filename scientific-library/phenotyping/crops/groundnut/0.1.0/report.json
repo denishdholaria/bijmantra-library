@@ -1,0 +1,44 @@
+{
+  "mission_id": "008-groundnut-scientific-knowledge",
+  "crop": "Groundnut",
+  "status": "candidate",
+  "sources_checked": 15,
+  "records_candidate": 35,
+  "coverage_domains": [
+    "plant-architecture",
+    "pod-physical-morphology",
+    "seed-physical-quality",
+    "flowering-and-geocarpy",
+    "underground-pod-maturity",
+    "late-leaf-spot",
+    "fungal-contamination-and-aflatoxins-research-leads",
+    "composition-and-oil-quality",
+    "abiotic-stress-and-peg-zone",
+    "roots-and-symbiosis",
+    "cross-legume-comparability"
+  ],
+  "unresolved": [
+    "1981/1985 original descriptor editions and 1992 printed descriptor pages not independently inspected",
+    "Source-verified 2013 full original bibliographic title needs final metadata check",
+    "Harvested tags lost/uncounted; source-specific 2022 tagged and 2013 whole-plant percentages not interchangeable",
+    "Exact underground excavation recovery efficiency, plot sampling and pod moisture not established",
+    "Full aflatoxin assay and nitrogen fixation methods not inspected; no candidate variables issued",
+    "Groundnut Crop Ontology versioned release rights and 2026 India DUS applicability outstanding",
+    "No independent field observations, multi-scorer repeatability, instrument calibration or cross-location validation"
+  ],
+  "licence_blocks": [
+    "Source full-text/category table reuse rights not independently approved; only paraphrased method metadata and links retained",
+    "Complete ICRISAT groundnut phenotyping chapter behind access limitations"
+  ],
+  "method_conflicts": [
+    "2022 tagged cohort versus 2013 all-structure peg-pod conversion definitions",
+    "1995 traditional and modified leaf spot ordinal rubrics distinct",
+    "1992 groundnut flowering time origin emergence versus other legume time origins",
+    "Underground pod maturity board, stage R8 and visual inner-pericarp maturity not automatically identical"
+  ],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions scientific library validation run 48516227712 passed at commit 5ba7e6f858cf62d8c24810a7c7286c65acb202de: crop-pack JSON Schema/typed-reference, SHA-256 record-lock, repository scientific checks and Python regression/mutation tests succeeded. Engineering validation only; no original field/lab experiment, independent source audit, scientific reproducibility, licensing approval or publication approval."
+  }
+}

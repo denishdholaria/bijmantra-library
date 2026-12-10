@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "tagged-flower-to-peg-2022-method",
+  "label": "Tagged flower to resultant peg conversion (method)",
+  "definition": "Tag the source study's flowers on a selected plant on one cohort date, reassess ten days later for resultant linked pegs, report one hundred times resultant tagged peg count divided by initially tagged flower count; document lost tags and clock from transplant.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000005"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original article materials and methods: tagging at 22-57 days after transplant, ten-day peg follow-up and tagged harvest categories"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "gynophore peg and developing pod"
+  },
+  "details": {
+    "procedure": "Tag the source study's flowers on a selected plant on one cohort date, reassess ten days later for resultant linked pegs, report one hundred times resultant tagged peg count divided by initially tagged flower count; document lost tags and clock from transplant.",
+    "sampling_unit": "flower-tag cohort on selected plant; original six tagging cohorts 22-57 days after transplant",
+    "documentary_maturity": "D2; source-specific rather than universal, tag attrition must be disclosed",
+    "source_method_warning": "Do not use this numerator against whole-plant cumulative flower denominator; zero or missing denominator not computable."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "main-stem-height-1992-method",
+  "label": "Main-stem height at descriptor window (method)",
+  "definition": "In the cited groundnut descriptor transcription, measure the cotyledonary axil-to-terminal-bud distance on ten selected plants at 60-85 days after emergence; record individual centimetre lengths and reported mean.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "plant or mature pod"
+  },
+  "details": {
+    "procedure": "In the cited groundnut descriptor transcription, measure the cotyledonary axil-to-terminal-bud distance on ten selected plants at 60-85 days after emergence; record individual centimetre lengths and reported mean.",
+    "sampling_unit": "ten sampled plants per source descriptor; plot/selection rules to be specified",
+    "documentary_maturity": "D2; transcribed source, original printed page unverified",
+    "source_method_warning": "Do not conflate genotype growth habit, main stem height and lateral plant spread."
+  }
+}

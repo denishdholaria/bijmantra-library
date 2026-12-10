@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "plant-spread-1992-method",
+  "label": "Groundnut lateral plant spread (method)",
+  "definition": "Measure the widest outer branch-tip to outer branch-tip span on ten plants at 45-60 days after emergence, as described in the historical groundnut descriptor transcription; document individual observations and summary.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "plant or mature pod"
+  },
+  "details": {
+    "procedure": "Measure the widest outer branch-tip to outer branch-tip span on ten plants at 45-60 days after emergence, as described in the historical groundnut descriptor transcription; document individual observations and summary.",
+    "sampling_unit": "ten sampled plants; sample selection and replicate allocation unverified",
+    "documentary_maturity": "D2; original descriptor facsimile pending",
+    "source_method_warning": "Distinguish maximum spread from stem length and source-coded erect/procumbent habit."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "late-leaf-spot-modified-1995-method",
+  "label": "Late leaf spot modified ordinal disease severity (method)",
+  "definition": "At stated groundnut reproductive stage and disease conditions, assess host foliage and defoliation under susceptible/check plant pressure and assign the modified 1-9 categorical class defined by the 1995 ICRISAT bulletin, printed p.9 Table 4, preserving observer and assessment date.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original bulletin printed pages 7-9, reproductive staging Table 1 and disease scale Tables 2-4"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "leaf foliage"
+  },
+  "details": {
+    "procedure": "At stated groundnut reproductive stage and disease conditions, assess host foliage and defoliation under susceptible/check plant pressure and assign the modified 1-9 categorical class defined by the 1995 ICRISAT bulletin, printed p.9 Table 4, preserving observer and assessment date.",
+    "sampling_unit": "study-defined affected foliage/plant or plot; R6 and R8 source assessment context",
+    "documentary_maturity": "D2; original rubric Table 4 inspected, Table 2 differs",
+    "source_method_warning": "Ordinal class is not 1-9 percent leaf area and may not transform into another source scoring system."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000021",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "tagged-flower-to-peg-2022-trait",
+  "label": "Tagged flower to resultant peg conversion (trait)",
+  "definition": "Fraction of initially tagged open flowers on the source-defined tagged cohort that developed identifiable resultant pegs at the published follow-up.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000005"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original article materials and methods: tagging at 22-57 days after transplant, ten-day peg follow-up and tagged harvest categories"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "gynophore peg and developing pod"
+  },
+  "details": {
+    "trait_domains": [
+      "geocarpy"
+    ],
+    "research_purposes": [
+      "breeding-selection",
+      "crop-phenotyping"
+    ],
+    "source_measurement_context": "Do not use this numerator against whole-plant cumulative flower denominator; zero or missing denominator not computable."
+  }
+}

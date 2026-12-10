@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000020",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "late-leaf-spot-modified-1995-variable",
+  "label": "Late leaf spot modified ordinal disease severity (variable)",
+  "definition": "Candidate observation variable pairing the source-specific Late leaf spot modified ordinal disease severity biological concept, method and scale.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original bulletin printed pages 7-9, reproductive staging Table 1 and disease scale Tables 2-4"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "leaf foliage"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "83000000-0000-4000-8000-000000000017",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "83000000-0000-4000-8000-000000000018",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "83000000-0000-4000-8000-000000000019",
+      "version": 1
+    },
+    "documentation_readiness": "D2; original rubric Table 4 inspected, Table 2 differs",
+    "observation_context": "study-defined affected foliage/plant or plot; R6 and R8 source assessment context",
+    "comparison_limitations": "Ordinal class is not 1-9 percent leaf area and may not transform into another source scoring system."
+  }
+}

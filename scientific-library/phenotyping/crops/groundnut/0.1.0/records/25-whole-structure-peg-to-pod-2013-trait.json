@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000025",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "whole-structure-peg-to-pod-2013-trait",
+  "label": "At-harvest whole-structure peg to pod fraction (trait)",
+  "definition": "Proportion of total counted hanging pegs plus developed pods that are developed immature or mature pods, in the original groundnut field study.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 008 source-first research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "original PDF methods: morning flower counts and source-specific flower-to-peg, peg-to-pod and maturity formulas; final bibliographic title requires verification"
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "gynophore peg and developing pod"
+  },
+  "details": {
+    "trait_domains": [
+      "geocarpy"
+    ],
+    "research_purposes": [
+      "breeding-selection",
+      "crop-phenotyping"
+    ],
+    "source_measurement_context": "Not equivalent to 2022 tagged cohort peg-to-harvestable-pod conversion; zero denominator undefined."
+  }
+}
