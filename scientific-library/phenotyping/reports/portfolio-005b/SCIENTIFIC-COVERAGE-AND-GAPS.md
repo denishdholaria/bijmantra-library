@@ -1,0 +1,23 @@
+# Four-crop source coverage and research gaps — Mission 005B
+
+## Cotton — 50 records / 9 variables
+Evidence: [UPOV TG/88/7 2018](https://www.upov.int/documents/d/upov/tg-documents-en-tg088.pdf) independently page-inspected; historical [India cotton DUS PDF](https://plantauthority.gov.in/sites/default/files/Cotton.pdf), [USDA cotton classing](https://www.ams.usda.gov/services/grading/cotton-classing), CottonGen and Crop Ontology term pages inventoried. Strength: opening milestones, separate opening modalities, fibre length statistics, fibre strength/micronaire, lint content and seed index. Gaps: time-vs-percent mapping; complete physical boll census/denominator; harvest removals; calibrated trial fibre sampling and device mode; 2026 amended India rules; bollworm, salinity, drought, flooding and heat methodologies. **Gap belongs to the candidate library, not proof that external science lacks a method.** Edition/rights unverified for national, instrumental and ontology material.
+
+## Rice — 92 records / 19 variables
+Evidence: independently page-inspected [IRRI SES fifth edition, June 2013](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-sca/2024/12/27c7fd91c7a042dd947e3555a20c0850.pdf). Strong breadth: growth, paddy yield, nursery/field disease, abiotic injury and recovery, submergence, spikelet fertility, morphology and grain dimensions. Important defects: ordinal categories missing exact biological descriptions; nursery/field disease-specific selection and pathogen challenge incomplete; yield moisture correction and sample handling; rice ontological release mapping and India-specific pathogen protocols. **High priority:** original-source rubric recovery and controlled method-specific assignments before any field deployment. Source fifth-edition imprint 2013 versus catalogue bibliographic year 2014 must be recorded as distinct metadata, not silently collapsed.
+
+## Wheat — 30 records / 6 variables
+Evidence: CIMMYT 2012 wheat manual bibliographically verified, direct primary bitstream inaccessible this independent review; crop author originally claims page checks. Coverage: GS55 heading, GS61 anthesis, yellow-peduncle GS87 proxy, net dry grain yield, canopy radiometry, modified Cobb rust severity. Gaps: direct source-page re-verification, sensor calibration/emissivity and environment rules, drying/sample-to-constant-weight, pathogen/race-specific scoring and host reaction, Indian field comparison, grain quality and winter/durum contexts. Do not count a yellowing proxy as a measured grain-dry-mass plateau.
+
+## Maize — 56 records / 11 variables plus one derivation
+Evidence: CIMMYT 2016 drought and heat manuals bibliographically verified but inaccessible for complete independent PDF inspection here; independently inspected [peer-reviewed maize phenotyping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3429076/) supports plot 50%-flowering rules and warns about ASI error. Strength: flowering event distinctions and signed ASI, plant/ear height, harvested mass/moisture, ear kernels, leaf senescence, heat injury. Gaps: matched sampling cohorts and censoring, stress-dose curves, meter and harvest calibration, fertile/aborted ovule classification, heat vs drought injury diagnosis, older versus amended Indian DUS interpretation, frozen Maize Ontology release. Five versus ten representative plant methods must remain study/source-specific.
+
+## Across all crops — ranked by risk
+1. **P0: avoid a wrong measurand:** cotton opening event versus proportion; disease-grade category meanings; maize ASI cohort/date mismatch.
+2. **P0: enforce clear methods:** exact numerator/denominator, eligible sampling, biological stage, tissue and measurement timing; disease scoring panels and legal scoring-rubric access.
+3. **P0: source identity/edition:** official India 2026 amendments and versioned original ontology term definitions; archive/source-item rights.
+4. **P1: measurement preparation:** net-area, moisture basis, equipment calibration/conditioning and confounding environment.
+5. **P1: researcher validation:** independent desk execution walk-through then carefully approved field/lab pilot with operators, raw records, repetition and uncertainty.
+6. **P2: extend traits:** crop-specific pests, pathology, postharvest, soil-water exposure, imaging, roots and crop-specific national programmes.
+
+**Rights:** Source discovery, scientific verification and redistribution rights are three different tasks. The reports link and paraphrase external works. No original scoring table, copyrighted figure, protected ontology bulk export or laboratory standard has been copied.
