@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "striga-emergence-count",
+  "label": "Emerged Striga count",
+  "definition": "Number of emerged Striga individuals in a defined sorghum test unit; distinct from root infection or host tolerance.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Original methods and abstract: Striga emergence times and fortnightly counts; field versus pot water regime",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "environment": "infested field"
+  },
+  "details": {
+    "trait_domains": [
+      "parasitic-weed-response"
+    ],
+    "research_purposes": [
+      "striga-field-screening"
+    ],
+    "documentation_level": "D1",
+    "method_completeness": "Fortnightly source observations known; denominator and field layout are study-bound and not fully transcribed."
+  }
+}

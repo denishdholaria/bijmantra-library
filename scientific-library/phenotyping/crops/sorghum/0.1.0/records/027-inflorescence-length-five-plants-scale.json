@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "inflorescence-length-five-plants-scale",
+  "label": "Inflorescence length (1993) scale",
+  "definition": "Mean inflorescence base-to-tip distance in centimetres for five plants.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "panicle"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean inflorescence base-to-tip distance in centimetres for five plants.",
+      "minimum": 0
+    },
+    "unit": "cm",
+    "original_descriptor": "1993 6.2.5 (formerly 4.10)"
+  }
+}

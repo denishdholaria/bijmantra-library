@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000021",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "grain-number-per-panicle-five",
+  "label": "Grains per panicle",
+  "definition": "Average grain number on sampled sorghum panicles.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "grain-bearing panicle"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "germplasm-characterization"
+    ],
+    "original_descriptor": "1993 4.3.4"
+  }
+}

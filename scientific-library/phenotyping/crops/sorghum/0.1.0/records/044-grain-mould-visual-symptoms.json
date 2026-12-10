@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000044",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "grain-mould-visual-symptoms",
+  "label": "Grain mould visual symptom severity",
+  "definition": "Visible grain mould symptoms under a stated infestation and sample-handling procedure; distinct from fungal colonization and mycotoxin assay.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "grain"
+  },
+  "details": {
+    "trait_domains": [
+      "disease-response"
+    ],
+    "research_purposes": [
+      "grain-mould-screening"
+    ],
+    "documentation_level": "D1",
+    "method_completeness": "2021 source identifies ~20 g plate and scale endpoint meanings; intermediate categories delegated to another source."
+  }
+}

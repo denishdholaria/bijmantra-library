@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "plant-height-physmaturity-2021-scale",
+  "label": "Plant height at physiological maturity (2021) scale",
+  "definition": "Soil-to-panicle-top length measured at physiological maturity, not the 1993 flowering-stage stalk height.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000006"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+    "source_release": "2021"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "whole plant including panicle",
+    "stage": "physiological maturity"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Soil-to-panicle-top length measured at physiological maturity, not the 1993 flowering-stage stalk height.",
+      "minimum": 0
+    },
+    "unit": "cm",
+    "original_descriptor": "2021 Frontiers Field Monitoring: Plant Height"
+  }
+}

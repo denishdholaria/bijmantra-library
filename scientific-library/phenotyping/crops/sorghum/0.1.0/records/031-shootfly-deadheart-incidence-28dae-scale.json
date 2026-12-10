@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "shootfly-deadheart-incidence-28dae-scale",
+  "label": "Shoot fly deadheart incidence at 28 days scale",
+  "definition": "Proportion of plants showing a shoot-fly deadheart out of all counted plants, expressed from 0 to 100 percent.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 009 original-source acquisition",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "printed p. 6, PDF p. 12: shoot-fly 28-day deadheart counts and 21/28-day advanced screening; midge pp. 31-32",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "central shoot",
+    "stage": "28 days after crop emergence",
+    "environment": "insect-exposed field"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Proportion of plants showing a shoot-fly deadheart out of all counted plants, expressed from 0 to 100 percent.",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "unit": "% of plants with deadhearts",
+    "original_descriptor": "1992 Sharma et al., printed p. 6, preliminary shoot-fly evaluation"
+  }
+}
