@@ -1,0 +1,37 @@
+{
+  "mission_id": "006-chickpea-scientific-knowledge",
+  "crop": "Chickpea",
+  "status": "candidate",
+  "sources_checked": 13,
+  "records_candidate": 16,
+  "coverage_domains": [
+    "germplasm-characterization",
+    "phenology",
+    "seed-morphology",
+    "seed-quality",
+    "yield",
+    "diseases",
+    "insect-pests",
+    "abiotic-stress",
+    "root-and-nodulation"
+  ],
+  "unresolved": [
+    "2026 revised Indian chickpea DUS full guideline not retrieved",
+    "1993 and 1985 original descriptor page crosswalk not retrieved",
+    "Crop Ontology versioned release and reuse licence not verified",
+    "Disease, insect, drought/heat and nodulation source protocols incomplete",
+    "Sampling time origin and conditioning methods insufficient for D3"
+  ],
+  "licence_blocks": [
+    "Original sources not cleared for full-text/category-figure redistribution"
+  ],
+  "method_conflicts": [
+    "Crop Ontology group category 3=intermediate while 2007 India seed type category 3=kabuli",
+    "2007 guideline historical; current amendment started 1 October 2026"
+  ],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Push workflow 48505939186 passed source-pack schema/semantic validation and Python mutation/unit tests on initial candidate commit de0bda7c; amended documentation/source metadata changes are pending subsequent workflow verification. These engineering outcomes do NOT verify biological method completeness, source rights or field replication."
+  }
+}

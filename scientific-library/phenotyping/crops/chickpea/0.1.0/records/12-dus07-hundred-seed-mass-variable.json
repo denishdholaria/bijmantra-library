@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000012",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-hundred-seed-mass-variable",
+  "label": "Historical DUS seed-size class variable",
+  "definition": "Ordinal seed-size classification derived from hundred-seed mass at a specified moisture basis and timing; not a continuous mass variable.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.6, characteristic 16",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 16 variable",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "66060000-0000-4000-8000-000000000009",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "66060000-0000-4000-8000-000000000010",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "66060000-0000-4000-8000-000000000011",
+      "version": 1
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "co-variety-group-scale",
+  "label": "Chickpea desi/kabuli/intermediate nominal scale",
+  "definition": "Publisher-issued nominal scheme: code 1 means desi, code 2 means kabuli, code 3 means intermediate.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000804"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Crop Ontology scale CO_338:0000130, three categories",
+    "source_release": "accessed-2026-12-10-unfrozen"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "Crop Ontology",
+    "original_identifier": "CO_338:0000130",
+    "release": "accessed-2026-12-10-unfrozen",
+    "uri": "https://cropontology.org/term/CO_338:0000290"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "1 = desi; 2 = kabuli; 3 = intermediate (Crop Ontology 0000130 only).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000016",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-seed-type-variable",
+  "label": "Historical Indian DUS seed type variable",
+  "definition": "2007 DUS trait/method/scale for desi versus kabuli classification; comparison with Crop Ontology group needs a semantic crosswalk, not code equality.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed p.6, characteristic 20",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L."
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 20 variable",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "66060000-0000-4000-8000-000000000013",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "66060000-0000-4000-8000-000000000014",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "66060000-0000-4000-8000-000000000015",
+      "version": 1
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "dus07-hundred-seed-mass-method",
+  "label": "Group measurement of conditioned hundred-seed mass",
+  "definition": "Historical method measures mass of 100 seeds with a 10% moisture basis, 30 days after harvest, as a group measurement; conditioning, random-selection and moisture-testing procedures require additional source verification.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000802"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 006 desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2007 Indian chickpea DUS PDF printed pp.3 and 6, MG definition and characteristic 16",
+    "source_release": "SG/06/2007"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "anatomy": "seed",
+    "stage": "30 days after harvest"
+  },
+  "external_origin": {
+    "publisher": "PPV&FR Authority",
+    "original_identifier": "Characteristic 16 assessment (MG)",
+    "release": "SG/06/2007",
+    "uri": "https://plantauthority.gov.in/sites/default/files/GChickpea_0.pdf"
+  },
+  "details": {
+    "procedure": "Measure weight of 100 chickpea seeds at 10% moisture content, thirty days after harvest, with mass in grams. Do not presume a source-specified conditioning method.",
+    "sampling_unit": "100 seeds from a sample/group",
+    "instruments": [
+      "balance (specific precision unverified)"
+    ],
+    "assumptions": [
+      "Seed selection, moisture measurement, correction/conditioning and sample replication not stated in the table."
+    ]
+  }
+}

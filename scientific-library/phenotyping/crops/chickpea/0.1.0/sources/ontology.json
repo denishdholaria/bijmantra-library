@@ -1,0 +1,13 @@
+{
+  "id": "66060000-0000-4000-8000-000000000804",
+  "title": "Crop Ontology Chickpea CO_338, term pages 0000053, 0000129, 0000130 and 0000290.",
+  "publisher": "Crop Ontology",
+  "source_type": "ontology-release",
+  "url": "https://cropontology.org/term/CO_338:0000290",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Publisher term pages: trait 0000053, method 0000129, scale 0000130, variable 0000290. Live pages accessed; versioned ontology release NOT frozen.",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "accessed-2026-12-10-unfrozen",
+  "notes": "Discovery/read only; no source document, complete rubric or copyrighted figure is redistributed. Evidence depth recorded explicitly."
+}
