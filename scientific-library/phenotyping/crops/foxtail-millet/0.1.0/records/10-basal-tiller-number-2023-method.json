@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0220001-0000-4000-8000-000000000010",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-foxtail-millet-m022",
+ "local_code": "basal-tiller-number-2023-method",
+ "label": "Number of basal tillers (2023) \u2014 method",
+ "definition": "Count on five randomly selected plants at physiological maturity (2023 descriptor 4).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0220000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 022 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 4, printed p.7",
+  "source_release": "2023"
+ },
+ "scope": {
+  "taxon": "Setaria italica (L.) P. Beauv."
+ },
+ "details": {
+  "procedure": "Count on five randomly selected plants at physiological maturity (2023 descriptor 4).",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Physiological-maturity timing is part of construct."
+  ]
+ }
+}
