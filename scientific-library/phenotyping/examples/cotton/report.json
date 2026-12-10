@@ -19,8 +19,8 @@
   "licence_blocks": [],
   "method_conflicts": [],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Set to true only once validation has actually run; this fixture is synthetic, not officially approved."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "2026-12-10 GitHub validation step passed. Semantic flag means local reference/invariant validation only; fixture remains synthetic, unlicensed scientific claims are not approved."
   }
 }

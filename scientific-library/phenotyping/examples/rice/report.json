@@ -18,8 +18,8 @@
   ],
   "method_conflicts": [],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Synthetic score, no approval. Replace status after actual test run if desired."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "2026-12-10 GitHub validation step passed. Semantic flag means local reference/invariant validation only; fixture remains synthetic, unlicensed scientific claims are not approved."
   }
 }
