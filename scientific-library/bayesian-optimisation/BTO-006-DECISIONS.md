@@ -21,3 +21,7 @@
 
 ## BTO-007 — first implementation authorisation gate
 Do not start BTO-007 automatically. Required independent decisions: the plant scientist validates a real experimental unit and endpoint, statistician validates variance identification, estimand and grouped/chronological calibration, numerical reviewer validates exact upstream tests and sensitivity, curator/rights owner resolves candidate vocabulary and reuse, and architect/security owner resolves BTO-004 run ownership and isolation. The operator must explicitly authorize any implementation. Pending any critical decision, the correct conclusion is **RESEARCH ONLY / NOT READY FOR PRODUCTION OR LABORATORY USE**.
+
+
+## Additional calibration limitation
+In the same bounded synthetic scenarios, donor-group coverage can be materially below the nominal 90% target even when batch-group coverage improves. No calibration is authorized until both grouped estimands, replication and chronology are examined with enough independently randomized campaigns.
