@@ -1,0 +1,441 @@
+{
+  "schema": "gss009-review-readiness-v1",
+  "as_of": "2026-12-10",
+  "baseline_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b",
+  "research_only": true,
+  "review_request_prepared_count": 8,
+  "external_responses_received": 0,
+  "accepted_independent_review_decisions": 0,
+  "publication_eligible_records": 0,
+  "definition": {
+    "ready_for_request_authorisation": "Packet prepared for owner verification; not yet sent",
+    "ready_for_merits_adjudication": "All required original legal/method evidence available for a final qualified determination; false pending authentic completion",
+    "blocked_from_publication": "Unapproved; cannot be released as authoritative"
+  },
+  "records": [
+    {
+      "finding_id": "GSS007-C001",
+      "priority": "P0",
+      "remediation_id": "GSS008-R001",
+      "original_claims": [
+        {
+          "record_id": "GSS005-IN-HY-GC",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-IN-HY-GF",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-A",
+        "GSS009-REQ-B"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "scientific_interpretation_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "2013 Indian hybrid cotton printed page 142: Foundation germination 65%, Certified 75%; Tamil Nadu Agricultural University (TNAU) hybrid webpage reports 65% and 65%.",
+      "conflicting_basis": "TNAU Cotton(Hybrids) webpage seed table: Foundation 65%, Certified 65%",
+      "missing_decisive_source": "Official amendments/corrigenda, publication dates, TNAU source version, qualified certification review",
+      "unresolved_interpretation": "Official class-specific amendment/erratum and dated TNAU source history missing.",
+      "source_locator": "manual p.142; university Seed Standards",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C002",
+      "priority": "P0",
+      "remediation_id": "GSS008-R002",
+      "original_claims": [
+        {
+          "record_id": "GSS005-IN-HY-OTC",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-A"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "scientific_interpretation_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "2013 original printed page 141 has Certified hybrid cotton off-types 0.50% at/after flowering, separately seed parent and pollinator; TNAU webpage lists 0.20%.",
+      "conflicting_basis": "TNAU hybrid-cotton page field table lists Certified off-types 0.20%",
+      "missing_decisive_source": "Edition, production-system scope, correction notices, official approval",
+      "unresolved_interpretation": "No demonstrated shared denominator, edition or production system; 2026 applicability unverified.",
+      "source_locator": "manual p.141 specific requirements; TNAU specific requirements",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C003",
+      "priority": "P1",
+      "remediation_id": "GSS008-R003",
+      "original_claims": [
+        {
+          "record_id": "GSS005-IN-HY-GEN",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-A",
+        "GSS009-REQ-E"
+      ],
+      "conditions": [
+        "scientific_interpretation_required",
+        "source_acquisition_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "2013 original printed page 141: 90% genetic purity in emasculation-produced Certified seed; 400 grow-out plants in 2x200 or 4x100 replicates; 44/400 rejection number; separate non-selfed off-type note.",
+      "conflicting_basis": "No independent grow-out protocol or statistical acceptance analysis in research portfolio",
+      "missing_decisive_source": "Original procedural interpretation, off-type categories, acceptance counting rule, expert protocol",
+      "unresolved_interpretation": "Need official statistical accept/reject interpretation, count of selfed and other off-types and expert method validation.",
+      "source_locator": "manual p.141 seed standards §V",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C004",
+      "priority": "P0",
+      "remediation_id": "GSS008-R004",
+      "original_claims": [
+        {
+          "record_id": "GSS006-REQ-IN23-COT-SV7",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+        },
+        {
+          "record_id": "GSS006-R-IN23-COT-BLIGHT",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        },
+        {
+          "record_id": "GSS006-R-IN23-COT-WEEVIL",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-B",
+        "GSS009-REQ-F"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "India Gazette S.O. 5093(E), 16 September 2026, changes quarantine Schedule VI Taxus entry, not cotton Schedule V; its amendment history confirms numerous notices after July 2024.",
+      "conflicting_basis": "Further 2026 amendment leads identified but complete original 2026 official Gazette reconciliation unavailable",
+      "missing_decisive_source": "Authenticated full amendment chain, live current importer schedule, permit and authorised National Plant Protection Organization review",
+      "unresolved_interpretation": "Complete current cotton Schedule V text and amendment chain, permit and importing-country authority missing.",
+      "source_locator": "Gazette p.4 §2 and amendment note; July 2024 compilation",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C005",
+      "priority": "P0",
+      "remediation_id": "GSS008-R005",
+      "original_claims": [
+        {
+          "record_id": "EU-PRM",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-D"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "Council 7 December 2026 adopted first-reading position, but formally states European Parliament adoption still needed, Official Journal publication then 20-day entry into force, application four years later.",
+      "conflicting_basis": "Older directives and dated consolidations continue to require jurisdiction-specific applicability checks",
+      "missing_decisive_source": "Parliament stage, Official Journal publication, start of application, transition and member-state measures",
+      "unresolved_interpretation": "No verified final adopted act, Official Journal publication, transition date or national implementing review.",
+      "source_locator": "Council press release Next steps, 7 Dec 2026",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C006",
+      "priority": "P0",
+      "remediation_id": "GSS008-R006",
+      "original_claims": [
+        {
+          "record_id": "GSS005-BR-G-B",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-C1",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-C2",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-S12",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-C"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "Original 2013 Portuguese cotton Annex I: Básica germination 70% with footnote 15 qualified direct-sale exception; C1/C2 75%; delinted-only marketing condition; Ministry still lists IN45/2013.",
+      "conflicting_basis": "Current ministry index still lists instrument, but complete amendments/current 2026 law unverified",
+      "missing_decisive_source": "Portuguese amendment and consolidation analysis by authorised specialist",
+      "unresolved_interpretation": "Complete 2013–2026 amendment/repeal analysis, hybrid-scope check and Portuguese legal signoff missing.",
+      "source_locator": "Annex I items 5.3 and 6, note 15",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C007",
+      "priority": "P0",
+      "remediation_id": "GSS008-R007",
+      "original_claims": [
+        {
+          "record_id": "GSS003-M001",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        },
+        {
+          "record_id": "GSS003-M002",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        },
+        {
+          "record_id": "GSS003-LINK-001",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-E"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "scientific_interpretation_required",
+        "rights_decision_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "ISTA publisher separates annual editions and shows 2027 available by subscription/purchase with free sections; 2027 effective 1 January 2027, not 2026.",
+      "conflicting_basis": "Full crop-specific germination methodology and equivalence not independently inspected/validated",
+      "missing_decisive_source": "Licensed method edition, sample/seedling endpoint/timing, laboratory and regulatory recognition",
+      "unresolved_interpretation": "Exact crop method, licensed chapters, sample and endpoint, national recognition and cross-method testing absent.",
+      "source_locator": "ISTA publisher rules/access; 2027 Introduction",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C008",
+      "priority": "P1",
+      "remediation_id": "GSS008-R008",
+      "original_claims": [],
+      "reviews_required": [
+        "GSS009-REQ-F"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "IPPC topic 2018-009 for systems approach annex is explicitly draft in official dated topic page, not proof of adoption into ISPM 38.",
+      "conflicting_basis": "Adopted ISPM 38 exists separately; official adoption of draft annex not found in inspected portal",
+      "missing_decisive_source": "Authoritative later Commission on Phytosanitary Measures adoption notice if any",
+      "unresolved_interpretation": "Need newest Commission on Phytosanitary Measures adoption/official amendments check.",
+      "source_locator": "topic 2018-009 status, 29 Apr 2025",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C009",
+      "priority": "P0",
+      "remediation_id": "GSS008-R009",
+      "original_claims": [],
+      "reviews_required": [
+        "GSS009-REQ-G"
+      ],
+      "conditions": [
+        "rights_decision_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "ISTA publisher requires subscription/purchase for complete Rules; rights to commercially reuse compiled source facts/tables/procedures not established for the selected sources.",
+      "conflicting_basis": "No documented publisher-by-publisher commercial reuse permission or counsel approval",
+      "missing_decisive_source": "Licence matrix, text/data mining and redistribution review, permission where required",
+      "unresolved_interpretation": "Publisher-specific permissions for machine-readable commercial database, translations and text reproduction absent.",
+      "source_locator": "publisher access conditions",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C010",
+      "priority": "P1",
+      "remediation_id": "GSS008-R010",
+      "original_claims": [
+        {
+          "record_id": "IN-IMSC-2013",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "record_id": "IN-IMSC-2013",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        },
+        {
+          "record_id": "DE-SAATV",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "record_id": "DE-SAATV",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-H"
+      ],
+      "conditions": [
+        "identity_reconciliation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "GSS-004 and GSS-005 reuse IN-IMSC-2013 for the same India manual URL and DE-SAATV for the same German legal Annex URL; proposed aliases, not record rewriting.",
+      "conflicting_basis": "Identity may reference same official instrument but editions and source scopes cannot be silently coalesced",
+      "missing_decisive_source": "Source-equivalence and source-version signoff",
+      "unresolved_interpretation": "Exact binary/edition, temporal identity and expert architect signoff missing.",
+      "source_locator": "two predecessor source registers",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C011",
+      "priority": "P1",
+      "remediation_id": "GSS008-R011",
+      "original_claims": [
+        {
+          "record_id": "GSS006-REQ-IN23-COT-SV7",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-C",
+        "GSS009-REQ-F"
+      ],
+      "conditions": [
+        "scientific_interpretation_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "Brazil 2013 Annex I delinted seed marketing rule and Indian historical Schedule V acid delinting condition are different legal/scientific purposes.",
+      "conflicting_basis": "No evaluated treatment-equivalence, importer recognition or 2026 route clearance",
+      "missing_decisive_source": "Treatment method review and live importer acceptance",
+      "unresolved_interpretation": "No treatment efficacy, equivalence or importer acceptance evidence.",
+      "source_locator": "Brazil Annex I item 6; India Schedule V cotton row",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    },
+    {
+      "finding_id": "GSS007-C012",
+      "priority": "P0",
+      "remediation_id": "GSS008-R012",
+      "original_claims": [
+        {
+          "record_id": "GSS006-TRADE-1",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-2",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-3",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-4",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        }
+      ],
+      "reviews_required": [
+        "GSS009-REQ-B",
+        "GSS009-REQ-F"
+      ],
+      "conditions": [
+        "source_acquisition_required",
+        "regulatory_interpretation_required",
+        "blocked_from_publication"
+      ],
+      "review_question_pack_prepared": true,
+      "ready_for_request_authorisation": true,
+      "ready_for_merits_adjudication": false,
+      "documentary_basis": "Four GSS-006 trade scenario records remain trade_eligibility=unverified, lacking specific origin, live importer pest rules, permit and certificate requirements.",
+      "conflicting_basis": "No official permit, origin-specific pest schedule or certificate decision obtained",
+      "missing_decisive_source": "Exact importer, taxon, intended use, origin, live pest/permit/certificate rules",
+      "unresolved_interpretation": "Need each importing National Plant Protection Organization's current decisions and precise commodity/use context.",
+      "source_locator": "GSS-006 four trade pathway records",
+      "external_review_response": "not_received",
+      "authenticated_decision_count": 0,
+      "release_eligibility": "blocked",
+      "closure": false
+    }
+  ]
+}

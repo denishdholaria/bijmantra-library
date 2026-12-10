@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/denishdholaria/bijmantra-library/blob/research/gss-009-independent-review-readiness/scientific-library/seed-standards/missions/gss-009/evidence/REVIEW-DECISION-SCHEMA.json",
+  "title": "GSS-009 external-review event record (proposal; not an approval)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "finding_id",
+    "claim_id",
+    "repository_commit",
+    "evidence_snapshot",
+    "review_scope",
+    "event_status",
+    "review_status"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "pattern": "^GSS009-REQ-[A-H]$"
+    },
+    "finding_id": {
+      "type": "string",
+      "pattern": "^GSS007-C0(0[1-9]|1[0-2])$"
+    },
+    "claim_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Original requirement record ID; null only where original register genuinely has none"
+    },
+    "repository_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "source_identifier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_edition": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_locator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_effective_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository_path",
+        "snapshot_commit",
+        "digest"
+      ],
+      "properties": {
+        "repository_path": {
+          "type": "string"
+        },
+        "snapshot_commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "digest": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "digest_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "reviewer_identity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer_affiliation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer_qualification": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "supported",
+        "supported_with_qualifications",
+        "corrected_interpretation_required",
+        "superseded_by_verified_source",
+        "rejected_by_evidence",
+        "insufficient_evidence",
+        "outside_reviewer_authority",
+        null
+      ]
+    },
+    "decision_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "rationale": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "declared_conflicts_of_interest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer_authentication_evidence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer_authentication_checked_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "authorised_approver": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "approval_evidence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "event_status": {
+      "type": "string",
+      "enum": [
+        "request_prepared",
+        "dispatch_authorised",
+        "sent",
+        "response_received",
+        "authenticity_checked",
+        "evidence_assessed",
+        "review_accepted",
+        "approval_recorded"
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "not_received",
+        "received_unverified",
+        "authenticated",
+        "assessed",
+        "accepted",
+        "rejected",
+        "superseded"
+      ]
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "prior_event_record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_status": {
+            "const": "review_accepted"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reviewer_identity",
+          "reviewer_qualification",
+          "decision",
+          "decision_date",
+          "rationale",
+          "reviewer_authentication_evidence"
+        ],
+        "properties": {
+          "reviewer_identity": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer_qualification": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "type": "string"
+          },
+          "decision_date": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer_authentication_evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_status": {
+            "const": "approval_recorded"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reviewer_identity",
+          "reviewer_qualification",
+          "decision",
+          "decision_date",
+          "rationale",
+          "reviewer_authentication_evidence",
+          "authorised_approver",
+          "approval_evidence"
+        ],
+        "properties": {
+          "authorised_approver": {
+            "type": "string",
+            "minLength": 1
+          },
+          "approval_evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ],
+  "description": "Schema checks field shape only. Actual reviewer identity, rights, legal applicability, permissions and release authority must be independently verified."
+}

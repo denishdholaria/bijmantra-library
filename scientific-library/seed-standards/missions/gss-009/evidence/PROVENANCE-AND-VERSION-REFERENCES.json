@@ -1,0 +1,356 @@
+{
+  "schema": "gss009-provenance-readonly-v1",
+  "as_of": "2026-12-10",
+  "baseline_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b",
+  "publication_approval": false,
+  "no_immutable_original_source_binary_asserted": true,
+  "records": [
+    {
+      "finding_id": "GSS007-C001",
+      "remediation_id": "GSS008-R001",
+      "original_records": [
+        {
+          "record_id": "GSS005-IN-HY-GC",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-IN-HY-GF",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+        "additional_urls": [
+          "https://agritech.tnau.ac.in/seed_certification/seed_fibre_cotton%20hyb.html"
+        ],
+        "locator": "manual p.142; university Seed Standards",
+        "edition_or_date_explicit_in_research": "2013 Indian hybrid cotton printed page 142: Foundation germination 65%, Certified 75%; Tamil Nadu Agricultural University (TNAU) hybrid webpage reports 65% and 65%.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "2013_IN_COT_GERM",
+        "TNAU_COT_HY"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C002",
+      "remediation_id": "GSS008-R002",
+      "original_records": [
+        {
+          "record_id": "GSS005-IN-HY-OTC",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+        "additional_urls": [
+          "https://agritech.tnau.ac.in/seed_certification/seed_fibre_cotton%20hyb.html"
+        ],
+        "locator": "manual p.141 specific requirements; TNAU specific requirements",
+        "edition_or_date_explicit_in_research": "2013 original printed page 141 has Certified hybrid cotton off-types 0.50% at/after flowering, separately seed parent and pollinator; TNAU webpage lists 0.20%.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "2013_IN_COT_FIELD",
+        "TNAU_COT_HY"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C003",
+      "remediation_id": "GSS008-R003",
+      "original_records": [
+        {
+          "record_id": "GSS005-IN-HY-GEN",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+        "additional_urls": [],
+        "locator": "manual p.141 seed standards §V",
+        "edition_or_date_explicit_in_research": "2013 original printed page 141: 90% genetic purity in emasculation-produced Certified seed; 400 grow-out plants in 2x200 or 4x100 replicates; 44/400 rejection number; separate non-selfed off-type note.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "2013_IN_COT_FIELD"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C004",
+      "remediation_id": "GSS008-R004",
+      "original_records": [
+        {
+          "record_id": "GSS006-REQ-IN23-COT-SV7",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+        },
+        {
+          "record_id": "GSS006-R-IN23-COT-BLIGHT",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        },
+        {
+          "record_id": "GSS006-R-IN23-COT-WEEVIL",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/REGULATED-PEST-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://egazette.gov.in/WriteReadData/2026/276426.pdf",
+        "additional_urls": [
+          "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf"
+        ],
+        "locator": "Gazette p.4 §2 and amendment note; July 2024 compilation",
+        "edition_or_date_explicit_in_research": "India Gazette S.O. 5093(E), 16 September 2026, changes quarantine Schedule VI Taxus entry, not cotton Schedule V; its amendment history confirms numerous notices after July 2024.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "IN_PQ_2026"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C005",
+      "remediation_id": "GSS008-R005",
+      "original_records": [
+        {
+          "record_id": "EU-PRM",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/council-adopts-new-rules-to-modernise-eu-legislation-on-plant-reproductive-material/",
+        "additional_urls": [],
+        "locator": "Council press release Next steps, 7 Dec 2026",
+        "edition_or_date_explicit_in_research": "Council 7 December 2026 adopted first-reading position, but formally states European Parliament adoption still needed, Official Journal publication then 20-day entry into force, application four years later.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "EU_COUNCIL"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C006",
+      "remediation_id": "GSS008-R006",
+      "original_records": [
+        {
+          "record_id": "GSS005-BR-G-B",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-C1",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-C2",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        },
+        {
+          "record_id": "GSS005-BR-G-S12",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/publicacoes-sementes-e-mudas/INN45de17desetembrode2013.pdf",
+        "additional_urls": [
+          "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/legislacao"
+        ],
+        "locator": "Annex I items 5.3 and 6, note 15",
+        "edition_or_date_explicit_in_research": "Original 2013 Portuguese cotton Annex I: Básica germination 70% with footnote 15 qualified direct-sale exception; C1/C2 75%; delinted-only marketing condition; Ministry still lists IN45/2013.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "BR_IN45",
+        "BR_INDEX"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C007",
+      "remediation_id": "GSS008-R007",
+      "original_records": [
+        {
+          "record_id": "GSS003-M001",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        },
+        {
+          "record_id": "GSS003-M002",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/LABORATORY-METHOD-REGISTER.json"
+        },
+        {
+          "record_id": "GSS003-LINK-001",
+          "path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+        "additional_urls": [],
+        "locator": "ISTA publisher rules/access; 2027 Introduction",
+        "edition_or_date_explicit_in_research": "ISTA publisher separates annual editions and shows 2027 available by subscription/purchase with free sections; 2027 effective 1 January 2027, not 2026.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "ISTA_PORTAL"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C008",
+      "remediation_id": "GSS008-R008",
+      "original_records": [],
+      "evidence": {
+        "url": "https://www.ippc.int/en/core-activities/standards-setting/list-topics-ippc-standards/design-and-use-of-systems-approaches-for-phytosanitary-certification-of-seeds-annex-to-ispm-38-international-movement-of-seeds-11/",
+        "additional_urls": [],
+        "locator": "topic 2018-009 status, 29 Apr 2025",
+        "edition_or_date_explicit_in_research": "IPPC topic 2018-009 for systems approach annex is explicitly draft in official dated topic page, not proof of adoption into ISPM 38.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "IPPC_DRAFT"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C009",
+      "remediation_id": "GSS008-R009",
+      "original_records": [],
+      "evidence": {
+        "url": "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+        "additional_urls": [
+          "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/legislacao"
+        ],
+        "locator": "publisher access conditions",
+        "edition_or_date_explicit_in_research": "ISTA publisher requires subscription/purchase for complete Rules; rights to commercially reuse compiled source facts/tables/procedures not established for the selected sources.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "ISTA_PORTAL"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C010",
+      "remediation_id": "GSS008-R010",
+      "original_records": [
+        {
+          "record_id": "IN-IMSC-2013",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "record_id": "IN-IMSC-2013",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        },
+        {
+          "record_id": "DE-SAATV",
+          "path": "scientific-library/seed-standards/missions/gss-004/evidence/REGULATORY-SOURCE-REGISTER.json"
+        },
+        {
+          "record_id": "DE-SAATV",
+          "path": "scientific-library/seed-standards/missions/gss-005/evidence/SOURCE-VERSION-REGISTER.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+        "additional_urls": [
+          "https://www.gesetze-im-internet.de/saatv/anlage_3.html"
+        ],
+        "locator": "two predecessor source registers",
+        "edition_or_date_explicit_in_research": "GSS-004 and GSS-005 reuse IN-IMSC-2013 for the same India manual URL and DE-SAATV for the same German legal Annex URL; proposed aliases, not record rewriting.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C011",
+      "remediation_id": "GSS008-R011",
+      "original_records": [
+        {
+          "record_id": "GSS006-REQ-IN23-COT-SV7",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/PHYTOSANITARY-REQUIREMENTS.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/sementes-e-mudas/publicacoes-sementes-e-mudas/INN45de17desetembrode2013.pdf",
+        "additional_urls": [
+          "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf"
+        ],
+        "locator": "Brazil Annex I item 6; India Schedule V cotton row",
+        "edition_or_date_explicit_in_research": "Brazil 2013 Annex I delinted seed marketing rule and Indian historical Schedule V acid delinting condition are different legal/scientific purposes.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [
+        "BR_IN45"
+      ],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    },
+    {
+      "finding_id": "GSS007-C012",
+      "remediation_id": "GSS008-R012",
+      "original_records": [
+        {
+          "record_id": "GSS006-TRADE-1",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-2",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-3",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        },
+        {
+          "record_id": "GSS006-TRADE-4",
+          "path": "scientific-library/seed-standards/missions/gss-006/evidence/TRADE-PATHWAY-COMPARISONS.json"
+        }
+      ],
+      "evidence": {
+        "url": "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf",
+        "additional_urls": [],
+        "locator": "GSS-006 four trade pathway records",
+        "edition_or_date_explicit_in_research": "Four GSS-006 trade scenario records remain trade_eligibility=unverified, lacking specific origin, live importer pest rules, permit and certificate requirements.",
+        "verified_only_to_scope": "GSS-008 documentary recheck; not current full law or expert approval"
+      },
+      "source_recheck_ids": [],
+      "unchanged_source_identity": true,
+      "cryptographic_digest": null,
+      "digest_reason": "No exact source binary or canonical document snapshot authenticated for this dossier; source URL is not an immutable binary.",
+      "frozen_dependency_commit": "237304f785b11ff750dfe62be415ff3d59b7d39b"
+    }
+  ]
+}
