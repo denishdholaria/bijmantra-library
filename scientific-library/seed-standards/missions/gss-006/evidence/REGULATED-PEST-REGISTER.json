@@ -1,0 +1,36 @@
+{
+  "schema": "gss-006/regulatory-status/v1",
+  "research_cutoff": "2026-12-10",
+  "records": [
+    {
+      "id": "GSS006-R-IN23-COT-BLIGHT",
+      "jurisdiction": "India",
+      "pest_printed": "Xanthomonas campestris pv. malvacearum (African strain)",
+      "current_taxon_link": "GSS006-P-COT-XCM",
+      "relation": "taxon/strain equivalence not verified",
+      "commodity": "Gossypium spp. seeds for sowing",
+      "instrument": "Plant Quarantine Order, consolidated 2023",
+      "locator": "Schedule V row 7, printed p.52",
+      "source": "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf",
+      "status_as_of": "historical-import-restriction",
+      "effective_2026": null,
+      "authority_recheck": true,
+      "independently_approved": false
+    },
+    {
+      "id": "GSS006-R-IN23-COT-WEEVIL",
+      "jurisdiction": "India",
+      "pest_printed": "Anthonomus grandis and other Anthonomus spp.",
+      "current_taxon_link": null,
+      "relation": "lot pest risk; not demonstrated seed-to-seedling infection",
+      "commodity": "Gossypium spp. seeds for sowing",
+      "instrument": "Plant Quarantine Order, consolidated 2023",
+      "locator": "Schedule V row 7, printed p.52",
+      "source": "https://assets.ippc.int/static/media/files/reportingobligation/2024/07/11/PQ_Order_2023.pdf",
+      "status_as_of": "historical-import-restriction",
+      "effective_2026": null,
+      "authority_recheck": true,
+      "independently_approved": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "gss-006/seed-transmission/v1",
+  "research_cutoff": "2026-12-10",
+  "records": [
+    {
+      "id": "T-GSS006-P-COT-XCM",
+      "pest_association_id": "GSS006-P-COT-XCM",
+      "transmission_claim": "experimental-positive-host-conditional",
+      "host": "Gossypium spp.",
+      "scientific_basis": "https://apsjournals.apsnet.org/doi/10.1094/PHYTO-02-21-0057-R",
+      "scope_limits": "Host, strain, time, assay and natural versus experimentally inoculated conditions must be reviewed; this is not a country regulation.",
+      "verified_independent": false
+    },
+    {
+      "id": "T-GSS006-P-MAIZE-PSS",
+      "pest_association_id": "GSS006-P-MAIZE-PSS",
+      "transmission_claim": "conflicting-studies-no-transfer-in-a-cited-large-experiment",
+      "host": "Zea mays",
+      "scientific_basis": "https://gd.eppo.int/reporting/article-4094",
+      "scope_limits": "Host, strain, time, assay and natural versus experimentally inoculated conditions must be reviewed; this is not a country regulation.",
+      "verified_independent": false
+    },
+    {
+      "id": "T-GSS006-P-RICE-AB",
+      "pest_association_id": "GSS006-P-RICE-AB",
+      "transmission_claim": "specific-route-unverified",
+      "host": "Oryza sativa",
+      "scientific_basis": "https://gd.eppo.int/taxon/APLOBE/datasheet",
+      "scope_limits": "Host, strain, time, assay and natural versus experimentally inoculated conditions must be reviewed; this is not a country regulation.",
+      "verified_independent": false
+    },
+    {
+      "id": "T-GSS006-P-WHEAT-TI",
+      "pest_association_id": "GSS006-P-WHEAT-TI",
+      "transmission_claim": "direct-seed-to-seedling-not-inferred",
+      "host": "Triticum aestivum; other hosts require separate taxon determination",
+      "scientific_basis": "https://gd.eppo.int/taxon/NEOVIN/datasheet",
+      "scope_limits": "Host, strain, time, assay and natural versus experimentally inoculated conditions must be reviewed; this is not a country regulation.",
+      "verified_independent": false
+    },
+    {
+      "id": "T-GSS006-P-RICE-RYMV",
+      "pest_association_id": "GSS006-P-RICE-RYMV",
+      "transmission_claim": "historical-standard-non-natural-transfer-example",
+      "host": "Oryza sativa",
+      "scientific_basis": "https://www.ippc.int/static/media/files/publication/en/2017/05/ISPM_38_2017_En_2017-05-15.pdf",
+      "scope_limits": "Host, strain, time, assay and natural versus experimentally inoculated conditions must be reviewed; this is not a country regulation.",
+      "verified_independent": false
+    },
+    {
+      "id": "T-GSS006-P-RICE-CYP",
+      "pest_association_id": "GSS006-P-RICE-CYP",
+      "transmission_claim": "not-applicable-weed-contamination",
+      "host": "Oryza sativa seed lot; not infection of rice embryo",
+      "scientific_basis": "https://www.ippc.int/static/media/files/publication/en/2017/05/ISPM_38_2017_En_2017-05-15.pdf",
+      "scope_limits": "Host, strain, time, assay and natural versus experimentally inoculated conditions must be reviewed; this is not a country regulation.",
+      "verified_independent": false
+    }
+  ]
+}

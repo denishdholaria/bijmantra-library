@@ -1,0 +1,78 @@
+{
+  "schema": "gss-006/pest-crop/v1",
+  "research_cutoff": "2026-12-10",
+  "records": [
+    {
+      "id": "GSS006-P-COT-XCM",
+      "taxon": "Xanthomonas citri pv. malvacearum",
+      "taxon_ref": "https://gd.eppo.int/taxon/XANTMA",
+      "host": "Gossypium spp.",
+      "crop": "cotton",
+      "association": "seed-borne and experimental seed-to-seedling transmission",
+      "transmission": "experimental-positive-host-conditional",
+      "science_source": "https://apsjournals.apsnet.org/doi/10.1094/PHYTO-02-21-0057-R",
+      "national_status": null,
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-P-MAIZE-PSS",
+      "taxon": "Pantoea stewartii subsp. stewartii",
+      "taxon_ref": "https://gd.eppo.int/taxon/ERWIST",
+      "host": "Zea mays",
+      "crop": "maize",
+      "association": "experimentally detected in seed from infected parent plants",
+      "transmission": "conflicting-studies-no-transfer-in-a-cited-large-experiment",
+      "science_source": "https://gd.eppo.int/reporting/article-4094",
+      "national_status": null,
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-P-RICE-AB",
+      "taxon": "Aphelenchoides besseyi",
+      "taxon_ref": "https://gd.eppo.int/taxon/APLOBE",
+      "host": "Oryza sativa",
+      "crop": "rice",
+      "association": "rice seed and debris pathway; seed inoculum",
+      "transmission": "specific-route-unverified",
+      "science_source": "https://gd.eppo.int/taxon/APLOBE/datasheet",
+      "national_status": null,
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-P-WHEAT-TI",
+      "taxon": "Tilletia indica",
+      "taxon_ref": "https://gd.eppo.int/taxon/NEOVIN",
+      "host": "Triticum aestivum; other hosts require separate taxon determination",
+      "crop": "wheat",
+      "association": "contaminated wheat seed important pathway for inoculum",
+      "transmission": "direct-seed-to-seedling-not-inferred",
+      "science_source": "https://gd.eppo.int/taxon/NEOVIN/datasheet",
+      "national_status": null,
+      "review": "candidate"
+    },
+    {
+      "id": "GSS006-P-RICE-RYMV",
+      "taxon": "Rice yellow mottle virus",
+      "taxon_ref": null,
+      "host": "Oryza sativa",
+      "crop": "rice",
+      "association": "seed carried, non-transfer example in ISPM 38 Appendix 1 category 1(c)",
+      "transmission": "historical-standard-non-natural-transfer-example",
+      "science_source": "https://www.ippc.int/static/media/files/publication/en/2017/05/ISPM_38_2017_En_2017-05-15.pdf",
+      "national_status": null,
+      "review": "candidate-historical-example"
+    },
+    {
+      "id": "GSS006-P-RICE-CYP",
+      "taxon": "Cyperus iria",
+      "taxon_ref": null,
+      "host": "Oryza sativa seed lot; not infection of rice embryo",
+      "crop": "rice",
+      "association": "contaminant weed seeds in rice seed lots under ISPM 38 Appendix 1 category 2",
+      "transmission": "not-applicable-weed-contamination",
+      "science_source": "https://www.ippc.int/static/media/files/publication/en/2017/05/ISPM_38_2017_En_2017-05-15.pdf",
+      "national_status": null,
+      "review": "candidate-historical-example"
+    }
+  ]
+}
