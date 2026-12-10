@@ -17,11 +17,12 @@ Local environment Python, NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0; 12 loca
 | Random | -11.41886 | 0.98507 |
 | Sobol | -11.29340 | 0.98376 |
 | Latin hypercube | -6.34495 | 0.98347 |
-| Plug-in EI | -2.14561 | 0.98539 |
-| UCB | -3.76113 | 0.99241 |
+| Plug-in EI | -1.16435 | 0.98659 |
+| UCB | -2.12859 | 0.99291 |
 
 Constraint violations: zero in all 30 recorded policy-runs. These tiny benchmarks are exploratory and not statistical evidence that one method is generally superior. Results may differ by hardware, floating-point libraries or fitted hyperparameters.
 
 **Known comparative flaw needing correction before independent statistical publication:** after the shared initial points, noisy evaluations are sampled from a per-policy continuing pseudorandom stream. Noise distributions and variance are identical, but noise realisations are not paired by candidate evaluation across policies. No inference about significant policy differences, calibration, simple/cumulative regret distributions or wall-clock runtime is justified. Additional larger-seed and adversarial studies remain open.
 
 Other mathematical benchmarks (Hartmann, count/proportion likelihood, synthetic batch effects and multiobjective fronts) are not implemented in this prototype.
+**Noise scaling correction:** The fitting routine expresses the supplied physical response-noise variance on the normalised output scale before passing it to the Gaussian-process regressor. The values above are from the re-executed corrected code.

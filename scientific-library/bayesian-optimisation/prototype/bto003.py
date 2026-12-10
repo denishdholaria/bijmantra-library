@@ -133,14 +133,16 @@ def fit_gp(domain, X, y, *, noise_var=0.01, seed=0):
     Z = domain.normalize(X)
     kernel = ConstantKernel(1.0, (1e-3, 1e3)) * Matern(length_scale=np.ones(domain.dimension),
                 length_scale_bounds=(1e-2, 1e2), nu=2.5)
-    gp = GaussianProcessRegressor(kernel=kernel, alpha=noise_var, normalize_y=True,
+    # sklearn normalizes y; alpha must be in normalized output units.
+    normalized_noise_var = noise_var / float(np.var(y))
+    gp = GaussianProcessRegressor(kernel=kernel, alpha=normalized_noise_var, normalize_y=True,
                                  n_restarts_optimizer=1, random_state=seed)
     with warnings.catch_warnings(record=True) as ws:
         warnings.simplefilter("always", ConvergenceWarning)
         gp.fit(Z, y)
     diagnostics = {"kernel": str(gp.kernel_), "log_marginal_likelihood": float(gp.log_marginal_likelihood_value_),
                    "warnings": [str(w.message) for w in ws], "n_independent_units": len(X),
-                   "noise_variance": noise_var, "calibration": "not established"}
+                   "noise_variance": noise_var, "normalized_noise_variance": normalized_noise_var, "calibration": "not established"}
     if not math.isfinite(diagnostics["log_marginal_likelihood"]):
         raise InvalidExperiment("nonfinite GP fit likelihood")
     return gp, diagnostics
