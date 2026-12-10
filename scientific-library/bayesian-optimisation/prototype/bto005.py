@@ -94,6 +94,11 @@ def curate(domain, rows, *, day=28):
         raise InvalidExperiment("insufficient independent vessels")
     if np.unique(np.round(domain.normalize(np.asarray(xs)),10),axis=0).shape[0] < max(4,domain.dimension+2):
         raise InvalidExperiment("insufficient independent treatment coordinates")
+    treatment_batches = {}
+    for m in meta:
+        treatment_batches.setdefault(m["treatment_id"], set()).add(m["batch_id"])
+    if any(len(batches) < 2 for batches in treatment_batches.values()):
+        raise InvalidExperiment("treatment and preparation batch confounded in restricted vessel pilot")
     return {"X":np.asarray(xs), "y":np.asarray(ys),"noise_variance":np.asarray(variances),
             "meta":meta,"excluded":excluded,"total_vessels":len(units),
             "independent_units":len(xs),"nested_explants":len(explants),
