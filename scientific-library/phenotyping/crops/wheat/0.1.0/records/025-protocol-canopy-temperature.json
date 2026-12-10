@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000025",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "canopy-temperature-protocol",
+  "label": "Radiometric temperature of sunlit wheat canopy / protocol",
+  "definition": "CIMMYT chapter 1 hand-held infrared thermometer two replicate plot sweeps, weather and time controls, fixed viewing geometry. The remaining study-specific choices are: Emissivity, reference calibration, exact footprint and local solar-time correction must be documented per study.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Documented canopy-covered field growth stage",
+    "anatomy": "Two sunlit canopy sweeps per plot"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "6e400000-0000-4000-8000-000000000024",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Two sunlit canopy sweeps per plot",
+      "selection": "Select dry canopy under clear warm low-wind conditions; record water-stress context, air temperature and humidity.",
+      "denominator_policy": "Two physical plot sweeps"
+    },
+    "procedure_steps": [
+      "Select dry canopy under clear warm low-wind conditions; record water-stress context, air temperature and humidity.",
+      "Keep the sun behind the observer and target sunlit crop foliage rather than soil, shadow or plot borders.",
+      "Keep sensor distance and angle fixed; scan a canopy area for three to five seconds.",
+      "Take two sweeps per plot; repeat both when difference exceeds one degree Celsius.",
+      "Retain raw values, sensor calibration/emissivity, geometry, time, stage, irrigation and meteorological context."
+    ],
+    "quality_requirements": [
+      "Unresolved: Emissivity, reference calibration, exact footprint and local solar-time correction must be documented per study.",
+      "Candidate protocol: not physically independently replicated."
+    ],
+    "equipment": [
+      "infrared thermometer",
+      "humidity meter"
+    ],
+    "stage_window": "Documented canopy-covered field growth stage",
+    "environment_conditions": "Emissivity, reference calibration, exact footprint and local solar-time correction must be documented per study."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "rust-severity-cobb-protocol",
+  "label": "Adult wheat rust severity, modified Cobb visual scale / protocol",
+  "definition": "Use original Crop Ontology method CO_321:0000324 modified Cobb visual severity estimates, with separate pathogen and host reaction recording. The remaining study-specific choices are: Complete original chart, field inoculum and race, reference checks, sampling design, observer calibration and repeat scoring protocol are not established.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Original publisher method identifier CO_321:0000324 and common severity anchors 0,5,10,20,40,60,100."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Documented adult-plant wheat stage",
+    "anatomy": "Named wheat organ and disease scoring population"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "6e400000-0000-4000-8000-000000000029",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Named wheat organ and disease scoring population",
+      "selection": "Name stripe, stem or leaf rust pathogen and the plant organs/stage assessed.",
+      "denominator_policy": "Affected tissue percent, not infection response"
+    },
+    "procedure_steps": [
+      "Name stripe, stem or leaf rust pathogen and the plant organs/stage assessed.",
+      "Specify eligible plant/tissue population and the disease pressure context.",
+      "Use permitted original modified Cobb reference and report common severity anchor 0,5,10,20,40,60,100 percent affected tissue.",
+      "Record date, observer, estimated severity, pathogen identity, relevant checks and environmental disease pressure.",
+      "Capture rust host response R/MR/MS/S as a distinct observation without converting it to a severity percent."
+    ],
+    "quality_requirements": [
+      "Unresolved: Complete original chart, field inoculum and race, reference checks, sampling design, observer calibration and repeat scoring protocol are not established.",
+      "Candidate protocol: not physically independently replicated."
+    ],
+    "equipment": [
+      "field recording sheet"
+    ],
+    "stage_window": "Documented adult-plant wheat stage",
+    "environment_conditions": "Complete original chart, field inoculum and race, reference checks, sampling design, observer calibration and repeat scoring protocol are not established."
+  }
+}

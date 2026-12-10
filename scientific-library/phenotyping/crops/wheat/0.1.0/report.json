@@ -1,0 +1,39 @@
+{
+  "mission_id": "004-wheat-scientific-acquisition",
+  "crop": "Wheat",
+  "status": "candidate",
+  "sources_checked": 8,
+  "records_candidate": 30,
+  "coverage_domains": [
+    "phenology",
+    "yield",
+    "physiology",
+    "disease",
+    "grain-quality lead",
+    "heat-and-drought lead"
+  ],
+  "unresolved": [
+    "No field or laboratory independent replication",
+    "Crop Ontology frozen release and source usage rights",
+    "Full rust challenge method",
+    "Plot sampling definitions and canopy sensor calibration",
+    "India wheat field pilot",
+    "Durum/winter wheat laboratory research"
+  ],
+  "licence_blocks": [
+    "CIMMYT figures and copyrighted visual scales not redistributed",
+    "Original training manuals and laboratory standards need rights assessment"
+  ],
+  "method_conflicts": [
+    "GS55 versus GS59 heading",
+    "GS61 versus GS65 anthesis",
+    "GS87 proxy versus mass plateau",
+    "Dry mass versus commercial moisture yield",
+    "Rust infection reaction versus severity"
+  ],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions run 48499463177 on 56ee6c3b2a8d86291eabdb250937ec17b6358615: original foundation structural validation and adversarial unit suite both passed. Semantic flag means local reference and invariant checks, NOT correctness of wheat biology, physical reproducibility, source rights or scientific approval."
+  }
+}

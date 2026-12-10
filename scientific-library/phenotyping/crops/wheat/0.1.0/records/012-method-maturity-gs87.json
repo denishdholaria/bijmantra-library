@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000012",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "maturity-gs87-method",
+  "label": "Yellow-peduncle wheat physiological maturity field-proxy date / method",
+  "definition": "Repeat observations of proportion of yellow peduncles in an explicitly selected plot population as described in CIMMYT chapter 14.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Zadoks growth stage 87 field indicator",
+    "anatomy": "Eligible plot peduncles"
+  },
+  "details": {
+    "procedure": "Repeat observations of proportion of yellow peduncles in an explicitly selected plot population as described in CIMMYT chapter 14.",
+    "sampling_unit": "Eligible plot peduncles",
+    "instruments": [
+      "plot field tally sheet"
+    ],
+    "assumptions": [
+      "Stress-induced senescence may differ from maximum grain dry matter; no direct dry-mass plateau assay is present."
+    ]
+  }
+}

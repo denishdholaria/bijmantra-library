@@ -1,0 +1,13 @@
+{
+  "id": "6e500000-0000-4000-8000-000000000004",
+  "title": "Wheat Crop Ontology method: Modified cobb scale for severity CO_321:0000324",
+  "publisher": "Crop Ontology",
+  "source_type": "institutional-page",
+  "release": "Live term, no verified frozen export release; page created 2023-09-01",
+  "url": "https://cropontology.org/term/CO_321:0000324",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Original publisher method identifier CO_321:0000324 and common severity anchors 0,5,10,20,40,60,100.",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "notes": "Original source evidence is section-specific. Source access is not publication, field replication or rights clearance. Do not reproduce protected figures."
+}

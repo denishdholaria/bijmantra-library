@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "anthesis-gs61-protocol",
+  "label": "Wheat onset of anthesis date (GS61) / protocol",
+  "definition": "Count eligible spikes and spikes showing at least one visible extruded anther on regular plot visits according to CIMMYT chapter 14. The remaining study-specific choices are: Exact cohort selection, sterile spike handling and 2–3 day interval uncertainty remain trial-specific.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Zadoks growth stage 61",
+    "anatomy": "Eligible plot spikes"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "6e400000-0000-4000-8000-000000000009",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Eligible plot spikes",
+      "selection": "Define which spikes constitute the sampled plot population before observing.",
+      "denominator_policy": "Count event-positive structures divided by eligible structures; record both"
+    },
+    "procedure_steps": [
+      "Define which spikes constitute the sampled plot population before observing.",
+      "Observe spike anther extrusion every two-to-three days as anthesis approaches.",
+      "Record spike count with at least one extruded anther, total eligible spikes, date and scorer.",
+      "Assign the first observation date with at least half of eligible spikes positive, retaining sowing/emergence anchor and raw counts.",
+      "Flag missing anther extrusion under severe stress rather than substituting heading or GS65."
+    ],
+    "quality_requirements": [
+      "Unresolved: Exact cohort selection, sterile spike handling and 2–3 day interval uncertainty remain trial-specific.",
+      "Candidate protocol: not physically independently replicated."
+    ],
+    "equipment": [
+      "field recording sheet"
+    ],
+    "stage_window": "Zadoks growth stage 61",
+    "environment_conditions": "Exact cohort selection, sterile spike handling and 2–3 day interval uncertainty remain trial-specific."
+  }
+}

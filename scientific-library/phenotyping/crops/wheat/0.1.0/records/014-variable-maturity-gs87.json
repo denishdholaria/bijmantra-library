@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "maturity-gs87-variable",
+  "label": "Yellow-peduncle wheat physiological maturity field-proxy date / variable",
+  "definition": "The wheat observation variable for Date first observed when at least 50 percent of eligible peduncles are yellow, a visual maturity proxy rather than proof of peak dry grain weight.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 004 wheat scientific research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101."
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Zadoks growth stage 87 field indicator",
+    "anatomy": "Eligible plot peduncles"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "6e400000-0000-4000-8000-000000000011",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "6e400000-0000-4000-8000-000000000012",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "6e400000-0000-4000-8000-000000000013",
+      "version": 1
+    }
+  }
+}
