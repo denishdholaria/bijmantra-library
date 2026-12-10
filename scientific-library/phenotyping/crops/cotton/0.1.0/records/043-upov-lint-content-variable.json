@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cotton-research",
+  "local_code": "upov-lint-content-variable",
+  "label": "UPOV boll lint content as percent mass",
+  "definition": "Lint mass divided by raw cotton sample mass times one hundred under UPOV sample rules.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections 3-4; Table of Characteristics 24, 25, 28-33; Chapter 8.2 Ad.24 and Ad.29, printed pp. 3-17"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c2000000-0000-4000-8000-000000000008",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c2000000-0000-4000-8000-000000000027",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c2000000-0000-4000-8000-000000000029",
+      "version": 1
+    }
+  }
+}

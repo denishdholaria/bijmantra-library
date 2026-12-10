@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-research",
+  "local_code": "indian-fibre-span-protocol",
+  "label": "Indian DUS fibre-testing specimen protocol",
+  "definition": "Condition, calibrate and run pooled cotton lint specimens for 2.5-percent span length.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000002",
+    "e2000000-0000-4000-8000-000000000005"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections III-IV (printed pp. 18-20), Section VII (char. 26-37), Section VIII (fibre procedure, printed p. 28)"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "c2000000-0000-4000-8000-000000000040",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "lint sample pooled across test replications",
+      "selection": "50 g pooled equally from all replications in DUS examination",
+      "denominator_policy": "Not a ratio; instrument reports length"
+    },
+    "procedure_steps": [
+      "Condition pooled lint for at least two hours at 27 +/- 2 C and 65 +/- 2 percent relative humidity.",
+      "Calibrate using CIRCOT calibration cotton and select the documented Indian ICC mode.",
+      "Obtain the 2.5-percent span-length result using the fibre-testing instrument."
+    ],
+    "quality_requirements": [
+      "Record instrument model, instrument mode and calibration lot",
+      "Do not exchange with USDA upper-half-mean length by unit conversion"
+    ],
+    "stage_window": "Indian cotton DUS fibre testing; harvested lint"
+  }
+}

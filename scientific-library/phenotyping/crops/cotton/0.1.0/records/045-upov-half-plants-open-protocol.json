@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-research",
+  "local_code": "upov-half-plants-open-protocol",
+  "label": "UPOV boll-opening milestone protocol",
+  "definition": "Define the time of 50 percent of plants each showing one or more open boll, without asserting a fixed sampling interval.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections 3-4; Table of Characteristics 24, 25, 28-33; Chapter 8.2 Ad.24 and Ad.29, printed pp. 3-17"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "c2000000-0000-4000-8000-000000000036",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "plant assessed within variety plot",
+      "selection": "Defined plot plants per official distinctness examination context",
+      "denominator_policy": "All assessed eligible plants; report missing/excluded plants explicitly"
+    },
+    "procedure_steps": [
+      "Inspect assessed plants for at least one open boll.",
+      "Calculate share of assessed plants meeting the criterion.",
+      "Identify the date or period when the share reaches at least 50 percent."
+    ],
+    "quality_requirements": [
+      "Record denominator and assessment timestamps",
+      "Do not substitute percent of bolls open"
+    ],
+    "stage_window": "Boll opening; UPOV characteristic 24"
+  }
+}

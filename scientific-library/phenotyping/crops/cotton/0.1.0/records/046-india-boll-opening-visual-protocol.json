@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-research",
+  "local_code": "india-boll-opening-visual-protocol",
+  "label": "Indian DUS visual opening protocol",
+  "definition": "Use semi-open/open group-classification at first picking under Indian cotton variety examination.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections III-IV (printed pp. 18-20), Section VII (char. 26-37), Section VIII (fibre procedure, printed p. 28)"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "c2000000-0000-4000-8000-000000000037",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "visual group assessment",
+      "selection": "Indian DUS test plots at stage 75",
+      "denominator_policy": "Not applicable to categorical characteristic; do not force a ratio"
+    },
+    "procedure_steps": [
+      "At specified observation stage inspect boll opening expression.",
+      "Assign the applicable 3 or 5 category for the group.",
+      "Retain variety and examiner information."
+    ],
+    "quality_requirements": [
+      "Use only the published two states",
+      "Do not convert scores into opening percentages"
+    ],
+    "stage_window": "Indian DUS stage 75: first picking; 20 percent bolls in each plant opened"
+  }
+}

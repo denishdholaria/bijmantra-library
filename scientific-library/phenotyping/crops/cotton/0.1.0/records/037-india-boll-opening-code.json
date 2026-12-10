@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000037",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cotton-research",
+  "local_code": "india-boll-opening-code",
+  "label": "Indian boll-opening visual ordinal variable",
+  "definition": "Indian DUS characteristic 26 visual coded opening state at the documented stage.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections III-IV (printed pp. 18-20), Section VII (char. 26-37), Section VIII (fibre procedure, printed p. 28)"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c2000000-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c2000000-0000-4000-8000-000000000021",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c2000000-0000-4000-8000-000000000030",
+      "version": 1
+    }
+  }
+}

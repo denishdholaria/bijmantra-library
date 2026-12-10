@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cotton-research",
+  "local_code": "plant-height",
+  "label": "Cotton plant height",
+  "definition": "Height of a cotton plant under stated measurement and developmental conditions.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "UPOV TG/88/7 characteristic 23"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "cotton-characterization",
+      "breeding-selection"
+    ],
+    "source_characteristic": "UPOV TG/88/7 characteristic 23"
+  }
+}

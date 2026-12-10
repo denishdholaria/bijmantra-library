@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cotton-research",
+  "local_code": "north-carolina-open-boll-percent",
+  "label": "Count-based boll opening in a sampled section",
+  "definition": "Manual measured percentage of opened bolls within the explicitly sampled plot segment.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Abstract: Arkansas visual estimate vs North Carolina direct count; harvest maturity limitations"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c2000000-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c2000000-0000-4000-8000-000000000022",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c2000000-0000-4000-8000-000000000029",
+      "version": 1
+    }
+  }
+}

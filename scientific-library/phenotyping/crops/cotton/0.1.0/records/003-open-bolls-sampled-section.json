@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cotton-research",
+  "local_code": "open-bolls-sampled-section",
+  "label": "Proportion of opened bolls in sampled plot section",
+  "definition": "Proportion of physically counted open bolls among the open and still-closed bolls within a declared plot segment.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Journal of Cotton Science 20(1):40-45 abstract; North Carolina practice"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_domains": [
+      "boll-development",
+      "maturity"
+    ],
+    "research_purposes": [
+      "cotton-characterization",
+      "breeding-selection"
+    ],
+    "source_characteristic": "Journal of Cotton Science 20(1):40-45 abstract; North Carolina practice"
+  }
+}

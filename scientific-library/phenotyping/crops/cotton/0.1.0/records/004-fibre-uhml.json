@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cotton-research",
+  "local_code": "fibre-uhml",
+  "label": "Upper-half-mean fibre length",
+  "definition": "Mean length of the longer half of cotton fibres measured by calibrated cotton-classing instrumentation.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "USDA cotton classing: fibre length"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "trait_domains": [
+      "fibre-quality"
+    ],
+    "research_purposes": [
+      "cotton-characterization",
+      "breeding-selection"
+    ],
+    "source_characteristic": "USDA cotton classing: fibre length"
+  }
+}

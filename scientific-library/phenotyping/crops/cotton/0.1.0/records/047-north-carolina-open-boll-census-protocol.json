@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-research",
+  "local_code": "north-carolina-open-boll-census-protocol",
+  "label": "Sampled section boll census evidence protocol",
+  "definition": "Document observed open and closed bolls in plot sections, preserving non-universal sampling details as research gaps.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Abstract: Arkansas visual estimate vs North Carolina direct count; harvest maturity limitations"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "c2000000-0000-4000-8000-000000000038",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "boll within specified short plot section",
+      "selection": "Declared fixed plot segment; historical North Carolina trial used two replicates",
+      "denominator_policy": "Open and green closed bolls counted in segment; define treatment of missing, shed and damaged bolls before calculation"
+    },
+    "procedure_steps": [
+      "Declare plot-section boundaries and replication scheme.",
+      "Record physically opened and green closed boll counts separately.",
+      "Report percentage only with explicit same-visit denominator."
+    ],
+    "quality_requirements": [
+      "Evidence supports an approach but not a universal section length",
+      "Record exact selection and opening threshold"
+    ],
+    "stage_window": "Maturation phase; visit schedule not standardized"
+  }
+}

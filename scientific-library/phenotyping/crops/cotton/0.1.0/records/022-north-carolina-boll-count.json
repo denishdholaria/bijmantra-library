@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cotton-research",
+  "local_code": "north-carolina-boll-count",
+  "label": "North Carolina sampled plot boll census",
+  "definition": "Count open and still-closed bolls in a short fixed portion of a plot.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000007"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Abstract: Arkansas visual estimate vs North Carolina direct count; harvest maturity limitations"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "procedure": "Count open and green closed bolls in the prespecified short plot section; retain both numbers to calculate the fraction.",
+    "sampling_unit": "plot section",
+    "instruments": [],
+    "assumptions": [
+      "Published abstract reports counting in two replicates; no universal transect size or census interval specified."
+    ]
+  }
+}

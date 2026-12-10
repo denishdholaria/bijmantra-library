@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000032",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cotton-research",
+  "local_code": "usda-length-hundredth-inch",
+  "label": "Classing length in hundredths of an inch",
+  "definition": "Cotton-classing fibre length reported in the source's hundredth-inch unit.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "INSTRUMENT TESTING and ACCURACY AND CONSISTENCY sections"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Hundredths of an inch used for upper-half-mean fibre length",
+      "minimum": 0
+    },
+    "unit": "1/100 inch"
+  }
+}

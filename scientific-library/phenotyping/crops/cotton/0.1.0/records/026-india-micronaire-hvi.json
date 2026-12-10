@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cotton-research",
+  "local_code": "india-micronaire-hvi",
+  "label": "Indian DUS micronaire by airflow",
+  "definition": "Assess a lint specimen through instrument porosity after removing contaminating trash.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000002",
+    "e2000000-0000-4000-8000-000000000005"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 002 cotton research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Sections III-IV (printed pp. 18-20), Section VII (char. 26-37), Section VIII (fibre procedure, printed p. 28)"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (upland cotton); applicability outside this taxon requires review"
+  },
+  "details": {
+    "procedure": "Open and clean lint; insert approximately 10 g in the airflow chamber; instrument uses pressure and mass observations to derive a micronaire readout.",
+    "sampling_unit": "lint sample",
+    "instruments": [
+      "calibrated high-volume cotton fibre-testing instrument"
+    ],
+    "assumptions": [
+      "Micronaire combines fineness and maturity; do not interpret as fibre maturity percent without instrument-specific evidence."
+    ]
+  }
+}
