@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000025",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "hundred-seed-mass-1993-trait",
+  "label": "Hundred-seed mass (trait)",
+  "definition": "Mass of a hundred pigeonpea seeds drawn from the sampled row yield.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 original printed p. 19, descriptor 4.3.8 (1981 descriptor 5.5)",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "harvested seed"
+  },
+  "external_origin": {
+    "publisher": "IBPGR and ICRISAT",
+    "original_identifier": "4.3.8",
+    "release": "1993",
+    "uri": "https://oar.icrisat.org/993/1/RA_00222.pdf"
+  },
+  "details": {
+    "trait_domains": [
+      "seed-quality"
+    ],
+    "research_purposes": [
+      "germplasm-characterization",
+      "source-edition-comparison",
+      "candidate-scientific-phenotyping"
+    ]
+  }
+}

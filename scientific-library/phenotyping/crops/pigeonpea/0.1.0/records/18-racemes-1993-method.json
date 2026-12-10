@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "racemes-1993-method",
+  "label": "Mean racemes per plant (method)",
+  "definition": "Count racemes on three randomly selected plants in a row and report the mean. Source does not fix selection frame, counting stage or whether repeated observations are intended.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 original printed p. 17, descriptor 4.2.9 (1981 descriptor 4.3.5)",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "raceme development"
+  },
+  "details": {
+    "procedure": "Count racemes on three randomly selected plants in a row and report the mean. Source does not fix selection frame, counting stage or whether repeated observations are intended.",
+    "sampling_unit": "three randomly selected plants in a row",
+    "assumptions": [
+      "Operational repeatability, representative biological units, observation timing and controls may require study-specific decisions; D3 is not claimed."
+    ]
+  }
+}

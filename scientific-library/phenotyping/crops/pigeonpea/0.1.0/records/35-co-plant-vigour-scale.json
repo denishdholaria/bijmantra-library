@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "co-plant-vigour-scale",
+  "label": "Crop Ontology CO_341 plant vigour (scale)",
+  "definition": "Source scale CO_341:0000047: 1 very good, 2 good, 3 average, 4 below average, 5 poor; lower is better. These numbers are rank codes, not a continuous growth rate.",
+  "status": "candidate",
+  "origin": "external",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000905"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Original live Crop Ontology pages CO_341:0000132, :0000133, :0000047, :0000241 accessed 2026-12-10",
+    "source_release": "live catalogue (unfrozen) 2026-12-10"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "stage not specified in publisher's linked variable"
+  },
+  "external_origin": {
+    "publisher": "Crop Ontology",
+    "original_identifier": "CO_341:0000047",
+    "release": "live catalogue (unfrozen) 2026-12-10",
+    "uri": "https://cropontology.org/term/CO_341:0000047"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source scale CO_341:0000047: 1 very good, 2 good, 3 average, 4 below average, 5 poor; lower is better. These numbers are rank codes, not a continuous growth rate.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

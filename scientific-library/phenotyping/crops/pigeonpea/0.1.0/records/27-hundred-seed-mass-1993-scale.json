@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "hundred-seed-mass-1993-scale",
+  "label": "Hundred-seed mass (scale)",
+  "definition": "Grams per 100 seeds; no original fixed seed-moisture basis verified.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 007 source-first desk research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "1993 original printed p. 19, descriptor 4.3.8 (1981 descriptor 5.5)",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "harvested seed"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Grams per 100 seeds; no original fixed seed-moisture basis verified.",
+      "minimum": 0
+    },
+    "unit": "g/100 seeds"
+  }
+}
