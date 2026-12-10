@@ -1,0 +1,4 @@
+# Proposed Mission 015 — controlled integration verification (NOT allocated or started)
+**Candidate objective:** After Mission 014 review, independently run and document actual combined-tree Git integration of the foundation plus specifically authorized admission wave, without touching `main` or other agents' branches until explicit owner authorization.
+
+Mandatory preflight: refresh `AGENTS.md`, branch/PR inventory, active mission reservations, all exact commits and scientific source-rights review decisions. Verify that 015 is unused before allocating. Use isolated worktrees, independently authored replay log, all combined structural tests, cross-pack global candidate identity checks, original version retention and verified rights/disposition inventory. Treat Mission 013/011 as dependent and GSS/BTO as protected. Produce pass/fail, exact tree SHA, rollback plan and explicit owner merge gate. No release tagging or scientific approval.

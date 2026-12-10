@@ -1,0 +1,11 @@
+# Operational candidate admission policy (proposal; no schema changes)
+1. **Repository-admitted candidate:** permitted to exist on `main` as explicitly *candidate* research, after local structural checks, source/provenance rights triage and documented owner authorization. Admission is not scientific, regulatory or production approval.
+2. **Scientifically reviewed candidate:** distinct independent domain expert report with precise source section, claim-level disposition, author/date; unknowns remain visible. A draft report alone is not an approval.
+3. **Operationally documented method:** sufficiently explicit sampling, timing, measurement procedure, calibration and context in a cited original or verified study; this does not imply successful local execution.
+4. **Experimentally verified method:** actual execution, controls, measurement uncertainty and replicability/repeatability evidence for stated domain; absent for the ten crop research branches.
+5. **Approved/published standard:** separate authenticated governance and scientific, rights, official authority and publication gate. No candidate pack or source is assigned that status by this mission.
+
+Keep record status `candidate` in existing machine schema. Unresolved source denominators or incompatible codebooks require explicit record-level qualification or quarantine. Repository `main` is a curated research storage baseline, not a scientific endorsement mechanism. Do not add new machine statuses unless an independent architecture decision authorizes schema change.
+
+**Minimum merge evidence:** defined reviewer roles and recorded decisions, path/ancestor verification, combined validation, provenance/version retention, item-level rights checks and owner-approved source head. Owner approval of Git merge does not certify a biological method.
+**Evidence limit (10 December 2026):** GitHub branch, pull request, file lists, selected original repository documents and representative records were inspected. The full combined candidate tree was NOT checked out; a local Git merge, complete record-by-record cross-pack check, Python validation of the combined tree and independent scientific or rights review were NOT executed. All integration recommendations are conditional; no approval is implied.

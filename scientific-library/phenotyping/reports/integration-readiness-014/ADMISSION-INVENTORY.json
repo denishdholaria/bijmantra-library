@@ -1,0 +1,143 @@
+{
+  "mission": "014",
+  "snapshot_date": "2026-12-10",
+  "repository": "denishdholaria/bijmantra-library",
+  "main_head": "44fd80155266442cf373aa51d27fb414643bed44",
+  "foundation_head": "4461e24e43eaa96678999a488586fb99f3ba7460",
+  "admission_authorized": false,
+  "combined_state_validated": false,
+  "candidate_status": "unapproved_research",
+  "crops": [
+    {
+      "crop": "Cotton",
+      "mission": "002",
+      "pr": 2,
+      "source_head": "1cda8e1cbb2f885485fdc8e07205de13e204903e",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 50,
+      "sources": 12,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48490696161
+    },
+    {
+      "crop": "Rice",
+      "mission": "003",
+      "pr": 3,
+      "source_head": "676190868cedad647c8d188f0f27150815428603",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 92,
+      "sources": 5,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48492956444
+    },
+    {
+      "crop": "Wheat",
+      "mission": "004",
+      "pr": 5,
+      "source_head": "9ef6f57a86cbcdfa7a64c708ce273a962bda13cf",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 30,
+      "sources": 8,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48499608111
+    },
+    {
+      "crop": "Maize",
+      "mission": "005",
+      "pr": 6,
+      "source_head": "e39254005b549c44554d0c54cd4946bb27cd5af6",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 56,
+      "sources": 7,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48501803518
+    },
+    {
+      "crop": "Chickpea",
+      "mission": "006",
+      "pr": 8,
+      "source_head": "f0cc22b1b459c49f64e62cbc3bde6f1a64fb6390",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 16,
+      "sources": 13,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48506154185
+    },
+    {
+      "crop": "Pigeonpea",
+      "mission": "007",
+      "pr": 9,
+      "source_head": "fb7c17c8bd274f8b4f2b208a7774a3b7af3e2d8c",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 36,
+      "sources": 9,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48508158615
+    },
+    {
+      "crop": "Groundnut",
+      "mission": "008",
+      "pr": 15,
+      "source_head": "c2c4759e0762eb396e9ad99a573399146eba349e",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 35,
+      "sources": 15,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48516328024
+    },
+    {
+      "crop": "Sorghum",
+      "mission": "009",
+      "pr": 16,
+      "source_head": "2efef4c488f57967f1d70ebf06c9cca6d377d9e2",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 48,
+      "sources": 12,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48518188353
+    },
+    {
+      "crop": "Pearl millet",
+      "mission": "010",
+      "pr": 20,
+      "source_head": "0dd3eaca6665beb2076efcb4c0e5fdbd2148a181",
+      "corrected_head": null,
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 53,
+      "sources": 16,
+      "provisional_recommendation": "Admit with restrictions",
+      "validated_individually_workflow_run": 48521956385
+    },
+    {
+      "crop": "Finger millet",
+      "mission": "011 + 013",
+      "pr": 23,
+      "source_head": "9249f82014ebbc1ed0d5c7596d2211ad682df526",
+      "corrected_head": "fe086c9e2427956874e2feaf9bd258bbd20d86f9",
+      "manifest_version": "0.1.0",
+      "candidate_record_versions": 71,
+      "sources": 15,
+      "provisional_recommendation": "Correct before integration",
+      "validated_individually_workflow_run": 48527930038
+    }
+  ],
+  "comparative_review_prs": [
+    4,
+    7,
+    12,
+    25
+  ],
+  "nested_correction_pr": 29,
+  "stream_dependencies": {
+    "GSS": "main-rooted, no mutations",
+    "BTO": "foundation-rooted, no mutations"
+  }
+}
