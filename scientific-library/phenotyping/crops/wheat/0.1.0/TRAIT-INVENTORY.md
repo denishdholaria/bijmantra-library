@@ -1,5 +1,5 @@
 # Pass A — systematic wheat trait discovery (concept leads, not approved variables)
-Crop: *Triticum aestivum* L. Bread wheat spring/winter, irrigated/rainfed, temperate/subtropical, timely/late sowing, Indian Indo-Gangetic Plain production and heat/drought treatments must remain explicit context dimensions. Durum research is separate.
+Crop: *Triticum aestivum* L. The inventory contains **89 distinct preliminary concept labels across 24 domains**; they are working biological names, not 89 verified observation variables. Bread wheat spring/winter, irrigated/rainfed, temperate/subtropical, timely/late sowing, Indian Indo-Gangetic Plain production and heat/drought treatments must remain explicit context dimensions. Durum research is separate.
 
 | Scientific domain | Distinct working concept leads | Interpretation caution |
 |---|---|---|
