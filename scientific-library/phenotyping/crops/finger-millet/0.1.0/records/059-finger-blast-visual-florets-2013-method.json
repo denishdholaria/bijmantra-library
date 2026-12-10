@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "version": 1,
+  "namespace": "bm-finger-millet-m011",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000014"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2013 Kiran Babu et al., European Journal of Plant Pathology 135:299-311, ICRISAT original author postprint Methods manuscript p.8 https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "florets on fingers across all tillers of assessed plant",
+    "stage": "physiological maturity"
+  },
+  "id": "91100001-0000-4000-8000-000000000059",
+  "kind": "method",
+  "local_code": "finger-blast-visual-florets-2013-method",
+  "label": "2013 finger blast visual floret percentage method",
+  "definition": "Source-specific visually estimated percentage of blasted florets over all tillers of ten randomly chosen assessed plants at physiological maturity.",
+  "details": {
+    "procedure": "In the original 2013 mini-core field challenge at physiological maturity, assess ten randomly selected plants and visually estimate per plant the percentage of blasted florets across all tillers on the same plants used for neck-blast assessment. Preserve the original plant-level visual estimate and source-specific disease challenge; do not replace florets with finger structures.",
+    "sampling_unit": "individual plant across all its tillers; ten randomly chosen plants per accession",
+    "assumptions": [
+      "Original describes a visually estimated percentage, not independently verified counted-floret formula.",
+      "Observer agreement, damaged/missing florets and plant-to-plot aggregation require experiment-level rules.",
+      "Do not reuse this method for the original 2012 finger-blast percentage."
+    ]
+  }
+}
