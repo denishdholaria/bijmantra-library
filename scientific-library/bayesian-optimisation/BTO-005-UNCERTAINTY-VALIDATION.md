@@ -4,11 +4,11 @@
 
 ## Evaluation design
 
-- Generator: \`synthetic_records(seed=11)\` uses 8 toy treatments, 3 independent vessel assignments per treatment, 2 nested explants and 2 repeated timepoints per vessel, plus batch/donor/block/round labels.
-- True synthetic continuous response: \`1 − (x0−0.27)² − 1.8(x1−0.63)²\` plus batch shift, donor shift, and independent measurement error.
-- Known heteroscedastic variance: \`0.0025 × (1+3*x0)\`; batch-effect standard deviations stressed at 0, 0.2 and 0.6. These numbers are **dimensionless toy constants**, not hormone concentrations or lab variability estimates.
-- GroupShuffleSplit with \`unit_id\`, \`batch_id\`, \`donor_id\`. Split by groups, and assert no exact group identity appears in both training and testing.
-- Predictive interval: Gaussian 90% interval using \`latent_std² + new_observation_variance\`, with nominal target 0.90. Report root mean squared error (RMSE), mean absolute error (MAE), mean log predictive density, fold success/failure and number of held-out predictions.
+- Generator: `synthetic_records(seed=11)` uses 8 toy treatments, 3 independent vessel assignments per treatment, 2 nested explants and 2 repeated timepoints per vessel, plus batch/donor/block/round labels.
+- True synthetic continuous response: `1 − (x0−0.27)² − 1.8(x1−0.63)²` plus batch shift, donor shift, and independent measurement error.
+- Known heteroscedastic variance: `0.0025 × (1+3*x0)`; batch-effect standard deviations stressed at 0, 0.2 and 0.6. These numbers are **dimensionless toy constants**, not hormone concentrations or lab variability estimates.
+- GroupShuffleSplit with `unit_id`, `batch_id`, `donor_id`. Split by groups, and assert no exact group identity appears in both training and testing.
+- Predictive interval: Gaussian 90% interval using `latent_std² + new_observation_variance`, with nominal target 0.90. Report root mean squared error (RMSE), mean absolute error (MAE), mean log predictive density, fold success/failure and number of held-out predictions.
 - Eight repeated grouped holdouts per scenario; these **reuse observations**, so their nominal counts are not eight independent experiments. No inferential confidence intervals or significance claims follow.
 
 ## Preliminary local demonstration (important verification limit)
