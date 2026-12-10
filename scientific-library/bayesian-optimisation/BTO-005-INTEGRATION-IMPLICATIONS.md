@@ -2,17 +2,17 @@
 
 ## Versioning
 
-**BTO-003 contract:** \`bto003-research-0.1.0\` remains unchanged.
-**BTO-002 bundle and snapshot schema:** candidate \`0.1.0\` remains unchanged, including provisional \`bto-python-json-v0.1\` digest.
-**BTO-005 adapter proposal:** \`bto005-research-0.1.0\`; a disconnected numerical projection, not an implemented application protocol.
+**BTO-003 contract:** `bto003-research-0.1.0` remains unchanged.
+**BTO-002 bundle and snapshot schema:** candidate `0.1.0` remains unchanged, including provisional `bto-python-json-v0.1` digest.
+**BTO-005 adapter proposal:** `bto005-research-0.1.0`; a disconnected numerical projection, not an implemented application protocol.
 
 Additive method-specific request metadata would include:
-- \`independent_unit_kind\` and explicit allocation \`assignment_id\`, \`unit_id\`, \`treatment_id\` for each observation row;
-- \`batch_id\`, \`donor_id\`, \`block_id\`, \`round_id\`, nested explant references, and selected observation-event revisions/timepoints;
+- `independent_unit_kind` and explicit allocation `assignment_id`, `unit_id`, `treatment_id` for each observation row;
+- `batch_id`, `donor_id`, `block_id`, `round_id`, nested explant references, and selected observation-event revisions/timepoints;
 - ordered numeric factor vectors and a complete representation of absent/conditional factors (**unsupported here**);
-- primary estimand and \`response_family=continuous-synthetic\`, prespecified endpoint day, transformation version and explicit missingness/exclusion ledger;
+- primary estimand and `response_family=continuous-synthetic`, prespecified endpoint day, transformation version and explicit missingness/exclusion ledger;
 - known per-vessel observation-noise variances; independence assumption and declared correlation model (current model: independent, batch effects unmodelled);
-- candidate intent \`explore|replicate_existing|confirm_best|control\`, new independent-unit identity, and idempotent assignment receipt;
+- candidate intent `explore|replicate_existing|confirm_best|control`, new independent-unit identity, and idempotent assignment receipt;
 - predicted **latent** versus **new outcome** uncertainty, empirical calibration status and warnings.
 
 A production adapter must not infer stable treatment identity from a floating vector alone, or reuse one treatment ID for multiple independent assignments. A scientific dataset can have multiple vessels per treatment but **cannot** create two work orders with the same assignment identity.
