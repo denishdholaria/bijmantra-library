@@ -1,0 +1,149 @@
+{
+  "registry_id": "GSS-002-INDIA-OECD-ASSERTIONS",
+  "as_of": "2026-12-10",
+  "status": "unapproved research interpretations",
+  "permitted_classes": [
+    "equivalent_under_verified_conditions",
+    "related_different_authorities",
+    "same_characteristic_different_inspection_methods",
+    "same_method_different_acceptance_requirements",
+    "conditionally_comparable",
+    "scientifically_or_legally_non_equivalent",
+    "insufficient_original_source_evidence"
+  ],
+  "comparability_rule": "Never infer legal equivalence from matching terminology, units or complementary numeric percentages. All interpretations provisional.",
+  "count": 9,
+  "comparisons": [
+    {
+      "comparison_id": "GSS002-COMP-001",
+      "india_requirements": [
+        "GSS002-INDIA-001",
+        "GSS002-INDIA-002"
+      ],
+      "oecd_requirements": [],
+      "relationship": "insufficient_original_source_evidence",
+      "crop": "Oryza sativa L.",
+      "topic": "3 m Indian conventional paddy field separation",
+      "rationale": "OECD cereal conventional production requires avoidance of mechanical admixture but does not support assigning an identical universal 3 m requirement in the inspected Annex VIII provision. A missing numeric counterpart is not evidence of equivalence.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-002",
+      "india_requirements": [
+        "GSS002-INDIA-003",
+        "GSS002-INDIA-004"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-001",
+        "GSS002-OECD-002",
+        "GSS002-OECD-003"
+      ],
+      "relationship": "conditionally_comparable",
+      "crop": "Oryza sativa L.",
+      "topic": "field off-type percentages versus minimum varietal purity",
+      "rationale": "India states field off-type maxima, OECD a varietal-purity minimum; arithmetic complements (0.05%=99.95%, 0.2%=99.8%) alone do not establish equivalent denominators, eligibility, timing, class or inspector methods.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-003",
+      "india_requirements": [
+        "GSS002-INDIA-005"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-001"
+      ],
+      "relationship": "scientifically_or_legally_non_equivalent",
+      "crop": "Oryza sativa L.",
+      "topic": "laboratory germination versus field varietal purity",
+      "rationale": "Germination assessed on seed samples is a different measurand from inspected field varietal identity; percentages do not make them comparable.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-004",
+      "india_requirements": [
+        "GSS002-INDIA-009",
+        "GSS002-INDIA-010",
+        "GSS002-INDIA-011"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-004"
+      ],
+      "relationship": "related_different_authorities",
+      "crop": "Triticum spp. with precise OECD eligible species",
+      "topic": "wheat field isolation and inspection",
+      "rationale": "Indian ordinary wheat two field inspections and 3 m varietal separation differ from OECD cereal minimum one prescribed inspection and prevention of mixing; class and variety mapping has not been independently ratified.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-005",
+      "india_requirements": [
+        "GSS002-INDIA-016",
+        "GSS002-INDIA-017",
+        "GSS002-INDIA-018"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-006"
+      ],
+      "relationship": "conditionally_comparable",
+      "crop": "Zea mays L.",
+      "topic": "hybrid-maize pollen isolation",
+      "rationale": "Both contain 200 m in selected circumstances; Indian 300 m when different kernel colour/texture or teosinte and constrained 5 m shared conforming pollen-parent exception; OECD protection exception; national obligations do not automatically become OECD rules.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-006",
+      "india_requirements": [
+        "GSS002-INDIA-019"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-011"
+      ],
+      "relationship": "same_characteristic_different_inspection_methods",
+      "crop": "Zea mays L.",
+      "topic": "minimum hybrid-maize field inspections",
+      "rationale": "India 2013 Certified hybrid requires four inspections (one preflower, three flowering); OECD Certified hybrid requires at least three timed when female silks receptive. Different timing and stage definitions.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-007",
+      "india_requirements": [
+        "GSS002-INDIA-020",
+        "GSS002-INDIA-021"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-015",
+        "GSS002-OECD-016"
+      ],
+      "relationship": "conditionally_comparable",
+      "crop": "Zea mays L.",
+      "topic": "female-parent pollen shedding",
+      "rationale": "At the numbers 1% per inspection and 2% across three inspections, the published thresholds appear aligned; verify exact schemes' pollen-shedding definitions, 5% receptive-silk trigger, plant sampling and rejection operator before claiming equivalence.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-008",
+      "india_requirements": [
+        "GSS002-INDIA-023"
+      ],
+      "oecd_requirements": [
+        "GSS002-OECD-017",
+        "GSS002-OECD-018"
+      ],
+      "relationship": "scientifically_or_legally_non_equivalent",
+      "crop": "Zea mays L.",
+      "topic": "hybrid seed germination versus post-control genetic purity",
+      "rationale": "Indian final-lot germination criterion is unrelated to OECD post-control progeny varietal purity, notwithstanding numeric percentages.",
+      "review_status": "candidate"
+    },
+    {
+      "comparison_id": "GSS002-COMP-009",
+      "india_requirements": [],
+      "oecd_requirements": [],
+      "relationship": "insufficient_original_source_evidence",
+      "crop": "Oryza sativa L.; Triticum spp.; Zea mays L.",
+      "topic": "Breeder/Foundation Stage I/Stage II/Certified versus Pre-Basic/Basic/Certified generations",
+      "rationale": "Class hierarchy is not a direct legal equivalence. Needs fully pinned definitions, parent category, generation limit, multiplication permission and crop eligibility per scheme before mapping.",
+      "review_status": "candidate"
+    }
+  ]
+}
