@@ -162,5 +162,39 @@ class IndependentPacks(unittest.TestCase):
         self.reject()
 
 
+
+    def test_unlisted_json_is_not_ignored(self):
+        (self.cotton / "records" / "stray.json").write_text("{broken")
+        self.reject()
+
+    def test_concept_id_kind_collision_across_versions(self):
+        self.mutate(self.cotton, "records/02-eligible-boll-count.json",
+                    lambda d: d.update(id="10000000-0000-4000-8000-000000000001", version=2), True)
+        self.reject()
+
+    def test_alias_reassignment_to_distinct_id(self):
+        self.mutate(self.rice, "records/01-leaf-blast-severity.json",
+                    lambda d: d.update(namespace="bm-cotton-synthetic",
+                                       local_code="opened-boll-count"), True)
+        self.reject()
+
+    def test_conflicting_source_identifier_between_packs(self):
+        self.mutate(self.rice, "source.json",
+                    lambda d: d.update(id="10000000-0000-4000-8000-000000000090"))
+        self.reject()
+
+    def test_record_lock_regeneration_not_silent(self):
+        with self.assertRaises(PackError):
+            write_pack_locks(self.cotton)
+
+    def test_unverified_exact_mapping_cannot_claim_review(self):
+        self.mutate(self.cotton, "records/14-count-bounds.json",
+                    lambda d: d.update(kind="mapping",
+                        details={"source_ref":{"id":"10000000-0000-4000-8000-000000000001","version":1},
+                                 "target_ref":{"id":"10000000-0000-4000-8000-000000000002","version":1},
+                                 "relation":"exact", "rationale":"An unreviewed equivalence assertion",
+                                 "review_state":"reviewed", "verified_by":"Agent"}), True)
+        self.reject()
+
 if __name__ == "__main__":
     unittest.main()

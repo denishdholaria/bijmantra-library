@@ -189,6 +189,11 @@ def load_packs(pheno):
         require(bool(report["coverage_domains"]), f"{report_path}: empty research coverage domains")
         require((folder / "README.md").is_file(),
                 f"{folder}: missing README.md with evidence and gap report")
+        # No unlisted JSON may bypass validation, including nested directories.
+        listed = set(all_paths) | {"manifest.json", "record-locks.sha256.json"}
+        observed = {p.relative_to(folder).as_posix() for p in folder.rglob("*.json")}
+        require(observed == listed,
+                f"{folder}: unlisted or missing JSON files: {sorted(observed ^ listed)}")
         check_locks(folder, manifest)
         packs[key] = dict(folder=folder, manifest=manifest, records=records,
                           sources=sources, report=report, workflows=workflows)
@@ -199,12 +204,18 @@ def validate_repository(pheno=PHENO):
     """Return number of independently discovered candidate packs; fail on ANY bad pack."""
     packs = load_packs(pheno)
     identities, all_ids, external = {}, {}, {}
+    concepts, aliases, global_sources = {}, {}, {}
     for key, pack in packs.items():
         source_index = {}
         for path, source in pack["sources"]:
             schema_check(pheno, "source", source, path)
             require(source["id"] not in source_index, f"{path}: duplicate source identifier")
             source_index[source["id"]] = source
+            fingerprint = json.dumps(source, sort_keys=True, ensure_ascii=False)
+            if source["id"] in global_sources:
+                require(global_sources[source["id"]] == fingerprint,
+                        f"{path}: source ID reused with conflicting bibliographic metadata")
+            global_sources[source["id"]] = fingerprint
         pack["source_index"] = source_index
         pack["record_index"] = {}
         for path, rec in pack["records"]:
@@ -212,6 +223,16 @@ def validate_repository(pheno=PHENO):
             rid = (rec["id"], rec["version"])
             require(rid not in identities, f"{path}: duplicate canonical record identity; first at {identities.get(rid)}")
             identities[rid] = path
+            stable = (rec["namespace"], rec["local_code"], rec["kind"], rec["origin"])
+            if rec["id"] in concepts:
+                require(concepts[rec["id"]] == stable,
+                        f"{path}: concept ID reused for different kind/namespace/code/origin")
+            concepts[rec["id"]] = stable
+            alias = (rec["namespace"], rec["local_code"])
+            if alias in aliases:
+                require(aliases[alias] == rec["id"],
+                        f"{path}: namespace/code reassigned to a different concept")
+            aliases[alias] = rec["id"]
             require(rec["kind"] in KINDS, f"{path}: unrecognized scientific kind")
             require(rec["status"] in ("candidate", "in_review") and "review" not in rec,
                     f"{path}: unverified approval/review declaration")
