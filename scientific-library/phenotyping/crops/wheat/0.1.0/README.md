@@ -1,7 +1,7 @@
 # Wheat Scientific Knowledge Pack — Mission 004, candidate v0.1.0
 **Research date:** 10 December 2026. **Crop:** bread wheat (*Triticum aestivum* L.). Durum wheat (*Triticum turgidum* subsp. *durum*) is a separate research context, not automatically interchangeable.
 
-**Status:** draft scientific knowledge acquisition for independent review. The pack is not approved, published as a standard or ingested into AuMatiKaya. Source-verified descriptions are not independent field replication. Aim: reproducible measurements, not a large nominal trait count.
+**Status:** draft scientific knowledge acquisition for independent review. The pack is not approved, published as a standard or ingested into AuMatiKaya. The broad survey identifies **89 distinct provisional trait labels across 24 domains**, not 89 validated measurement definitions. Source-verified descriptions are not independent field replication. Aim: reproducible measurements, not a large nominal trait count.
 
 ## Contents
 1. [Source inventory](SOURCE-INVENTORY.md) and [trait landscape](TRAIT-INVENTORY.md).
