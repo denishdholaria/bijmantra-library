@@ -14,3 +14,6 @@ Define the unit of inference before analysis: plot, individual plant or tagged p
 
 ## Comparison permission
 Between-group flowering comparisons require same time-zero convention, stage, plant denominator and observation schedule. Pod-set comparisons require matched biological denominator and measurement phase. No cross-genotype results were generated.
+
+## International harmonized alternative: explicitly different time-zero rules
+The [Bioversity International prioritization](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/), p.2, states that days to 50% flowering start at **sowing**, or under a rainfed germination model at the **first rainfall sufficient for germination**. Days to maturity reach **90% mature yellow pods** under the analogous time origin. Unlike the separate 2007 Indian DUS ordinal flowering classes, this defines continuous elapsed-day measurands. Those alternative rainfed and sowing origins must be stored explicitly; a field dataset without that metadata cannot be safely pooled. The harmonized source also provides a pod denominator sampling frame (10 pods from five representative plants) for seeds/pod and five plants for pods/plant. Exact plot randomization and handling of missing plants are study-specific.

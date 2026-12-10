@@ -25,3 +25,6 @@ The rows below are **research domains**, not one publisher-issued trait per row.
 | Environment and nutrition | mineral-use efficiency, experimental treatments | no general chickpea method established | Lead |
 
 Maintain **one identity per biological measurand** when justified, multiple source-specific methods/scales when not. Desi, kabuli and wild *Cicer* are not interchangeable; accession passport data are not direct phenotype observations.
+
+## International prioritization cross-check
+The [Bioversity priority list](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/) verifies the presence of prioritized chickpea descriptions spanning pigmentation, flowering, maturity, seeds per pod, pods per plant, seed form, thousand? **No—hundred-seed mass**, growth habit, branches, canopy height, seed protein, drought/salinity and core diseases and pod borer. The list contains both a baseline 1993 identifier reference and modified/new descriptors; do not equate the later item text to every historic definition. Do not infer one mass-basis convention applies to all sources.

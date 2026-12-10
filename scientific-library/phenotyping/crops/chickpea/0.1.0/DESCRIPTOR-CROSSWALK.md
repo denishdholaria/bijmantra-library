@@ -25,3 +25,6 @@
 
 ## Critical crosswalk decision
 The independent Crop Ontology variety group `CO_338:0000130` is **desi=1, kabuli=2, intermediate=3**. Historical DUS characteristic 20 is **desi=1, kabuli=3**, with no intermediate. Although some biological categories correspond, numeric codes conflict; an exact scale mapping must never be inferred.
+
+## Publisher-issued *later harmonized* cross-reference to 1993 (NOT a direct inspection of 1993 original pages)
+The [Bioversity key access/utilization list](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/), pp.1–4, explicitly describes numbers in parentheses as the earlier 1993 descriptor numbers. Accordingly, **the later list attributes**: `4.1.1` pigmentation, `4.2.1` days to 50% flowering, `4.2.2` days to maturity, `4.2.3` number of seeds per pod, `4.2.8` pods per plant, `4.3.1` seed shape, `4.3.2` testa texture, `4.3.3` seed colour, `4.3.5` hundred-seed mass, `6.1.1` growth habit, `6.1.4.1` primary branches and `6.1.5` canopy height. This is **publisher-stated retrospective provenance**, not independently page-verifiable original 1993 descriptor semantics. The later list is harmonized and may modify recording stages and states. No historic-to-2026 mapping is asserted.

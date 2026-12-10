@@ -13,7 +13,7 @@ BijMantra recovered a small but genuinely source-identifiable set of chickpea ch
 6. Original-paper chickpea pathology, insect, dry-root-rot and heat literature demonstrates why incidence, symptom grades, pest injury, exposure, reproductive response and inferred tolerance are separate research products.
 
 ## Explicit evidence and maturity
-- 12 source references inventoried; only particular pages/term records fully inspected. **Do not treat 12 as 12 fully audited original manuals.**
+- 13 source references inventoried; only particular pages/term records fully inspected. **Do not treat 13 as 13 fully audited original manuals.**
 - 16 JSON candidate records; 4 traits, 4 methods, 4 scales, 4 observation variables; 0 protocols or calculations promoted.
 - Source-specific D2: 4/4 variables; D3: 0. Independent project experiments: **0**.
 - Confirmed comparable without qualification: 0 cross-method/cross-site transformations. One documented incompatibility between nominal coding schemes.
@@ -27,3 +27,6 @@ Begin independent source research for *Cajanus cajan*; do not copy chickpea's fl
 
 ## Decision request
 Approve further **research and independent review only**, not scientific publication or operational application integration.
+
+## Additional institutional evidence (later source check)
+[Bioversity International's prioritized chickpea descriptors](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/) documents historical 1993 identifier correspondences at secondary/harmonized-source level; it also defines a time origin for 50%-flowering (sowing or sufficient first rain), a 90%-yellow-pod maturity milestone, five-plant pod counts, nested pod sampling for seeds/pod and a 10%-moisture hundred-seed weight basis. The full original 1993 book and current 2026 Indian guideline remain separate outstanding original-document checks.

@@ -13,3 +13,13 @@
 | Root nodulation | species- and inoculum-dependent nodules/plant or nodule mass | count/mass cannot be relabelled fixation rate | D0 lead |
 
 **Recording rules:** Store raw event dates and raw counts whenever collected. Do not interpret historical ordinal categories as continuous yield, flower number or quantitative stress tolerance. Each instrument, sample, genotype class, environment and source edition must remain attached to its measurement.
+
+## Later harmonized international characterization methods (source-level research evidence)
+The [Bioversity priority descriptor list](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/) provides the following distinct procedures, not yet elevated to machine-readable variables:
+- **`4.2.1`** days to 50% flowering: elapsed time after sowing, or under rainfed conditions first rainfall sufficient for germination, until half the plants have initiated flowering. The rain event criterion must be identified locally; this is a specific source's time origin.
+- **`4.2.2`** days to maturity: same specified time origins until 90% of pods mature and become yellow. This is not an arbitrary harvest date.
+- **`4.2.3`** seeds per pod: mean from 10 pods per each of five representative plants at maturity (the published wording requires verification of nested sampling implementation).
+- **`4.2.8`** pods per plant: mean pods from five representative plants at maturity.
+- **`4.3.5`** 100-seed weight at 10% air-dry moisture content; replicate and conditioning instructions remain incomplete.
+- **`6.1.5`** canopy height: mean of five representative plants at maturity. Growth habit `6.1.1` uses branch angle at pod-filling; not interchangeable with the Indian 2007 DUS growth-habit stage.
+This list supports stronger desk studies, **not unconditional comparability** with trial results measured using other editions or time origins.

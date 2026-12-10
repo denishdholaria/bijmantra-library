@@ -19,3 +19,6 @@ The 16 research documents describe original-source provenance, measurable concep
 - Confirm original pathology and stress protocols and assay-specific control/dose/timing details.
 
 **Source evidence is not experimental verification.** Candidate records may guide planning but never assert reviewer approval.
+
+## Additional source-verified harmonization evidence
+Bioversity International's later [key access and utilization descriptor list](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/) now provides source-specific definitions for 50%-flowering timing (sowing or first sufficient rain in rainfed conditions), 90%-yellow-pod maturity, seed-per-pod sampling, five representative plants for pods/plant, and hundred-seed mass at 10% moisture. These are a distinct harmonized publication, **not** assumed to reproduce every 1993 original detail or the 2026 Indian guideline.

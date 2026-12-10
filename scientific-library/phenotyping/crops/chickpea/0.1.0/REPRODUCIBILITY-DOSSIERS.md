@@ -25,3 +25,6 @@ A researcher can identify the mass target, seed moisture basis and days after ha
 The exact category mapping is publisher verified, but no number of plants or decision rule for ambiguous intermediates was present on the pages examined.
 
 **Independent execution/repeatability/cross-site reproduction:** none documented by BijMantra.
+
+## Priority-descriptor desk walkthrough (additional source)
+Bioversity's later harmonized list documents the sowing/first-sufficient-rain event for a 50%-flowering continuous day count, 90%-yellow pods for maturity, five representative plants for pods/plant, and ten pods per each of five plants for seeds/pod. This improves **D2-level methodological interpretation** relative to a title-only lead; however sampling representativeness, rainfall threshold, assessor cadence and replication are not fully operationally specified, so **D3 is not warranted** and no additional approved JSON variable has been asserted.

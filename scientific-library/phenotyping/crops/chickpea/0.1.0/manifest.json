@@ -37,7 +37,8 @@
     "sources/ascochyta.json",
     "sources/insect.json",
     "sources/heat.json",
-    "sources/drr.json"
+    "sources/drr.json",
+    "sources/prioritized-descriptors.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

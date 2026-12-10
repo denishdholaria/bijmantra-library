@@ -28,3 +28,6 @@ The Indian 2007 guideline has original document ID SG/06/2007. Official Notice 0
 
 ## Confidence rule
 Primary page directly inspected = stronger for that historical statement; abstract/secondary restatement = weaker for precise method; source not opened = unresolved. Do not infer license from repository availability.
+
+## Additional later harmonized international descriptor list
+- [Bioversity International, Key access and utilization descriptors for chickpea genetic resources](https://genebanks.cgiar.org/resources/publications/key-access-and-utilization-descriptors-for-chickpea-genetic-resources/) (prepared after its documented 2009 India expert consultation; exact publication year pending verification). PDF text pp. 1–4 examined. Intro explicitly states parenthetical references correspond to the **1993** original; codes ending in letters indicate newer or modified descriptors. Original methodological detail includes calendar-origin conditions and representative-plant sampling. Rights and version remain unverified; no chart or figure copied wholesale.

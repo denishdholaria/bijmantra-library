@@ -2,7 +2,7 @@
   "mission_id": "006-chickpea-scientific-knowledge",
   "crop": "Chickpea",
   "status": "candidate",
-  "sources_checked": 12,
+  "sources_checked": 13,
   "records_candidate": 16,
   "coverage_domains": [
     "germplasm-characterization",
@@ -30,8 +30,8 @@
     "2007 guideline historical; current amendment started 1 October 2026"
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Pending validation workflow: neither engineering validator nor field replication has been run as part of this draft before commit."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Push workflow 48505939186 passed source-pack schema/semantic validation and Python mutation/unit tests on initial candidate commit de0bda7c; amended documentation/source metadata changes are pending subsequent workflow verification. These engineering outcomes do NOT verify biological method completeness, source rights or field replication."
   }
 }
