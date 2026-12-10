@@ -38,8 +38,8 @@
     "Grain mass per plant differs from grain yield per area."
   ],
   "validation": {
-    "schema_passed": false,
-    "semantic_passed": false,
-    "notes": "Validation pending; branch prepared for structural continuous integration. No experimental validation claimed."
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions Scientific library validation succeeded on initial candidate commit 7b3c8ddc592db811e170c4d62943627ab9f15e70: push run 48517629479, draft pull request run 48518025452. These are schema, structural, and internal-reference checks only; no experimental execution, scientific review, source-rights approval, or independent reproducibility tests."
   }
 }
