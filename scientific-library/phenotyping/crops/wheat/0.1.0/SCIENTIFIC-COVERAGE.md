@@ -1,7 +1,7 @@
 # Wheat scientific coverage and maturity
 | Measure | Submission status |
 |---|---|
-| Scientific discovery | 24 broad biological, physiological, agronomic, biotic, abiotic and quality domains |
+| Scientific discovery | 89 distinct provisional concept labels across 24 broad biological, physiological, agronomic, biotic, abiotic and quality domains |
 | Original-source entries and research leads | 8 |
 | Candidate machine-readable observation variables | 6 |
 | Corresponding candidate procedures | 6 |
