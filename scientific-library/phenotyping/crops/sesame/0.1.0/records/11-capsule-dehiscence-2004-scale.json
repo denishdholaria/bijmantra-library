@@ -1,0 +1,42 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0300001-0000-4000-8000-000000000011",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-sesame-m030",
+ "local_code": "capsule-dehiscence-2004-scale",
+ "label": "Capsule dehiscence at ripening (sesame, IPGRI 2004) \u2014 scale",
+ "definition": "Capsule dehiscence phenotype at ripening: 1 Non-shattering, 2 Partially shattering, 3 Completely shattering. Distinct from mechanically measured seed-loss percentage.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0300000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 030 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IPGRI (2004) Descriptors for sesame, \u00a77.6.13",
+  "source_release": "2004"
+ },
+ "scope": {
+  "taxon": "Sesamum indicum L."
+ },
+ "details": {
+  "scale_type": "ordinal",
+  "value_domain": {
+   "description": "Capsule dehiscence phenotype at ripening: 1 Non-shattering, 2 Partially shattering, 3 Completely shattering. Distinct from mechanically measured seed-loss percentage.",
+   "allowed_values": [
+    1,
+    2,
+    3
+   ],
+   "value_meanings": [
+    "1 = Non-shattering",
+    "2 = Partially shattering",
+    "3 = Completely shattering"
+   ]
+  }
+ }
+}

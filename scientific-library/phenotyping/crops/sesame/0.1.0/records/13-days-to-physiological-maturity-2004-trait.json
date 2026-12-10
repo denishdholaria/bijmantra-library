@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0300001-0000-4000-8000-000000000013",
+ "version": 1,
+ "kind": "trait",
+ "namespace": "bm-sesame-m030",
+ "local_code": "days-to-physiological-maturity-2004-trait",
+ "label": "Days to physiological maturity, 75% plants (sesame, IPGRI 2004)",
+ "definition": "Number of days from planting or first irrigation until 75% of plants reach physiological maturity.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0300000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 030 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IPGRI (2004) Descriptors for sesame, \u00a78.1.2",
+  "source_release": "2004"
+ },
+ "scope": {
+  "taxon": "Sesamum indicum L."
+ },
+ "details": {
+  "trait_domains": [
+   "morphology"
+  ],
+  "research_purposes": [
+   "source-specific fingerprinting and experimental phenotyping"
+  ],
+  "documentation_level": "D2"
+ }
+}

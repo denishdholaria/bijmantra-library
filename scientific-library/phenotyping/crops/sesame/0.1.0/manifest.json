@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-sesame-m030",
+ "version": "0.1.0",
+ "crop": "Sesame",
+ "taxon_scientific_name": "Sesamum indicum L.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 030 original-source acquisition",
+ "record_files": [
+  "records/01-days-to-fifty-percent-flowering-2004-trait.json",
+  "records/02-days-to-fifty-percent-flowering-2004-method.json",
+  "records/03-days-to-fifty-percent-flowering-2004-scale.json",
+  "records/04-days-to-fifty-percent-flowering-2004-variable.json",
+  "records/05-plant-height-at-flower-initiation-2004-trait.json",
+  "records/06-plant-height-at-flower-initiation-2004-method.json",
+  "records/07-plant-height-at-flower-initiation-2004-scale.json",
+  "records/08-plant-height-at-flower-initiation-2004-variable.json",
+  "records/09-capsule-dehiscence-2004-trait.json",
+  "records/10-capsule-dehiscence-2004-method.json",
+  "records/11-capsule-dehiscence-2004-scale.json",
+  "records/12-capsule-dehiscence-2004-variable.json",
+  "records/13-days-to-physiological-maturity-2004-trait.json",
+  "records/14-days-to-physiological-maturity-2004-method.json",
+  "records/15-days-to-physiological-maturity-2004-scale.json",
+  "records/16-days-to-physiological-maturity-2004-variable.json"
+ ],
+ "source_files": [
+  "sources/ipgri2004.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}

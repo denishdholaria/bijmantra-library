@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-fifty-percent-flowering-2004-trait.json": "5c26f043375288dc4f9b918c626aaddbf111cfd0b0333e51f21bd72c2804c114",
+    "records/02-days-to-fifty-percent-flowering-2004-method.json": "81d5793043c24688435dcb8b0b2d58847758182c21526c6750a4b487adf78c1c",
+    "records/03-days-to-fifty-percent-flowering-2004-scale.json": "4d2422668c9f30d683387e96a6bb2ae76b9ac80ce4fca5529a49df098a3a95fd",
+    "records/04-days-to-fifty-percent-flowering-2004-variable.json": "8041963e516519e50c6b8f4132bda1fc60affd34d9fdb7e7e3f7d5f949ece7bd",
+    "records/05-plant-height-at-flower-initiation-2004-trait.json": "09de2589abd49b4fc104631c8c49203935e18e472b0d482e06f8118d1e5d62ea",
+    "records/06-plant-height-at-flower-initiation-2004-method.json": "a34624b07184a5ee0dd385e518c84336d07b5a27c68e8d0ba245ae11dddfeb6d",
+    "records/07-plant-height-at-flower-initiation-2004-scale.json": "14f2f1aa9d4d173c9812b7bc3c7ad2955902f096c19c6addba0ddcc749732963",
+    "records/08-plant-height-at-flower-initiation-2004-variable.json": "c12e16fb303f22769daf03aeb5f688397f5873ca32dc2e012f3b3f52ffc763b4",
+    "records/09-capsule-dehiscence-2004-trait.json": "5b722046e346457774f9106d619ac6f319e2f2d338fd50659d2e86b4f945af1e",
+    "records/10-capsule-dehiscence-2004-method.json": "8fc831c3f1cf679f81311322a88e77c041822e5e16608ac7403dc6981538c223",
+    "records/11-capsule-dehiscence-2004-scale.json": "a1ffca4c6ee5c1bc31c059722dce344491721e40dfd00526e63f2cbefa2e71c2",
+    "records/12-capsule-dehiscence-2004-variable.json": "422baf6983fd4ff72623e602669b395fdbc74f12eb76407ab916566341356ed5",
+    "records/13-days-to-physiological-maturity-2004-trait.json": "0202dea3f59d8cd4536b2c752dda05028b089c557b9062fefb12adf339b79b97",
+    "records/14-days-to-physiological-maturity-2004-method.json": "bcced2eb01f5a1e2b6eccc1ee61348134400c5b653f99f67e7e9dc390f1e2011",
+    "records/15-days-to-physiological-maturity-2004-scale.json": "17d2290c8c2542fdbc1033fcea73f1ed1675bcbfab9df98a81143cff13369c3b",
+    "records/16-days-to-physiological-maturity-2004-variable.json": "d6147162a43d73adba090c1a11b51da25f0ee4c5f0949a1724bdaac10459add2"
+  }
+}
