@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000057",
+  "version": 2,
+  "kind": "protocol",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "neck-blast-field-score-skeleton",
+  "label": "Neck blast 2012 field-score documentation skeleton",
+  "definition": "2012 source-specific candidate visual ordinal neck score protocol skeleton at physiological maturity; illustrative lesion dimensions are not compulsory ruler measurements.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004",
+    "91100000-0000-4000-8000-000000000014"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2012 original ICRISAT institutional abstract https://oar.icrisat.org/6092/ (physiological maturity); 2013 original author manuscript https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf Methods p.8 and Discussion p.14 (visual ordinal clarification, source-specific)",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "neck region",
+    "stage": "physiological maturity (2012 original institutional abstract)"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "91100001-0000-4000-8000-000000000032",
+      "version": 2
+    },
+    "sampling": {
+      "unit": "selected tiller neck on each plant",
+      "selection": "Original study evaluated selected plants in replicated rows; verify eligible unit for new study.",
+      "denominator_policy": "Report eligible plants and necks, exclusions and replication; never use this as an affected-fingers denominator."
+    },
+    "procedure_steps": [
+      "Record source, field inoculum, isolate, susceptible and resistant checks, plant and plot context.",
+      "Inspect eligible neck at physiological maturity and visually assign one of five source-specific ordinal scores; do not measure each lesion with a ruler to calculate category.",
+      "Preserve plant/tiller identity, observation date, visual score, observer and replication details."
+    ],
+    "quality_requirements": [
+      "Do not transform 1-5 visual categories into centimetres, infected area percentages or finger blast severity.",
+      "Reconcile original 2012 full Methods with abstract before field use.",
+      "Test scorer agreement and challenge reproducibility independently."
+    ],
+    "stage_window": "physiological maturity (original 2012 institutional abstract)",
+    "environment_conditions": "Only original experiment-specific field challenge is evidenced."
+  },
+  "predecessor": {
+    "id": "91100001-0000-4000-8000-000000000057",
+    "version": 1
+  }
+}

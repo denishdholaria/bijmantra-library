@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000047",
+  "version": 2,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "grain-zinc-concentration",
+  "label": "Total zinc concentration in grain",
+  "definition": "Total grain zinc concentration in a specified grain fraction and moisture basis; published instrumental assays do not measure soluble, dialyzable or human-absorbed zinc, and independent method-transfer remains unverified.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000007",
+    "91100000-0000-4000-8000-000000000009"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Scientific Reports volume 14 article 460, published 3 January 2024, original Methods grain acid digestion, inductively coupled plasma–mass spectrometry, certified reference and analytical blanks; distinct 2023 Crop Science study",
+    "source_release": "2024 Ethiopian original / 2023 independent study"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "grain",
+    "stage": "harvested grain"
+  },
+  "details": {
+    "trait_domains": [
+      "grain-nutrition"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  },
+  "predecessor": {
+    "id": "91100001-0000-4000-8000-000000000047",
+    "version": 1
+  }
+}

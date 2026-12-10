@@ -5,9 +5,9 @@
   "url": "https://www.nature.com/articles/s41598-023-48749-3",
   "source_type": "original-publication",
   "accessed_date": "2026-12-10",
-  "evidence_locator": "Original indexed abstract and methods excerpts: 15 genotypes, field blocks, grain calcium, Fe, Zn, phytate/oxalate and ICP-MS",
+  "evidence_locator": "Scientific Reports volume 14 article 460, published 3 January 2024; original Methods grain digestion, ICP-MS, certified reference and blanks, measured phytate and calculated molar-ratio proxies",
   "licence_status": "unverified",
   "redistribution_allowed": false,
-  "release": "2023",
-  "notes": "Full original analytical protocol/calibration not completely inspected; molar ratios are proxies, not clinical absorption"
+  "release": "2024",
+  "notes": "Publication year 2024 (DOI string includes 2023); published assay does not establish interlaboratory method transfer, direct bioaccessibility or human absorption. Rights unverified."
 }

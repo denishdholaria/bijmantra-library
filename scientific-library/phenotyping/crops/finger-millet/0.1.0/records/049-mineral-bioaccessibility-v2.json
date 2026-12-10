@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000049",
+  "version": 2,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "mineral-bioaccessibility",
+  "label": "Mineral bioaccessibility after simulated digestion",
+  "definition": "Fraction of a mineral accessible following a specified in-vitro simulated digestion and separation assay, distinct from calculated phytate-to-mineral ratios and human clinical bioavailability; a 2012 institutional abstract mentions equilibrium dialysis, but the full protocol remains unverified.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000015"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2012 original CSIR-CFTRI institutional research abstract https://ir.cftri.res.in/10780/; equilibrium dialysis named but full Methods not retrieved",
+    "source_release": "2012, original institutional abstract only"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "digested grain fraction",
+    "stage": "after processing"
+  },
+  "details": {
+    "trait_domains": [
+      "grain-nutrition"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  },
+  "predecessor": {
+    "id": "91100001-0000-4000-8000-000000000049",
+    "version": 1
+  }
+}

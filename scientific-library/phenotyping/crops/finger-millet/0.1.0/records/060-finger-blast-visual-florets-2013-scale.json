@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "version": 1,
+  "namespace": "bm-finger-millet-m011",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000014"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 013 original-evidence correction",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2013 Kiran Babu et al., European Journal of Plant Pathology 135:299-311, ICRISAT original author postprint Methods manuscript p.8 https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "florets on fingers across all tillers of assessed plant",
+    "stage": "physiological maturity"
+  },
+  "id": "91100001-0000-4000-8000-000000000060",
+  "kind": "scale",
+  "local_code": "finger-blast-visual-florets-2013-scale",
+  "label": "2013 finger blast visual percent scale",
+  "definition": "2013 visual percentage blasted florets over all tillers of assessed plant, not 2012 unknown percentage denominator or 1-5 neck-blast classes.",
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Visually estimated source-specific percentage blasted florets over all plant tillers (2013).",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "unit": "percent"
+  }
+}
