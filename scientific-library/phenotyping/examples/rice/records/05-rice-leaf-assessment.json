@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "id": "20000000-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-rice-synthetic",
+  "local_code": "rice-leaf-assessment",
+  "label": "Illustrative rice leaf scoring protocol",
+  "definition": "Candidate structured procedure showing a different organ, pathogen and ordinal scale.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "20000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic rice leaf blast severity scoring stress test, not an IRRI score"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "anatomy": "leaf",
+    "stage": "early vegetative (illustrative)"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "20000000-0000-4000-8000-000000000004",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "leaf",
+      "selection": "Select fixed leaves per plot; sampling design to be specified by crop scientist",
+      "denominator_policy": "number of assessed leaves explicitly recorded"
+    },
+    "procedure_steps": [
+      "Identify the assessed rice leaf stage and document suspected blast symptoms.",
+      "Assess each selected leaf using the synthetic ordinal rubric and a calibrated scorer.",
+      "Record the stage, scorer, environment and missingness in the operational study."
+    ],
+    "quality_requirements": [
+      "only predefined four category labels",
+      "assessor calibration required before real use"
+    ],
+    "stage_window": "illustrative early vegetative stage"
+  }
+}

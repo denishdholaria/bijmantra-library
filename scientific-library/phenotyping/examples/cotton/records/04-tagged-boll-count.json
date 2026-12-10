@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "tagged-boll-count",
+  "label": "Tagged-boll visual count",
+  "definition": "Count individually tagged bolls on the same explicitly identified plants; opening threshold requires research approval.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "procedure": "Count individually tagged bolls on identified plants with reproducible counting and eligibility rules.",
+    "sampling_unit": "plant or plot (researcher must choose)",
+    "assumptions": [
+      "Opening threshold and boll loss handling unresolved"
+    ]
+  }
+}

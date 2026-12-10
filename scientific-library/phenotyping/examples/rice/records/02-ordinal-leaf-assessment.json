@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "20000000-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-synthetic",
+  "local_code": "ordinal-leaf-assessment",
+  "label": "Illustrative visual leaf assessment",
+  "definition": "Use a locally defined four-level demonstration rubric for scoring leaf symptoms; official definitions must be sourced later.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "20000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic rice leaf blast severity scoring stress test, not an IRRI score"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "anatomy": "leaf",
+    "stage": "early vegetative (illustrative)"
+  },
+  "details": {
+    "procedure": "Visually inspect selected rice leaves, record symptom level using synthetic ordered labels, and record scorer calibration context.",
+    "sampling_unit": "leaf per experimental unit",
+    "assumptions": [
+      "No validated relation to IRRI Standard Evaluation System"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "mission_id": "001-cotton-stress-test",
+  "crop": "Cotton",
+  "status": "candidate",
+  "sources_checked": 0,
+  "records_candidate": 14,
+  "coverage_domains": [
+    "phenology",
+    "harvest-and-postharvest"
+  ],
+  "unresolved": [
+    "opening threshold",
+    "eligible boll population",
+    "handling boll abscission",
+    "replicate and plant selection",
+    "day-zero basis",
+    "actual scientific protocol source"
+  ],
+  "licence_blocks": [],
+  "method_conflicts": [],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "2026-12-10 GitHub validation step passed. Semantic flag means local reference/invariant validation only; fixture remains synthetic, unlicensed scientific claims are not approved."
+  }
+}

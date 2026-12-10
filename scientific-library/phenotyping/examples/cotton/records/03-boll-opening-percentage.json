@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "boll-opening-percentage",
+  "label": "Boll opening percentage",
+  "definition": "Illustrative ratio of opened tagged bolls to the prespecified eligible denominator.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology",
+      "harvest-and-postharvest"
+    ],
+    "research_purposes": [
+      "breeding-selection"
+    ]
+  }
+}

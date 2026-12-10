@@ -1,0 +1,26 @@
+{
+  "algorithm": "git-blob-sha1",
+  "reason": "Review lock: change to any (id,version) is visible and must be an intentional decision; never silently edit methods",
+  "files": {
+    "scientific-library/phenotyping/examples/cotton/records/01-opened-boll-count.json": "792b5c4f1367641430786a3b7196c6aa71910483",
+    "scientific-library/phenotyping/examples/cotton/records/02-eligible-boll-count.json": "7c5b7951f2f73b13aba08f0f672ec8a87316e0fe",
+    "scientific-library/phenotyping/examples/cotton/records/03-boll-opening-percentage.json": "f46a0a0d8b1610686eb22740e202fd8f4c2956b6",
+    "scientific-library/phenotyping/examples/cotton/records/04-tagged-boll-count.json": "4f8b320c9509f586df1f215a7daf095678dd90a2",
+    "scientific-library/phenotyping/examples/cotton/records/05-opening-ratio-formula.json": "6041328728c352f2e2ad35bd84974a6e4fb10b67",
+    "scientific-library/phenotyping/examples/cotton/records/06-nonnegative-boll-count.json": "4c4b8ed258fd30ef76dd196a7bd154f98edd4a0a",
+    "scientific-library/phenotyping/examples/cotton/records/07-percentage-0-100.json": "b47783933a27dba2b87d7e71a52a28fed4896cc7",
+    "scientific-library/phenotyping/examples/cotton/records/08-opened-count-variable.json": "aea69eb0de73bb629f4528e6a2903040e95e19be",
+    "scientific-library/phenotyping/examples/cotton/records/09-eligible-count-variable.json": "7cfb48d9df706cec2a36acdc04ba73b50166769e",
+    "scientific-library/phenotyping/examples/cotton/records/10-opening-percentage-variable.json": "99c23b13409eeea02bd58897e398051a595e8e95",
+    "scientific-library/phenotyping/examples/cotton/records/11-tagged-count-protocol.json": "244ca3b61520a3122c7665bd720a44d764847b81",
+    "scientific-library/phenotyping/examples/cotton/records/12-five-day-interval.json": "8ac5a666469834151bb52dac60a41e994226f9d5",
+    "scientific-library/phenotyping/examples/cotton/records/13-boll-opening-ratio.json": "fff8453c5a649f98955132a40edae9b2880c5ee6",
+    "scientific-library/phenotyping/examples/cotton/records/14-count-bounds.json": "02684323f5aa283e4babcba6dff05d5545a9012b",
+    "scientific-library/phenotyping/examples/rice/records/01-leaf-blast-severity.json": "9a620d55f0a461fb3ee07c6f0a9bba661eeb76ff",
+    "scientific-library/phenotyping/examples/rice/records/02-ordinal-leaf-assessment.json": "9ab43655b0cdbf9abaffe0e992d909c5839d2c59",
+    "scientific-library/phenotyping/examples/rice/records/03-ordinal-four-level.json": "7b4af29cd86b03951e8fb93251f72bdb2e78fce8",
+    "scientific-library/phenotyping/examples/rice/records/04-leaf-blast-score.json": "c8eccc8f4d4b47a41237e776d1cc449957db4fce",
+    "scientific-library/phenotyping/examples/rice/records/05-rice-leaf-assessment.json": "ff9a5f2f6080f9047649c88fb043e43cab230df3",
+    "scientific-library/phenotyping/examples/rice/records/06-rice-category-guard.json": "f723be2046aa35afb5b369b1175a1f88c479d6e2"
+  }
+}

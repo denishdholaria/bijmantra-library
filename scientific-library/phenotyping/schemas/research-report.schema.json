@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Crop research job report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mission_id",
+    "crop",
+    "status",
+    "sources_checked",
+    "records_candidate",
+    "coverage_domains",
+    "unresolved",
+    "licence_blocks",
+    "method_conflicts",
+    "validation"
+  ],
+  "properties": {
+    "mission_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "crop": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "blocked",
+        "ready_for_review"
+      ]
+    },
+    "sources_checked": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "records_candidate": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "coverage_domains": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "licence_blocks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "method_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "schema_passed",
+        "semantic_passed"
+      ],
+      "properties": {
+        "schema_passed": {
+          "type": "boolean"
+        },
+        "semantic_passed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

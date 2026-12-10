@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-cotton-architecture-fixture",
+  "version": "0.1.0",
+  "crop": "Cotton",
+  "taxon_scientific_name": "Gossypium hirsutum L. (scenario assumption)",
+  "status": "candidate",
+  "generated_at": "2026-12-10",
+  "research_agent": "Mission 001",
+  "record_files": [
+    "records/01-opened-boll-count.json",
+    "records/02-eligible-boll-count.json",
+    "records/03-boll-opening-percentage.json",
+    "records/04-tagged-boll-count.json",
+    "records/05-opening-ratio-formula.json",
+    "records/06-nonnegative-boll-count.json",
+    "records/07-percentage-0-100.json",
+    "records/08-opened-count-variable.json",
+    "records/09-eligible-count-variable.json",
+    "records/10-opening-percentage-variable.json",
+    "records/11-tagged-count-protocol.json",
+    "records/12-five-day-interval.json",
+    "records/13-boll-opening-ratio.json",
+    "records/14-count-bounds.json"
+  ],
+  "source_files": [
+    "source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

@@ -1,0 +1,1013 @@
+{
+  "$id": "https://bijmantra.org/schemas/record-v0.1.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BijMantra Scientific Knowledge Record (proposal)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "version",
+    "kind",
+    "namespace",
+    "local_code",
+    "label",
+    "definition",
+    "status",
+    "origin",
+    "evidence_class",
+    "source_ids",
+    "provenance",
+    "scope",
+    "details"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "kind": {
+      "enum": [
+        "taxon",
+        "anatomy",
+        "stage",
+        "trait",
+        "method",
+        "scale",
+        "variable",
+        "protocol",
+        "schedule",
+        "derivation",
+        "mapping",
+        "quality_rule"
+      ]
+    },
+    "namespace": {
+      "type": "string",
+      "minLength": 2
+    },
+    "local_code": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 3
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 12
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "in_review",
+        "approved",
+        "published",
+        "deprecated"
+      ]
+    },
+    "origin": {
+      "enum": [
+        "external",
+        "bijmantra",
+        "researcher"
+      ]
+    },
+    "evidence_class": {
+      "enum": [
+        "verified-primary",
+        "verified-secondary",
+        "unverified",
+        "synthetic"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "created_by_type",
+        "created_by",
+        "accessed_date",
+        "evidence_locator"
+      ],
+      "properties": {
+        "created_by_type": {
+          "enum": [
+            "agent",
+            "human",
+            "importer"
+          ]
+        },
+        "created_by": {
+          "type": "string",
+          "minLength": 2
+        },
+        "accessed_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "evidence_locator": {
+          "type": "string",
+          "minLength": 8
+        },
+        "source_release": {
+          "type": "string"
+        },
+        "source_checksum_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "taxon"
+      ],
+      "properties": {
+        "taxon": {
+          "type": "string",
+          "minLength": 3
+        },
+        "anatomy": {
+          "type": "string"
+        },
+        "stage": {
+          "type": "string"
+        },
+        "environment": {
+          "type": "string"
+        },
+        "organization_id": {
+          "type": "string"
+        }
+      }
+    },
+    "external_origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "publisher",
+        "original_identifier",
+        "release"
+      ],
+      "properties": {
+        "publisher": {
+          "type": "string",
+          "minLength": 2
+        },
+        "original_identifier": {
+          "type": "string",
+          "minLength": 2
+        },
+        "release": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "language",
+          "relationship"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "language": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+          },
+          "relationship": {
+            "enum": [
+              "exact",
+              "broad",
+              "narrow",
+              "related"
+            ]
+          }
+        }
+      }
+    },
+    "predecessor": {
+      "$ref": "#/$defs/reference"
+    },
+    "superseded_by": {
+      "$ref": "#/$defs/reference"
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scientific_reviewer",
+        "rights_reviewer",
+        "decision_date"
+      ],
+      "properties": {
+        "scientific_reviewer": {
+          "type": "string",
+          "minLength": 3
+        },
+        "rights_reviewer": {
+          "type": "string",
+          "minLength": 3
+        },
+        "decision_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "details": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "reference": {
+      "type": "object",
+      "required": [
+        "id",
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    },
+    "taxon": {
+      "type": "object",
+      "required": [
+        "scientific_name"
+      ],
+      "properties": {
+        "scientific_name": {
+          "type": "string",
+          "minLength": 3
+        },
+        "taxon_rank": {
+          "type": "string"
+        },
+        "crop_name": {
+          "type": "string"
+        }
+      }
+    },
+    "anatomy": {
+      "type": "object",
+      "required": [
+        "entity_name"
+      ],
+      "properties": {
+        "entity_name": {
+          "type": "string",
+          "minLength": 3
+        }
+      }
+    },
+    "stage": {
+      "type": "object",
+      "required": [
+        "stage_name",
+        "stage_system"
+      ],
+      "properties": {
+        "stage_name": {
+          "type": "string"
+        },
+        "stage_system": {
+          "type": "string"
+        }
+      }
+    },
+    "trait": {
+      "type": "object",
+      "required": [
+        "trait_domains",
+        "research_purposes"
+      ],
+      "properties": {
+        "trait_domains": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "research_purposes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "method": {
+      "type": "object",
+      "required": [
+        "procedure",
+        "sampling_unit"
+      ],
+      "properties": {
+        "procedure": {
+          "type": "string",
+          "minLength": 15
+        },
+        "sampling_unit": {
+          "type": "string",
+          "minLength": 2
+        },
+        "instruments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "scale": {
+      "type": "object",
+      "required": [
+        "scale_type",
+        "value_domain"
+      ],
+      "properties": {
+        "scale_type": {
+          "enum": [
+            "integer",
+            "continuous",
+            "ordinal",
+            "nominal",
+            "boolean"
+          ]
+        },
+        "value_domain": {
+          "type": "object",
+          "required": [
+            "description"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            },
+            "allowed_values": {
+              "type": "array",
+              "minItems": 2,
+              "uniqueItems": true,
+              "items": {
+                "type": [
+                  "integer",
+                  "number",
+                  "string"
+                ]
+              }
+            }
+          }
+        },
+        "unit": {
+          "type": "string"
+        }
+      }
+    },
+    "variable": {
+      "type": "object",
+      "required": [
+        "trait_ref",
+        "method_ref",
+        "scale_ref"
+      ],
+      "properties": {
+        "trait_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "method_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "scale_ref": {
+          "$ref": "#/$defs/reference"
+        }
+      }
+    },
+    "protocol": {
+      "type": "object",
+      "required": [
+        "variable_ref",
+        "sampling",
+        "procedure_steps",
+        "quality_requirements"
+      ],
+      "properties": {
+        "variable_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "sampling": {
+          "type": "object",
+          "required": [
+            "unit",
+            "selection",
+            "denominator_policy"
+          ],
+          "properties": {
+            "unit": {
+              "type": "string"
+            },
+            "selection": {
+              "type": "string"
+            },
+            "denominator_policy": {
+              "type": "string"
+            }
+          }
+        },
+        "procedure_steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 5
+          }
+        },
+        "quality_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "equipment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stage_window": {
+          "type": "string"
+        },
+        "environment_conditions": {
+          "type": "string"
+        }
+      }
+    },
+    "schedule": {
+      "type": "object",
+      "required": [
+        "variable_ref",
+        "timing_basis",
+        "interval_days"
+      ],
+      "properties": {
+        "variable_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "timing_basis": {
+          "enum": [
+            "days-after-planting",
+            "days-after-first-observation",
+            "days-after-emergence"
+          ]
+        },
+        "interval_days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_rule": {
+          "type": "string"
+        }
+      }
+    },
+    "derivation": {
+      "type": "object",
+      "required": [
+        "output_variable_ref",
+        "expression_language",
+        "formula",
+        "input_refs",
+        "zero_policy",
+        "missing_policy"
+      ],
+      "properties": {
+        "output_variable_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "expression_language": {
+          "const": "bijmantra-arithmetic-v1"
+        },
+        "formula": {
+          "type": "string",
+          "minLength": 3
+        },
+        "input_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "symbol",
+              "variable_ref"
+            ],
+            "properties": {
+              "symbol": {
+                "type": "string",
+                "pattern": "^[a-z_]+$"
+              },
+              "variable_ref": {
+                "$ref": "#/$defs/reference"
+              }
+            }
+          }
+        },
+        "zero_policy": {
+          "enum": [
+            "not-computable",
+            "error"
+          ]
+        },
+        "missing_policy": {
+          "enum": [
+            "not-computable",
+            "explicit-imputation"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "mapping": {
+      "type": "object",
+      "required": [
+        "source_ref",
+        "target_ref",
+        "relation",
+        "rationale",
+        "review_state"
+      ],
+      "properties": {
+        "source_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "target_ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "relation": {
+          "enum": [
+            "exact",
+            "broader",
+            "narrower",
+            "related",
+            "incompatible"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 15
+        },
+        "review_state": {
+          "enum": [
+            "proposed",
+            "reviewed",
+            "rejected"
+          ]
+        },
+        "verified_by": {
+          "type": "string",
+          "minLength": 3
+        }
+      }
+    },
+    "quality_rule": {
+      "type": "object",
+      "required": [
+        "check_type",
+        "expression",
+        "severity"
+      ],
+      "properties": {
+        "check_type": {
+          "enum": [
+            "range",
+            "missingness",
+            "temporal",
+            "count-consistency",
+            "context"
+          ]
+        },
+        "expression": {
+          "type": "string",
+          "minLength": 3
+        },
+        "severity": {
+          "enum": [
+            "warning",
+            "error"
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "origin": {
+            "const": "external"
+          }
+        },
+        "required": [
+          "origin"
+        ]
+      },
+      "then": {
+        "required": [
+          "external_origin"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "origin": {
+            "const": "researcher"
+          }
+        },
+        "required": [
+          "origin"
+        ]
+      },
+      "then": {
+        "properties": {
+          "scope": {
+            "required": [
+              "organization_id"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "approved",
+              "published",
+              "deprecated"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "review"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_class": {
+            "const": "synthetic"
+          }
+        },
+        "required": [
+          "evidence_class"
+        ]
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "enum": [
+              "candidate",
+              "in_review"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "taxon"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/taxon"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "anatomy"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/anatomy"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "stage"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/stage"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "trait"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/trait"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "method"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/method"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "scale"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/scale"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "variable"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/variable"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "protocol"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/protocol"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "schedule"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/schedule"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "derivation"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/derivation"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "mapping"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/mapping"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "quality_rule"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "$ref": "#/$defs/quality_rule"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "mapping"
+          },
+          "details": {
+            "properties": {
+              "relation": {
+                "const": "exact"
+              },
+              "review_state": {
+                "const": "reviewed"
+              }
+            },
+            "required": [
+              "relation",
+              "review_state"
+            ]
+          }
+        },
+        "required": [
+          "kind",
+          "details"
+        ]
+      },
+      "then": {
+        "properties": {
+          "details": {
+            "required": [
+              "verified_by"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "nonnegative-boll-count",
+  "label": "Boll count",
+  "definition": "A nonnegative whole-number count; represent zero explicitly.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Nonnegative integer count",
+      "minimum": 0
+    },
+    "unit": "count"
+  }
+}

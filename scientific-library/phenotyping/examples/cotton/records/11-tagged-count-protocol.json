@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1.0",
+  "id": "10000000-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-cotton-synthetic",
+  "local_code": "tagged-count-protocol",
+  "label": "Repeated cohort counting protocol",
+  "definition": "Candidate procedure describing repeat counts and key open scientific decisions.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "synthetic",
+  "source_ids": [
+    "10000000-0000-4000-8000-000000000090"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 001 fixture author",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Synthetic cotton architecture test; scientific method remains unresolved"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L. (assumed for fixture)"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "10000000-0000-4000-8000-000000000010",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "plot or tagged plants; explicit selection required",
+      "selection": "Fixed tagged cohort; number of plants and bolls must be recorded",
+      "denominator_policy": "Eligible tagged bolls; handling abscission, damage and new fruiting remains unresolved"
+    },
+    "procedure_steps": [
+      "Tag and record the sampled cohort and all selected experimental units.",
+      "At each visit record opened and eligible tagged counts separately.",
+      "Record scorer, calendar date, missingness and damage; do not replace earlier counts."
+    ],
+    "quality_requirements": [
+      "0 <= opened count <= eligible count",
+      "denominator > 0 for computing percentage"
+    ],
+    "equipment": [
+      "physical boll labels",
+      "field tally sheet"
+    ],
+    "stage_window": "unresolved: boll maturity criteria"
+  }
+}
