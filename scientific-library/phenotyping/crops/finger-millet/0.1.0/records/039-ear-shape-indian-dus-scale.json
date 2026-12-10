@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-shape-indian-dus-scale",
+  "label": "Indian DUS regulatory ear shape code measurement scale",
+  "definition": "Indian DUS: 1 fist type; 3 compact; 5 semi-compact; 7 open; 9 droopy. Not 2010 descriptor numbering.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Indian finger millet DUS official PDF Section VII, characteristic 10 table on PDF page 6",
+    "source_release": "edition-unverified"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "ear/head",
+    "stage": "characteristic stage 67"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Indian DUS: 1 fist type; 3 compact; 5 semi-compact; 7 open; 9 droopy. Not 2010 descriptor numbering.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

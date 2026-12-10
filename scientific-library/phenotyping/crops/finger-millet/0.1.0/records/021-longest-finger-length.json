@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000021",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "longest-finger-length",
+  "label": "Length of longest finger on main ear",
+  "definition": "Length from the base to the tip of the longest finger-like spike on the main tiller at dough stage.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001",
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.2 parent 4.2.8; 1985 publisher transcription Finger length",
+    "source_release": "1985/2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "longest finger of main-tiller ear",
+    "stage": "dough stage"
+  },
+  "details": {
+    "trait_domains": [
+      "panicle-architecture"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

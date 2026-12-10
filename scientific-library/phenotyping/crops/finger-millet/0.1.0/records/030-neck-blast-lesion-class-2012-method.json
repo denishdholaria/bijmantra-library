@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "neck-blast-lesion-class-2012-method",
+  "label": "Neck blast lesion extent class in 2012 field screening source method",
+  "definition": "Method for Neck blast lesion extent class in 2012 field screening: Under the original paper's ICRISAT field challenge context, inspect the selected plant neck region at dough stage and assign the original lesion-extent score 1 to 5.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Kiran Babu et al. 2012 Indian J Plant Protection 40(1):45-51, Materials and Methods pp.45-46",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "inflorescence neck/peduncle region",
+    "stage": "dough stage"
+  },
+  "details": {
+    "procedure": "Under the original paper's ICRISAT field challenge context, inspect the selected plant neck region at dough stage and assign the original lesion-extent score 1 to 5.",
+    "sampling_unit": "neck of selected individual tiller/plant",
+    "assumptions": [
+      "Reference isolates and inoculum pressure are experiment-specific.",
+      "Inter-rater repeatability not tested by BijMantra."
+    ]
+  }
+}

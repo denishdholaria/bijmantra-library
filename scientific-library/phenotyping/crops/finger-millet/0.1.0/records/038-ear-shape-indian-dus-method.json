@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-shape-indian-dus-method",
+  "label": "Indian DUS regulatory ear shape code source method",
+  "definition": "Method for Indian DUS regulatory ear shape code: In an eligible Indian DUS test visually classify ear shape according to the official characteristic 10 note set; retain test version and specimen selection.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Indian finger millet DUS official PDF Section VII, characteristic 10 table on PDF page 6",
+    "source_release": "edition-unverified"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "ear/head",
+    "stage": "characteristic stage 67"
+  },
+  "details": {
+    "procedure": "In an eligible Indian DUS test visually classify ear shape according to the official characteristic 10 note set; retain test version and specimen selection.",
+    "sampling_unit": "eligible ear under DUS test",
+    "assumptions": [
+      "Exact observation event described by stage code 67 needs original guideline appendix review.",
+      "Regulatory edition/current legal applicability unverified."
+    ]
+  }
+}

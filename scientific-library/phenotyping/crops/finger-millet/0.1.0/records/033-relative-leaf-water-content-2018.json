@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000033",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "relative-leaf-water-content-2018",
+  "label": "Leaf relative water content in finger millet drought study",
+  "definition": "Water-status index computed from paired fresh, turgid and dry masses of leaf material under a specified water regime.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000010"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Pranusha et al. original journal page Materials and Methods, RWC formula",
+    "source_release": "2018-2019"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "leaf sample",
+    "stage": "panicle initiation to grain filling stress window"
+  },
+  "details": {
+    "trait_domains": [
+      "abiotic-stress"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

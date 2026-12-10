@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "finger-number-main-ear-scale",
+  "label": "Number of fingers on main ear measurement scale",
+  "definition": "Nonnegative count of fingers on main ear",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001",
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.3 parent 6.2.2; 1985 Genesys Finger number",
+    "source_release": "1985/2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "main ear",
+    "stage": "dough stage"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Nonnegative count of fingers on main ear",
+      "minimum": 0
+    },
+    "unit": "fingers"
+  }
+}

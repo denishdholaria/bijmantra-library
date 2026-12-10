@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "field-drought-exposure",
+  "label": "Water-deficit exposure during reproductive development",
+  "definition": "Environmental water-shortage treatment applied from panicle initiation to grain filling in a published finger millet trial.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000010"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Pranusha et al. Materials and Methods, original journal page",
+    "source_release": "2018-2019"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "field environment",
+    "stage": "panicle initiation to grain filling"
+  },
+  "details": {
+    "trait_domains": [
+      "abiotic-stress"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  }
+}

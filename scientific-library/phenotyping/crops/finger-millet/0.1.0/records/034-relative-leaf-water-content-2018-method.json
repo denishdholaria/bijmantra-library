@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "relative-leaf-water-content-2018-method",
+  "label": "Leaf relative water content in finger millet drought study source method",
+  "definition": "Method for Leaf relative water content in finger millet drought study: Measure fresh, fully turgid and dry mass on matched leaf material; calculate 100 times (fresh minus dry) divided by (turgid minus dry), retaining each raw mass.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000010"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Pranusha et al. original journal page Materials and Methods, RWC formula",
+    "source_release": "2018-2019"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "leaf sample",
+    "stage": "panicle initiation to grain filling stress window"
+  },
+  "details": {
+    "procedure": "Measure fresh, fully turgid and dry mass on matched leaf material; calculate 100 times (fresh minus dry) divided by (turgid minus dry), retaining each raw mass.",
+    "sampling_unit": "leaf sample",
+    "assumptions": [
+      "Water regime, sample collection time and turgid saturation conditions must be documented.",
+      "The paper's stress window is not a universal drought exposure."
+    ]
+  }
+}

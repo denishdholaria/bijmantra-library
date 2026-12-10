@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "days-to-main-ear-maturity",
+  "label": "Days from sowing to majority main-ear maturity",
+  "definition": "Elapsed days from sowing until 50 percent of main tillers have mature ears.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.3, parent 6.2.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "main ears",
+    "stage": "maturity"
+  },
+  "details": {
+    "trait_domains": [
+      "reproductive-phenology"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  }
+}

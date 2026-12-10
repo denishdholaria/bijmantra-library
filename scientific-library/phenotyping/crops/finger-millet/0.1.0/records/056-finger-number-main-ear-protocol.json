@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "finger-number-main-ear-protocol",
+  "label": "Main-ear finger count protocol skeleton",
+  "definition": "Study-specific candidate skeleton for the 2010 key descriptor main-ear finger count at dough stage; no asserted universal sampling number.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2010 key descriptors p.3 parent 6.2.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "main ear",
+    "stage": "dough stage"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "91100001-0000-4000-8000-000000000028",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "main ear",
+      "selection": "Sample eligible main-tiller ears per a declared trial design.",
+      "denominator_policy": "Record number of ears/plants actually examined; preserve exclusions and missing main ears."
+    },
+    "procedure_steps": [
+      "Identify eligible main tillers at dough stage.",
+      "Count fingers on each main ear without counting spikelets as fingers.",
+      "Record raw count, source edition, date and plant/plot identity."
+    ],
+    "quality_requirements": [
+      "Declare how branches and multiple whorls qualify before use.",
+      "Maintain original individual-ear measurements.",
+      "Require independent operator agreement assessment for study readiness."
+    ],
+    "stage_window": "dough stage"
+  }
+}

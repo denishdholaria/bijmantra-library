@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000036",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "relative-leaf-water-content-2018-variable",
+  "label": "Leaf relative water content in finger millet drought study observation variable",
+  "definition": "Candidate distinct finger millet trait, method and scale tuple for Leaf relative water content in finger millet drought study; no official ontology identity or independent execution implied.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000010"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Pranusha et al. original journal page Materials and Methods, RWC formula",
+    "source_release": "2018-2019"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "leaf sample",
+    "stage": "panicle initiation to grain filling stress window"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "91100001-0000-4000-8000-000000000033",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "91100001-0000-4000-8000-000000000034",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "91100001-0000-4000-8000-000000000035",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "related but not interchangeable",
+    "study_parameters_pending": [
+      "Water regime, sample collection time and turgid saturation conditions must be documented.",
+      "The paper's stress window is not a universal drought exposure."
+    ]
+  }
+}

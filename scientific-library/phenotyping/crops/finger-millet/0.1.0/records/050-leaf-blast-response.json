@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "leaf-blast-response",
+  "label": "Leaf blast disease response",
+  "definition": "Severity or incidence of fungal leaf disease requiring a separate original leaf-specific scored method.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-secondary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004",
+    "91100000-0000-4000-8000-000000000012"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "2012 field paper and 2024 natural exposure study indexed records",
+    "source_release": "2012/2024"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "leaf",
+    "stage": "vegetative"
+  },
+  "details": {
+    "trait_domains": [
+      "plant-pathology"
+    ],
+    "research_purposes": [
+      "source identification and future protocol verification"
+    ],
+    "documentation_level": "D1",
+    "operational_method_verified": false,
+    "experimental_verification": "none"
+  }
+}

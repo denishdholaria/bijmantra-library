@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "neck-blast-field-score-skeleton",
+  "label": "Neck blast 2012 field-score documentation skeleton",
+  "definition": "Published experimental neck blast symptom-rating method skeleton for selected plant necks under a study-specific verified disease challenge.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000004"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Mission 011 scientific source research",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "Kiran Babu 2012 Methods and field comparison tables",
+    "source_release": "2012"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "anatomy": "neck region",
+    "stage": "dough stage"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "91100001-0000-4000-8000-000000000032",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "selected tiller neck on each plant",
+      "selection": "Original study evaluated selected plants in replicated rows; verify eligible unit for new study.",
+      "denominator_policy": "Report eligible plants and necks, exclusions and replication; never use this as an affected-fingers denominator."
+    },
+    "procedure_steps": [
+      "Identify source-labelled neck disease phenotype and growth stage.",
+      "Inspect neck lesions and assign the original 2012 ordinal lesion extent category.",
+      "Retain plant/tiller identity, original categories, dates, checks and field challenge context."
+    ],
+    "quality_requirements": [
+      "Use the five published lesion class meanings, not percent infected fingers.",
+      "Record isolate, susceptible and resistant checks and environmental challenge conditions.",
+      "Do not infer independent transferability or validation."
+    ],
+    "stage_window": "dough stage",
+    "environment_conditions": "Only original experiment-specific field challenge is evidenced."
+  }
+}
