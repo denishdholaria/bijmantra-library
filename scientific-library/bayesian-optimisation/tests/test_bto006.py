@@ -71,6 +71,24 @@ class HierarchicalNumericalReferences(unittest.TestCase):
         self.assertTrue(0<=out['coverage']<=1)
         self.assertEqual(sum(q['n'] for q in out['folds']),90)
 
+    def test_donor_holdout_preserves_folds(self):
+        out=grouped_coverage(self.rows,group='donor_id')
+        self.assertEqual(len(out['folds']),5)
+        self.assertEqual(sum(q['n'] for q in out['folds']),90)
+        self.assertTrue(0<=out['coverage']<=1)
+
+    def test_malformed_factor_has_explicit_error_class(self):
+        rows=copy.deepcopy(self.rows)
+        rows[0]['factors']=['not-a-number', .3]
+        with self.assertRaisesRegex(DesignError,'FACTOR_DOMAIN'):
+            fit_hierarchical(rows)
+
+    def test_malformed_likelihood_observations_classified(self):
+        with self.assertRaisesRegex(DesignError,'COUNT_OUTCOME'):
+            count_baselines([0,1,'bad',3,4],[1]*5)
+        with self.assertRaisesRegex(DesignError,'PROPORTION_SHAPE'):
+            proportion_baselines([0,1,'bad',3,4],[6]*5)
+
     def test_exact_treatment_batch_confounding_rejected(self):
         rows=copy.deepcopy(self.rows)
         for r in rows:r['batch_id']='isolated-'+r['treatment_id']
