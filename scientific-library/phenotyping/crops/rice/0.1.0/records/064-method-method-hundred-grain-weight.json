@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-method",
+  "local_code": "method-hundred-grain-weight",
+  "label": "Rice hundred grain weight measurement",
+  "definition": "Weigh one hundred intact well-developed grains after drying to 13 percent moisture on precision balance.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 45"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "9"
+  },
+  "details": {
+    "procedure": "Weigh one hundred intact well-developed grains after drying to 13 percent moisture on precision balance.",
+    "sampling_unit": "Exactly 100 well-developed whole grains",
+    "instruments": [
+      "measuring device or balance as appropriate"
+    ],
+    "assumptions": [
+      "Trial-specific environment, calibration and replication may require more evidence."
+    ]
+  }
+}

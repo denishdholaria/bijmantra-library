@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-rice-m003-protocol",
+  "local_code": "protocol-blast-nursery",
+  "label": "Rice blast nursery procedure",
+  "definition": "Candidate source-based observation procedure for blast-nursery; trial context and missing metadata must be supplied.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 18"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "2-3"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "33000000-0000-4000-8000-000000000014",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Blast nursery plot, plant-selection rule open",
+      "selection": "Blast nursery plot, plant-selection rule open",
+      "denominator_policy": "Use actual sampled unit; never assume a population denominator."
+    },
+    "procedure_steps": [
+      "Document nursery pressure",
+      "classify lesion grade",
+      "retain lesion type",
+      "never convert score to affected-area percent."
+    ],
+    "quality_requirements": [
+      "Document stage, production system and sampling rule.",
+      "Retain original source edition and controls.",
+      "No automatic comparison with different measurement bases."
+    ],
+    "stage_window": "2-3",
+    "environment_conditions": "Trial context required; SES rubric alone does not specify every environmental control."
+  }
+}

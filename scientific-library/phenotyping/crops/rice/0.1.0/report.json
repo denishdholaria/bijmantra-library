@@ -1,0 +1,38 @@
+{
+  "mission_id": "003-rice-acquisition",
+  "crop": "Rice",
+  "status": "candidate",
+  "sources_checked": 5,
+  "records_candidate": 92,
+  "coverage_domains": [
+    "Agronomic / reproductive",
+    "Diseases",
+    "Insects / vertebrates",
+    "Abiotic stress / nutrients",
+    "Morphology",
+    "Grain / postharvest",
+    "Future specialist verification"
+  ],
+  "unresolved": [
+    "Ontology CO_320 pinned release and licence",
+    "Disease scoring boundary and inoculum controls",
+    "Detailed Indian research screening comparison",
+    "Full salinity and drought stress regimes"
+  ],
+  "licence_blocks": [
+    "IRRI manual reproduction rights unverified",
+    "CO_320 release rights unverified",
+    "National Indian source rights unverified"
+  ],
+  "method_conflicts": [
+    "Blast nursery and field variables differ",
+    "Bacterial greenhouse/field grades differ",
+    "Relative greenhouse vs raw field submergence survival differ",
+    "Grain moisture and preparation contexts differ"
+  ],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "GitHub Actions scientific-library validation workflow run 48492831483 (2026-12-10) succeeded: JSON Schema, local semantic/reference invariants, source attribution, record-lock checks, synthetic fixtures and regression tests. These are engineering checks only; they do not establish biological/scientific correctness, source redistribution rights or permission to publish."
+  }
+}

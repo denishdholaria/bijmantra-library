@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-method",
+  "local_code": "method-drought-recovery",
+  "label": "Rice drought recovery measurement",
+  "definition": "Rate plants recovered ten days after soaking rain or watering, retaining prior drought injury level.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 37"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "10 days post watering"
+  },
+  "details": {
+    "procedure": "Rate plants recovered ten days after soaking rain or watering, retaining prior drought injury level.",
+    "sampling_unit": "Original drought-exposed plant population",
+    "instruments": [],
+    "assumptions": [
+      "Trial-specific environment, calibration and replication may require more evidence."
+    ]
+  }
+}

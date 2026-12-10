@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-method",
+  "local_code": "method-brown-rice-length",
+  "label": "Rice brown rice length measurement",
+  "definition": "Classify measured brown rice kernel length using SES length classes.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 45"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "9"
+  },
+  "details": {
+    "procedure": "Classify measured brown rice kernel length using SES length classes.",
+    "sampling_unit": "Dehulled intact kernels, number unspecified",
+    "instruments": [],
+    "assumptions": [
+      "Trial-specific environment, calibration and replication may require more evidence."
+    ]
+  }
+}

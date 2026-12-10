@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-method",
+  "local_code": "method-paddy-grain-length",
+  "label": "Rice paddy grain length measurement",
+  "definition": "Measure length of ten grains from lowermost sterile lemma base to apiculus.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 44"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "9"
+  },
+  "details": {
+    "procedure": "Measure length of ten grains from lowermost sterile lemma base to apiculus.",
+    "sampling_unit": "Ten intact paddy grains",
+    "instruments": [
+      "measuring device or balance as appropriate"
+    ],
+    "assumptions": [
+      "Trial-specific environment, calibration and replication may require more evidence."
+    ]
+  }
+}

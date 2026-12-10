@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "protocol",
+  "namespace": "bm-rice-m003-protocol",
+  "local_code": "protocol-submerge-field",
+  "label": "Rice submerge field procedure",
+  "definition": "Candidate source-based observation procedure for submerge-field; trial context and missing metadata must be supplied.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 003 rice research agent",
+    "accessed_date": "2026-12-10",
+    "evidence_locator": "IRRI SES fifth edition, printed page 38"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "record actual stage"
+  },
+  "details": {
+    "variable_ref": {
+      "id": "33000000-0000-4000-8000-000000000046",
+      "version": 1
+    },
+    "sampling": {
+      "unit": "Field pre- and post-submergence plant counts",
+      "selection": "Field pre- and post-submergence plant counts",
+      "denominator_policy": "Underlying counted or area-based denominator must be declared."
+    },
+    "procedure_steps": [
+      "Log water depth/duration",
+      "count initial and surviving plants",
+      "compute field survivor fraction."
+    ],
+    "quality_requirements": [
+      "Document stage, production system and sampling rule.",
+      "Retain original source edition and controls.",
+      "No automatic comparison with different measurement bases."
+    ],
+    "stage_window": "record actual stage",
+    "environment_conditions": "Trial context required; SES rubric alone does not specify every environmental control."
+  }
+}
