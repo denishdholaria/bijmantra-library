@@ -1,0 +1,34 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0230001-0000-4000-8000-000000000003",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-little-millet-m023",
+ "local_code": "days-to-fifty-percent-flowering-2021-scale",
+ "label": "Days to 50% flowering (little millet, 2021 application) \u2014 scale",
+ "definition": "Days to 50% flowering recorded on plot basis following IBPGR (1985) descriptors as applied in Vetriventhan et al. (2021). Day-zero not restated in the paper.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0230000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 023 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+  "source_release": "2021"
+ },
+ "scope": {
+  "taxon": "Panicum sumatrense Roth ex Roem. & Schult."
+ },
+ "details": {
+  "scale_type": "continuous",
+  "value_domain": {
+   "description": "Days to 50% flowering recorded on plot basis following IBPGR (1985) descriptors as applied in Vetriventhan et al. (2021). Day-zero not restated in the paper.",
+   "minimum": 0
+  },
+  "unit": "days"
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-fifty-percent-flowering-2021-trait.json": "55625efff200809e3408db5ef772ee5691f61a6a6b3d3873cce383bf41d457f8",
+    "records/02-days-to-fifty-percent-flowering-2021-method.json": "3315c26ec4f412c481cbcda09815d3893aa2271e4da60e40d951dcfe47a646fc",
+    "records/03-days-to-fifty-percent-flowering-2021-scale.json": "ac3d3060790c05b83fcba9bf294e33b7a53f0b682be1736bb5711468ab7bbb15",
+    "records/04-days-to-fifty-percent-flowering-2021-variable.json": "d1593b0fb55f4c9bb470d8314a54854c1f3ef329dc4621274b4c7b1c3afc7b84",
+    "records/05-plant-height-2021-trait.json": "3d3da6d6b44e187d9249540db7d1c7c95cb8e18a75533270dc61fc4e0049e04e",
+    "records/06-plant-height-2021-method.json": "6be39317ce451c38f7a95f722879599324887946db7695ca1653064250f022f4",
+    "records/07-plant-height-2021-scale.json": "8a380caea13906492d4849ec5072ff52d71b6e55a8aee9a6e3f19ae3808a39b5",
+    "records/08-plant-height-2021-variable.json": "772176749c91eae65885e308865d5917496d8ad771d76ec8d139780b961a885d",
+    "records/09-basal-tillers-number-2021-trait.json": "728ece70d61c6d92122d2e42920c5d958236f385ab427ec5ddadadd335398719",
+    "records/10-basal-tillers-number-2021-method.json": "b69c0f3f94bd7b553fd2a69884a61120a1510a1a40f158575dc12e2f12d50441",
+    "records/11-basal-tillers-number-2021-scale.json": "6a6ebac14cd3574fec092e1ada29c57038f66916aa7bf0ec170f4437f45d1792",
+    "records/12-basal-tillers-number-2021-variable.json": "db7af95149f9f5ae096e3df1f0a334ceb00bfa4d8e2cf7009011e854ea9938f9",
+    "records/13-hundred-seed-weight-2021-trait.json": "727ac5869437d11d53cdcdefaed55f4e0b1b37c15427f03e5b18e273c7d031af",
+    "records/14-hundred-seed-weight-2021-method.json": "5b266a982d7601c0fc4c64243907e01ab4ba75759b1034364e3ab108dc6c362c",
+    "records/15-hundred-seed-weight-2021-scale.json": "3a0ae93be386ff1be7a9ee85f6b13b47219b61f851eb6e8dda66f9e89a378e06",
+    "records/16-hundred-seed-weight-2021-variable.json": "8d5ac3d073d0a696adcdb09a5a851c994baffbbe7dc48db906f769cf4a5a155e"
+  }
+}

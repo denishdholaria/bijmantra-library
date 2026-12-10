@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0230001-0000-4000-8000-000000000002",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-little-millet-m023",
+ "local_code": "days-to-fifty-percent-flowering-2021-method",
+ "label": "Days to 50% flowering (little millet, 2021 application) \u2014 method",
+ "definition": "Plot-basis recording of days to 50% flowering (\u00a72.2.1). Origin/day-zero unstated in source paper \u2014 unresolved, not assumed.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0230000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 023 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+  "source_release": "2021"
+ },
+ "scope": {
+  "taxon": "Panicum sumatrense Roth ex Roem. & Schult."
+ },
+ "details": {
+  "procedure": "Plot-basis recording of days to 50% flowering (\u00a72.2.1). Origin/day-zero unstated in source paper \u2014 unresolved, not assumed.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Plot basis; day-zero unresolved."
+  ]
+ }
+}
