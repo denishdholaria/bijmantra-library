@@ -1,0 +1,22 @@
+{
+  "mission": "015",
+  "date": "2026-12-10",
+  "source_run": 48534154151,
+  "rerun_for_artifacts": 48534306655,
+  "source_main": "44fd80155266442cf373aa51d27fb414643bed44",
+  "foundation": "4461e24e43eaa96678999a488586fb99f3ba7460",
+  "complete": true,
+  "technical_result": "PASS",
+  "total_crop_packs": 10,
+  "records": 487,
+  "sources": 112,
+  "validator_executions": 13,
+  "unittest_executions": 13,
+  "unittest_cases_per_execution": 30,
+  "total_repeated_test_case_executions": 390,
+  "engineering_failures": 0,
+  "simulated_commit": "da8bc3bbce38e647fc5498b6095d2f91d3a47785",
+  "simulated_tree": "6e3adaf464619cf8c3b51840cf66e62b2a9ad848",
+  "human_scientific_approval": false,
+  "owner_merge_authorization": false
+}
