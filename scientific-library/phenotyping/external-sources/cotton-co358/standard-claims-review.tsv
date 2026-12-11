@@ -1,56 +1,56 @@
-review_priority	variable_id	source_claimed_status	source_date	trait_id	method_id	scale_id	local_candidate_refs	review_state
-P0	CO_358:0001078	Standard for Cotton	30/08/2021	CO_358:0000024	CO_358:0000133	CO_358:0000054	variable:upov-lint-content-variable;trait-example:ginning-lint-content;trait:ginning-lint-content	unreviewed
-P0	CO_358:0001156	Standard for NCVT, RBTN, NCGC	30/08/2021	CO_358:0000015	CO_358:0000893	CO_358:0000063	variable:usda-fibre-strength-variable;trait-example:fibre-bundle-strength;trait:fibre-bundle-strength	unreviewed
-P0	CO_358:0001162	Standard for NCVT, RBTN	30/08/2021	CO_358:0000011	CO_358:0000524	CO_358:0000065	variable:usda-uhml-variable;trait-example:fibre-uhml;trait:fibre-uhml	unreviewed
-P0	CO_358:0001230	Standard for Cotton	30/08/2021	CO_358:0000755	CO_358:0000860	CO_358:0000070	variable:india-2p5-span-variable;trait-example:fibre-2p5-span-length;trait:fibre-2p5-span-length	unreviewed
-P0	CO_358:0001242	Standard for Cotton	30/08/2021	CO_358:0000829	CO_358:0000830	CO_358:0000076	variable:india-micronaire-variable;trait-example:fibre-micronaire;trait:fibre-micronaire	unreviewed
-P0	CO_358:0001333	Standard for Cotton	30/08/2021	CO_358:0000042	CO_358:0000477	CO_358:0001057	variable:india-hundred-seed-mass-variable;trait-example:hundred-delinted-seed-mass;trait:hundred-delinted-seed-mass	unreviewed
-P1	CO_358:0001077	Standard for NCVT	30/08/2021	CO_358:0000016	CO_358:0000120	CO_358:0000054	trait:fibre-uniformity	unreviewed
-P1	CO_358:0001108	Standard for NCVT, RBTN, NCGC	30/08/2021	CO_358:0000016	CO_358:0000883	CO_358:0000054	trait-example:fibre-uniformity;trait:fibre-uniformity	unreviewed
-P1	CO_358:0001138	Standard for RBTN, UZ	30/08/2021	CO_358:0000032	CO_358:0000922	CO_358:0000055	trait-example:plant-height;trait:plant-height	unreviewed
-P1	CO_358:0001144	Standard for Cotton	30/08/2021	CO_358:0000408	CO_358:0000409	CO_358:0000059	trait-example:seed-cotton-boll-weight;trait:seed-cotton-boll-weight	unreviewed
-P1	CO_358:0001155	Standard for UZ	30/08/2021	CO_358:0000015	CO_358:0000882	CO_358:0000063	trait:fibre-bundle-strength	unreviewed
-P1	CO_358:0001168	Standard for NCVT	30/08/2021	CO_358:0000541	CO_358:0000542	CO_358:0000068	trait:seed-yield	unreviewed
-P1	CO_358:0001169	Standard for NCVT, RBTN	30/08/2021	CO_358:0000025	CO_358:0000544	CO_358:0000068	trait:lint-yield	unreviewed
-P1	CO_358:0001226	Standard for NCVT, RBTN	30/08/2021	CO_358:0000011	CO_358:0000746	CO_358:0000070	trait:fibre-uhml	unreviewed
-P1	CO_358:0001251	Standard for NCGC	30/08/2021	CO_358:0000032	CO_358:0000655	CO_358:0000656	trait:plant-height	unreviewed
-P2	CO_358:0001070	Standard for NCVT, RBTN	30/08/2021	CO_358:0000009	CO_358:0000085	CO_358:0000054	-	unreviewed
-P2	CO_358:0001072	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000091	CO_358:0000054	-	unreviewed
-P2	CO_358:0001073	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000093	CO_358:0000054	-	unreviewed
-P2	CO_358:0001074	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000095	CO_358:0000054	-	unreviewed
-P2	CO_358:0001075	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000097	CO_358:0000054	-	unreviewed
-P2	CO_358:0001076	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000118	CO_358:0000054	-	unreviewed
-P2	CO_358:0001086	Standard for NCVT	30/08/2021	CO_358:0000167	CO_358:0000168	CO_358:0000054	-	unreviewed
-P2	CO_358:0001087	Standard for NCVT	30/08/2021	CO_358:0000170	CO_358:0000171	CO_358:0000054	-	unreviewed
-P2	CO_358:0001089	Standard for NCVT	30/08/2021	CO_358:0000192	CO_358:0000193	CO_358:0000054	-	unreviewed
-P2	CO_358:0001097	Standard for NCVT	30/08/2021	CO_358:0000240	CO_358:0000241	CO_358:0000054	-	unreviewed
-P2	CO_358:0001098	Standard for NCVT, RBTN	30/08/2021	CO_358:0000043	CO_358:0000243	CO_358:0000054	-	unreviewed
-P2	CO_358:0001100	Standard for NCVT	30/08/2021	CO_358:0000046	CO_358:0000275	CO_358:0000054	-	unreviewed
-P2	CO_358:0001109	Standard for NCVT	30/08/2021	CO_358:0000840	CO_358:0000886	CO_358:0000054	-	unreviewed
-P2	CO_358:0001129	Standard for NCVT	30/08/2021	CO_358:0000761	CO_358:0000762	CO_358:0000055	-	unreviewed
-P2	CO_358:0001140	Standard for NCVT	30/08/2021	CO_358:0000842	CO_358:0000391	CO_358:0000057	-	unreviewed
-P2	CO_358:0001141	Standard for NCVT	30/08/2021	CO_358:0000841	CO_358:0000394	CO_358:0000057	-	unreviewed
-P2	CO_358:0001147	Standard for NCVT	30/08/2021	CO_358:0000046	CO_358:0000431	CO_358:0000059	-	unreviewed
-P2	CO_358:0001149	Standard for NCVT	30/08/2021	CO_358:0000490	CO_358:0000491	CO_358:0000060	-	unreviewed
-P2	CO_358:0001150	Standard for NCVT	30/08/2021	CO_358:0000493	CO_358:0000494	CO_358:0000060	-	unreviewed
-P2	CO_358:0001163	Standard for NCVT	30/08/2021	CO_358:0000528	CO_358:0000529	CO_358:0000065	-	unreviewed
-P2	CO_358:0001164	Standard for NCVT	30/08/2021	CO_358:0000012	CO_358:0000750	CO_358:0000065	-	unreviewed
-P2	CO_358:0001231	Standard for Cotton	30/08/2021	CO_358:0000758	CO_358:0000861	CO_358:0000070	-	unreviewed
-P2	CO_358:0001236	Standard for NCVT	30/08/2021	CO_358:0000046	CO_358:0000934	CO_358:0000072	-	unreviewed
-P2	CO_358:0001252	Standard for NCVT	30/08/2021	CO_358:0000010	CO_358:0000195	CO_358:0000813	-	unreviewed
-P2	CO_358:0001253	Standard for NCVT	30/08/2021	CO_358:0000811	CO_358:0000812	CO_358:0000813	-	unreviewed
-P2	CO_358:0001254	Standard for NCVT, RBTN	30/08/2021	CO_358:0000817	CO_358:0000818	CO_358:0000819	-	unreviewed
-P2	CO_358:0001262	Standard for UZ germplasm	30/08/2021	CO_358:0000424	CO_358:0000866	CO_358:0001005	-	unreviewed
-P2	CO_358:0001269	Standard for NCGC	30/08/2021	CO_358:0000466	CO_358:0000975	CO_358:0001009	-	unreviewed
-P2	CO_358:0001300	Standard for CN	30/08/2021	CO_358:0000366	CO_358:0000863	CO_358:0001033	-	unreviewed
-P2	CO_358:0001301	Standard for CN	30/08/2021	CO_358:0000398	CO_358:0000887	CO_358:0001033	-	unreviewed
-P2	CO_358:0001302	Standard for CN	30/08/2021	CO_358:0000351	CO_358:0000909	CO_358:0001033	-	unreviewed
-P2	CO_358:0001303	Standard for NCGC	30/08/2021	CO_358:0000832	CO_358:0000914	CO_358:0001033	-	unreviewed
-P2	CO_358:0001304	Standard for CN	30/08/2021	CO_358:0000420	CO_358:0000919	CO_358:0001033	-	unreviewed
-P2	CO_358:0001305	Standard for CN	30/08/2021	CO_358:0000445	CO_358:0000937	CO_358:0001033	-	unreviewed
-P2	CO_358:0001319	Standard for RBTN	30/08/2021	CO_358:0000051	CO_358:0000988	CO_358:0001046	-	unreviewed
-P2	CO_358:0001321	Standard for NCGC	30/08/2021	CO_358:0000853	CO_358:0000875	CO_358:0001048	-	unreviewed
-P2	CO_358:0001324	Standard for RBTN	30/08/2021	CO_358:0000051	CO_358:0000987	CO_358:0001051	-	unreviewed
-P2	CO_358:0001331	Standard for RBTN	30/08/2021	CO_358:0000411	CO_358:0000412	CO_358:0001057	-	unreviewed
-P2	CO_358:0001343	Standard for NCVT, RBTN	30/08/2021	CO_358:0000770	CO_358:0000771	CO_358:0001064	-	unreviewed
-P2	CO_358:0001345	Standard for NCVT	30/08/2021	CO_358:0000837	CO_358:0000087	CO_358:0000054	-	unreviewed
+review_priority	variable_id	source_claimed_status	source_date	trait_id	method_id	scale_id	local_candidate_refs	review_state	review_reason
+P0	CO_358:0001078	Standard for Cotton	30/08/2021	CO_358:0000024	CO_358:0000133	CO_358:0000054	variable:upov-lint-content-variable;trait-example:ginning-lint-content;trait:ginning-lint-content	unreviewed	local_variable_comparison
+P0	CO_358:0001156	Standard for NCVT, RBTN, NCGC	30/08/2021	CO_358:0000015	CO_358:0000893	CO_358:0000063	variable:usda-fibre-strength-variable;trait-example:fibre-bundle-strength;trait:fibre-bundle-strength	unreviewed	local_variable_comparison
+P0	CO_358:0001162	Standard for NCVT, RBTN	30/08/2021	CO_358:0000011	CO_358:0000524	CO_358:0000065	variable:usda-uhml-variable;trait-example:fibre-uhml;trait:fibre-uhml	unreviewed	local_variable_comparison
+P0	CO_358:0001230	Standard for Cotton	30/08/2021	CO_358:0000755	CO_358:0000860	CO_358:0000070	variable:india-2p5-span-variable;trait-example:fibre-2p5-span-length;trait:fibre-2p5-span-length	unreviewed	local_variable_comparison
+P0	CO_358:0001242	Standard for Cotton	30/08/2021	CO_358:0000829	CO_358:0000830	CO_358:0000076	variable:india-micronaire-variable;trait-example:fibre-micronaire;trait:fibre-micronaire	unreviewed	local_variable_comparison
+P0	CO_358:0001333	Standard for Cotton	30/08/2021	CO_358:0000042	CO_358:0000477	CO_358:0001057	variable:india-hundred-seed-mass-variable;trait-example:hundred-delinted-seed-mass;trait:hundred-delinted-seed-mass	unreviewed	local_variable_comparison
+P0	CO_358:0001345	Standard for NCVT	30/08/2021	CO_358:0000837	CO_358:0000087	CO_358:0000054	-	unreviewed	source_scale_conflict
+P1	CO_358:0001077	Standard for NCVT	30/08/2021	CO_358:0000016	CO_358:0000120	CO_358:0000054	trait:fibre-uniformity	unreviewed	local_trait_comparison
+P1	CO_358:0001108	Standard for NCVT, RBTN, NCGC	30/08/2021	CO_358:0000016	CO_358:0000883	CO_358:0000054	trait-example:fibre-uniformity;trait:fibre-uniformity	unreviewed	local_trait_comparison
+P1	CO_358:0001138	Standard for RBTN, UZ	30/08/2021	CO_358:0000032	CO_358:0000922	CO_358:0000055	trait-example:plant-height;trait:plant-height	unreviewed	local_trait_comparison
+P1	CO_358:0001144	Standard for Cotton	30/08/2021	CO_358:0000408	CO_358:0000409	CO_358:0000059	trait-example:seed-cotton-boll-weight;trait:seed-cotton-boll-weight	unreviewed	local_trait_comparison
+P1	CO_358:0001155	Standard for UZ	30/08/2021	CO_358:0000015	CO_358:0000882	CO_358:0000063	trait:fibre-bundle-strength	unreviewed	local_trait_comparison
+P1	CO_358:0001168	Standard for NCVT	30/08/2021	CO_358:0000541	CO_358:0000542	CO_358:0000068	trait:seed-yield	unreviewed	local_trait_comparison
+P1	CO_358:0001169	Standard for NCVT, RBTN	30/08/2021	CO_358:0000025	CO_358:0000544	CO_358:0000068	trait:lint-yield	unreviewed	local_trait_comparison
+P1	CO_358:0001226	Standard for NCVT, RBTN	30/08/2021	CO_358:0000011	CO_358:0000746	CO_358:0000070	trait:fibre-uhml	unreviewed	local_trait_comparison
+P1	CO_358:0001251	Standard for NCGC	30/08/2021	CO_358:0000032	CO_358:0000655	CO_358:0000656	trait:plant-height	unreviewed	local_trait_comparison
+P2	CO_358:0001070	Standard for NCVT, RBTN	30/08/2021	CO_358:0000009	CO_358:0000085	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001072	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000091	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001073	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000093	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001074	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000095	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001075	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000097	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001076	Standard for RBTN	30/08/2021	CO_358:0000014	CO_358:0000118	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001086	Standard for NCVT	30/08/2021	CO_358:0000167	CO_358:0000168	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001087	Standard for NCVT	30/08/2021	CO_358:0000170	CO_358:0000171	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001089	Standard for NCVT	30/08/2021	CO_358:0000192	CO_358:0000193	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001097	Standard for NCVT	30/08/2021	CO_358:0000240	CO_358:0000241	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001098	Standard for NCVT, RBTN	30/08/2021	CO_358:0000043	CO_358:0000243	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001100	Standard for NCVT	30/08/2021	CO_358:0000046	CO_358:0000275	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001109	Standard for NCVT	30/08/2021	CO_358:0000840	CO_358:0000886	CO_358:0000054	-	unreviewed	source_only_candidate
+P2	CO_358:0001129	Standard for NCVT	30/08/2021	CO_358:0000761	CO_358:0000762	CO_358:0000055	-	unreviewed	source_only_candidate
+P2	CO_358:0001140	Standard for NCVT	30/08/2021	CO_358:0000842	CO_358:0000391	CO_358:0000057	-	unreviewed	source_only_candidate
+P2	CO_358:0001141	Standard for NCVT	30/08/2021	CO_358:0000841	CO_358:0000394	CO_358:0000057	-	unreviewed	source_only_candidate
+P2	CO_358:0001147	Standard for NCVT	30/08/2021	CO_358:0000046	CO_358:0000431	CO_358:0000059	-	unreviewed	source_only_candidate
+P2	CO_358:0001149	Standard for NCVT	30/08/2021	CO_358:0000490	CO_358:0000491	CO_358:0000060	-	unreviewed	source_only_candidate
+P2	CO_358:0001150	Standard for NCVT	30/08/2021	CO_358:0000493	CO_358:0000494	CO_358:0000060	-	unreviewed	source_only_candidate
+P2	CO_358:0001163	Standard for NCVT	30/08/2021	CO_358:0000528	CO_358:0000529	CO_358:0000065	-	unreviewed	source_only_candidate
+P2	CO_358:0001164	Standard for NCVT	30/08/2021	CO_358:0000012	CO_358:0000750	CO_358:0000065	-	unreviewed	source_only_candidate
+P2	CO_358:0001231	Standard for Cotton	30/08/2021	CO_358:0000758	CO_358:0000861	CO_358:0000070	-	unreviewed	source_only_candidate
+P2	CO_358:0001236	Standard for NCVT	30/08/2021	CO_358:0000046	CO_358:0000934	CO_358:0000072	-	unreviewed	source_only_candidate
+P2	CO_358:0001252	Standard for NCVT	30/08/2021	CO_358:0000010	CO_358:0000195	CO_358:0000813	-	unreviewed	source_only_candidate
+P2	CO_358:0001253	Standard for NCVT	30/08/2021	CO_358:0000811	CO_358:0000812	CO_358:0000813	-	unreviewed	source_only_candidate
+P2	CO_358:0001254	Standard for NCVT, RBTN	30/08/2021	CO_358:0000817	CO_358:0000818	CO_358:0000819	-	unreviewed	source_only_candidate
+P2	CO_358:0001262	Standard for UZ germplasm	30/08/2021	CO_358:0000424	CO_358:0000866	CO_358:0001005	-	unreviewed	source_only_candidate
+P2	CO_358:0001269	Standard for NCGC	30/08/2021	CO_358:0000466	CO_358:0000975	CO_358:0001009	-	unreviewed	source_only_candidate
+P2	CO_358:0001300	Standard for CN	30/08/2021	CO_358:0000366	CO_358:0000863	CO_358:0001033	-	unreviewed	source_only_candidate
+P2	CO_358:0001301	Standard for CN	30/08/2021	CO_358:0000398	CO_358:0000887	CO_358:0001033	-	unreviewed	source_only_candidate
+P2	CO_358:0001302	Standard for CN	30/08/2021	CO_358:0000351	CO_358:0000909	CO_358:0001033	-	unreviewed	source_only_candidate
+P2	CO_358:0001303	Standard for NCGC	30/08/2021	CO_358:0000832	CO_358:0000914	CO_358:0001033	-	unreviewed	source_only_candidate
+P2	CO_358:0001304	Standard for CN	30/08/2021	CO_358:0000420	CO_358:0000919	CO_358:0001033	-	unreviewed	source_only_candidate
+P2	CO_358:0001305	Standard for CN	30/08/2021	CO_358:0000445	CO_358:0000937	CO_358:0001033	-	unreviewed	source_only_candidate
+P2	CO_358:0001319	Standard for RBTN	30/08/2021	CO_358:0000051	CO_358:0000988	CO_358:0001046	-	unreviewed	source_only_candidate
+P2	CO_358:0001321	Standard for NCGC	30/08/2021	CO_358:0000853	CO_358:0000875	CO_358:0001048	-	unreviewed	source_only_candidate
+P2	CO_358:0001324	Standard for RBTN	30/08/2021	CO_358:0000051	CO_358:0000987	CO_358:0001051	-	unreviewed	source_only_candidate
+P2	CO_358:0001331	Standard for RBTN	30/08/2021	CO_358:0000411	CO_358:0000412	CO_358:0001057	-	unreviewed	source_only_candidate
+P2	CO_358:0001343	Standard for NCVT, RBTN	30/08/2021	CO_358:0000770	CO_358:0000771	CO_358:0001064	-	unreviewed	source_only_candidate
