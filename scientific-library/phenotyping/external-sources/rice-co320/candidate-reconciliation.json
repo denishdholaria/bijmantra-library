@@ -11,6 +11,51 @@
           "CO_320:0001457"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Yield",
+          "entity": "Spikelet",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Yield measurement",
+          "scale_class": "Numerical",
+          "scale_name": "kg per ha",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice paddy yield measurement",
+            "procedure": "Harvest at least 5 square metres per plot, omitting two border rows; report rough rice in kilograms per hectare at 14% moisture.",
+            "sampling_unit": "Net harvest area >=5 square metres per plot"
+          },
+          "scale": {
+            "label": "SES candidate scale for paddy yield",
+            "scale_type": "continuous",
+            "unit": "kg/ha",
+            "value_domain": {
+              "description": "Direct observed kg/ha values; numeric measurement not a conversion from an ordinal score.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Harvested rough-rice grain mass expressed per hectare at fourteen percent moisture.",
+          "variable_label": "Rice paddy yield observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.07, tokens ['grain'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "yield"
@@ -34,6 +79,62 @@
           "CO_320:0001009"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Damage",
+          "entity": "Leaf blast",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Leaf blast damage amount",
+          "scale_class": "Numerical",
+          "scale_name": "% leaf area affected",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice blast nursery measurement",
+            "procedure": "At growth stages 2-3 classify blast nursery leaf lesions by morphology and injury using nursery-only SES classes.",
+            "sampling_unit": "Blast nursery plot, plant-selection rule open"
+          },
+          "scale": {
+            "label": "SES candidate scale for blast nursery",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "description": "Published ordinal grade set 0,1,2,3,4,5,6,7,8,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "2-3",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Rice blast leaf lesion injury; blast-nursery grades differ from field affected leaf area.",
+          "variable_label": "Rice blast nursery observation"
+        },
+        "reasons": [
+          "pack scale ordinal vs CO scale class numerical"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "blast",
         "leaf"
@@ -56,6 +157,61 @@
           "CO_320:0000655",
           "CO_320:0000656"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Damage",
+          "entity": "Bacterial blight",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Bacterial blight damage estimation greenhouse",
+          "scale_class": "Ordinal",
+          "scale_name": "bacterial blight damage scale greenhouse",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice bacterial greenhouse measurement",
+            "procedure": "Classify affected leaf area using greenhouse bacterial blight grades; do not inoculate folded young or otherwise injured leaves.",
+            "sampling_unit": "Greenhouse leaves, isolate/inoculum unspecified"
+          },
+          "scale": {
+            "label": "SES candidate scale for bacterial greenhouse",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "description": "Published ordinal grade set 1,2,3,4,5,6,7,8,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "3-4 kresek, 5-8 leaf blight",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Extent of leaf injury caused by Xanthomonas oryzae pv. oryzae.",
+          "variable_label": "Rice bacterial greenhouse observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.10, tokens [])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
       },
       "matched_tokens": [
         "bacterial",
@@ -81,6 +237,58 @@
           "CO_320:0000714"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Injury",
+          "entity": "Drought",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Drought estimation leaf drying",
+          "scale_class": "Ordinal",
+          "scale_name": "drought scale leaf drying",
+          "trait_class": "Abiotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice drought rolling measurement",
+            "procedure": "Classify vegetative-stage leaf rolling under drought, recording stage, length of deficit and injury progression.",
+            "sampling_unit": "Plant or plot, declared leaves sampled"
+          },
+          "scale": {
+            "label": "SES candidate scale for drought rolling",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                0,
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Published ordinal grade set 0,1,3,5,7,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "vegetative",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Growth injury under water deficit, including visual leaf rolling and leaf drying.",
+          "variable_label": "Rice drought rolling observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.10, tokens ['injury'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "drought",
         "injury"
@@ -101,6 +309,59 @@
         "variable_ids_sample": [
           "CO_320:0000715"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Recovery",
+          "entity": "Drought",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Drought recovery estimation",
+          "scale_class": "Ordinal",
+          "scale_name": "drought recovery scale",
+          "trait_class": "Abiotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice drought recovery measurement",
+            "procedure": "Rate plants recovered ten days after soaking rain or watering, retaining prior drought injury level.",
+            "sampling_unit": "Original drought-exposed plant population"
+          },
+          "scale": {
+            "label": "SES candidate scale for drought recovery",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "10 days post watering",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Fraction of drought-damaged rice plants recovering after water becomes available.",
+          "variable_label": "Rice drought recovery observation"
+        },
+        "reasons": [
+          "definition token Jaccard 0.20",
+          "entity/token overlap ['drought']",
+          "scale classes compatible"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "candidate_equivalent_pending_review"
       },
       "matched_tokens": [
         "drought",
@@ -124,6 +385,57 @@
           "CO_320:0000882"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Tolerance",
+          "entity": "Submergence",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Submergence relative survival assessment",
+          "scale_class": "Ordinal",
+          "scale_name": "submergence relative survival scale",
+          "trait_class": "Abiotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice submerge greenhouse measurement",
+            "procedure": "Compute survival percentage of entry relative to resistant check such as FR13A, then categorize.",
+            "sampling_unit": "Greenhouse entry and check plant cohorts"
+          },
+          "scale": {
+            "label": "SES candidate scale for submerge greenhouse",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "2",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Survival of rice entries after recorded flooding conditions.",
+          "variable_label": "Rice submerge greenhouse observation"
+        },
+        "reasons": [
+          "low definition overlap (Jaccard 0.00)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "insufficient_evidence"
+      },
       "matched_tokens": [
         "submergence"
       ],
@@ -145,6 +457,52 @@
           "CO_320:0000864",
           "CO_320:0000865"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Fertility",
+          "entity": "Spikelet",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Spikelet fertility score",
+          "scale_class": "Ordinal",
+          "scale_name": "spikelet fertility scale RD",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice spikelet fertility measurement",
+            "procedure": "Count filled grains and all spikelets on a panicle, and convert to filled fraction as percent.",
+            "sampling_unit": "Sampled panicles, sample size unspecified"
+          },
+          "scale": {
+            "label": "SES candidate scale for spikelet fertility",
+            "scale_type": "continuous",
+            "unit": "%",
+            "value_domain": {
+              "description": "Direct observed % values; numeric measurement not a conversion from an ordinal score.",
+              "maximum": 100,
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "8-9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Proportion of counted spikelets that form filled grains.",
+          "variable_label": "Rice spikelet fertility observation"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class ordinal"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
       },
       "matched_tokens": [
         "fertility",
@@ -169,6 +527,51 @@
           "CO_320:0000738"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Length",
+          "entity": "Spikelet",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Average grain length",
+          "scale_class": "Numerical",
+          "scale_name": "mm",
+          "trait_class": "Quality"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice paddy grain length measurement",
+            "procedure": "Measure length of ten grains from lowermost sterile lemma base to apiculus.",
+            "sampling_unit": "Ten intact paddy grains"
+          },
+          "scale": {
+            "label": "SES candidate scale for paddy grain length",
+            "scale_type": "continuous",
+            "unit": "mm",
+            "value_domain": {
+              "description": "Direct observed mm values; numeric measurement not a conversion from an ordinal score.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Longitudinal length of intact unhulled grain excluding any awn extension.",
+          "variable_label": "Rice paddy grain length observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.11, tokens ['grain', 'length'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "length"
@@ -191,6 +594,53 @@
           "CO_320:0000744",
           "CO_320:0001507"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Width",
+          "entity": "Spikelet",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Average grain width",
+          "scale_class": "Numerical",
+          "scale_name": "mm",
+          "trait_class": "Quality"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice paddy grain width measurement",
+            "procedure": "Measure ten intact paddy grains across fertile lemma and palea at the widest point.",
+            "sampling_unit": "Ten intact paddy grains"
+          },
+          "scale": {
+            "label": "SES candidate scale for paddy grain width",
+            "scale_type": "continuous",
+            "unit": "mm",
+            "value_domain": {
+              "description": "Direct observed mm values; numeric measurement not a conversion from an ordinal score.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Width across the fertile lemma and palea at the widest point.",
+          "variable_label": "Rice paddy grain width observation"
+        },
+        "reasons": [
+          "definition token Jaccard 0.54",
+          "entity/token overlap ['width']",
+          "scale classes compatible"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "candidate_equivalent_pending_review"
       },
       "matched_tokens": [
         "grain",
@@ -215,6 +665,51 @@
           "CO_320:0000742"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Weight",
+          "entity": "Spikelet",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "100 grain weight measurement",
+          "scale_class": "Numerical",
+          "scale_name": "g",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice hundred grain weight measurement",
+            "procedure": "Weigh one hundred intact well-developed grains after drying to 13 percent moisture on precision balance.",
+            "sampling_unit": "Exactly 100 well-developed whole grains"
+          },
+          "scale": {
+            "label": "SES candidate scale for hundred grain weight",
+            "scale_type": "continuous",
+            "unit": "g",
+            "value_domain": {
+              "description": "Direct observed g values; numeric measurement not a conversion from an ordinal score.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Mass of 100 well-developed whole grains standardized to 13 percent moisture.",
+          "variable_label": "Rice hundred grain weight observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.08, tokens [])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "weight"
@@ -236,6 +731,56 @@
           "CO_320:0001512"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Proportion",
+          "entity": "Intact dehulled grain after milling",
+          "growth_stage": "Maturity [PO:0007038]",
+          "method_description_present": true,
+          "method_name": "Calculation - Head milled rice rate",
+          "scale_class": "Numerical",
+          "scale_name": "percent",
+          "trait_class": "Quality"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice milled chalkiness measurement",
+            "procedure": "Classify white-belly, white-centre and white-back area of a representative milled rice sample.",
+            "sampling_unit": "Representative milled rice sample, count unspecified"
+          },
+          "scale": {
+            "label": "SES candidate scale for milled chalkiness",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                0,
+                1,
+                5,
+                9
+              ],
+              "description": "Published ordinal grade set 0,1,5,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Extent of chalky opaque white regions in milled rice endosperm.",
+          "variable_label": "Rice milled chalkiness observation"
+        },
+        "reasons": [
+          "pack scale ordinal vs CO scale class numerical"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "milled",
         "rice"
@@ -256,6 +801,56 @@
         "variable_ids_sample": [
           "CO_320:0000669"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "protein content",
+          "entity": "Dehulled grain",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Brown rice protein content",
+          "scale_class": "Numerical",
+          "scale_name": "%",
+          "trait_class": "Quality"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice brown rice length measurement",
+            "procedure": "Classify measured brown rice kernel length using SES length classes.",
+            "sampling_unit": "Dehulled intact kernels, number unspecified"
+          },
+          "scale": {
+            "label": "SES candidate scale for brown rice length",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "description": "Published ordinal grade set 1,3,5,7; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Length of rice kernel after hull removal and before milling.",
+          "variable_label": "Rice brown rice length observation"
+        },
+        "reasons": [
+          "pack scale ordinal vs CO scale class numerical"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
       },
       "matched_tokens": [
         "brown",
@@ -279,6 +874,57 @@
           "CO_320:0000709"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Strength",
+          "entity": "Culm",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Culm strength estimation - RD",
+          "scale_class": "Ordinal",
+          "scale_name": "Culm strength scale RD",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice culm strength measurement",
+            "procedure": "Gently push tillers at 30 centimetres above ground after heading, then check standing at maturity.",
+            "sampling_unit": "Tiller or plant, sample count unspecified"
+          },
+          "scale": {
+            "label": "SES candidate scale for culm strength",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "6-9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Ability of tillers to withstand gently applied manual bending.",
+          "variable_label": "Rice culm strength observation"
+        },
+        "reasons": [
+          "low definition overlap (Jaccard 0.00)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "insufficient_evidence"
+      },
       "matched_tokens": [
         "culm",
         "strength"
@@ -299,6 +945,57 @@
         "variable_ids_sample": [
           "CO_320:0001014"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Senescence",
+          "entity": "Leaf",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Leaf senescence harvest estimation",
+          "scale_class": "Ordinal",
+          "scale_name": "leaf senescence harvest scale",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice senescence measurement",
+            "procedure": "Observe green coloration of leaves below flag leaf at harvest, using five-category SES scale.",
+            "sampling_unit": "Plant or plot, sample count unspecified"
+          },
+          "scale": {
+            "label": "SES candidate scale for senescence",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Retention of green leaves below flag leaf when rice reaches harvest.",
+          "variable_label": "Rice senescence observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.08, tokens ['leaf'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
       },
       "matched_tokens": [
         "leaf",
@@ -323,6 +1020,57 @@
           "CO_320:0000865"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Fertility",
+          "entity": "Spikelet",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Spikelet fertility score",
+          "scale_class": "Ordinal",
+          "scale_name": "spikelet fertility scale RD",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Rice heat fertility measurement",
+            "procedure": "Classify spikelet fertility using heat-tolerance response bands at growth stages 7-9.",
+            "sampling_unit": "Panicles; heat regimen and sample count must be specified"
+          },
+          "scale": {
+            "label": "SES candidate scale for heat fertility",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table."
+            }
+          },
+          "scope": {
+            "stage": "7-9",
+            "taxon": "Oryza sativa L."
+          },
+          "trait_definition": "Reproductive response under a documented heat exposure as expressed by fertile spikelets.",
+          "variable_label": "Rice heat fertility observation"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.06, tokens [])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "fertility",
         "spikelet"
@@ -342,7 +1090,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "rice",
   "pack_traits_considered": 16,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"

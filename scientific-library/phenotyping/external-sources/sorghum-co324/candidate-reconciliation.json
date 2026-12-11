@@ -11,6 +11,51 @@
           "CO_324:0000638"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Flowering time",
+          "entity": "Plant",
+          "growth_stage": "Flowering",
+          "method_description_present": true,
+          "method_name": "Days to flowering - Computation",
+          "scale_class": "Duration",
+          "scale_name": "day",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Days from emergence to 50% flowering method",
+            "procedure": "Record the number of days from emergence until 50% of plants have started flowering, as described in descriptor 4.2.1. Eligibility, stand-loss policy and visit frequency must be predeclared.",
+            "sampling_unit": "plot population"
+          },
+          "scale": {
+            "label": "Days from emergence to 50% flowering scale",
+            "scale_type": "integer",
+            "unit": "days from emergence",
+            "value_domain": {
+              "description": "Elapsed days between crop emergence and the first observed 50% flowering threshold.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "onset of flowering",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Time until half of observed sorghum plants have started flowering.",
+          "variable_label": "Days from emergence to 50% flowering observed variable"
+        },
+        "reasons": [
+          "pack scale integer vs CO scale class duration"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "flowering"
       ],
@@ -30,6 +75,52 @@
         "variable_ids_sample": [
           "CO_324:0000976"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Height",
+          "entity": "Main shoot stem",
+          "growth_stage": "variable",
+          "method_description_present": true,
+          "method_name": "Main shoot stem panicle base height - Measurement",
+          "scale_class": "Numerical",
+          "scale_name": "cm",
+          "trait_class": "Morphological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Main-stalk height at 50% flowering method",
+            "procedure": "Measure main-stalk height in centimetres at 50% flowering on 10 randomly selected plants; report their arithmetic mean, following descriptor 4.1.1 and the original figure.",
+            "sampling_unit": "10 randomly selected main stalks per plot or accession evaluation"
+          },
+          "scale": {
+            "label": "Main-stalk height at 50% flowering scale",
+            "scale_type": "continuous",
+            "unit": "cm",
+            "value_domain": {
+              "description": "Centimetres of main-stalk height at the explicitly specified flowering stage.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "main stalk",
+            "stage": "50% flowering",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Vertical main-stalk stature measured at the population 50% flowering milestone.",
+          "variable_label": "Main-stalk height at 50% flowering observed variable"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.07, tokens ['main'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
       },
       "matched_tokens": [
         "height",
@@ -51,6 +142,67 @@
         "variable_ids_sample": [
           "CO_324:0000614"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "compactness and shape",
+          "entity": "Panicle",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Panicle compactness and shape - Estimation",
+          "scale_class": "Ordinal",
+          "scale_name": "PcleCpt Score (1-13)",
+          "trait_class": "Morphological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Inflorescence compactness and shape method",
+            "procedure": "Compare the panicle to the labelled illustrations and category descriptions under 1993 descriptor 4.2.2. Distinguish laxity, branch orientation, elliptic/oval shape and broom forms; do not use arithmetic between class numbers.",
+            "sampling_unit": "panicle"
+          },
+          "scale": {
+            "label": "Inflorescence compactness and shape scale",
+            "scale_type": "nominal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "description": "1993 descriptor 4.2.2 class codes 1–13 including an 'other' code; these combine more than one morphology axis and are not a uniform numerical gradient."
+            }
+          },
+          "scope": {
+            "anatomy": "panicle",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Combined panicle form, branch posture and compactness categories in the 1993 sorghum descriptor.",
+          "variable_label": "Inflorescence compactness and shape observed variable"
+        },
+        "reasons": [
+          "definition token Jaccard 0.18",
+          "entity/token overlap ['compactness', 'panicle']",
+          "scale classes compatible"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "candidate_equivalent_pending_review"
       },
       "matched_tokens": [
         "compactness",
@@ -75,6 +227,51 @@
           "CO_324:0000412"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Moisture content",
+          "entity": "Grain",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Grain moisture content - Computation",
+          "scale_class": "Numerical",
+          "scale_name": "%",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "100-seed mass at 12% moisture method",
+            "procedure": "Use the 1993 descriptor 4.3.3 for 100-seed weight in grams at 12% grain moisture content; moisture correction and seed selection operations are not specified in that item.",
+            "sampling_unit": "100 grains"
+          },
+          "scale": {
+            "label": "100-seed mass at 12% moisture scale",
+            "scale_type": "continuous",
+            "unit": "g per 100 grains at 12% moisture",
+            "value_domain": {
+              "description": "Grams for a 100-grain sample at the source's stated moisture basis.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "grain",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Mass of one hundred sorghum grains standardized to the stated 12 percent moisture basis.",
+          "variable_label": "100-seed mass at 12% moisture observed variable"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.10, tokens ['grain', 'moisture'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "moisture"
       ],
@@ -96,6 +293,51 @@
           "CO_324:0000414"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Grain number",
+          "entity": "Panicle",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Grain number - Computation",
+          "scale_class": "Numerical",
+          "scale_name": "grain/m2",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Grains per panicle method",
+            "procedure": "Count grains for each of five panicles within the plot and average as indicated by descriptor 4.3.4. Document exact inclusion of unfilled kernels and panicle selection before study use.",
+            "sampling_unit": "five sampled panicles per plot"
+          },
+          "scale": {
+            "label": "Grains per panicle scale",
+            "scale_type": "continuous",
+            "unit": "grains per panicle (mean)",
+            "value_domain": {
+              "description": "Arithmetic mean of grain counts across five panicles; individual observations are nonnegative integers.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "grain-bearing panicle",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Average grain number on sampled sorghum panicles.",
+          "variable_label": "Grains per panicle observed variable"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.00, tokens ['grain', 'panicle'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "panicle"
@@ -116,6 +358,56 @@
         "variable_ids_sample": [
           "CO_324:0000582"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Sorghum shoot fly incidence",
+          "entity": "Plant",
+          "growth_stage": "3-4 weeks after planting",
+          "method_description_present": true,
+          "method_name": "Sorghum shoot fly incidence - Computation",
+          "scale_class": "Numerical",
+          "scale_name": "%",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Shoot fly deadheart incidence at 28 days method",
+            "procedure": "At 28 days after crop emergence count total plants and plants showing shoot-fly deadhearts separately in each experimental unit, then derive the percentage. Record natural versus enhanced pest pressure and check entries; avoid assigning intrinsic resistance without pest exposure.",
+            "sampling_unit": "plot plants (total plants denominator)"
+          },
+          "scale": {
+            "label": "Shoot fly deadheart incidence at 28 days scale",
+            "scale_type": "continuous",
+            "unit": "% of plants with deadhearts",
+            "value_domain": {
+              "description": "Proportion of plants showing a shoot-fly deadheart out of all counted plants, expressed from 0 to 100 percent.",
+              "maximum": 100,
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "central shoot",
+            "environment": "insect-exposed field",
+            "stage": "28 days after crop emergence",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Share of emerged crop plants exhibiting a shoot-fly deadheart symptom at 28 days after crop emergence.",
+          "variable_label": "Shoot fly deadheart incidence at 28 days observed variable"
+        },
+        "reasons": [
+          "definition token Jaccard 0.15",
+          "entity/token overlap ['shoot']",
+          "scale classes compatible"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "candidate_equivalent_pending_review"
       },
       "matched_tokens": [
         "incidence",
@@ -139,6 +431,52 @@
           "CO_324:0000400"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Dry matter basis yield",
+          "entity": "Grain",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Grain dry matter basis yield (g/plot) - Computation",
+          "scale_class": "Numerical",
+          "scale_name": "g/plot",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Grain mass per plant (2021 study) method",
+            "procedure": "Harvest grain from ten individual plants, excluding the first and last plant in each row as borders; weigh each plant yield and take the mean in grams according to the 2021 Methods.",
+            "sampling_unit": "10 interior plants per experimental plot"
+          },
+          "scale": {
+            "label": "Grain mass per plant (2021 study) scale",
+            "scale_type": "continuous",
+            "unit": "g per plant",
+            "value_domain": {
+              "description": "Mean grain mass in grams per sampled interior plant; moisture reference not given in method.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "grain",
+            "stage": "harvest",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Mean threshable grain mass per sampled sorghum plant in the cited multi-site grain-mould study.",
+          "variable_label": "Grain mass per plant (2021 study) observed variable"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.05, tokens ['grain'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "yield"
@@ -160,6 +498,38 @@
           "CO_324:0000578"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Sorghum rust incidence",
+          "entity": "Plant",
+          "growth_stage": "Seedling to Maturity",
+          "method_description_present": true,
+          "method_name": "Rust incidence - Computation",
+          "scale_class": "Numerical",
+          "scale_name": "%",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [
+          "pack method procedure absent"
+        ],
+        "pack_evidence": {
+          "found": true,
+          "scope": {
+            "anatomy": "stalk juice",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Concentration of dissolved solids in extracted sweet sorghum juice, not automatically sucrose, fermentable sugar or ethanol productivity."
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.05, tokens ['sorghum'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "sorghum"
       ],
@@ -180,6 +550,38 @@
           "CO_324:0000572"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Grain anthracnose severity",
+          "entity": "Grain",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Grain anthracnose severity - Estimation",
+          "scale_class": "Ordinal",
+          "scale_name": "GAnthrSev Score (1-5)",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [
+          "pack method procedure absent"
+        ],
+        "pack_evidence": {
+          "found": true,
+          "scope": {
+            "anatomy": "grain",
+            "taxon": "Sorghum bicolor (L.) Moench"
+          },
+          "trait_definition": "Visible grain mould symptoms under a stated infestation and sample-handling procedure; distinct from fungal colonization and mycotoxin assay."
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.05, tokens ['grain'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "severity"
@@ -199,7 +601,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "sorghum",
   "pack_traits_considered": 15,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"

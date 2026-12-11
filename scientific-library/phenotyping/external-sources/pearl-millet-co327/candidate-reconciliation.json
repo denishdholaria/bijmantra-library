@@ -9,6 +9,56 @@
           "CO_327:0000148"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Date of emergence",
+          "entity": "Plant",
+          "growth_stage": "Seedling stage",
+          "method_description_present": true,
+          "method_name": "Date of emergence - Method",
+          "scale_class": "Date",
+          "scale_name": "Julian Days",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Early seedling vigour at 18 days after emergence method",
+            "procedure": "Score early vigour visually 18 days after field emergence and after thinning, using the three historical descriptor categories, not a biomass measurement.",
+            "sampling_unit": "plot visual assessment"
+          },
+          "scale": {
+            "label": "Early seedling vigour at 18 days after emergence scale",
+            "scale_type": "ordinal",
+            "unit": "categorical code",
+            "value_domain": {
+              "allowed_values": [
+                3,
+                5,
+                7
+              ],
+              "description": "Historical 1993 vigour codes 3, 5, 7"
+            }
+          },
+          "scope": {
+            "anatomy": "seedling canopy",
+            "stage": "18 days after emergence",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "Early vigour of pearl millet seedlings assessed 18 days after field emergence and after thinning, according to the original ordinal descriptor.",
+          "variable_label": "Early seedling vigour at 18 days after emergence observation variable"
+        },
+        "reasons": [
+          "pack scale ordinal vs CO scale class date"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "emergence"
       ],
@@ -28,6 +78,56 @@
         "variable_ids_sample": [
           "CO_327:0000152"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Date of physiological maturity",
+          "entity": "Plant",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Date of physiological maturity - Method",
+          "scale_class": "Date",
+          "scale_name": "Julian Days",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Visual spike density at maturity method",
+            "procedure": "At maturity score spike visual compactness with 1993 values 3 loose, 5 intermediate and 7 compact, preserving their categorical meaning.",
+            "sampling_unit": "selected mature spike"
+          },
+          "scale": {
+            "label": "Visual spike density at maturity scale",
+            "scale_type": "ordinal",
+            "unit": "categorical code",
+            "value_domain": {
+              "allowed_values": [
+                3,
+                5,
+                7
+              ],
+              "description": "1993 density codes 3 loose, 5 intermediate, 7 compact"
+            }
+          },
+          "scope": {
+            "anatomy": "spike",
+            "stage": "maturity",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "Loose, intermediate or compact visual spike density class according to the pearl millet 1993 descriptor.",
+          "variable_label": "Visual spike density at maturity observation variable"
+        },
+        "reasons": [
+          "pack scale ordinal vs CO scale class date"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
       },
       "matched_tokens": [
         "maturity"
@@ -49,6 +149,53 @@
           "CO_327:0000153"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Date of harvest",
+          "entity": "Plant",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Date of harvest - Method",
+          "scale_class": "Date",
+          "scale_name": "Julian Days",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Panicle harvest index under drought method",
+            "procedure": "For each matched plot, quantify harvested grain yield and total panicle yield on a common area and mass basis, and derive the grain-to-panicle fraction.",
+            "sampling_unit": "replicated trial plot"
+          },
+          "scale": {
+            "label": "Panicle harvest index under drought scale",
+            "scale_type": "continuous",
+            "unit": "ratio",
+            "value_domain": {
+              "description": "Dimensionless ratio grain mass to total panicle mass, 0–1",
+              "maximum": 1,
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "grain and panicle biomass",
+            "stage": "harvest under defined stress",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "Ratio of harvested grain mass to total harvested panicle mass for a comparable trial plot, a grain-allocation rather than whole-plant yield index.",
+          "variable_label": "Panicle harvest index under drought observation variable"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class date"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "harvest"
       ],
@@ -69,6 +216,39 @@
           "CO_327:0000148"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Date of emergence",
+          "entity": "Plant",
+          "growth_stage": "Seedling stage",
+          "method_description_present": true,
+          "method_name": "Date of emergence - Method",
+          "scale_class": "Date",
+          "scale_name": "Julian Days",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [
+          "pack method procedure absent"
+        ],
+        "pack_evidence": {
+          "found": true,
+          "scope": {
+            "anatomy": "crop",
+            "stage": "study specific",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "First visible stigma emergence on an identified pearl millet panicle is a reproductive event, not a direct viability or receptivity assay."
+        },
+        "reasons": [
+          "low definition overlap (Jaccard 0.00)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "insufficient_evidence"
+      },
       "matched_tokens": [
         "emergence"
       ],
@@ -88,6 +268,39 @@
         "variable_ids_sample": [
           "CO_327:0000160"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Number",
+          "entity": "Downy mildew infected plant",
+          "growth_stage": "Vegetative growth Stage",
+          "method_description_present": true,
+          "method_name": "Downy mildew infected plant number - Method",
+          "scale_class": "Numerical",
+          "scale_name": "Plant",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [
+          "pack method procedure absent"
+        ],
+        "pack_evidence": {
+          "found": true,
+          "scope": {
+            "anatomy": "crop",
+            "stage": "study specific",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "Fraction of plants with diagnostically established Sclerospora graminicola infection among eligible assessed plants under a defined challenge."
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.06, tokens [])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
       },
       "matched_tokens": [
         "downy",
@@ -110,6 +323,39 @@
           "CO_327:0000160"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Number",
+          "entity": "Downy mildew infected plant",
+          "growth_stage": "Vegetative growth Stage",
+          "method_description_present": true,
+          "method_name": "Downy mildew infected plant number - Method",
+          "scale_class": "Numerical",
+          "scale_name": "Plant",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [
+          "pack method procedure absent"
+        ],
+        "pack_evidence": {
+          "found": true,
+          "scope": {
+            "anatomy": "crop",
+            "stage": "study specific",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "Response of pearl millet entries grown alongside disease infector rows under the original field challenge."
+        },
+        "reasons": [
+          "low definition overlap (Jaccard 0.00)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "insufficient_evidence"
+      },
       "matched_tokens": [
         "downy",
         "mildew"
@@ -131,6 +377,40 @@
           "CO_327:0000228"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "",
+          "entity": "",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Comparative ranking by users method",
+          "scale_class": "Ordinal",
+          "scale_name": "Ranking: 3",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [
+          "CO trait description blank",
+          "pack method procedure absent"
+        ],
+        "pack_evidence": {
+          "found": true,
+          "scope": {
+            "anatomy": "crop",
+            "stage": "study specific",
+            "taxon": "Cenchrus americanus (L.) Morrone"
+          },
+          "trait_definition": "Grain mass standardized to a defined moisture basis per measured net harvest area, a physical output not a visual yield-potential code."
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.00, tokens ['grain', 'yield'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "grain",
         "yield"
@@ -150,7 +430,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "pearl-millet",
   "pack_traits_considered": 19,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"

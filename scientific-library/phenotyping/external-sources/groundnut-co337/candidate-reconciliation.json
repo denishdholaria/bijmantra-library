@@ -10,6 +10,51 @@
           "CO_337:0000683"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Prominence",
+          "entity": "Main stem",
+          "growth_stage": "Growing stage",
+          "method_description_present": true,
+          "method_name": "Main stem prominence 60-90 days - Method",
+          "scale_class": "Ordinal",
+          "scale_name": "1-4 main stem prominence at 90 days- scale",
+          "trait_class": "Morphological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Main-stem height at descriptor window (method)",
+            "procedure": "In the cited groundnut descriptor transcription, measure the cotyledonary axil-to-terminal-bud distance on ten selected plants at 60-85 days after emergence; record individual centimetre lengths and reported mean.",
+            "sampling_unit": "ten sampled plants per source descriptor; plot/selection rules to be specified"
+          },
+          "scale": {
+            "label": "Main-stem height at descriptor window (scale)",
+            "scale_type": "continuous",
+            "unit": "centimetres",
+            "value_domain": {
+              "description": "Source-specific nonnegative physical/result magnitude expressed in centimetres",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "plant or mature pod",
+            "taxon": "Arachis hypogaea L."
+          },
+          "trait_definition": "Length of the groundnut main stem from the cotyledonary axil to the terminal bud, under the historical descriptor window.",
+          "variable_label": "Main-stem height at descriptor window (variable)"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class ordinal"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "main",
         "stem"
@@ -33,6 +78,51 @@
           "CO_337:0000635"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Severity of buchid damage",
+          "entity": "Plant",
+          "growth_stage": "Growing",
+          "method_description_present": true,
+          "method_name": "Percent pod weight loss - Method",
+          "scale_class": "Numerical",
+          "scale_name": "%",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Groundnut lateral plant spread (method)",
+            "procedure": "Measure the widest outer branch-tip to outer branch-tip span on ten plants at 45-60 days after emergence, as described in the historical groundnut descriptor transcription; document individual observations and summary.",
+            "sampling_unit": "ten sampled plants; sample selection and replicate allocation unverified"
+          },
+          "scale": {
+            "label": "Groundnut lateral plant spread (scale)",
+            "scale_type": "continuous",
+            "unit": "centimetres",
+            "value_domain": {
+              "description": "Source-specific nonnegative physical/result magnitude expressed in centimetres",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "plant or mature pod",
+            "taxon": "Arachis hypogaea L."
+          },
+          "trait_definition": "The maximum horizontal extent of the groundnut plant between its outermost branch tips.",
+          "variable_label": "Groundnut lateral plant spread (variable)"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.04, tokens ['groundnut'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "groundnut"
       ],
@@ -52,6 +142,53 @@
         "variable_ids_sample": [
           "CO_337:0000583"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Sound mature proportion",
+          "entity": "Seed",
+          "growth_stage": "After shelling",
+          "method_description_present": true,
+          "method_name": "Seed sound mature proportion - Method",
+          "scale_class": "Numerical",
+          "scale_name": "%",
+          "trait_class": "Quality"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Mass of 100 mature groundnut seeds (method)",
+            "procedure": "Randomly obtain 100 mature unwrinkled kernels from a stated sample and weigh their mass in grams, per descriptor transcription; document conditioning because original moisture convention was not verified.",
+            "sampling_unit": "100 random mature unwrinkled seeds, seed lot and moisture condition required"
+          },
+          "scale": {
+            "label": "Mass of 100 mature groundnut seeds (scale)",
+            "scale_type": "continuous",
+            "unit": "grams per 100 kernels",
+            "value_domain": {
+              "description": "Source-specific nonnegative physical/result magnitude expressed in grams per 100 kernels",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "mature seed",
+            "taxon": "Arachis hypogaea L."
+          },
+          "trait_definition": "Mass of one hundred mature, wrinkle-free kernels from a selected groundnut seed lot.",
+          "variable_label": "Mass of 100 mature groundnut seeds (variable)"
+        },
+        "reasons": [
+          "definition token Jaccard 0.17",
+          "entity/token overlap ['mature', 'seed']",
+          "scale classes compatible"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "candidate_equivalent_pending_review"
       },
       "matched_tokens": [
         "mature",
@@ -73,6 +210,61 @@
         "variable_ids_sample": [
           "CO_337:0000540"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Late leaf spot severity",
+          "entity": "Plant",
+          "growth_stage": "Growing stage",
+          "method_description_present": true,
+          "method_name": "Late leaf spot severity - Method",
+          "scale_class": "Ordinal",
+          "scale_name": "1-9 Disease score",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Late leaf spot modified ordinal disease severity (method)",
+            "procedure": "At stated groundnut reproductive stage and disease conditions, assess host foliage and defoliation under susceptible/check plant pressure and assign the modified 1-9 categorical class defined by the 1995 ICRISAT bulletin, printed p.9 Table 4, preserving observer and assessment date.",
+            "sampling_unit": "study-defined affected foliage/plant or plot; R6 and R8 source assessment context"
+          },
+          "scale": {
+            "label": "Late leaf spot modified ordinal disease severity (scale)",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "description": "Source-modified nine-category ordinal disease scale; numbers are ranked classes not percentages"
+            }
+          },
+          "scope": {
+            "anatomy": "leaf foliage",
+            "taxon": "Arachis hypogaea L."
+          },
+          "trait_definition": "Leaf spot symptom and defoliation severity on groundnut, classified using ICRISAT Bulletin 47's modified source-specific nine-category scale.",
+          "variable_label": "Late leaf spot modified ordinal disease severity (variable)"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.14, tokens ['leaf', 'severity', 'spot'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
       },
       "matched_tokens": [
         "late",
@@ -98,6 +290,52 @@
           "CO_337:0000647"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Maturity",
+          "entity": "Plant",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Days to harvest - Method",
+          "scale_class": "Duration",
+          "scale_name": "day",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "At-harvest whole-structure peg to pod fraction (method)",
+            "procedure": "At harvest on the study-defined excavated plants, count hanging pegs, immature pods and mature pods. Use published ratio (immature pods + mature pods) / (hanging pegs + immature pods + mature pods) multiplied by 100; retain exact denominator and soil recovery quality.",
+            "sampling_unit": "harvest sampled groundnut plants and all recoverable hanging pegs and pods"
+          },
+          "scale": {
+            "label": "At-harvest whole-structure peg to pod fraction (scale)",
+            "scale_type": "continuous",
+            "unit": "percent",
+            "value_domain": {
+              "description": "Source-specific nonnegative physical/result magnitude expressed in percent",
+              "maximum": 100,
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "anatomy": "gynophore peg and developing pod",
+            "taxon": "Arachis hypogaea L."
+          },
+          "trait_definition": "Proportion of total counted hanging pegs plus developed pods that are developed immature or mature pods, in the original groundnut field study.",
+          "variable_label": "At-harvest whole-structure peg to pod fraction (variable)"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class duration"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "harvest"
       ],
@@ -116,7 +354,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "groundnut",
   "pack_traits_considered": 8,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"
