@@ -1,5 +1,12 @@
 # Cotton Crop Ontology CO_358 — source intake (CO358-001)
 
+## CO358-003 — pinned issuer comparison (research candidate)
+
+The independent publisher-associated [Planteome cotton ontology version 2.0](https://github.com/Planteome/CO_358-cotton-traits) is compared with the uploaded workbook using [the exact upstream metadata snapshot](upstream-2021-metadata.tsv) and [deterministic source-drift audit](audit_upstream_release.py). See [the six documented source discrepancies](RELEASE-DRIFT-003.md), [55-item claim triage queue](standard-claims-review.tsv), and [workstream coordination plan](WORKSTREAM-LEAD.md).
+
+**Important:** a fibre mature ratio variable (`CO_358:0001345`) disagrees on scale ID and numerical range across sources; it is blocked from exact mapping. No terms are automatically approved or imported into the application.
+
+
 **Status: candidate source evidence only. No scientific, terminology, rights, or publication approval.**
 
 This intake supplements, but does not overwrite, the existing cotton candidate pack at `scientific-library/phenotyping/crops/cotton/0.1.0/`. It makes no changes to AuMatiKaya, BrAPI adapters, canonical crop definitions, or existing observations.
