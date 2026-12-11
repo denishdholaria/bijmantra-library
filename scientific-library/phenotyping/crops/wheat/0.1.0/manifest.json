@@ -37,7 +37,17 @@
     "records/027-method-rust-severity-cobb.json",
     "records/028-scale-rust-severity-cobb.json",
     "records/029-variable-rust-severity-cobb.json",
-    "records/030-protocol-rust-severity-cobb.json"
+    "records/030-protocol-rust-severity-cobb.json",
+    "records/001-trait-heading-gs55-v2.json",
+    "records/002-method-heading-gs55-v2.json",
+    "records/003-scale-heading-gs55-v2.json",
+    "records/004-variable-heading-gs55-v2.json",
+    "records/005-protocol-heading-gs55-v2.json",
+    "records/006-trait-anthesis-gs61-v2.json",
+    "records/007-method-anthesis-gs61-v2.json",
+    "records/008-scale-anthesis-gs61-v2.json",
+    "records/009-variable-anthesis-gs61-v2.json",
+    "records/010-protocol-anthesis-gs61-v2.json"
   ],
   "source_files": [
     "sources/01-source.json",

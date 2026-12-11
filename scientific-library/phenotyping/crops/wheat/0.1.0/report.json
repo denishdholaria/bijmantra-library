@@ -3,7 +3,7 @@
   "crop": "Wheat",
   "status": "candidate",
   "sources_checked": 8,
-  "records_candidate": 30,
+  "records_candidate": 40,
   "coverage_domains": [
     "phenology",
     "yield",
@@ -18,7 +18,8 @@
     "Full rust challenge method",
     "Plot sampling definitions and canopy sensor calibration",
     "India wheat field pilot",
-    "Durum/winter wheat laboratory research"
+    "Durum/winter wheat laboratory research",
+    "Mission 045: v2 GS55/GS61 plot-event clarifications are candidates; sterile/spikeless eligibility, DAE offset in applications, and UPOV GS60-vs-GS61 numbering need reviewer ruling"
   ],
   "licence_blocks": [
     "CIMMYT figures and copyrighted visual scales not redistributed",
