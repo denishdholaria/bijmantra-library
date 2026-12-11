@@ -1,0 +1,43 @@
+{
+  "mission": "047 (following CO358-001 intake pattern)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_321",
+    "name": "Wheat Crop Ontology",
+    "supplied_filename": "CO_321.xlsx",
+    "original_sha256": "03664c69f6caf13ec0fee755ad42c959874187998c71de4354bba410c56b6688",
+    "original_bytes": 281201,
+    "original_in_repo": false,
+    "worksheet": "Template for submission",
+    "rows_including_header": 520,
+    "columns_effective": 128,
+    "publisher_claim": "CIMMYT (498/519 rows; JIC 21)",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal declaration, cropontology.org/about)",
+      "upstream_declaration_url": "https://cropontology.org/about",
+      "exact_source_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "074027b20baf72ba7c5fa5ec908b36af90711fec4e7aa5a2f9550234037b206a",
+    "compressed_sha256": "22b827f18ade38cafc1050a3dbd6e2e41449dee8a3f872cd516ed1ea9ae31554",
+    "variables": 519,
+    "traits": 354,
+    "methods": 365,
+    "scales": 139,
+    "status": {"obsolete": 54, "unspecified": 465},
+    "definition_conflicts": 0,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "mission": "047",
+  "status": "candidate mappings only -- no exact equivalence, no approval",
+  "base_pack": "scientific-library/phenotyping/crops/wheat/0.1.0 (Mission 045 v2 merged)",
+  "source_workbook_sha256": "03664c69f6caf13ec0fee755ad42c959874187998c71de4354bba410c56b6688",
+  "verdict_vocabulary": "Mission 042 comparability verdicts; reviewed_equivalent requires a signed human decision (none here)",
+  "reviewed_equivalent_count": 0,
+  "candidates": [
+    {
+      "pack_record": {"local_code": "heading-gs55-variable", "version": 2},
+      "co_variable": "CO_321:0001235", "co_name": "Hd_dto_day",
+      "co_trait": "CO_321:0000007", "co_method": "CO_321:0000231", "co_scale": "CO_321:0000434 (day)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "Same DS55 heading event (CIMMYT); CO method refs Zadoks 1974 + Pask 2012.",
+      "conditions_conflicts": "CO counts days from sowing (dryland clause: first sufficient rain/irrigation or emergence); pack v2 value is DAE (1 DAE = emergence day). Conversion requires sowing + emergence dates. Not exact."
+    },
+    {
+      "pack_record": {"local_code": "heading-gs55-variable", "version": 2},
+      "co_variable": "CO_321:0001234", "co_name": "Hd_date_ymd",
+      "co_trait": "CO_321:0000007", "co_method": "CO_321:0000840", "co_scale": "CO_321:0000850 (yyyymmdd)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "CO method states the CIMMYT p.74 rule (half spike emerged on 50% of stems).",
+      "conditions_conflicts": "CO output is a calendar date; pack output is DAE integer. Requires emergence date to convert. Sibling CO_321:0001233 (Julian date) is Obsolete/legacy -- excluded."
+    },
+    {
+      "pack_record": {"local_code": "heading-gs55-variable", "version": 2},
+      "co_variable": "CO_321:0001236", "co_name": "Hd_relat_1to5",
+      "co_trait": "CO_321:0000007", "co_method": "CO_321:0000244", "co_scale": "CO_321:0000460 (1-5 relative)",
+      "verdict": "incompatible_scale",
+      "agreement": "Same heading event, assessed against a local check.",
+      "conditions_conflicts": "Ordinal 1-5 relative scale vs DAE days; no reviewed transform exists."
+    },
+    {
+      "pack_record": {"local_code": "heading-gs55-variable", "version": 2},
+      "co_variable": "CO_321:0001605", "co_name": "TTH_Calc_Cday",
+      "co_trait": "CO_321:0001491", "co_method": "CO_321:0001540", "co_scale": "CO_321:0001587 (degree C day)",
+      "verdict": "incompatible_scale",
+      "agreement": "Heading thermal time from emergence.",
+      "conditions_conflicts": "Thermal-time scale vs calendar DAE days; different measurement."
+    },
+    {
+      "pack_record": {"local_code": "anthesis-gs61-variable", "version": 2},
+      "co_variable": "CO_321:0001048", "co_name": "Ant_dto_day",
+      "co_trait": "CO_321:0000121", "co_method": "CO_321:0000336", "co_scale": "CO_321:0000434 (day)",
+      "verdict": "label_similarity_only",
+      "agreement": "Both are named anthesis-timing day counts at a 50% plot threshold.",
+      "conditions_conflicts": "BLOCKING CONFLICT: CO labels the event DS65 (flowering half complete, from sowing); pack v2 (CIMMYT) is GS61 start-of-flowering plot date in DAE. Different stage + different origin. Must not be mapped exact; reviewer ruling required (Mission 045 packet Q1/Q6)."
+    },
+    {
+      "pack_record": {"local_code": "anthesis-gs61-variable", "version": 2},
+      "co_variable": "CO_321:0001047", "co_name": "Ant_date_ymd",
+      "co_trait": "CO_321:0000121", "co_method": "CO_321:0000832", "co_scale": "CO_321:0000850 (yyyymmdd)",
+      "verdict": "label_similarity_only",
+      "agreement": "CO date method paraphrases >=1 anther on 50% of spikes.",
+      "conditions_conflicts": "CO still labels it DS65 while describing a >=1-anther criterion CIMMYT assigns to GS61; output is calendar date vs pack DAE. Internal CO stage/criterion tension -- reviewer ruling required."
+    },
+    {
+      "pack_record": {"local_code": "anthesis-gs61-variable", "version": 2},
+      "co_variable": "CO_321:0001606", "co_name": "TTA_Calc_Cday",
+      "co_trait": "CO_321:0001492", "co_method": "CO_321:0001541", "co_scale": "CO_321:0001587 (degree C day)",
+      "verdict": "incompatible_scale",
+      "agreement": "Anthesis thermal time since emergence.",
+      "conditions_conflicts": "Thermal scale vs calendar DAE; CO trait text ties it to GS65, pack event is GS61."
+    }
+  ],
+  "reviewer_questions": [
+    "Q-W1: Is CO_321 DS65 anthesis intended as GS65 mid-anthesis (then pack needs a separate GS65 family, Mission 045 Q4) or as a loose label for the GS61 criterion its date method describes?",
+    "Q-W2: Should sowing-based CO day counts be accepted as convertible to DAE given the dryland first-rain/emergence clause, per study?"
+  ]
+}
