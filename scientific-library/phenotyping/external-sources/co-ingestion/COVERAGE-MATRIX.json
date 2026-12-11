@@ -1,0 +1,801 @@
+{
+  "counts": {
+    "empty_defective": 1,
+    "packaged": 3,
+    "pending": 34,
+    "with_bijmantra_pack": 8
+  },
+  "mission": "multi-crop-ontology-ingestion",
+  "ontologies": 38,
+  "rows": [
+    {
+      "bijmantra_pack": "crops/rice/0.1.0",
+      "code": "CO_320",
+      "crop_slug": "rice",
+      "crops_in_workbook": {
+        "Rice": 405
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/rice-co320",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 6,
+        "other_unreviewed": 198,
+        "unspecified": 201
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_320-rice-traits",
+      "variables": 405
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_321",
+      "crop_slug": "wheat",
+      "crops_in_workbook": {
+        "Wheat": 519
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": true,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/wheat-co321",
+      "package_present": true,
+      "readiness": "packaged",
+      "status_buckets": {
+        "obsolete": 54,
+        "unspecified": 465
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_321-wheat-traits",
+      "variables": 519
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_322",
+      "crop_slug": "maize",
+      "crops_in_workbook": {
+        "MAIZE": 368
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": true,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/maize-co322",
+      "package_present": true,
+      "readiness": "packaged",
+      "status_buckets": {
+        "obsolete": 8,
+        "unspecified": 360
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_322-maize-traits",
+      "variables": 368
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_323",
+      "crop_slug": "barley",
+      "crops_in_workbook": {
+        "Barley": 148
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/barley-co323",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "source_claimed_standard": 83,
+        "unspecified": 65
+      },
+      "upstream_latest_release": "barleyontology",
+      "upstream_repo": "Planteome/CO_323-barley-traits",
+      "variables": 148
+    },
+    {
+      "bijmantra_pack": "crops/sorghum/0.1.0",
+      "code": "CO_324",
+      "crop_slug": "sorghum",
+      "crops_in_workbook": {
+        "Sorghum": 147,
+        "sorghum": 198
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/sorghum-co324",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 37,
+        "source_claimed_standard": 130,
+        "unspecified": 178
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_324-sorghum-traits",
+      "variables": 345
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_325",
+      "crop_slug": "banana",
+      "crops_in_workbook": {
+        "Banana": 384,
+        "Plantain": 6
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/banana-co325",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 29,
+        "other_unreviewed": 78,
+        "unspecified": 283
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_325-banana-traits",
+      "variables": 390
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_326",
+      "crop_slug": "coconut",
+      "crops_in_workbook": {
+        "Coconut": 255
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/coconut-co326",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 255
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_326-coconut-traits",
+      "variables": 255
+    },
+    {
+      "bijmantra_pack": "crops/pearl-millet/0.1.0",
+      "code": "CO_327",
+      "crop_slug": "pearl-millet",
+      "crops_in_workbook": {
+        "Pearl millet": 72
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/pearl-millet-co327",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 9,
+        "other_unreviewed": 51,
+        "unspecified": 12
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_327-pearl-millet-traits",
+      "variables": 72
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_330",
+      "crop_slug": "potato",
+      "crops_in_workbook": {
+        "Potato": 382
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/potato-co330",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 382
+      },
+      "upstream_latest_release": "v2023-07-14",
+      "upstream_repo": "Planteome/CO_330-potato-traits",
+      "variables": 382
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_331",
+      "crop_slug": "sweetpotato",
+      "crops_in_workbook": {
+        "Sweet potato": 26,
+        "Sweetpotato": 308
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 1,
+      "package_dir": "scientific-library/phenotyping/external-sources/sweetpotato-co331",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 1,
+        "other_unreviewed": 319,
+        "unspecified": 14
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_331-sweetpotato-traits",
+      "variables": 334
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_333",
+      "crop_slug": "sugar-beet",
+      "crops_in_workbook": {
+        "Fodder_beet": 7,
+        "Sugar_beet": 362
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/sugar-beet-co333",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 369
+      },
+      "upstream_latest_release": null,
+      "upstream_repo": null,
+      "variables": 369
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_334",
+      "crop_slug": "cassava",
+      "crops_in_workbook": {
+        "Cassava": 379
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/cassava-co334",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 379
+      },
+      "upstream_latest_release": "v2023-07-14",
+      "upstream_repo": "Planteome/CO_334-cassava-traits",
+      "variables": 379
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_335",
+      "crop_slug": "common-bean",
+      "crops_in_workbook": {
+        "Common Bean": 186
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/common-bean-co335",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 186
+      },
+      "upstream_latest_release": null,
+      "upstream_repo": "Planteome/CO_335-common-bean-traits",
+      "variables": 186
+    },
+    {
+      "bijmantra_pack": "crops/soybean/0.1.0",
+      "code": "CO_336",
+      "crop_slug": "soybean",
+      "crops_in_workbook": {
+        "Soybean": 90
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/soybean-co336",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 90
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_336-soybean-traits",
+      "variables": 90
+    },
+    {
+      "bijmantra_pack": "crops/groundnut/0.1.0",
+      "code": "CO_337",
+      "crop_slug": "groundnut",
+      "crops_in_workbook": {
+        "Groundnut": 185
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/groundnut-co337",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 4,
+        "unspecified": 187
+      },
+      "upstream_latest_release": "groundnut",
+      "upstream_repo": "Planteome/CO_337-groundnut-traits",
+      "variables": 191
+    },
+    {
+      "bijmantra_pack": "crops/chickpea/0.1.0",
+      "code": "CO_338",
+      "crop_slug": "chickpea",
+      "crops_in_workbook": {
+        "Chickpea": 89
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/chickpea-co338",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 9,
+        "other_unreviewed": 47,
+        "unspecified": 33
+      },
+      "upstream_latest_release": "V1.0",
+      "upstream_repo": "Planteome/CO_338-chickpea-traits",
+      "variables": 89
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_339",
+      "crop_slug": "lentil",
+      "crops_in_workbook": {
+        "Lentil": 68
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/lentil-co339",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 2,
+        "other_unreviewed": 66
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_339-lentil-traits",
+      "variables": 68
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_340",
+      "crop_slug": "cowpea",
+      "crops_in_workbook": {
+        "Cowpea": 224
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 95,
+      "package_dir": "scientific-library/phenotyping/external-sources/cowpea-co340",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 31,
+        "other_unreviewed": 188,
+        "unspecified": 5
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_340-cowpea-traits",
+      "variables": 224
+    },
+    {
+      "bijmantra_pack": "crops/pigeonpea/0.1.0",
+      "code": "CO_341",
+      "crop_slug": "pigeonpea",
+      "crops_in_workbook": {
+        "Pigeonpea": 73
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/pigeonpea-co341",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 5,
+        "other_unreviewed": 67,
+        "unspecified": 1
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_341-pigeonpea-traits",
+      "variables": 73
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_343",
+      "crop_slug": "yam",
+      "crops_in_workbook": {
+        "Yam": 238
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/yam-co343",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 46,
+        "unspecified": 192
+      },
+      "upstream_latest_release": "v2023-08-16",
+      "upstream_repo": "Planteome/CO_343-yam-traits",
+      "variables": 238
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_345",
+      "crop_slug": "brachiaria",
+      "crops_in_workbook": {
+        "Brachiaria": 82
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/brachiaria-co345",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 82
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_345-brachiaria-traits",
+      "variables": 82
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_346",
+      "crop_slug": "mungbean",
+      "crops_in_workbook": {
+        "Mungbean": 89
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/mungbean-co346",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 89
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_346-mungbean-traits",
+      "variables": 89
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_347",
+      "crop_slug": "castorbean",
+      "crops_in_workbook": {
+        "Castorbean": 75
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/castorbean-co347",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 75
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_347-castorbean-traits",
+      "variables": 75
+    },
+    {
+      "bijmantra_pack": "crops/indian-mustard/0.1.0",
+      "code": "CO_348",
+      "crop_slug": "brassica",
+      "crops_in_workbook": {
+        "Brassica": 140,
+        "Brassica napus": 11
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/brassica-co348",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 144,
+        "unspecified": 7
+      },
+      "upstream_latest_release": null,
+      "upstream_repo": null,
+      "variables": 151
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_350",
+      "crop_slug": "oat",
+      "crops_in_workbook": {
+        "Oat": 328
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/oat-co350",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 328
+      },
+      "upstream_latest_release": "v.1.0",
+      "upstream_repo": "Planteome/CO_350-oat-traits",
+      "variables": 328
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_356",
+      "crop_slug": "vitis",
+      "crops_in_workbook": {
+        "VITIS": 165
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/vitis-co356",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 165
+      },
+      "upstream_latest_release": null,
+      "upstream_repo": null,
+      "variables": 165
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_357",
+      "crop_slug": "woody-plant",
+      "crops_in_workbook": {
+        "WoodyPlant": 499
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/woody-plant-co357",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 74,
+        "source_claimed_standard": 425
+      },
+      "upstream_latest_release": null,
+      "upstream_repo": null,
+      "variables": 499
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_358",
+      "crop_slug": "cotton",
+      "crops_in_workbook": {
+        "Cotton": 561
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": true,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/cotton-co358",
+      "package_present": true,
+      "readiness": "packaged",
+      "status_buckets": {
+        "obsolete": 282,
+        "source_claimed_standard": 55,
+        "unspecified": 224
+      },
+      "upstream_latest_release": "V1.0",
+      "upstream_repo": "Planteome/CO_358-cotton-traits",
+      "variables": 561
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_359",
+      "crop_slug": "sunflower",
+      "crops_in_workbook": {
+        "Sunflower": 351
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/sunflower-co359",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 143,
+        "unspecified": 208
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_359-sunflower-traits",
+      "variables": 351
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_360",
+      "crop_slug": "sugar-kelp",
+      "crops_in_workbook": {
+        "Sugar Kelp": 81
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/sugar-kelp-co360",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "obsolete": 10,
+        "unspecified": 71
+      },
+      "upstream_latest_release": "V1.0",
+      "upstream_repo": "Planteome/CO_360-sugar-kelp-traits",
+      "variables": 81
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_365",
+      "crop_slug": "faba-bean",
+      "crops_in_workbook": {
+        "Faba bean": 94
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/faba-bean-co365",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 94
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_365-faba-bean-traits",
+      "variables": 94
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_366",
+      "crop_slug": "bambara-groundnut",
+      "crops_in_workbook": {
+        "Bambara groundnut": 163
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/bambara-groundnut-co366",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 163
+      },
+      "upstream_latest_release": "bambaragroundnutontology",
+      "upstream_repo": "Planteome/CO_366-bambara-groundnut-traits",
+      "variables": 163
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_367",
+      "crop_slug": "quinoa",
+      "crops_in_workbook": {
+        "Quinoa": 41
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/quinoa-co367",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 41
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_367-quinoa-traits",
+      "variables": 41
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_369",
+      "crop_slug": "sainfoin",
+      "crops_in_workbook": {},
+      "empty_worksheet": true,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/sainfoin-co369",
+      "package_present": false,
+      "readiness": "empty_defective",
+      "status_buckets": {},
+      "upstream_latest_release": "v1.2",
+      "upstream_repo": "Planteome/CO_369-sainfoin-traits",
+      "variables": 0
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_370",
+      "crop_slug": "apple",
+      "crops_in_workbook": {
+        "Apple (Malus domestica)": 53
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/apple-co370",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "source_claimed_standard": 53
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_370-apple-traits",
+      "variables": 53
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_371",
+      "crop_slug": "blueberry",
+      "crops_in_workbook": {
+        "Blueberry": 178
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/blueberry-co371",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 178
+      },
+      "upstream_latest_release": "v1.0",
+      "upstream_repo": "Planteome/CO_371-blueberry-traits",
+      "variables": 178
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_372",
+      "crop_slug": "strawberry",
+      "crops_in_workbook": {
+        "Strawberry": 132
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/strawberry-co372",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "other_unreviewed": 132
+      },
+      "upstream_latest_release": "v1.1",
+      "upstream_repo": "Planteome/CO_372-strawberry-traits",
+      "variables": 132
+    },
+    {
+      "bijmantra_pack": null,
+      "code": "CO_374",
+      "crop_slug": "red-clover",
+      "crops_in_workbook": {
+        "Red clover": 28
+      },
+      "empty_worksheet": false,
+      "hand_reconciled": false,
+      "id_anomalies": 0,
+      "package_dir": "scientific-library/phenotyping/external-sources/red-clover-co374",
+      "package_present": false,
+      "readiness": "pending_ingestion",
+      "status_buckets": {
+        "unspecified": 28
+      },
+      "upstream_latest_release": null,
+      "upstream_repo": null,
+      "variables": 28
+    }
+  ]
+}

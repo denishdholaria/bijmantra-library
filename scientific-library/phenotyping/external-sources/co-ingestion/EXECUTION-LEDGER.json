@@ -1,0 +1,24 @@
+{
+  "mission": "multi-crop-ontology-ingestion",
+  "started_base": "b3f75cf",
+  "direct_branch": "main",
+  "batches": [
+    {
+      "phase": "A-inventory",
+      "status": "committed",
+      "artifacts": [
+        "SOURCE-INVENTORY.json",
+        "COVERAGE-MATRIX.json"
+      ]
+    },
+    {
+      "phase": "B-framework",
+      "status": "in_progress",
+      "artifacts": [
+        "ingest_co.py",
+        "build_consolidated.py"
+      ],
+      "regression": "framework reproduces CO358/CO321/CO322 committed indexes byte-for-byte"
+    }
+  ]
+}

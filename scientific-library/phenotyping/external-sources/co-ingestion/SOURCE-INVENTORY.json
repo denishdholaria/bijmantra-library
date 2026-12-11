@@ -1,0 +1,536 @@
+{
+  "entries": [
+    {
+      "bytes": 137283,
+      "crops": {
+        "Rice": 405
+      },
+      "filename": "CO_320.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_320",
+      "path": "scientific-library/resources/CO_320.xlsx",
+      "sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+      "variables": 405,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 281201,
+      "crops": {
+        "Wheat": 519
+      },
+      "filename": "CO_321.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_321",
+      "path": "scientific-library/resources/CO_321.xlsx",
+      "sha256": "03664c69f6caf13ec0fee755ad42c959874187998c71de4354bba410c56b6688",
+      "variables": 519,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 97614,
+      "crops": {
+        "MAIZE": 368
+      },
+      "filename": "CO_322.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_322",
+      "path": "scientific-library/resources/CO_322.xlsx",
+      "sha256": "2410794000c65c047ca0aa06912566ad3e69a61e0e89df438bf65d44bf6d40af",
+      "variables": 368,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 46727,
+      "crops": {
+        "Barley": 148
+      },
+      "filename": "CO_323.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_323",
+      "path": "scientific-library/resources/CO_323.xlsx",
+      "sha256": "cbbe44454c3075e0a609ff2ccbda74fea8650270763d0f72e3df705706ec2400",
+      "variables": 148,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 97506,
+      "crops": {
+        "Sorghum": 147,
+        "sorghum": 198
+      },
+      "filename": "CO_324.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_324",
+      "path": "scientific-library/resources/CO_324.xlsx",
+      "sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+      "variables": 345,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 113266,
+      "crops": {
+        "Banana": 384,
+        "Plantain": 6
+      },
+      "filename": "CO_325.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_325",
+      "path": "scientific-library/resources/CO_325.xlsx",
+      "sha256": "acb84a116f7937d4d8d6b934dbe41d2957d0aea0bef7d72f0f2ccf777b5b0304",
+      "variables": 390,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 68110,
+      "crops": {
+        "Coconut": 255
+      },
+      "filename": "CO_326.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_326",
+      "path": "scientific-library/resources/CO_326.xlsx",
+      "sha256": "3e4811167b60d7cccfe3d96774c5b6ef08a5a2ba4e8bce35ea79d93ba6026df8",
+      "variables": 255,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 24895,
+      "crops": {
+        "Pearl millet": 72
+      },
+      "filename": "CO_327.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_327",
+      "path": "scientific-library/resources/CO_327.xlsx",
+      "sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+      "variables": 72,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 101185,
+      "crops": {
+        "Potato": 382
+      },
+      "filename": "CO_330.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_330",
+      "path": "scientific-library/resources/CO_330.xlsx",
+      "sha256": "ad307b216b765ee799fcedd2262d110c732f734ef2feaf466d2cfdd08e563b49",
+      "variables": 382,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 96989,
+      "crops": {
+        "Sweet potato": 26,
+        "Sweetpotato": 308
+      },
+      "filename": "CO_331.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_331",
+      "path": "scientific-library/resources/CO_331.xlsx",
+      "sha256": "51f941040f74399250ea8a429d2a8092e8a0896c1ea7f1012db90ec2b71ef724",
+      "variables": 334,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 97807,
+      "crops": {
+        "Fodder_beet": 7,
+        "Sugar_beet": 362
+      },
+      "filename": "CO_333.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_333",
+      "path": "scientific-library/resources/CO_333.xlsx",
+      "sha256": "f6dada25abb9b78d537ddb913d76ebbe499c956cd398583dcb6bdaa5c0959b65",
+      "variables": 369,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 105194,
+      "crops": {
+        "Cassava": 379
+      },
+      "filename": "CO_334.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_334",
+      "path": "scientific-library/resources/CO_334.xlsx",
+      "sha256": "d18472aa4e53e3c57d44e38b479b800aa2a0ace98bf3e094b39107c9150c5988",
+      "variables": 379,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 57738,
+      "crops": {
+        "Common Bean": 186
+      },
+      "filename": "CO_335.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_335",
+      "path": "scientific-library/resources/CO_335.xlsx",
+      "sha256": "fd0e254d99eb4291958b36428be895f7b04c1f170b50f011fadd872221d58f8e",
+      "variables": 186,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 33022,
+      "crops": {
+        "Soybean": 90
+      },
+      "filename": "CO_336.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_336",
+      "path": "scientific-library/resources/CO_336.xlsx",
+      "sha256": "5a5ec1237bf24e4c319217667427ed9897e2361fecc33a573c782f73e30717c7",
+      "variables": 90,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 60337,
+      "crops": {
+        "Groundnut": 185
+      },
+      "filename": "CO_337.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_337",
+      "path": "scientific-library/resources/CO_337.xlsx",
+      "sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+      "variables": 191,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 32380,
+      "crops": {
+        "Chickpea": 89
+      },
+      "filename": "CO_338.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_338",
+      "path": "scientific-library/resources/CO_338.xlsx",
+      "sha256": "84d2d889fe749de42675dc915f0d605e31422f813f92a019cd9cd34604afd522",
+      "variables": 89,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 27484,
+      "crops": {
+        "Lentil": 68
+      },
+      "filename": "CO_339.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_339",
+      "path": "scientific-library/resources/CO_339.xlsx",
+      "sha256": "b8d5bd5bacaaf9c7b3744f3085b65797101108827978e831c215ecdbdca22534",
+      "variables": 68,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 61565,
+      "crops": {
+        "Cowpea": 224
+      },
+      "filename": "CO_340.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_340",
+      "path": "scientific-library/resources/CO_340.xlsx",
+      "sha256": "99bb152848363a22d8d7b4d096ca0769007387686e39251eed228530bec95126",
+      "variables": 224,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 24424,
+      "crops": {
+        "Pigeonpea": 73
+      },
+      "filename": "CO_341.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_341",
+      "path": "scientific-library/resources/CO_341.xlsx",
+      "sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+      "variables": 73,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 73034,
+      "crops": {
+        "Yam": 238
+      },
+      "filename": "CO_343.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_343",
+      "path": "scientific-library/resources/CO_343.xlsx",
+      "sha256": "5f8ba7b6132b5c22fbdcda577c95e4afa40cd41d2ba85da1befd87515b255c5b",
+      "variables": 238,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 24978,
+      "crops": {
+        "Brachiaria": 82
+      },
+      "filename": "CO_345.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_345",
+      "path": "scientific-library/resources/CO_345.xlsx",
+      "sha256": "b64fe2e0895920923ac11ce3bf1f3d0d9fde86470991c1423537a1bb1230472e",
+      "variables": 82,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 26303,
+      "crops": {
+        "Mungbean": 89
+      },
+      "filename": "CO_346.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_346",
+      "path": "scientific-library/resources/CO_346.xlsx",
+      "sha256": "9e43c2dd2ce9395558b81b700542f3f43e126c1d2a839a5efe3131073752a8bd",
+      "variables": 89,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 22137,
+      "crops": {
+        "Castorbean": 75
+      },
+      "filename": "CO_347.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_347",
+      "path": "scientific-library/resources/CO_347.xlsx",
+      "sha256": "a201cfda2032054edcecb8d994dbbb6e5a8c13217cac903e065ee3b68503ebb6",
+      "variables": 75,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 47000,
+      "crops": {
+        "Brassica": 140,
+        "Brassica napus": 11
+      },
+      "filename": "CO_348.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_348",
+      "path": "scientific-library/resources/CO_348.xlsx",
+      "sha256": "31a5ed486492a1999a85e2b645f6060f923bcf079dd8ce8fb7d21e49b7d0002d",
+      "variables": 151,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 75574,
+      "crops": {
+        "Oat": 328
+      },
+      "filename": "CO_350.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_350",
+      "path": "scientific-library/resources/CO_350.xlsx",
+      "sha256": "0106bda6290714c1bd11999e360949f65cf3e3e8cc2e7e38c501c35d66285102",
+      "variables": 328,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 39346,
+      "crops": {
+        "VITIS": 165
+      },
+      "filename": "CO_356.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_356",
+      "path": "scientific-library/resources/CO_356.xlsx",
+      "sha256": "28eae3dc6dec259730fb818c41e634a3a60ef3271869d512204953bef8d9406f",
+      "variables": 165,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 150767,
+      "crops": {
+        "WoodyPlant": 499
+      },
+      "filename": "CO_357.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_357",
+      "path": "scientific-library/resources/CO_357.xlsx",
+      "sha256": "396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296",
+      "variables": 499,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 143123,
+      "crops": {
+        "Cotton": 561
+      },
+      "filename": "CO_358.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_358",
+      "path": "scientific-library/resources/CO_358.xlsx",
+      "sha256": "58e9c89e6c48561e3ebc23c8351b3779d26ea0e1e18176ccd6164db13560d7ee",
+      "variables": 561,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 88639,
+      "crops": {
+        "Sunflower": 351
+      },
+      "filename": "CO_359.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_359",
+      "path": "scientific-library/resources/CO_359.xlsx",
+      "sha256": "c78b80eafff328424de33745ea9f0bb84c2bb688b625e5eafcba4d6c05ac2872",
+      "variables": 351,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 21005,
+      "crops": {
+        "Sugar Kelp": 81
+      },
+      "filename": "CO_360.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_360",
+      "path": "scientific-library/resources/CO_360.xlsx",
+      "sha256": "4ec65d5c2907cfb08b2cd024c86c2d60bc3f5b0fad6e068fd99ba2085247d69b",
+      "variables": 81,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 28226,
+      "crops": {
+        "Faba bean": 94
+      },
+      "filename": "CO_365.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_365",
+      "path": "scientific-library/resources/CO_365.xlsx",
+      "sha256": "116076b420c4c07232277036b0605ffe7c9800fc19ee44eff1732df8cdeb54e3",
+      "variables": 94,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 43686,
+      "crops": {
+        "Bambara groundnut": 163
+      },
+      "filename": "CO_366.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_366",
+      "path": "scientific-library/resources/CO_366.xlsx",
+      "sha256": "94e7bb427c42a53b5b6b4a356e837c660eb56ffa4a129310e3a028b9a0194afe",
+      "variables": 163,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 16538,
+      "crops": {
+        "Quinoa": 41
+      },
+      "filename": "CO_367.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_367",
+      "path": "scientific-library/resources/CO_367.xlsx",
+      "sha256": "a5d941bcc3b88b5b2d85de26a8b81a4391d3201452e4750ce4b0512e498c6b2c",
+      "variables": 41,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 4778,
+      "crops": {},
+      "filename": "CO_369.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_369",
+      "path": "scientific-library/resources/CO_369.xlsx",
+      "sha256": "50f5233ef1ee18a060409d2fcee3ff1eda45523ef8ac1f2a82e3fe43227f015c",
+      "variables": 0,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 17270,
+      "crops": {
+        "Apple (Malus domestica)": 53
+      },
+      "filename": "CO_370.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_370",
+      "path": "scientific-library/resources/CO_370.xlsx",
+      "sha256": "2272295f71f8c8a5cca917cd4717022392c92228d90bf7722d2e9711c38d913c",
+      "variables": 53,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 55013,
+      "crops": {
+        "Blueberry": 178
+      },
+      "filename": "CO_371.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_371",
+      "path": "scientific-library/resources/CO_371.xlsx",
+      "sha256": "880fdcc01ce363e6d0223558601abf77648c5752c6a6b6053a95a3123c4e8ed8",
+      "variables": 178,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 44269,
+      "crops": {
+        "Strawberry": 132
+      },
+      "filename": "CO_372.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_372",
+      "path": "scientific-library/resources/CO_372.xlsx",
+      "sha256": "e7d8578dcb0d73e459360408bebada3cc816324a64b2640fb11dd9bd7dbc9b19",
+      "variables": 132,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 12499,
+      "crops": {
+        "Red clover": 28
+      },
+      "filename": "CO_374.xlsx",
+      "kind": "crop-ontology-workbook",
+      "ontology_id": "CO_374",
+      "path": "scientific-library/resources/CO_374.xlsx",
+      "sha256": "7405667176d2a2dade0f9a7189f46708df1fb2deada4cc13afb72ba8c4a2f359",
+      "variables": 28,
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 2411337,
+      "executed": false,
+      "filename": "Crop Ontology Guidelines_version 2.2_04072024.pdf",
+      "kind": "crop-ontology-guidelines",
+      "path": "scientific-library/resources/Crop Ontology Guidelines_version 2.2_04072024.pdf",
+      "sha256": "ce3a8e4d91fb31c829e3a7156331cfb74c1d6ca17a40ca256a50cacb4de1613a"
+    },
+    {
+      "bytes": 1077782,
+      "executed": false,
+      "filename": "Guidelines Crop Ontology_Version 2.1_24012022.pdf",
+      "kind": "crop-ontology-guidelines",
+      "path": "scientific-library/resources/Guidelines Crop Ontology_Version 2.1_24012022.pdf",
+      "sha256": "d37e02bf3e9ce93a0ab00444c001b0265b5c71f933fd1e0c224fdf0ebbf7222d"
+    },
+    {
+      "bytes": 646964,
+      "executed": false,
+      "filename": "TD Template v 5.2 with QC Testing.xlsm",
+      "kind": "trait-dictionary-template",
+      "note": "macros NOT executed per mission restrictions",
+      "path": "scientific-library/resources/TD Template v 5.2 with QC Testing.xlsm",
+      "sha256": "2e95552dd93bb59163776abbac1d2ee98123e4716a7add9ff9adf0d541b4bb13"
+    }
+  ],
+  "files": 41,
+  "mission": "multi-crop-ontology-ingestion",
+  "phase": "A-inventory",
+  "source_dir": "scientific-library/resources/",
+  "supporting_files": [
+    "Crop Ontology Guidelines_version 2.2_04072024.pdf",
+    "Guidelines Crop Ontology_Version 2.1_24012022.pdf",
+    "TD Template v 5.2 with QC Testing.xlsm"
+  ],
+  "workbooks": 38
+}
