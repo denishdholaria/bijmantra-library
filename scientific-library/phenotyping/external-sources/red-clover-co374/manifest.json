@@ -31,7 +31,8 @@
       "repo_pushed_at": null,
       "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
     },
-    "spot_check": null
+    "spot_check": null,
+    "upstream_verification_wave2": "publisher_unverified_identity_verified_via_portal_owl"
   },
   "bijmantra_coverage": {
     "has_bijmantra_pack": false

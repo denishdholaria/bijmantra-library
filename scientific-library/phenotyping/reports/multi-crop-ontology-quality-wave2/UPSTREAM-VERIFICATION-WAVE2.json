@@ -1,0 +1,52 @@
+{
+  "mission": "wave2-batch-D",
+  "accessed_date": "2026-12-11",
+  "method": "portal OWL ID-set containment + AgroPortal/OLS/GitHub search; byte-identity to workbook not claimed (different artifact kinds)",
+  "records": {
+    "CO_333": {
+      "ontology_id": "CO_333",
+      "crop": "Sugar beet / fodder beet",
+      "publisher": "Institut Technique de la Betterave (ITB), Florimond Desprez, GEVES/INRA (workbook); AKER project (AgroPortal)",
+      "status": "publisher_verified_release_unverified",
+      "evidence": "Portal OWL cropontology.org/rdf/CO_333.owl sha256 fdb96ae3... (1,144,530 B, fetched 2026-12-11): 369/369 workbook variable IDs present (1051 IDs all kinds); CC BY 4.0 license URI in OWL; AgroPortal CO_333 summary (AKer, beet phenotyping). No Planteome GitHub repo found.",
+      "owl_sha256": "fdb96ae34b60f12ce428e609acf434e420fc76dfac7f5ed699df3fe5fa3367b2",
+      "upstream_owl_url": "https://cropontology.org/rdf/CO_333.owl"
+    },
+    "CO_348": {
+      "ontology_id": "CO_348",
+      "crop": "Brassica (B. napus in workbook labels)",
+      "publisher": "INRAE/Rothamsted/Nottingham curators (workbook); BRaTO consortium",
+      "status": "publisher_verified_repo_found_release_unverified",
+      "evidence": "Portal OWL sha256 fe7a5099... (427,040 B): 151/151 workbook IDs present; CC BY 4.0 in OWL. GitHub Brassica-Trait-Ontology/brato exists but stale (HEAD 2019-04-29, no releases, template only) -- not the release source. AgroPortal CO_348 (BRaTO).",
+      "owl_sha256": "fe7a5099683dba5fafaa4170aabd746013b80ce49506f38248d5d19c50988d0c",
+      "upstream_owl_url": "https://cropontology.org/rdf/CO_348.owl"
+    },
+    "CO_356": {
+      "ontology_id": "CO_356",
+      "crop": "Vitis (grape)",
+      "publisher": "INRA/INRAE (all 165 rows; Eric Duchene curator in workbook)",
+      "status": "publisher_verified_release_unverified",
+      "evidence": "Portal OWL sha256 ab2542b1... (430,850 B): 165/165 workbook IDs present. AgroPortal CO_356 (INRAE publisher). URGI/INRAE source tree referenced in search results (forgemia.inra.fr) -- not pinned this mission.",
+      "owl_sha256": "ab2542b1269b2ac3df0d4e4eca00cfff1b49bb0c31bbd01db6ed0effe682119d",
+      "upstream_owl_url": "https://cropontology.org/rdf/CO_356.owl"
+    },
+    "CO_357": {
+      "ontology_id": "CO_357",
+      "crop": "Woody plant",
+      "publisher": "INRAE (Celie Michotey) + IBET (Ines Chaves) (workbook + OLS)",
+      "status": "publisher_verified_release_unverified",
+      "evidence": "Portal OWL sha256 6d392d66... (1,396,420 B): 499/499 workbook IDs present. AgroPortal + OLS (EBI) entries; URGI WoodyPlantOntology xls referenced -- not pinned this mission.",
+      "owl_sha256": "6d392d666e203cfe70af800d9e5881b49053da41e0fda00f93d3436ef18badb9",
+      "upstream_owl_url": "https://cropontology.org/rdf/CO_357.owl"
+    },
+    "CO_374": {
+      "ontology_id": "CO_374",
+      "crop": "Red clover (Trifolium pratense)",
+      "publisher": "unknown in workbook (Institution/Scientist blank on all 28 rows); AgroPortal listed",
+      "status": "publisher_unverified_identity_verified_via_portal_owl",
+      "evidence": "Portal OWL sha256 39942979... (79,664 B): 28/28 workbook IDs present (91 IDs all kinds). AgroPortal CO_374 summary confirms Red Clover Ontology identity. Curator/publisher still to identify -- weakest provenance of the five.",
+      "owl_sha256": "399429796309937976ef5c2712113c0bbea7f2b3c76a62d6bdd656825d02258a",
+      "upstream_owl_url": "https://cropontology.org/rdf/CO_374.owl"
+    }
+  }
+}
