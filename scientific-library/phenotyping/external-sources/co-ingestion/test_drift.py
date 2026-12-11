@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 
 HERE = Path(__file__).resolve().parent
-MATRIX = HERE.parents[2] / "reports/multi-crop-ontology-quality-wave2/drift/DRIFT-MATRIX.json"
+MATRIX = HERE.parents[1] / "reports/multi-crop-ontology-quality-wave2/drift/DRIFT-MATRIX.json"
 
 
 class DriftMatrixTests(unittest.TestCase):
