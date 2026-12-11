@@ -1,0 +1,164 @@
+{
+  "bto_test_files": [
+    "scientific-library/bayesian-optimisation/tests/test_bto003.py",
+    "scientific-library/bayesian-optimisation/tests/test_bto005.py",
+    "scientific-library/bayesian-optimisation/tests/test_bto005_reference.py",
+    "scientific-library/bayesian-optimisation/tests/test_bto006.py",
+    "scientific-library/bayesian-optimisation/tests/test_bto006_integration.py"
+  ],
+  "defect_count": 0,
+  "defects": [],
+  "gss": {
+    "json_files": 44,
+    "json_parse_failures": [],
+    "python_validators_under_seed_standards": [],
+    "total_files": 239
+  },
+  "packs": [
+    {
+      "crop": "Chickpea",
+      "lock_total": 16,
+      "lock_verified": 16,
+      "pack_dir": "scientific-library/phenotyping/crops/chickpea/0.1.0",
+      "pack_id": "bm-chickpea-scientific-knowledge-006",
+      "record_versions": {
+        "1": 16
+      },
+      "records": 16,
+      "sources": 13,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Cotton",
+      "lock_total": 50,
+      "lock_verified": 50,
+      "pack_dir": "scientific-library/phenotyping/crops/cotton/0.1.0",
+      "pack_id": "bm-cotton-scientific-002",
+      "record_versions": {
+        "1": 50
+      },
+      "records": 50,
+      "sources": 12,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Finger millet",
+      "lock_total": 71,
+      "lock_verified": 71,
+      "pack_dir": "scientific-library/phenotyping/crops/finger-millet/0.1.0",
+      "pack_id": "bm-finger-millet-m011",
+      "record_versions": {
+        "1": 61,
+        "2": 10
+      },
+      "records": 71,
+      "sources": 15,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Groundnut",
+      "lock_total": 35,
+      "lock_verified": 35,
+      "pack_dir": "scientific-library/phenotyping/crops/groundnut/0.1.0",
+      "pack_id": "bm-groundnut-scientific-knowledge-008",
+      "record_versions": {
+        "1": 35
+      },
+      "records": 35,
+      "sources": 15,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Maize",
+      "lock_total": 56,
+      "lock_verified": 56,
+      "pack_dir": "scientific-library/phenotyping/crops/maize/0.1.0",
+      "pack_id": "bm-maize-mission005",
+      "record_versions": {
+        "1": 56
+      },
+      "records": 56,
+      "sources": 7,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Pearl millet",
+      "lock_total": 53,
+      "lock_verified": 53,
+      "pack_dir": "scientific-library/phenotyping/crops/pearl-millet/0.1.0",
+      "pack_id": "bm-pearl-millet-m010",
+      "record_versions": {
+        "1": 53
+      },
+      "records": 53,
+      "sources": 16,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Pigeonpea",
+      "lock_total": 36,
+      "lock_verified": 36,
+      "pack_dir": "scientific-library/phenotyping/crops/pigeonpea/0.1.0",
+      "pack_id": "bm-pigeonpea-scientific-knowledge-007",
+      "record_versions": {
+        "1": 36
+      },
+      "records": 36,
+      "sources": 9,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Rice",
+      "lock_total": 92,
+      "lock_verified": 92,
+      "pack_dir": "scientific-library/phenotyping/crops/rice/0.1.0",
+      "pack_id": "bm-rice-scientific-003",
+      "record_versions": {
+        "1": 92
+      },
+      "records": 92,
+      "sources": 5,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Sorghum",
+      "lock_total": 48,
+      "lock_verified": 48,
+      "pack_dir": "scientific-library/phenotyping/crops/sorghum/0.1.0",
+      "pack_id": "bm-sorghum-scientific-m009",
+      "record_versions": {
+        "1": 48
+      },
+      "records": 48,
+      "sources": 12,
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "crop": "Wheat",
+      "lock_total": 30,
+      "lock_verified": 30,
+      "pack_dir": "scientific-library/phenotyping/crops/wheat/0.1.0",
+      "pack_id": "bm-wheat-mission004",
+      "record_versions": {
+        "1": 30
+      },
+      "records": 30,
+      "sources": 8,
+      "status": "candidate",
+      "version": "0.1.0"
+    }
+  ],
+  "total_records_manifest": 487,
+  "total_sources_manifest": 112,
+  "unique_id_version": 487,
+  "unique_pack_ids": 10
+}
