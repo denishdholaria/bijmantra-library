@@ -1,0 +1,398 @@
+{
+ "answers": [
+  {
+   "answer": "GS55 heading, GS61 anthesis, maize anthesis and silking are distinct developmental events; the engine returns different_endpoint for both pairs. Wheat corpus uses heading/anthesis terminology (no 'flowering' label).",
+   "comparisons": [
+    {
+     "a": {
+      "crop": "wheat",
+      "id": "6e400000-0000-4000-8000-000000000004",
+      "local_code": "heading-gs55-variable",
+      "version": 1
+     },
+     "b": {
+      "crop": "wheat",
+      "id": "6e400000-0000-4000-8000-000000000009",
+      "local_code": "anthesis-gs61-variable",
+      "version": 1
+     },
+     "reviewed_equivalent_count": 0,
+     "source": "knowledge-operations semantics profiles (M038-M041)",
+     "verdict": "different_endpoint"
+    },
+    {
+     "a": {
+      "crop": "maize",
+      "id": "7a400000-0000-4000-8000-000000000004",
+      "local_code": "anthesis-50-variable",
+      "version": 1
+     },
+     "b": {
+      "crop": "maize",
+      "id": "7a400000-0000-4000-8000-000000000009",
+      "local_code": "silking-50-variable",
+      "version": 1
+     },
+     "reviewed_equivalent_count": 0,
+     "source": "knowledge-operations semantics profiles (M038-M041)",
+     "verdict": "different_endpoint"
+    }
+   ],
+   "maize_variables": [
+    {
+     "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters",
+     "id": "7a400000-0000-4000-8000-000000000004",
+     "label": "Days to 50 percent anthesis / variable",
+     "local_code": "anthesis-50-variable",
+     "source_ids": [
+      "7a500000-0000-4000-8000-000000000001",
+      "7a500000-0000-4000-8000-000000000002",
+      "7a500000-0000-4000-8000-000000000003"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters",
+     "id": "7a400000-0000-4000-8000-000000000009",
+     "label": "Days to 50 percent silking / variable",
+     "local_code": "silking-50-variable",
+     "source_ids": [
+      "7a500000-0000-4000-8000-000000000001",
+      "7a500000-0000-4000-8000-000000000002",
+      "7a500000-0000-4000-8000-000000000003"
+     ],
+     "version": 1
+    }
+   ],
+   "question": "Flowering variables/methods in wheat and maize; why heading/anthesis/silking must not be pooled?",
+   "wheat_variables": [
+    {
+     "evidence_locator": "Chapter 1 printed pages 10\u201312; chapter 14 pages 73\u201375; chapter 18 pages 95\u2013101.",
+     "id": "6e400000-0000-4000-8000-000000000009",
+     "label": "Wheat onset of anthesis date (GS61) / variable",
+     "local_code": "anthesis-gs61-variable",
+     "source_ids": [
+      "6e500000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Chapter 1 printed pages 10\u201312; chapter 14 pages 73\u201375; chapter 18 pages 95\u2013101.",
+     "id": "6e400000-0000-4000-8000-000000000004",
+     "label": "Wheat 50% half-spike heading date / variable",
+     "local_code": "heading-gs55-variable",
+     "source_ids": [
+      "6e500000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ]
+  },
+  {
+   "blast_variables": [
+    {
+     "evidence_locator": "2013 Kiran Babu et al., European Journal of Plant Pathology 135:299-311, ICRISAT original author postprint Methods manuscript p.8 https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf",
+     "id": "91100001-0000-4000-8000-000000000061",
+     "label": "2013 visual blasted-floret percentage observation variable",
+     "local_code": "finger-blast-visual-florets-2013-variable",
+     "source_ids": [
+      "91100000-0000-4000-8000-000000000014"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Kiran Babu et al. 2012 Indian J Plant Protection 40(1):45-51, Materials and Methods pp.45-46",
+     "id": "91100001-0000-4000-8000-000000000032",
+     "label": "Neck blast lesion extent class in 2012 field screening observation variable",
+     "local_code": "neck-blast-lesion-class-2012-variable",
+     "source_ids": [
+      "91100000-0000-4000-8000-000000000004"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "2012 original ICRISAT institutional abstract https://oar.icrisat.org/6092/ (physiological maturity); 2013 original author manuscript https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf Methods p.8 and Discussion p.14 (visual ordinal clarification, source-specific)",
+     "id": "91100001-0000-4000-8000-000000000032",
+     "label": "Neck blast lesion extent class in 2012 field screening observation variable",
+     "local_code": "neck-blast-lesion-class-2012-variable",
+     "source_ids": [
+      "91100000-0000-4000-8000-000000000004",
+      "91100000-0000-4000-8000-000000000014"
+     ],
+     "version": 2
+    }
+   ],
+   "comparison_2012_vs_2013": {
+    "a": {
+     "crop": "finger-millet",
+     "id": "91100001-0000-4000-8000-000000000032",
+     "local_code": "neck-blast-lesion-class-2012-variable",
+     "version": 2
+    },
+    "b": {
+     "crop": "finger-millet",
+     "id": "91100001-0000-4000-8000-000000000061",
+     "local_code": "finger-blast-visual-florets-2013-variable",
+     "version": 1
+    },
+    "reviewed_equivalent_count": 0,
+    "source": "knowledge-operations semantics profiles (M038-M041)",
+    "verdict": "incompatible_scale"
+   },
+   "open_decisions": [
+    "plant pathologist: 2012 full Methods \u2014 maturity stage placement (physiological maturity vs dough) and finger-blast denominator (M019 R1)",
+    "2012 v1 and v2 both preserved; neither rewritten"
+   ],
+   "question": "Finger-millet blast measurements; 2012 vs 2013 differences; open expert decisions?",
+   "versions_preserved": [
+    "finger-blast-visual-florets-2013-variable",
+    "neck-blast-lesion-class-2012-variable"
+   ]
+  },
+  {
+   "answer": "Per-area vs per-plant denominators are incompatible without plant density; soybean 13-15% vs millet 12% moisture bases differ; lint vs seed yield are different products.",
+   "comparisons": [
+    {
+     "a": {
+      "crop": "pearl-millet",
+      "id": "90100001-0000-4000-8000-000000000051",
+      "local_code": "grain-yield-per-area",
+      "version": 1
+     },
+     "b": {
+      "crop": "finger-millet",
+      "id": "91100001-0000-4000-8000-000000000044",
+      "local_code": "grain-yield-five-plant-mean",
+      "version": 1
+     },
+     "conditions": "Per-area denominator != five-plant mean; no conversion without plant density.",
+     "crosswalk_relation": "incompatible_scale",
+     "reviewed_equivalent_count": 0,
+     "source": "Mission 020 crosswalk (candidate, frozen)",
+     "verdict": "incompatible_scale"
+    },
+    {
+     "a": {
+      "crop": "soybean",
+      "id": "f0290001-0000-4000-8000-000000000016",
+      "local_code": "hundred-seed-weight-1984-variable",
+      "version": 1
+     },
+     "b": {
+      "crop": "sorghum",
+      "id": "90090001-0000-4000-8000-000000000017",
+      "local_code": "hundred-seed-mass-twelve-percent",
+      "version": 1
+     },
+     "reviewed_equivalent_count": 0,
+     "source": "knowledge-operations semantics profiles (M038-M041)",
+     "verdict": "incompatible_scale"
+    },
+    {
+     "a": {
+      "crop": "cotton",
+      "id": "c2000000-0000-4000-8000-000000000010",
+      "local_code": "lint-yield",
+      "version": 1
+     },
+     "b": {
+      "crop": "cotton",
+      "id": "c2000000-0000-4000-8000-000000000011",
+      "local_code": "seed-yield",
+      "version": 1
+     },
+     "conditions": "Lint vs seed cotton yield are different outputs.",
+     "crosswalk_relation": "different_biological_endpoint",
+     "reviewed_equivalent_count": 0,
+     "source": "Mission 020 crosswalk (candidate, frozen)",
+     "verdict": "different_endpoint"
+    }
+   ],
+   "measures_found": [
+    {
+     "crop": "pearl-millet",
+     "evidence_locator": "1993 descriptor, printed p.20, 4.4.5",
+     "id": "90100001-0000-4000-8000-000000000028",
+     "label": "Thousand-seed mass at 12 percent moisture observation variable",
+     "local_code": "thousand-seed-weight-twelve-percent-variable",
+     "source_ids": [
+      "90100000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "crop": "sorghum",
+     "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+     "id": "90090001-0000-4000-8000-000000000036",
+     "label": "Grain mass per plant (2021 study) observed variable",
+     "local_code": "grain-yield-per-plant-ten-2021-variable",
+     "source_ids": [
+      "90090000-0000-4000-8000-000000000006"
+     ],
+     "version": 1
+    },
+    {
+     "crop": "soybean",
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.3.6, printed p.30",
+     "id": "f0290001-0000-4000-8000-000000000016",
+     "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) \u2014 variable",
+     "local_code": "hundred-seed-weight-1984-variable",
+     "source_ids": [
+      "f0290000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "crop": "little-millet",
+     "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+     "id": "f0230001-0000-4000-8000-000000000016",
+     "label": "100-seed weight (little millet, 2021 application) \u2014 variable",
+     "local_code": "hundred-seed-weight-2021-variable",
+     "source_ids": [
+      "f0230000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ],
+   "question": "Yield/seed-mass measures that look similar but cannot be compared without denominator/moisture evidence?"
+  },
+  {
+   "answer": "Soybean: IBPGR 1984, Glycine max (R1-locked flowering). Mustard: Brassica juncea ONLY (PPV&FRA DUS bands; carinata/rapa/napus separate). All source rights_state=unverified.",
+   "mustard_variables": [
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.8, B. juncea states",
+     "id": "f0310001-0000-4000-8000-000000000004",
+     "label": "Flowering time band, B. juncea (PPV&FRA char.8) \u2014 variable",
+     "local_code": "flowering-time-band-juncea-variable",
+     "source_ids": [
+      "f0310000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.21, B. juncea states",
+     "id": "f0310001-0000-4000-8000-000000000016",
+     "label": "Maturity period band, B. juncea (PPV&FRA char.21) \u2014 variable",
+     "local_code": "maturity-period-band-juncea-variable",
+     "source_ids": [
+      "f0310000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.13, B. juncea states",
+     "id": "f0310001-0000-4000-8000-000000000008",
+     "label": "Plant height band, B. juncea (PPV&FRA char.13) \u2014 variable",
+     "local_code": "plant-height-band-juncea-variable",
+     "source_ids": [
+      "f0310000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.14 states",
+     "id": "f0310001-0000-4000-8000-000000000012",
+     "label": "Siliqua length band, B. juncea (PPV&FRA char.14) \u2014 variable",
+     "local_code": "siliqua-length-band-juncea-variable",
+     "source_ids": [
+      "f0310000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ],
+   "question": "Soybean / Indian mustard methods, taxon/edition scope, unresolved source rights?",
+   "rights": {
+    "indian-mustard": [
+     {
+      "record": "flowering-time-band-juncea-variable",
+      "rights_state": "unverified",
+      "source_id": "f0310000-0000-4000-8000-000000000001"
+     },
+     {
+      "record": "maturity-period-band-juncea-variable",
+      "rights_state": "unverified",
+      "source_id": "f0310000-0000-4000-8000-000000000001"
+     },
+     {
+      "record": "plant-height-band-juncea-variable",
+      "rights_state": "unverified",
+      "source_id": "f0310000-0000-4000-8000-000000000001"
+     },
+     {
+      "record": "siliqua-length-band-juncea-variable",
+      "rights_state": "unverified",
+      "source_id": "f0310000-0000-4000-8000-000000000001"
+     }
+    ],
+    "soybean": [
+     {
+      "record": "days-to-flowering-r1-1984-variable",
+      "rights_state": "unverified",
+      "source_id": "f0290000-0000-4000-8000-000000000001"
+     },
+     {
+      "record": "hundred-seed-weight-1984-variable",
+      "rights_state": "unverified",
+      "source_id": "f0290000-0000-4000-8000-000000000001"
+     },
+     {
+      "record": "plant-height-at-r1-1984-variable",
+      "rights_state": "unverified",
+      "source_id": "f0290000-0000-4000-8000-000000000001"
+     },
+     {
+      "record": "stem-determination-1984-variable",
+      "rights_state": "unverified",
+      "source_id": "f0290000-0000-4000-8000-000000000001"
+     }
+    ]
+   },
+   "soybean_variables": [
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a76.2.2, printed p.33",
+     "id": "f0290001-0000-4000-8000-000000000004",
+     "label": "Days to flowering at R1 (soybean, IBPGR 1984) \u2014 variable",
+     "local_code": "days-to-flowering-r1-1984-variable",
+     "source_ids": [
+      "f0290000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.3.6, printed p.30",
+     "id": "f0290001-0000-4000-8000-000000000016",
+     "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) \u2014 variable",
+     "local_code": "hundred-seed-weight-1984-variable",
+     "source_ids": [
+      "f0290000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a76.1.6, printed p.32",
+     "id": "f0290001-0000-4000-8000-000000000008",
+     "label": "Plant height at R1 (soybean, IBPGR 1984) \u2014 variable",
+     "local_code": "plant-height-at-r1-1984-variable",
+     "source_ids": [
+      "f0290000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.1.1, printed p.28",
+     "id": "f0290001-0000-4000-8000-000000000012",
+     "label": "Stem determination (soybean, IBPGR 1984) \u2014 variable",
+     "local_code": "stem-determination-1984-variable",
+     "source_ids": [
+      "f0290000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ],
+   "taxon_scopes": {
+    "indian-mustard": "Brassica juncea (L.) Czern. & Coss.",
+    "soybean": "Glycine max (L.) Merr."
+   }
+  }
+ ]
+}

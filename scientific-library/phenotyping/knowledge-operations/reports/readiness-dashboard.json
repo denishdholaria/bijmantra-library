@@ -1,0 +1,52 @@
+{
+ "evidentiary_completeness": {
+  "field_states": {
+   "missing": 369,
+   "not_applicable": 509,
+   "present_with_evidence": 919,
+   "requires_expert_review": 51
+  },
+  "fully_present_variables": 1,
+  "mean_completeness_by_crop": {
+   "barnyard-millet": 0.6096,
+   "chickpea": 0.8084,
+   "cotton": 0.5482,
+   "finger-millet": 0.8269,
+   "foxtail-millet": 0.6788,
+   "groundnut": 0.6227,
+   "indian-mustard": 0.575,
+   "kodo-millet": 0.6086,
+   "little-millet": 0.7197,
+   "maize": 0.7621,
+   "pearl-millet": 0.7934,
+   "pigeonpea": 0.7056,
+   "proso-millet": 0.5808,
+   "rice": 0.5815,
+   "sesame": 0.5844,
+   "sorghum": 0.8183,
+   "soybean": 0.6869,
+   "wheat": 0.6773
+  },
+  "variables_assessed": 132
+ },
+ "integrated_score": null,
+ "integrated_score_note": " deliberately none \u2014 measures are reported separately and must not be collapsed into an approval score",
+ "reviewer_status": {
+  "note": "no signed human decisions on file; agent audits (M027/M032) are not peer review",
+  "reviewed_equivalent_count": 0,
+  "scientific_approvals": 0
+ },
+ "rights_status": {
+  "note": "projection only; steward decisions required per item",
+  "permission_evidenced": 0,
+  "total_sources": 122,
+  "unverified": 122
+ },
+ "technical_integrity": {
+  "fingerprint": "2e318588f6b0818aac505571c3bba2e910510ab1bb482ee34525dead276ddc05",
+  "packs_discovered": 18,
+  "records_indexed": 619,
+  "sources_indexed": 122,
+  "validator": "run separately (see READINESS.md evidence); index build fails on duplicate/broken refs"
+ }
+}
