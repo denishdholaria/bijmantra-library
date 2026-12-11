@@ -1,0 +1,353 @@
+{
+  "schema": "bijmantra.plant_source_landscape.v0.1",
+  "mission": "PLANT-001",
+  "title": "Planteome and Crop Ontology source landscape",
+  "as_of": "2026-12-11",
+  "foundation_repo": "denishdholaria/bijmantra-library",
+  "foundation_base_commit": "d5dde3138e855748ea08b905dd44b10ec9793327",
+  "source_snapshot": {
+    "planteome_public_repositories_observed": 79,
+    "planteome_CO_prefixed_crop_repositories_observed": 33,
+    "observation_method": "GitHub repository search for user:Planteome; counts are point-in-time, not ontology term counts"
+  },
+  "use": "reference_only_no_content_import",
+  "reference_sources": [
+    {
+      "name": "plant-ontology",
+      "repository_url": "https://github.com/Planteome/plant-ontology",
+      "kind": "ontology_release",
+      "ontology_prefix": "PO",
+      "verified_release_tag": "v2026-01-09",
+      "use_case": "anatomy/development",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "REPO_OR_ONTOLOGY_CC_BY_4_NOT_ITEM_APPROVED"
+    },
+    {
+      "name": "plant-trait-ontology",
+      "repository_url": "https://github.com/Planteome/plant-trait-ontology",
+      "kind": "ontology_release",
+      "ontology_prefix": "TO",
+      "verified_release_tag": "v2026-01-14",
+      "use_case": "species-neutral trait semantics",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "REPO_OR_ONTOLOGY_CC_BY_4_NOT_ITEM_APPROVED"
+    },
+    {
+      "name": "plant-experimental-conditions-ontology",
+      "repository_url": "https://github.com/Planteome/plant-experimental-conditions-ontology",
+      "kind": "ontology_release",
+      "ontology_prefix": "PECO",
+      "verified_release_tag": "v2025-12-02",
+      "use_case": "experimental environment and treatments",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "plant-stress-ontology",
+      "repository_url": "https://github.com/Planteome/plant-stress-ontology",
+      "kind": "ontology_release",
+      "ontology_prefix": "PSO",
+      "verified_release_tag": "v2026-01-08",
+      "use_case": "biotic/abiotic stress classes",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "REPO_OR_ONTOLOGY_CC_BY_4_NOT_ITEM_APPROVED"
+    },
+    {
+      "name": "trait-mappings",
+      "repository_url": "https://github.com/Planteome/trait-mappings",
+      "kind": "mapping_release",
+      "ontology_prefix": "CO-to-TO",
+      "verified_release_tag": "v1-14-26",
+      "use_case": "candidate cross-crop mapping evidence",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "CO-TOIntegration",
+      "repository_url": "https://github.com/Planteome/CO-TOIntegration",
+      "kind": "historical_mapping",
+      "ontology_prefix": "CO-to-TO",
+      "verified_release_tag": null,
+      "use_case": "historical cereal/legume/roots-tubers graph; do not assume current",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "planteome-mapping-utils",
+      "repository_url": "https://github.com/Planteome/planteome-mapping-utils",
+      "kind": "tooling_reference",
+      "ontology_prefix": "mapping-tools",
+      "verified_release_tag": null,
+      "use_case": "mapping differential utilities; review maturity/license",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "CO-crossproducts",
+      "repository_url": "https://github.com/Planteome/CO-crossproducts",
+      "kind": "historical_mapping",
+      "ontology_prefix": "trait-crossproduct",
+      "verified_release_tag": null,
+      "use_case": "historical crop trait crossproducts; verify freshness",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "plant-disease-ontology",
+      "repository_url": "https://github.com/Planteome/plant-disease-ontology",
+      "kind": "caution",
+      "ontology_prefix": "PDO",
+      "verified_release_tag": null,
+      "use_case": "preliminary; README says subsumed by PSO; exclude from canonical adoption",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "planteome-annotation-data",
+      "repository_url": "https://github.com/Planteome/planteome-annotation-data",
+      "kind": "annotation_discovery",
+      "ontology_prefix": "GAF",
+      "verified_release_tag": null,
+      "use_case": "annotation scripts/data registry; source rights separate",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "planteome-image-annotator",
+      "repository_url": "https://github.com/Planteome/planteome-image-annotator",
+      "kind": "future_tooling",
+      "ontology_prefix": "image",
+      "verified_release_tag": null,
+      "use_case": "possible future image-phenotype research; not production vetted",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "name": "amigo",
+      "repository_url": "https://github.com/Planteome/amigo",
+      "kind": "browser_software",
+      "ontology_prefix": "AmiGO",
+      "verified_release_tag": null,
+      "use_case": "web ontology browser fork; software not ontology source",
+      "scientific_status": "DISCOVERY_ONLY",
+      "rights_state": "SOURCE_SPECIFIC_REVIEW_REQUIRED"
+    }
+  ],
+  "crop_repositories": [
+    {
+      "ontology_namespace": "CO_320",
+      "crop": "rice",
+      "repository_url": "https://github.com/Planteome/CO_320-rice-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_321",
+      "crop": "wheat",
+      "repository_url": "https://github.com/Planteome/CO_321-wheat-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_322",
+      "crop": "maize",
+      "repository_url": "https://github.com/Planteome/CO_322-maize-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_323",
+      "crop": "barley",
+      "repository_url": "https://github.com/Planteome/CO_323-barley-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_324",
+      "crop": "sorghum",
+      "repository_url": "https://github.com/Planteome/CO_324-sorghum-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_325",
+      "crop": "banana",
+      "repository_url": "https://github.com/Planteome/CO_325-banana-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_326",
+      "crop": "coconut",
+      "repository_url": "https://github.com/Planteome/CO_326-coconut-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_327",
+      "crop": "pearl-millet",
+      "repository_url": "https://github.com/Planteome/CO_327-pearl-millet-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_330",
+      "crop": "potato",
+      "repository_url": "https://github.com/Planteome/CO_330-potato-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_331",
+      "crop": "sweetpotato",
+      "repository_url": "https://github.com/Planteome/CO_331-sweetpotato-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_334",
+      "crop": "cassava",
+      "repository_url": "https://github.com/Planteome/CO_334-cassava-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_335",
+      "crop": "common-bean",
+      "repository_url": "https://github.com/Planteome/CO_335-common-bean-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_336",
+      "crop": "soybean",
+      "repository_url": "https://github.com/Planteome/CO_336-soybean-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_337",
+      "crop": "groundnut",
+      "repository_url": "https://github.com/Planteome/CO_337-groundnut-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_338",
+      "crop": "chickpea",
+      "repository_url": "https://github.com/Planteome/CO_338-chickpea-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_339",
+      "crop": "lentil",
+      "repository_url": "https://github.com/Planteome/CO_339-lentil-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_340",
+      "crop": "cowpea",
+      "repository_url": "https://github.com/Planteome/CO_340-cowpea-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_341",
+      "crop": "pigeonpea",
+      "repository_url": "https://github.com/Planteome/CO_341-pigeonpea-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_343",
+      "crop": "yam",
+      "repository_url": "https://github.com/Planteome/CO_343-yam-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_345",
+      "crop": "brachiaria",
+      "repository_url": "https://github.com/Planteome/CO_345-brachiaria-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_346",
+      "crop": "mungbean",
+      "repository_url": "https://github.com/Planteome/CO_346-mungbean-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_347",
+      "crop": "castorbean",
+      "repository_url": "https://github.com/Planteome/CO_347-castorbean-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_350",
+      "crop": "oat",
+      "repository_url": "https://github.com/Planteome/CO_350-oat-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_358",
+      "crop": "cotton",
+      "repository_url": "https://github.com/Planteome/CO_358-cotton-traits",
+      "intake_status": "EXISTING_DRAFT_PR_54_DO_NOT_DUPLICATE"
+    },
+    {
+      "ontology_namespace": "CO_359",
+      "crop": "sunflower",
+      "repository_url": "https://github.com/Planteome/CO_359-sunflower-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_360",
+      "crop": "sugar-kelp",
+      "repository_url": "https://github.com/Planteome/CO_360-sugar-kelp-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_365",
+      "crop": "faba-bean",
+      "repository_url": "https://github.com/Planteome/CO_365-faba-bean-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_366",
+      "crop": "bambara-groundnut",
+      "repository_url": "https://github.com/Planteome/CO_366-bambara-groundnut-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_367",
+      "crop": "quinoa",
+      "repository_url": "https://github.com/Planteome/CO_367-quinoa-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_369",
+      "crop": "sainfoin",
+      "repository_url": "https://github.com/Planteome/CO_369-sainfoin-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_370",
+      "crop": "apple",
+      "repository_url": "https://github.com/Planteome/CO_370-apple-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_371",
+      "crop": "blueberry",
+      "repository_url": "https://github.com/Planteome/CO_371-blueberry-traits",
+      "intake_status": "NOT_IMPORTED"
+    },
+    {
+      "ontology_namespace": "CO_372",
+      "crop": "strawberry",
+      "repository_url": "https://github.com/Planteome/CO_372-strawberry-traits",
+      "intake_status": "NOT_IMPORTED"
+    }
+  ],
+  "official_crop_ontology_service": {
+    "metadata": "https://cropontology.org/metadata",
+    "statistics": "https://cropontology.org/ontos_stats",
+    "api_documentation": "https://cropontology.org/api_help",
+    "traits_by_crop_template": "https://cropontology.org/brapi/v1/traits/{ontologyID}",
+    "variables_by_crop_template": "https://cropontology.org/brapi/v1/variables/{ontologyID}",
+    "ontology_rdf_template": "https://cropontology.org/ontology/{ontologyID}/rdf",
+    "note": "Documented BrAPI v1-style service; not automatically interchangeable with official BrAPI 2.1"
+  },
+  "global_rules": [
+    "Keep original ontology identifiers as upstream references, not BijMantra identity or publication approvals.",
+    "Do not import editor snapshots as fixed releases.",
+    "Do not assume two source terms or variables are scientifically equivalent from matching labels.",
+    "Before redistributing content, verify item/release-level licensing, attribution, source authors and versions.",
+    "After adapting Planteome ontology content, use separate BijMantra identity and labels for adapted materials per Planteome license page; retain originals as references.",
+    "Annotation data and third-party imported ontologies need independent source rights checks."
+  ]
+}
