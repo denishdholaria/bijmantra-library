@@ -1,0 +1,392 @@
+{
+ "counts": {
+  "packs": 18,
+  "records": 619,
+  "sources": 122
+ },
+ "delta_vs_m019": 10,
+ "fingerprint": "2e318588f6b0818aac505571c3bba2e910510ab1bb482ee34525dead276ddc05",
+ "lowest_completeness": [
+  {
+   "crop": "cotton",
+   "local_code": "india-boll-opening-code",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.4444
+  },
+  {
+   "crop": "groundnut",
+   "local_code": "mature-pod-share-2013-variable",
+   "missing": [
+    "sampling_population_replication",
+    "instrument",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.4545
+  },
+  {
+   "crop": "rice",
+   "local_code": "variable-blast-field",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "instrument",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.4545
+  },
+  {
+   "crop": "cotton",
+   "local_code": "india-hundred-seed-mass-variable",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.5
+  },
+  {
+   "crop": "cotton",
+   "local_code": "north-carolina-open-boll-percent",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.5
+  },
+  {
+   "crop": "cotton",
+   "local_code": "upov-half-plants-open-percent",
+   "missing": [
+    "organ_tissue",
+    "instrument",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.5
+  },
+  {
+   "crop": "cotton",
+   "local_code": "upov-lint-content-variable",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.5
+  },
+  {
+   "crop": "groundnut",
+   "local_code": "late-leaf-spot-modified-1995-variable",
+   "missing": [
+    "sampling_population_replication",
+    "instrument",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.5
+  },
+  {
+   "crop": "indian-mustard",
+   "local_code": "maturity-period-band-juncea-variable",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "instrument",
+    "exclusion_missingness_rules"
+   ],
+   "ratio": 0.5
+  },
+  {
+   "crop": "rice",
+   "local_code": "variable-bacterial-greenhouse",
+   "missing": [
+    "organ_tissue",
+    "sampling_population_replication",
+    "instrument",
+    "exclusion_missingness_rules",
+    "source_edition"
+   ],
+   "ratio": 0.5
+  }
+ ],
+ "mission": "035-044",
+ "packs": [
+  {
+   "crop": "barnyard-millet",
+   "pack_id": "bm-barnyard-millet-m024",
+   "records": 16,
+   "sources": 1,
+   "status": "candidate",
+   "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "chickpea",
+   "pack_id": "bm-chickpea-scientific-knowledge-006",
+   "records": 16,
+   "sources": 13,
+   "status": "candidate",
+   "taxon": "Cicer arietinum L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "cotton",
+   "pack_id": "bm-cotton-scientific-002",
+   "records": 50,
+   "sources": 12,
+   "status": "candidate",
+   "taxon": "Gossypium hirsutum L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "finger-millet",
+   "pack_id": "bm-finger-millet-m011",
+   "records": 71,
+   "sources": 15,
+   "status": "candidate",
+   "taxon": "Eleusine coracana (L.) Gaertn.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "foxtail-millet",
+   "pack_id": "bm-foxtail-millet-m022",
+   "records": 20,
+   "sources": 2,
+   "status": "candidate",
+   "taxon": "Setaria italica (L.) P. Beauv.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "groundnut",
+   "pack_id": "bm-groundnut-scientific-knowledge-008",
+   "records": 35,
+   "sources": 15,
+   "status": "candidate",
+   "taxon": "Arachis hypogaea L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "indian-mustard",
+   "pack_id": "bm-indian-mustard-m031",
+   "records": 16,
+   "sources": 1,
+   "status": "candidate",
+   "taxon": "Brassica juncea (L.) Czern. & Coss.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "kodo-millet",
+   "pack_id": "bm-kodo-millet-m025",
+   "records": 16,
+   "sources": 1,
+   "status": "candidate",
+   "taxon": "Paspalum scrobiculatum L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "little-millet",
+   "pack_id": "bm-little-millet-m023",
+   "records": 16,
+   "sources": 2,
+   "status": "candidate",
+   "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "maize",
+   "pack_id": "bm-maize-mission005",
+   "records": 56,
+   "sources": 7,
+   "status": "candidate",
+   "taxon": "Zea mays L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "pearl-millet",
+   "pack_id": "bm-pearl-millet-m010",
+   "records": 53,
+   "sources": 16,
+   "status": "candidate",
+   "taxon": "Cenchrus americanus (L.) Morrone",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "pigeonpea",
+   "pack_id": "bm-pigeonpea-scientific-knowledge-007",
+   "records": 36,
+   "sources": 9,
+   "status": "candidate",
+   "taxon": "Cajanus cajan (L.) Millsp.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "proso-millet",
+   "pack_id": "bm-proso-millet-m026",
+   "records": 16,
+   "sources": 1,
+   "status": "candidate",
+   "taxon": "Panicum miliaceum L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "rice",
+   "pack_id": "bm-rice-scientific-003",
+   "records": 92,
+   "sources": 5,
+   "status": "candidate",
+   "taxon": "Oryza sativa L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "sesame",
+   "pack_id": "bm-sesame-m030",
+   "records": 16,
+   "sources": 1,
+   "status": "candidate",
+   "taxon": "Sesamum indicum L.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "sorghum",
+   "pack_id": "bm-sorghum-scientific-m009",
+   "records": 48,
+   "sources": 12,
+   "status": "candidate",
+   "taxon": "Sorghum bicolor (L.) Moench",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "soybean",
+   "pack_id": "bm-soybean-m029",
+   "records": 16,
+   "sources": 1,
+   "status": "candidate",
+   "taxon": "Glycine max (L.) Merr.",
+   "version": "0.1.0"
+  },
+  {
+   "crop": "wheat",
+   "pack_id": "bm-wheat-mission004",
+   "records": 30,
+   "sources": 8,
+   "status": "candidate",
+   "taxon": "Triticum aestivum L.",
+   "version": "0.1.0"
+  }
+ ],
+ "quality": {
+  "by_crop": {
+   "barnyard-millet": {
+    "mean_completeness": 0.6096,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "chickpea": {
+    "mean_completeness": 0.8084,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "cotton": {
+    "mean_completeness": 0.5482,
+    "unresolved_refs": 0,
+    "variables": 9
+   },
+   "finger-millet": {
+    "mean_completeness": 0.8269,
+    "unresolved_refs": 0,
+    "variables": 12
+   },
+   "foxtail-millet": {
+    "mean_completeness": 0.6788,
+    "unresolved_refs": 0,
+    "variables": 5
+   },
+   "groundnut": {
+    "mean_completeness": 0.6227,
+    "unresolved_refs": 0,
+    "variables": 8
+   },
+   "indian-mustard": {
+    "mean_completeness": 0.575,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "kodo-millet": {
+    "mean_completeness": 0.6086,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "little-millet": {
+    "mean_completeness": 0.7197,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "maize": {
+    "mean_completeness": 0.7621,
+    "unresolved_refs": 0,
+    "variables": 11
+   },
+   "pearl-millet": {
+    "mean_completeness": 0.7934,
+    "unresolved_refs": 0,
+    "variables": 11
+   },
+   "pigeonpea": {
+    "mean_completeness": 0.7056,
+    "unresolved_refs": 0,
+    "variables": 9
+   },
+   "proso-millet": {
+    "mean_completeness": 0.5808,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "rice": {
+    "mean_completeness": 0.5815,
+    "unresolved_refs": 0,
+    "variables": 19
+   },
+   "sesame": {
+    "mean_completeness": 0.5844,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "sorghum": {
+    "mean_completeness": 0.8183,
+    "unresolved_refs": 0,
+    "variables": 10
+   },
+   "soybean": {
+    "mean_completeness": 0.6869,
+    "unresolved_refs": 0,
+    "variables": 4
+   },
+   "wheat": {
+    "mean_completeness": 0.6773,
+    "unresolved_refs": 0,
+    "variables": 6
+   }
+  },
+  "field_states": {
+   "missing": 369,
+   "not_applicable": 509,
+   "present_with_evidence": 919,
+   "requires_expert_review": 51
+  },
+  "variables_assessed": 132
+ },
+ "rights_by_state": {
+  "unverified": 122
+ }
+}
