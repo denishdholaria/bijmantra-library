@@ -1,0 +1,437 @@
+{
+ "base_commit": "8259a47ceeddcd8b79dc4f41644a4c960d8be255",
+ "counts": {
+  "by_relation": {
+   "different_biological_endpoint": 11,
+   "incompatible_scale": 2,
+   "method_comparable_with_conditions": 5,
+   "same_label_only": 4
+  },
+  "records_indexed": 477,
+  "relationships": 22
+ },
+ "explicit_non_equivalences": [
+  "Wheat GS55 != GS59 != GS61; maize anthesis != silking; pearl stigma != pollen onset",
+  "Cotton %plants-first-open-boll != %bolls-open (Mission 019 R4)",
+  "Rice/FM ordinal disease classes != percent severity scales; pathogen-specific",
+  "FM 2012 neck-blast ordinal != 2012 finger % (denominator unresolved) != 2013 floret %",
+  "Concentration != phytate ratio != bioaccessibility proxy != absorption",
+  "Per-area yield != per-plant/five-plant yield; lint yield != seed yield",
+  "Stay-green/green-area-duration != drought injury/recovery != canopy temperature",
+  "Groundnut cohort flower/peg accounting (tagged-flower-to-peg-2022) != whole-plant denominators"
+ ],
+ "mission": "020",
+ "not_assessed_families": [
+  "temperature-response thresholds (no shared protocol asserted)",
+  "mineral assays beyond Fe concentration pair above",
+  "panicle/ear architecture descriptors (crop-specific organs; labels only)"
+ ],
+ "relationships": [
+  {
+   "a": {
+    "crop": "wheat",
+    "id": "6e400000-0000-4000-8000-000000000001",
+    "label": "Wheat 50% half-spike heading date / trait",
+    "local_code": "heading-gs55-trait",
+    "version": 1
+   },
+   "b": {
+    "crop": "wheat",
+    "id": "6e400000-0000-4000-8000-000000000006",
+    "label": "Wheat onset of anthesis date (GS61) / trait",
+    "local_code": "anthesis-gs61-trait",
+    "version": 1
+   },
+   "conditions": "GS55 heading != GS61 first anthesis (same crop, distinct events).",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "maize",
+    "id": "7a400000-0000-4000-8000-000000000001",
+    "label": "Days to 50 percent anthesis / trait",
+    "local_code": "anthesis-50-trait",
+    "version": 1
+   },
+   "b": {
+    "crop": "maize",
+    "id": "7a400000-0000-4000-8000-000000000006",
+    "label": "Days to 50 percent silking / trait",
+    "local_code": "silking-50-trait",
+    "version": 1
+   },
+   "conditions": "Pollen-shed vs silk emergence; ASI is a derived difference, not a primary event.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "pearl-millet",
+    "id": "90100001-0000-4000-8000-000000000045",
+    "label": "First visible stigma emergence",
+    "local_code": "first-stigma-emergence",
+    "version": 1
+   },
+   "b": {
+    "crop": "pearl-millet",
+    "id": "90100001-0000-4000-8000-000000000046",
+    "label": "Pollen shedding onset",
+    "local_code": "onset-of-pollen-shedding",
+    "version": 1
+   },
+   "conditions": "Protogynous stigma emergence != pollen shedding onset.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000001",
+    "label": "Days to 50 percent main ear emergence",
+    "local_code": "fifty-percent-main-ear-emergence",
+    "version": 1
+   },
+   "b": {
+    "crop": "pearl-millet",
+    "id": "90100001-0000-4000-8000-000000000001",
+    "label": "Days to 50 percent female flowering",
+    "local_code": "female-flowering-fifty-percent",
+    "version": 1
+   },
+   "conditions": "Ear emergence on main tillers (FM) vs female flowering (pearl): different organs/events despite '50%' + flowering semantics.",
+   "relation": "same_label_only"
+  },
+  {
+   "a": {
+    "crop": "chickpea",
+    "id": "66060000-0000-4000-8000-000000000005",
+    "label": "Time to 50% flowering (2007 Indian DUS)",
+    "local_code": "dus07-flowering-threshold-trait",
+    "version": 1
+   },
+   "b": {
+    "crop": "pigeonpea",
+    "id": "67070000-0000-4000-8000-000000000009",
+    "label": "Days to 50 percent flowering (trait)",
+    "local_code": "half-flowering-days-1993-trait",
+    "version": 1
+   },
+   "conditions": "Cross-crop flowering labels; time origin/threshold/sampling not shown equivalent.",
+   "relation": "same_label_only"
+  },
+  {
+   "a": {
+    "crop": "pigeonpea",
+    "id": "67070000-0000-4000-8000-000000000009",
+    "label": "Days to 50 percent flowering (trait)",
+    "local_code": "half-flowering-days-1993-trait",
+    "version": 1
+   },
+   "b": {
+    "crop": "pigeonpea",
+    "id": "67070000-0000-4000-8000-000000000029",
+    "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+    "local_code": "dus07-half-flowering-trait",
+    "version": 1
+   },
+   "conditions": "Same crop, different source editions; comparable only if threshold, day-zero and eligible-unit conditions in each original agree \u2014 verify before pooling.",
+   "relation": "method_comparable_with_conditions"
+  },
+  {
+   "a": {
+    "crop": "cotton",
+    "id": "c2000000-0000-4000-8000-000000000001",
+    "label": "50 percent of plants with an open boll",
+    "local_code": "half-plants-first-open-boll",
+    "version": 1
+   },
+   "b": {
+    "crop": "cotton",
+    "id": "c2000000-0000-4000-8000-000000000003",
+    "label": "Proportion of opened bolls in sampled plot section",
+    "local_code": "open-bolls-sampled-section",
+    "version": 1
+   },
+   "conditions": "% of plants with first open boll != proportion of bolls opened in a plot section (Mission 019 R4).",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "pigeonpea",
+    "id": "67070000-0000-4000-8000-000000000013",
+    "label": "Days to 75 percent maturity (trait)",
+    "local_code": "maturity-75-days-1993-trait",
+    "version": 1
+   },
+   "b": {
+    "crop": "wheat",
+    "id": "6e400000-0000-4000-8000-000000000011",
+    "label": "Yellow-peduncle wheat physiological maturity field-proxy date / trait",
+    "local_code": "maturity-gs87-trait",
+    "version": 1
+   },
+   "conditions": "75%-maturity criterion (pigeonpea, days) vs GS87 (wheat stage): different constructs.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000053",
+    "label": "Days from sowing to majority main-ear maturity",
+    "local_code": "days-to-main-ear-maturity",
+    "version": 1
+   },
+   "b": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000001",
+    "label": "Days to 50 percent main ear emergence",
+    "local_code": "fifty-percent-main-ear-emergence",
+    "version": 1
+   },
+   "conditions": "Main-ear maturity != ear emergence, same crop.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "cotton",
+    "id": "c2000000-0000-4000-8000-000000000019",
+    "label": "Cotton plant height",
+    "local_code": "plant-height",
+    "version": 1
+   },
+   "b": {
+    "crop": "rice",
+    "id": "33000000-0000-4000-8000-000000000001",
+    "label": "Plant height",
+    "local_code": "plant-height",
+    "version": 1
+   },
+   "conditions": "Same label; comparable only with per-source stage/endpoint/unit from originals \u2014 cross-crop pooling not asserted.",
+   "relation": "method_comparable_with_conditions"
+  },
+  {
+   "a": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000009",
+    "label": "Plant height to ear tip at dough stage",
+    "local_code": "plant-height-dough-ear-tip",
+    "version": 1
+   },
+   "b": {
+    "crop": "sorghum",
+    "id": "90090001-0000-4000-8000-000000000005",
+    "label": "Main-stalk height at 50% flowering",
+    "local_code": "main-stalk-height-at-flowering",
+    "version": 1
+   },
+   "conditions": "Endpoint (ear tip at dough) and stage differ; conditions must be carried, values not directly pooled.",
+   "relation": "method_comparable_with_conditions"
+  },
+  {
+   "a": {
+    "crop": "sorghum",
+    "id": "90090001-0000-4000-8000-000000000037",
+    "label": "Plant height at physiological maturity (2021)",
+    "local_code": "plant-height-physmaturity-2021",
+    "version": 1
+   },
+   "b": {
+    "crop": "maize",
+    "id": "7a400000-0000-4000-8000-000000000016",
+    "label": "Plant height to tassel base / trait",
+    "local_code": "plant-height-trait",
+    "version": 1
+   },
+   "conditions": "Height at physiological maturity vs maize plant-height trait: stage/endpoint unspecified equivalence.",
+   "relation": "same_label_only"
+  },
+  {
+   "a": {
+    "crop": "pearl-millet",
+    "id": "90100001-0000-4000-8000-000000000051",
+    "label": "Harvested grain mass per net unit area",
+    "local_code": "grain-yield-per-area",
+    "version": 1
+   },
+   "b": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000044",
+    "label": "Mean grain yield per plant in five sampled plants",
+    "local_code": "grain-yield-five-plant-mean",
+    "version": 1
+   },
+   "conditions": "Per-area denominator != five-plant mean; no conversion without plant density.",
+   "relation": "incompatible_scale"
+  },
+  {
+   "a": {
+    "crop": "cotton",
+    "id": "c2000000-0000-4000-8000-000000000010",
+    "label": "Lint yield",
+    "local_code": "lint-yield",
+    "version": 1
+   },
+   "b": {
+    "crop": "cotton",
+    "id": "c2000000-0000-4000-8000-000000000011",
+    "label": "Cottonseed yield",
+    "local_code": "seed-yield",
+    "version": 1
+   },
+   "conditions": "Lint vs seed cotton yield are different outputs.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "sorghum",
+    "id": "90090001-0000-4000-8000-000000000017",
+    "label": "100-seed mass at 12% moisture",
+    "local_code": "hundred-seed-mass-twelve-percent",
+    "version": 1
+   },
+   "b": {
+    "crop": "pearl-millet",
+    "id": "90100001-0000-4000-8000-000000000025",
+    "label": "Thousand-seed mass at 12 percent moisture",
+    "local_code": "thousand-seed-weight-twelve-percent",
+    "version": 1
+   },
+   "conditions": "Both mass at 12% moisture; rescale x10 only if moisture basis and assay match originals.",
+   "relation": "method_comparable_with_conditions"
+  },
+  {
+   "a": {
+    "crop": "maize",
+    "id": "7a400000-0000-4000-8000-000000000031",
+    "label": "Grain moisture on meter wet-mass basis / trait",
+    "local_code": "grain-moisture-trait",
+    "version": 1
+   },
+   "b": {
+    "crop": "sorghum",
+    "id": "90090001-0000-4000-8000-000000000017",
+    "label": "100-seed mass at 12% moisture",
+    "local_code": "hundred-seed-mass-twelve-percent",
+    "version": 1
+   },
+   "conditions": "Moisture content vs mass-at-12% are different variables sharing a number.",
+   "relation": "same_label_only"
+  },
+  {
+   "a": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000029",
+    "label": "Neck blast lesion extent class in 2012 field screening",
+    "local_code": "neck-blast-lesion-class-2012",
+    "version": 2
+   },
+   "b": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000058",
+    "label": "Visual percent blasted florets (2013 field study)",
+    "local_code": "finger-blast-floret-severity-2013",
+    "version": 1
+   },
+   "conditions": "2012 ordinal lesion class vs 2013 floret-severity percent: scales/denominators differ (Mission 019 R1).",
+   "relation": "incompatible_scale"
+  },
+  {
+   "a": {
+    "crop": "rice",
+    "id": "33000000-0000-4000-8000-000000000011",
+    "label": "Rice leaf blast injury",
+    "local_code": "leaf-blast",
+    "version": 1
+   },
+   "b": {
+    "crop": "wheat",
+    "id": "6e400000-0000-4000-8000-000000000026",
+    "label": "Adult wheat rust severity, modified Cobb visual scale / trait",
+    "local_code": "rust-severity-cobb-trait",
+    "version": 1
+   },
+   "conditions": "Different pathogens/organs; ordinal SES-type vs Cobb percent scales not transferable.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000046",
+    "label": "Total iron concentration in grain",
+    "local_code": "grain-iron-concentration",
+    "version": 2
+   },
+   "b": {
+    "crop": "pearl-millet",
+    "id": "90100001-0000-4000-8000-000000000037",
+    "label": "Grain iron concentration by energy dispersive X-ray fluorescence",
+    "local_code": "grain-iron-by-xray-fluorescence",
+    "version": 1
+   },
+   "conditions": "Comparable only if both dry-weight basis and assay calibration/QC in originals agree; XRF named for pearl record.",
+   "relation": "method_comparable_with_conditions"
+  },
+  {
+   "a": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000049",
+    "label": "Mineral bioaccessibility after simulated digestion",
+    "local_code": "mineral-bioaccessibility",
+    "version": 2
+   },
+   "b": {
+    "crop": "finger-millet",
+    "id": "91100001-0000-4000-8000-000000000046",
+    "label": "Total iron concentration in grain",
+    "local_code": "grain-iron-concentration",
+    "version": 2
+   },
+   "conditions": "In-vitro bioaccessibility proxy != concentration != human absorption (Mission 019 R2).",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "rice",
+    "id": "33000000-0000-4000-8000-000000000029",
+    "label": "Drought injury",
+    "local_code": "drought-injury",
+    "version": 1
+   },
+   "b": {
+    "crop": "wheat",
+    "id": "6e400000-0000-4000-8000-000000000021",
+    "label": "Radiometric temperature of sunlit wheat canopy / trait",
+    "local_code": "canopy-temperature-trait",
+    "version": 1
+   },
+   "conditions": "Injury score vs canopy temperature proxy: different endpoints.",
+   "relation": "different_biological_endpoint"
+  },
+  {
+   "a": {
+    "crop": "sorghum",
+    "id": "90090001-0000-4000-8000-000000000041",
+    "label": "Post-flowering green leaf area duration",
+    "local_code": "postflowering-green-leaf-area-duration",
+    "version": 1
+   },
+   "b": {
+    "crop": "rice",
+    "id": "33000000-0000-4000-8000-000000000034",
+    "label": "Recovery after drought",
+    "local_code": "drought-recovery",
+    "version": 1
+   },
+   "conditions": "Stay-green duration vs drought recovery score are not one variable.",
+   "relation": "different_biological_endpoint"
+  }
+ ],
+ "status": "CANDIDATE_READY",
+ "vocabulary": [
+  "same_construct_candidate",
+  "method_comparable_with_conditions",
+  "same_label_only",
+  "different_biological_endpoint",
+  "incompatible_scale",
+  "not_assessed"
+ ],
+ "warning": "Proposed candidate crosswalk only. No Crop Ontology IDs assigned, no original records altered, no equivalence asserted beyond stated conditions. Records themselves state comparability=insufficient evidence where applicable."
+}
