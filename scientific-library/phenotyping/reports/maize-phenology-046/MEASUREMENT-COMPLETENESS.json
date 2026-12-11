@@ -1,0 +1,199 @@
+{
+  "mission": "046",
+  "base_commit": "e10f45d48fc32f9d3f7d4f99fb5ded457aa3be81",
+  "method": "Mission 037 baseline (live) + source-checked field assessment; unknown stays unknown",
+  "variables": [
+    {
+      "variable_local_code": "anthesis-50-variable",
+      "title": "50% anthesis",
+      "mission037_tool_baseline_v1": {
+        "completeness_ratio": 0.7692,
+        "missing_fields": [
+          "sampling_population_replication",
+          "exclusion_missingness_rules",
+          "source_edition"
+        ]
+      },
+      "v1_gaps_source_checked": [
+        "individual-vs-plot levels unstated",
+        "day-origin ambiguity unrecorded",
+        "generic 3-source locator",
+        "whorl exception absent from trait/method"
+      ],
+      "after_assessment": {
+        "version": 2,
+        "fields": {
+          "biological_endpoint": {
+            "state": "present_with_evidence",
+            "reason": ">=1 extruded anther per plant (pollen shedding begins)"
+          },
+          "organ_tissue": {
+            "state": "present_with_evidence",
+            "reason": "tassel/anthers"
+          },
+          "population_threshold": {
+            "state": "present_with_evidence",
+            "reason": ">=50% eligible plot plants"
+          },
+          "sampling_unit_population": {
+            "state": "present_with_evidence",
+            "reason": "whole plot, all eligible plants (not few plants)"
+          },
+          "numerator_denominator": {
+            "state": "present_with_evidence",
+            "reason": "plants with >=1 anther / eligible plants, daily counts retained"
+          },
+          "day_origin": {
+            "state": "ambiguous",
+            "reason": "days after planting; day-zero/day-one unstated in manuals -- declare per study"
+          },
+          "observation_schedule": {
+            "state": "present_with_evidence",
+            "reason": "daily from first tassel emergence until all entries complete"
+          },
+          "event_status_censoring": {
+            "state": "unresolved",
+            "reason": "never-reached-50% handling unstated in manuals; flagged censored in v2 protocol"
+          },
+          "environment_context": {
+            "state": "ambiguous",
+            "reason": "drought/heat manuals; stress may delay events; GDD alt. scale unmixed"
+          },
+          "source_edition_locator": {
+            "state": "present_with_evidence",
+            "reason": "drought 2016 p.18; heat 2016 p.13"
+          }
+        }
+      }
+    },
+    {
+      "variable_local_code": "silking-50-variable",
+      "title": "50% silking",
+      "mission037_tool_baseline_v1": {
+        "completeness_ratio": 0.7692,
+        "missing_fields": [
+          "sampling_population_replication",
+          "exclusion_missingness_rules",
+          "source_edition"
+        ]
+      },
+      "v1_gaps_source_checked": [
+        "unsupported 'uppermost ear' anatomy",
+        "barren eligibility unrecorded as unresolved",
+        "generic locator"
+      ],
+      "after_assessment": {
+        "version": 2,
+        "fields": {
+          "biological_endpoint": {
+            "state": "present_with_evidence",
+            "reason": "first visible silk per plant"
+          },
+          "organ_tissue": {
+            "state": "ambiguous",
+            "reason": "v1 asserted 'uppermost ear' -- manuals specify no ear; v2 corrects to unspecified"
+          },
+          "population_threshold": {
+            "state": "present_with_evidence",
+            "reason": "first silk visible on >=50% eligible plants"
+          },
+          "sampling_unit_population": {
+            "state": "present_with_evidence",
+            "reason": "whole plot daily from first tassel emergence"
+          },
+          "numerator_denominator": {
+            "state": "unresolved",
+            "reason": "barren/missing-ear eligibility unstated in manuals"
+          },
+          "day_origin": {
+            "state": "ambiguous",
+            "reason": "days after planting; convention unstated -- declare per study"
+          },
+          "observation_schedule": {
+            "state": "present_with_evidence",
+            "reason": "daily"
+          },
+          "event_status_censoring": {
+            "state": "unresolved",
+            "reason": "never-silk handling unstated; censored flagged in v2"
+          },
+          "environment_context": {
+            "state": "ambiguous",
+            "reason": "stress-delayed silking in susceptible entries (manuals)"
+          },
+          "source_edition_locator": {
+            "state": "present_with_evidence",
+            "reason": "drought p.18; heat p.13"
+          }
+        }
+      }
+    },
+    {
+      "variable_local_code": "asi-50-variable",
+      "title": "ASI (derived)",
+      "mission037_tool_baseline_v1": {
+        "completeness_ratio": 0.6154,
+        "missing_fields": [
+          "sampling_population_replication",
+          "allowed_values_rubric",
+          "exclusion_missingness_rules",
+          "source_edition"
+        ]
+      },
+      "v1_gaps_source_checked": [
+        "interpretation limits unstated in trait",
+        "censoring policy implicit",
+        "scale signedness implicit (no minimum)"
+      ],
+      "after_assessment": {
+        "version": 2,
+        "fields": {
+          "biological_endpoint": {
+            "state": "present_with_evidence",
+            "reason": "signed SD-AD synchrony difference (derived, not primary)"
+          },
+          "organ_tissue": {
+            "state": "present_with_evidence",
+            "reason": "plot flowering population (no single organ)"
+          },
+          "population_threshold": {
+            "state": "present_with_evidence",
+            "reason": "both inputs 50% plot thresholds, matched"
+          },
+          "sampling_unit_population": {
+            "state": "present_with_evidence",
+            "reason": "matched plot/cohort required"
+          },
+          "numerator_denominator": {
+            "state": "present_with_evidence",
+            "reason": "no independent denominator; input counts retained"
+          },
+          "day_origin": {
+            "state": "ambiguous",
+            "reason": "common offset cancels ONLY if identical conventions; unstated in manuals"
+          },
+          "observation_schedule": {
+            "state": "present_with_evidence",
+            "reason": "daily inputs"
+          },
+          "event_status_censoring": {
+            "state": "unresolved",
+            "reason": "censored-input policy is Mission 046 derivation policy, manuals silent"
+          },
+          "derivation_formula": {
+            "state": "present_with_evidence",
+            "reason": "sd - ad (drought p.19; heat p.14)"
+          },
+          "environment_context": {
+            "state": "ambiguous",
+            "reason": "stress prolongation/select<5d is manual context, not tolerance proof"
+          }
+        }
+      }
+    }
+  ],
+  "derivation_056": {
+    "before": "formula sd-ad with not-computable zero/missing policies; compatibility in notes only; inputs pinned v1",
+    "after": "v2 pins anthesis/silking variable v2 + output v2; compatibility_mission046 gates stated; formula unchanged"
+  }
+}

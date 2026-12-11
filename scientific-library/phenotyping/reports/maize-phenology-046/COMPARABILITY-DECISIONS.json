@@ -1,0 +1,110 @@
+{
+  "mission": "046",
+  "engine": "Mission 042 comparability.compare (live)",
+  "reviewed_equivalent_count": 0,
+  "engine_pairs": [
+    {
+      "a_ref": "maize:anthesis-50-trait:1",
+      "b_ref": "maize:silking-50-trait:1",
+      "verdict": "different_endpoint",
+      "source": "Mission 020 crosswalk (candidate, frozen)",
+      "conditions": "Pollen-shed vs silk emergence; ASI is a derived difference, not a primary event.",
+      "reason": null,
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "male vs female flowering endpoints distinct (M020/M038)."
+    },
+    {
+      "a_ref": "maize:anthesis-50-variable:2",
+      "b_ref": "maize:silking-50-variable:2",
+      "verdict": "different_endpoint",
+      "source": "knowledge-operations semantics profiles (M038-M041)",
+      "conditions": null,
+      "reason": null,
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "v2 pair must remain non-equivalent."
+    },
+    {
+      "a_ref": "maize:anthesis-50-trait:1",
+      "b_ref": "maize:asi-50-trait:1",
+      "verdict": "unknown",
+      "source": null,
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "primary vs derived: engine unknown; manual verdict derived-not-equivalent."
+    },
+    {
+      "a_ref": "maize:silking-50-trait:1",
+      "b_ref": "maize:asi-50-trait:1",
+      "verdict": "unknown",
+      "source": null,
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "primary vs derived: engine unknown; manual verdict derived-not-equivalent."
+    },
+    {
+      "a_ref": "maize:anthesis-50-trait:1",
+      "b_ref": "wheat:anthesis-gs61-trait:1",
+      "verdict": "unknown",
+      "source": null,
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "cross-crop (wheat v1 on current main): no automatic equivalence."
+    },
+    {
+      "a_ref": "maize:silking-50-trait:1",
+      "b_ref": "wheat:anthesis-gs61-trait:1",
+      "verdict": "unknown",
+      "source": null,
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "silking vs wheat anthesis: different events/crops, unknown."
+    },
+    {
+      "a_ref": "maize:asi-50-variable:2",
+      "b_ref": "maize:anthesis-50-variable:2",
+      "verdict": "unknown",
+      "source": null,
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission046_note": "derived ASI vs primary anthesis day: not equivalent."
+    }
+  ],
+  "manual_pairs_source_justified": [
+    {
+      "comparison": "50% anthesis vs tassel emergence",
+      "verdict": "different_endpoint",
+      "evidence": "manuals: monitoring starts AT first tassel emergence; event is first anther extruded (whorl exception presupposes distinction) drought p.18/heat p.13"
+    },
+    {
+      "comparison": "50% silking vs ear emergence",
+      "verdict": "different_endpoint",
+      "evidence": "manual event is first visible silk on >=half plants; ear emergence is not the scored event (v1 protocol already states this)"
+    },
+    {
+      "comparison": "ASI vs anthesis date / silking date",
+      "verdict": "derived_not_equivalent",
+      "evidence": "ASI=SD-AD is arithmetic on two primary plot events (drought p.19); sharing a symbol/input is not identity"
+    },
+    {
+      "comparison": "calendar date vs elapsed days-after-planting",
+      "verdict": "incompatible_scale",
+      "evidence": "manuals require conversion date->days after planting; values need documented planting date+convention"
+    },
+    {
+      "comparison": "missing/censored vs zero",
+      "verdict": "incompatible_meaning",
+      "evidence": "derivation zero/missing policies are not-computable; 0 days is an observed same-day event, missing is unobserved"
+    },
+    {
+      "comparison": "maize anthesis vs wheat anthesis",
+      "verdict": "unknown_contextual_only",
+      "evidence": "different taxon/organ/day-origin (DAP vs DAE scale in wheat pack on main); M042 returns unknown"
+    }
+  ],
+  "warning": "No automatic equivalence authorised."
+}
