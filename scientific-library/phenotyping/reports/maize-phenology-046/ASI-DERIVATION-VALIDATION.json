@@ -1,0 +1,226 @@
+{
+  "mission": "046",
+  "fixture_type": "SYNTHETIC - not field data, not a production service",
+  "formula": "ASI = SD - AD (drought manual p.19; heat manual p.14)",
+  "offset_note": "A common day-origin offset cancels in sd-ad ONLY when both inputs use the same convention; manuals do not state day-zero vs day-one, so mixed-origin inputs are rejected unless explicitly normalized.",
+  "uncertainty_note": "Daily visits bound each event to a visit interval; neither manual prescribes an interval-censoring model or error constant. Bounds shown are derived arithmetic, not source-prescribed estimates.",
+  "interpretation_limits": "ASI is a plot-level synchrony difference. It is not, without independent evidence, pollen viability, silk receptivity duration, fertilization success, individual-plant pollen-silk overlap, kernel-set percentage, or heat/drought tolerance.",
+  "scenarios": [
+    {
+      "scenario": "55/58",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1"
+      },
+      "expected_status": "ok",
+      "expected_asi": 3,
+      "actual_status": "ok",
+      "actual_asi": 3,
+      "asi_interval": null,
+      "reason": "signed sd - ad",
+      "pass": true
+    },
+    {
+      "scenario": "58/55 negative",
+      "inputs_synthetic": {
+        "ad": 58,
+        "sd": 55,
+        "ad_plot": "P1",
+        "sd_plot": "P1"
+      },
+      "expected_status": "ok",
+      "expected_asi": -3,
+      "actual_status": "ok",
+      "actual_asi": -3,
+      "asi_interval": null,
+      "reason": "signed sd - ad",
+      "pass": true
+    },
+    {
+      "scenario": "both 55",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 55,
+        "ad_plot": "P1",
+        "sd_plot": "P1"
+      },
+      "expected_status": "ok",
+      "expected_asi": 0,
+      "actual_status": "ok",
+      "actual_asi": 0,
+      "asi_interval": null,
+      "reason": "signed sd - ad",
+      "pass": true
+    },
+    {
+      "scenario": "anthesis missing",
+      "inputs_synthetic": {
+        "ad": null,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1"
+      },
+      "expected_status": "not_computable",
+      "expected_asi": null,
+      "actual_status": "not_computable",
+      "actual_asi": null,
+      "asi_interval": null,
+      "reason": "missing anthesis date (never substituted with 0)",
+      "pass": true
+    },
+    {
+      "scenario": "silking missing",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": null,
+        "ad_plot": "P1",
+        "sd_plot": "P1"
+      },
+      "expected_status": "not_computable",
+      "expected_asi": null,
+      "actual_status": "not_computable",
+      "actual_asi": null,
+      "asi_interval": null,
+      "reason": "missing silking date (never substituted with 0)",
+      "pass": true
+    },
+    {
+      "scenario": "different plots",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P2"
+      },
+      "expected_status": "rejected",
+      "expected_asi": null,
+      "actual_status": "rejected",
+      "actual_asi": null,
+      "asi_interval": null,
+      "reason": "different plots",
+      "pass": true
+    },
+    {
+      "scenario": "different origins",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1",
+        "sd_origin": "emergence"
+      },
+      "expected_status": "rejected",
+      "expected_asi": null,
+      "actual_status": "rejected",
+      "actual_asi": null,
+      "asi_interval": null,
+      "reason": "different date origins (not normalized)",
+      "pass": true
+    },
+    {
+      "scenario": "origins normalized",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1",
+        "sd_origin": "emergence",
+        "origins_normalized": true
+      },
+      "expected_status": "ok",
+      "expected_asi": 3,
+      "actual_status": "ok",
+      "actual_asi": 3,
+      "asi_interval": null,
+      "reason": "signed sd - ad",
+      "pass": true
+    },
+    {
+      "scenario": "different thresholds",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1",
+        "sd_threshold": 0.75
+      },
+      "expected_status": "rejected",
+      "expected_asi": null,
+      "actual_status": "rejected",
+      "actual_asi": null,
+      "asi_interval": null,
+      "reason": "different population thresholds",
+      "pass": true
+    },
+    {
+      "scenario": "anthesis interval-censored",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1",
+        "ad_interval": [
+          54,
+          56
+        ]
+      },
+      "expected_status": "interval",
+      "expected_asi": null,
+      "actual_status": "interval",
+      "actual_asi": null,
+      "asi_interval": [
+        2,
+        4
+      ],
+      "reason": "interval-censored input(s): bounds preserved, no exact estimate invented",
+      "pass": true
+    },
+    {
+      "scenario": "event censored (never observed)",
+      "inputs_synthetic": {
+        "ad": 55,
+        "sd": 58,
+        "ad_plot": "P1",
+        "sd_plot": "P1",
+        "sd_censored": true
+      },
+      "expected_status": "not_computable",
+      "expected_asi": null,
+      "actual_status": "not_computable",
+      "actual_asi": null,
+      "asi_interval": null,
+      "reason": "censored event never observed; no precise interval",
+      "pass": true
+    },
+    {
+      "scenario": "repeated daily observations -> first >=50% day",
+      "inputs_synthetic": {
+        "observations_day_pos_elig": [
+          [
+            54,
+            4,
+            10
+          ],
+          [
+            55,
+            5,
+            10
+          ],
+          [
+            56,
+            9,
+            10
+          ]
+        ]
+      },
+      "expected_status": "ok",
+      "expected_asi": 55,
+      "actual_status": "ok",
+      "actual_asi": 55,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

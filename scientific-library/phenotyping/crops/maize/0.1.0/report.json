@@ -3,7 +3,7 @@
   "crop": "Maize",
   "status": "candidate",
   "sources_checked": 7,
-  "records_candidate": 56,
+  "records_candidate": 72,
   "coverage_domains": [
     "reproductive phenology",
     "architecture",
@@ -22,7 +22,8 @@
     "Additional original pathogen- and insect-specific rubrics",
     "Kernel fertilization and kernel abortion denominators; pollen viability versus pollen germination",
     "Independent quantification of heat/drought exposure and genotype-by-environment replicability",
-    "Site-specific plant eligibility, calibration, border, negative event and missingness policies"
+    "Site-specific plant eligibility, calibration, border, negative event and missingness policies",
+    "Mission 046: v2 anthesis/silking/ASI clarifications are candidates; day-zero convention, barren/missing-ear eligibility and censored-plot handling need reviewer/study ruling"
   ],
   "licence_blocks": [
     "CIMMYT original figures and large manual extracts not redistributed",
