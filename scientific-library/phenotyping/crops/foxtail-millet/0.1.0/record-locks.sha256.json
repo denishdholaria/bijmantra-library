@@ -1,0 +1,25 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-fifty-percent-flowering-2023-trait.json": "69359c12008b51a1e3ffa03036f4152019af36b29eb3e9d16980156f412daa7d",
+    "records/02-days-to-fifty-percent-flowering-2023-method.json": "b3ce818c26825c6ca16bad08224f6dbf40032ceb9d83ff49a3993c30fc3987b5",
+    "records/03-days-to-fifty-percent-flowering-2023-scale.json": "fbc146550e5f3e2c7355800ec649434e04be5771898b5e3a399b85d7adc7ba8e",
+    "records/04-days-to-fifty-percent-flowering-2023-variable.json": "4579668c4b3ef059bdf55975a64cdd5f956a28ac360152d61c579b07cca3d965",
+    "records/05-plant-height-2023-trait.json": "84f7247d87ea99b785e994a05319289f61ea381e9c61a6ea2e6b486751558370",
+    "records/06-plant-height-2023-method.json": "8f86b6f085517af329cf83f2dfdfc9c1aa8e8eae0deaaf0426b9affd53709ec1",
+    "records/07-plant-height-2023-scale.json": "f6bebe36c942651887aad024a7a292a6d8e9a3303845d596f75320a7d3b14611",
+    "records/08-plant-height-2023-variable.json": "4a29d399b0e14a28dee39e8d0f3209981b0c18753e93a7c1afac94bdaed8d94b",
+    "records/09-basal-tiller-number-2023-trait.json": "a1a7371ffa380e3fa8426d76c4d20ecfef345f4723a5d8dc32a20e47b880647f",
+    "records/10-basal-tiller-number-2023-method.json": "acf798a414b19502a6dd95e085bdb782efb850b675fb12d5c3f0d23a17016242",
+    "records/11-basal-tiller-number-2023-scale.json": "4123a1ae93fb6ef81cd6997caed36e36ff8a83df4f0406cb4f00d013f15dc207",
+    "records/12-basal-tiller-number-2023-variable.json": "80668524f7956409d82cdf1eee0a5fe691bb10b44592218691c071c62407d8d6",
+    "records/13-growth-habit-2023-trait.json": "37dd41ba6d9f7b1c5e1458ee6c3cd344a1b649076a135f2f61b86143b4c0db93",
+    "records/14-growth-habit-2023-method.json": "61ca1b9c8fe93e8ff6d5369e96c7df205709517d2e52447f7be7177b648ebcd4",
+    "records/15-growth-habit-2023-scale.json": "f868b5e71a95fd84632ff2e358a3f1ec20122770bdf6775b32d97c9eff11efd5",
+    "records/16-growth-habit-2023-variable.json": "f69ee6ed05e07d45a66f587c45e098236d7b1cc6920d6ffb9deff6cd43a2896d",
+    "records/17-inflorescence-compactness-2023-trait.json": "45f2038f8bddf2a685e33c1b72458ec7a8d5e9502a8a904f9178df95fa69290b",
+    "records/18-inflorescence-compactness-2023-method.json": "6bd2cbaf6bf24fb25b59c3cecb40f7a1c827426ff9a7d34502e6301b8a69bbd4",
+    "records/19-inflorescence-compactness-2023-scale.json": "9ab3c6f51f16322b35444a3de62b92db43aa8d175592b2a7d8a4e7553199b123",
+    "records/20-inflorescence-compactness-2023-variable.json": "4b94c762e8b2b90c2f9d431948d7afb4333378c31aa467a4159585c1e55a5c80"
+  }
+}

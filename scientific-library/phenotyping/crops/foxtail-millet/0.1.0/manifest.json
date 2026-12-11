@@ -1,0 +1,38 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-foxtail-millet-m022",
+ "version": "0.1.0",
+ "crop": "Foxtail millet",
+ "taxon_scientific_name": "Setaria italica (L.) P. Beauv.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 022 original-source acquisition",
+ "record_files": [
+  "records/01-days-to-fifty-percent-flowering-2023-trait.json",
+  "records/02-days-to-fifty-percent-flowering-2023-method.json",
+  "records/03-days-to-fifty-percent-flowering-2023-scale.json",
+  "records/04-days-to-fifty-percent-flowering-2023-variable.json",
+  "records/05-plant-height-2023-trait.json",
+  "records/06-plant-height-2023-method.json",
+  "records/07-plant-height-2023-scale.json",
+  "records/08-plant-height-2023-variable.json",
+  "records/09-basal-tiller-number-2023-trait.json",
+  "records/10-basal-tiller-number-2023-method.json",
+  "records/11-basal-tiller-number-2023-scale.json",
+  "records/12-basal-tiller-number-2023-variable.json",
+  "records/13-growth-habit-2023-trait.json",
+  "records/14-growth-habit-2023-method.json",
+  "records/15-growth-habit-2023-scale.json",
+  "records/16-growth-habit-2023-variable.json",
+  "records/17-inflorescence-compactness-2023-trait.json",
+  "records/18-inflorescence-compactness-2023-method.json",
+  "records/19-inflorescence-compactness-2023-scale.json",
+  "records/20-inflorescence-compactness-2023-variable.json"
+ ],
+ "source_files": [
+  "sources/key2023.json",
+  "sources/ibpgr1985.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}
