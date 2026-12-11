@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0240001-0000-4000-8000-000000000014",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-barnyard-millet-m024",
+ "local_code": "inflorescence-compactness-1983-method",
+ "label": "Inflorescence compactness (Echinochloa, IBPGR 1983) \u2014 method",
+ "definition": "Classify per printed Fig.2 (not reproduced) per descriptor 4.2.7.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0240000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 024 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.2.7 + Fig.2",
+  "source_release": "1983"
+ },
+ "scope": {
+  "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis"
+ },
+ "details": {
+  "procedure": "Classify per printed Fig.2 (not reproduced) per descriptor 4.2.7.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Figure-dependent ordinal."
+  ]
+ }
+}

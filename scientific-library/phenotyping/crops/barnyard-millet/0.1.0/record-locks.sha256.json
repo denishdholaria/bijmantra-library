@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-flowering-1983-trait.json": "fe78f24e3b32b7ed7fd07bc2203dad340dceb923ac90258a96dc5b612cced14e",
+    "records/02-days-to-flowering-1983-method.json": "a85038c2cbecebb4c565a0346a9c45fa60f95b2ec844dd48c9f3baddd7540608",
+    "records/03-days-to-flowering-1983-scale.json": "0fad94e818554110645fc8ce499aba05b051fb99f9bb43380d907881ce1c32ac",
+    "records/04-days-to-flowering-1983-variable.json": "3cbf839207bec0353e998cf467891fe9aaabdbeb8117b98185571acd2ff3a51a",
+    "records/05-plant-height-1983-trait.json": "91fe7c875a3ca03592f92e1d6eea46eeabdde12816b647929e0a8d9e8c793c39",
+    "records/06-plant-height-1983-method.json": "cd6be0b4410a2c3786fd1e2c125966e486b80e452f336cc22df3b4435bdcd3e8",
+    "records/07-plant-height-1983-scale.json": "c9fcb8e34b34aa101a627b7cf9739f34490db47e6ef5ad347d83cc85d4ce3869",
+    "records/08-plant-height-1983-variable.json": "b24b8b74e8f95b598f3864832f2f48b721d2f0fd98a79a3b6f10c0a70849964d",
+    "records/09-inflorescence-shape-1983-trait.json": "f00f22a37b673cdd21e7f71ded49670012b62774c495e2836b7b5984421d7328",
+    "records/10-inflorescence-shape-1983-method.json": "87337f64bc56ffb3e4818d6243f6915e8cd8f8d61d968f94e4d8aeb5dd714bb5",
+    "records/11-inflorescence-shape-1983-scale.json": "cfa00d2353f2b1b50726ac1c10416bf5a301c6d2e74aded83292e8fb816b1901",
+    "records/12-inflorescence-shape-1983-variable.json": "7e2d3dbf062d3caa18e233283eb135025a4825a8063882c64c61848422cc1ef1",
+    "records/13-inflorescence-compactness-1983-trait.json": "f2362141fdd63cd4267aedad9180c145aa10ec6ae8b698fa65ead42f8f9c3eb6",
+    "records/14-inflorescence-compactness-1983-method.json": "967d580d2a2d385d08f492cb875b37f1895a5dfa8e2d9bdac3efd8f27fa8f6b4",
+    "records/15-inflorescence-compactness-1983-scale.json": "7fc78f4e0b4b5513695a82b9520ded88169547f4c4edb1373e7e85d368f250c8",
+    "records/16-inflorescence-compactness-1983-variable.json": "a4c4615aac6262af1a2e1cb724cc5da411b9df074252fb64b52985bd69f53494"
+  }
+}
