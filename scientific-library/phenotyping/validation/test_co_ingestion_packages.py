@@ -46,6 +46,23 @@ class CoIngestionPackageTests(unittest.TestCase):
                 self.assertEqual(man["index"]["variables"], self.registry[code]["variables"], code)
                 self.assertEqual(man["index"].get("definition_conflicts", 0), 0, code)
 
+    def test_cross_taxon_candidates_cannot_be_mapped_directly(self):
+        # CO_348 Brassica napus is not the local Brassica juncea pack.
+        # Similar trait labels alone cannot establish same-species semantics.
+        brassica = load(
+            PHENO / "external-sources/brassica-co348/candidate-reconciliation.json"
+        )
+        self.assertEqual(brassica["co_code"], "CO_348")
+        self.assertEqual(brassica["pack"], "indian-mustard")
+        self.assertEqual(brassica["taxon_compatibility"], "cross_taxon_review_required")
+        self.assertFalse(brassica["exact_mapping_eligible"])
+        self.assertEqual(brassica["reviewed_equivalent_count"], 0)
+        self.assertEqual(len(brassica["candidates"]), 2)
+        for candidate in brassica["candidates"]:
+            self.assertEqual(candidate["candidate_scope"], "cross_taxon_review_only")
+            self.assertFalse(candidate["exact_mapping_eligible"])
+            self.assertEqual(candidate["verdict"], "label_similarity_only")
+
     def test_reconciliation_never_exact(self):
         for row in self.matrix["rows"]:
             pkg = PHENO / row["package_dir"].removeprefix("scientific-library/phenotyping/")

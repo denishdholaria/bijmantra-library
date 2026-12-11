@@ -1,6 +1,7 @@
 {
   "candidates": [
     {
+      "candidate_scope": "cross_taxon_review_only",
       "co_trait": {
         "trait_id": "CO_348:2000007",
         "trait_name": "Beginning of flowering time (BBCH 61)",
@@ -9,6 +10,7 @@
           "CO_348:1000008"
         ]
       },
+      "exact_mapping_eligible": false,
       "matched_tokens": [
         "flowering"
       ],
@@ -21,6 +23,7 @@
       "verdict": "label_similarity_only"
     },
     {
+      "candidate_scope": "cross_taxon_review_only",
       "co_trait": {
         "trait_id": "CO_348:2000013",
         "trait_name": "Beginning of pod maturity time (BBCH 81)",
@@ -29,6 +32,7 @@
           "CO_348:1000014"
         ]
       },
+      "exact_mapping_eligible": false,
       "matched_tokens": [
         "maturity"
       ],
@@ -44,12 +48,14 @@
   "co_code": "CO_348",
   "co_traits_considered": 149,
   "co_workbook_sha256": "31a5ed486492a1999a85e2b645f6060f923bcf079dd8ce8fb7d21e49b7d0002d",
+  "exact_mapping_eligible": false,
   "mission": "multi-crop-ontology-ingestion",
   "pack": "indian-mustard",
   "pack_traits_considered": 4,
   "phase": "D-reconciliation-candidates",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "taxon_compatibility": "cross_taxon_review_required",
   "taxon_warning": "CO_348 crops are Brassica/Brassica napus; pack is Brassica juncea (indian-mustard) -- candidates are cross-taxon review items only",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"
 }

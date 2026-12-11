@@ -192,7 +192,14 @@ def reconcile(code, reg_entry):
                  "co_traits_considered": len(co_traits), "candidates": candidates,
                  "verdict_basis": "token-candidate generation; all relationships remain candidates"})
     if code == "CO_348":
+        # Species differ: preserve comparison leads, but never present them
+        # as same-taxon ontology mappings solely because labels overlap.
         base["taxon_warning"] = "CO_348 crops are Brassica/Brassica napus; pack is Brassica juncea (indian-mustard) -- candidates are cross-taxon review items only"
+        base["taxon_compatibility"] = "cross_taxon_review_required"
+        base["exact_mapping_eligible"] = False
+        for candidate in candidates:
+            candidate["candidate_scope"] = "cross_taxon_review_only"
+            candidate["exact_mapping_eligible"] = False
     return base
 
 
