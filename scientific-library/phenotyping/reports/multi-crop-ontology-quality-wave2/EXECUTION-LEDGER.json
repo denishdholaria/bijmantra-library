@@ -74,6 +74,27 @@
       "phase": "K-quality-scoring",
       "status": "committed",
       "outcome": "38 ontologies scored on 11 evidence dimensions; CO_369 lowest (0.30), missing drift excluded not zeroed; scores are not approvals"
+    },
+    {
+      "phase": "L-consolidation",
+      "status": "committed",
+      "artifacts": [
+        "CONSOLIDATED-WAVE2-REPORT.md",
+        "SCIENTIFIC-REVIEW-BACKLOG-WAVE2.md",
+        "VALIDATION-REPORT.md",
+        "HANDOFF.md",
+        "COVERAGE-MATRIX.json (regenerated)"
+      ]
     }
-  ]
+  ],
+  "outcome": {
+    "workbooks_reassessed": 38,
+    "co369": "recovered_snapshot_v1.2_141vars",
+    "id_anomalies_resolved_authoritative": 96,
+    "upstream_resolved": 5,
+    "drift_compared": 31,
+    "candidates_deep_reviewed": 48,
+    "candidate_equivalent_pending_review": 6,
+    "approved": 0
+  }
 }
