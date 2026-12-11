@@ -1,0 +1,53 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000003",
+  "version": 2,
+  "kind": "scale",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "heading-gs55-scale",
+  "label": "Wheat 50% half-spike heading date / scale",
+  "definition": "Measurement scale for Wheat 50% half-spike heading date. Days after recorded emergence (DAE); CIMMYT Ch.14 p.73 convention 1 DAE = day of emergence, so studies must state their DAE offset explicitly and retain calendar/emergence dates. Value is the first-observed plot-event date expressed in DAE, not an individual-shoot stage.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001",
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 045 wheat phenology source verification",
+    "accessed_date": "2026-12-11",
+    "evidence_locator": "CIMMYT 'Physiological Breeding II' (2012 original; repository dataset v2.1, 2017) Ch.14 printed pp.72-74,76: p.72 assess every 2-3 days leading to the stage and 10 plants or 50/100 culms per plot, or one whole-plot observation; p.73 stage assigned at 50% of all culms after GS31, DAE presentation (1 DAE = emergence day); p.74 GS55 = half spike emerged on 50% of stems, GS59 = base emerged on 50% of spikes (full heading), whole-plot/same-observer or 50/100 culms; Table 14.1 p.76 GS55/GS59. UPOV TG/3/12 Rev. (2017-04-05 + 2022-10-25) s.8.3 printed p.22: GS55 1/2 inflorescence emerged, GS59 emergence completed (individual-stage descriptors; no population rule there).",
+    "source_release": "CIMMYT 2012 original guide (dataset v2.1, 2017); UPOV TG/3/12 Rev. 2017-04-05 + 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Plot-assigned event date in CIMMYT operationalisation; individual-shoot descriptor Zadoks GS55 (half spike emerged). Not GS59.",
+    "anatomy": "Eligible plot culms"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days after emergence (DAE), 1 DAE = emergence day per CIMMYT Ch.14 p.73; minimum 0 retained for compatibility, offset convention must be stated per study",
+      "minimum": 0
+    },
+    "unit": "days after emergence",
+    "semantics_mission045": {
+      "observation_level": "plot_assigned_event_date (distinct from individual-shoot growth-stage state)",
+      "individual_stage_descriptor": "Zadoks GS55: one shoot with 1/2 of head emerged (CIMMYT Table 14.1; UPOV s.8.3).",
+      "plot_assignment_rule": "CIMMYT Ch.14 p.73-74: plot stage assigned when 50% of all culms are at the stage (after GS31); GS55 event = half-emerged spikes on 50% of stems.",
+      "distinct_from": [
+        "GS59 full heading (base of spike emerged on 50% of spikes)",
+        "GS61 anthesis (different biological event)"
+      ],
+      "time_origin": "days after emergence (DAE); CIMMYT p.73: 1 DAE is the day of emergence; calendar date and emergence date retained",
+      "numerator_denominator": "all culms (stems) in plot after GS31; or assessed subset of 50/100 culms if counting method used -- method used must be recorded",
+      "mission045_evidence_class": "verified_original (CIMMYT Ch.14 directly inspected 2026-12-11); UPOV s.8.3 corroborates individual descriptors only"
+    }
+  },
+  "predecessor": {
+    "id": "6e400000-0000-4000-8000-000000000003",
+    "version": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000007",
+  "version": 2,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "anthesis-gs61-method",
+  "label": "Wheat onset of anthesis date (GS61) / method",
+  "definition": "Repeated plot visits every 2-3 days as anthesis approaches: count spikes with at least one visibly extruded anther and all eligible spikes (CIMMYT Ch.14). Under extreme drought anthesis may occur before spike emergence (flag sheath may need opening / retrospective dating) and under heat anthers may not extrude -- flag, do not substitute heading or GS65 (Ch.14 pp.72,77).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001",
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 045 wheat phenology source verification",
+    "accessed_date": "2026-12-11",
+    "evidence_locator": "CIMMYT 'Physiological Breeding II' (2012 original; repository dataset v2.1, 2017) Ch.14 printed pp.72-74,76-77: p.72 assess every 2-3 days leading to the stage; p.73 50% plot-assignment rule and DAE presentation; p.74 GS61 = date 50% of spikes extruded >=1 anther (first from mid-spike florets), GS65 = 50% of spikes extruded 50% of anthers, anthesis ~3-5 days per spike; Table 14.1 p.76 GS61 start of flowering, GS65 half complete; p.77 drought/heat troubleshooting. UPOV TG/3/12 Rev. (2017-04-05 + 2022-10-25) s.8.3 printed p.22: GS60 beginning of anthesis [sic], GS65 anthesis half-way (individual-stage descriptors; numbering differs from CIMMYT GS61).",
+    "source_release": "CIMMYT 2012 original guide (dataset v2.1, 2017); UPOV TG/3/12 Rev. 2017-04-05 + 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Plot-assigned event date in CIMMYT operationalisation; individual-shoot descriptor Zadoks GS61 start of flowering (UPOV lists beginning of anthesis at GS60). Not GS65.",
+    "anatomy": "Eligible plot spikes"
+  },
+  "details": {
+    "procedure": "At each visit (every 2-3 days) count spikes with >=1 extruded anther and eligible spikes; record date, observer and counts. Event date is the first visit at >=50% positive. Whole-plot or 50/100-culm assessment follows the general Ch.14 sampling advice (p.72).",
+    "sampling_unit": "Eligible plot spikes",
+    "instruments": [
+      "plot field tally sheet"
+    ],
+    "assumptions": [
+      "Source defines the denominator as spikes; eligibility of sterile/spikeless culms in that denominator is not specified and remains a per-study decision to be recorded.",
+      "Drought (anthesis in boot) and heat (no anther extrusion) exceptions are source-stated troubleshooting cases; handling must be flagged per study.",
+      "Interval censoring: recorded value is a first-observed date at 2-3 day visits, not the exact crossing instant (derived interpretation)."
+    ],
+    "semantics_mission045": {
+      "observation_level": "plot_assigned_event_date (distinct from individual-shoot growth-stage state)",
+      "individual_stage_descriptor": "Individual GS61: start of flowering on a shoot (CIMMYT Table 14.1); UPOV s.8.3 lists beginning of anthesis at GS60, anthesis half-way GS65.",
+      "plot_assignment_rule": "CIMMYT Ch.14 p.74: GS61 start of anthesis is defined as the date 50% of spikes have extruded at least one anther; p.73 general 50% plot-assignment rule.",
+      "distinct_from": [
+        "GS65 mid-anthesis (50% of spikes extruded 50% of anthers)",
+        "GS55 heading (spike emergence, different biological event)",
+        "UPOV GS60 numbering (same words, different code -- do not merge codes)"
+      ],
+      "time_origin": "days after emergence (DAE); CIMMYT p.73: 1 DAE is the day of emergence; calendar date and emergence date retained",
+      "numerator_denominator": "spikes (source wording, p.74); whole-plot or 50/100-culm sampling per general Ch.14 advice (p.72); eligibility rules must be recorded per study",
+      "mission045_evidence_class": "verified_original (CIMMYT Ch.14 directly inspected 2026-12-11); UPOV s.8.3 corroborates individual descriptors only"
+    }
+  },
+  "predecessor": {
+    "id": "6e400000-0000-4000-8000-000000000007",
+    "version": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000009",
+  "version": 2,
+  "kind": "variable",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "anthesis-gs61-variable",
+  "label": "Wheat onset of anthesis date (GS61) / variable",
+  "definition": "The wheat observation variable for Wheat onset of anthesis date (GS61): Plot-level beginning-of-anthesis event (days after emergence, DAE): first observed date on which at least 50% of spikes have extruded at least one anther (anthers first appear from florets in the middle of the spike). Individual-shoot GS61 describes start of flowering on one shoot; this record is the separate plot-assigned date. Distinct from GS65 mid-anthesis (50% of spikes have extruded 50% of their anthers). Note UPOV s.8.3 numbering: beginning of anthesis at GS60, so GS61 in this record follows CIMMYT/Zadoks-table usage and must not be read as UPOV GS61. Calendar date, emergence date, numerator and denominator must be retained.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001",
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 045 wheat phenology source verification",
+    "accessed_date": "2026-12-11",
+    "evidence_locator": "CIMMYT 'Physiological Breeding II' (2012 original; repository dataset v2.1, 2017) Ch.14 printed pp.72-74,76-77: p.72 assess every 2-3 days leading to the stage; p.73 50% plot-assignment rule and DAE presentation; p.74 GS61 = date 50% of spikes extruded >=1 anther (first from mid-spike florets), GS65 = 50% of spikes extruded 50% of anthers, anthesis ~3-5 days per spike; Table 14.1 p.76 GS61 start of flowering, GS65 half complete; p.77 drought/heat troubleshooting. UPOV TG/3/12 Rev. (2017-04-05 + 2022-10-25) s.8.3 printed p.22: GS60 beginning of anthesis [sic], GS65 anthesis half-way (individual-stage descriptors; numbering differs from CIMMYT GS61).",
+    "source_release": "CIMMYT 2012 original guide (dataset v2.1, 2017); UPOV TG/3/12 Rev. 2017-04-05 + 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "Plot-assigned event date in CIMMYT operationalisation; individual-shoot descriptor Zadoks GS61 start of flowering (UPOV lists beginning of anthesis at GS60). Not GS65.",
+    "anatomy": "Eligible plot spikes"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "6e400000-0000-4000-8000-000000000006",
+      "version": 2
+    },
+    "method_ref": {
+      "id": "6e400000-0000-4000-8000-000000000007",
+      "version": 2
+    },
+    "scale_ref": {
+      "id": "6e400000-0000-4000-8000-000000000008",
+      "version": 2
+    },
+    "semantics_mission045": {
+      "observation_level": "plot_assigned_event_date (distinct from individual-shoot growth-stage state)",
+      "individual_stage_descriptor": "Individual GS61: start of flowering on a shoot (CIMMYT Table 14.1); UPOV s.8.3 lists beginning of anthesis at GS60, anthesis half-way GS65.",
+      "plot_assignment_rule": "CIMMYT Ch.14 p.74: GS61 start of anthesis is defined as the date 50% of spikes have extruded at least one anther; p.73 general 50% plot-assignment rule.",
+      "distinct_from": [
+        "GS65 mid-anthesis (50% of spikes extruded 50% of anthers)",
+        "GS55 heading (spike emergence, different biological event)",
+        "UPOV GS60 numbering (same words, different code -- do not merge codes)"
+      ],
+      "time_origin": "days after emergence (DAE); CIMMYT p.73: 1 DAE is the day of emergence; calendar date and emergence date retained",
+      "numerator_denominator": "spikes (source wording, p.74); whole-plot or 50/100-culm sampling per general Ch.14 advice (p.72); eligibility rules must be recorded per study",
+      "mission045_evidence_class": "verified_original (CIMMYT Ch.14 directly inspected 2026-12-11); UPOV s.8.3 corroborates individual descriptors only"
+    }
+  },
+  "predecessor": {
+    "id": "6e400000-0000-4000-8000-000000000009",
+    "version": 1
+  }
+}
