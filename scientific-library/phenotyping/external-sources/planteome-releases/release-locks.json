@@ -1,0 +1,79 @@
+{
+  "schema": "bijmantra.planteome_release_locks.v1",
+  "mission": "PLANT-002",
+  "observed_utc_date": "2026-12-11",
+  "sources": [
+    {
+      "ontology": "PO",
+      "ontology_id": "po",
+      "repository": "Planteome/plant-ontology",
+      "release_url": "https://github.com/Planteome/plant-ontology/releases/tag/v2026-01-09",
+      "tag": "v2026-01-09",
+      "commit_sha1": "fb1d146b95d6bfe141992d6a219b891fdef2dc54",
+      "filename": "po.obo",
+      "data_version": "releases/2026-01-09",
+      "size_bytes": 1338438,
+      "git_blob_sha1": "fc73999e17671cc66af980e9c47f25520a6d0b33",
+      "sha256": "d90949737a9925bdb775ba7dd4a9521cb63ca4acd40211e4c7661655f379f4c9",
+      "rights_evidence": "repository_LICENSE_and_ontology_header",
+      "rights_status": "review_pending_item_level",
+      "status": "reference_source_not_approved"
+    },
+    {
+      "ontology": "TO",
+      "ontology_id": "to",
+      "repository": "Planteome/plant-trait-ontology",
+      "release_url": "https://github.com/Planteome/plant-trait-ontology/releases/tag/v2026-01-14",
+      "tag": "v2026-01-14",
+      "commit_sha1": "bfaf67ed28d7021f4be9619162f309529c64e9c0",
+      "filename": "to.obo",
+      "data_version": "releases/2026-01-14",
+      "size_bytes": 946875,
+      "git_blob_sha1": "a1d9edbfb3ef43dc8dbdb2677a4539b397af2c54",
+      "sha256": "e8c8ca6304cf51118605d356a02ec13213f205f5df747bc022df17c23ce8137a",
+      "rights_evidence": "repository_LICENSE_and_ontology_header",
+      "rights_status": "review_pending_item_level",
+      "status": "reference_source_not_approved"
+    },
+    {
+      "ontology": "PECO",
+      "ontology_id": "peco",
+      "repository": "Planteome/plant-experimental-conditions-ontology",
+      "release_url": "https://github.com/Planteome/plant-experimental-conditions-ontology/releases/tag/v2025-12-02",
+      "tag": "v2025-12-02",
+      "commit_sha1": "9a3d3715d5bbe53ea50fb74cb06b79822d236725",
+      "filename": "peco.obo",
+      "data_version": "releases/2025-12-02",
+      "size_bytes": 422850,
+      "git_blob_sha1": "5b60e8c17fb04263401f8953b6e06302ef92ca96",
+      "sha256": "ec5d762eeeb5a5ab04a52fb696ef5fb1ab16fbeb791ecee3e6e822777962d20d",
+      "rights_evidence": "repository_LICENSE",
+      "rights_status": "review_pending_item_level",
+      "status": "reference_source_not_approved"
+    },
+    {
+      "ontology": "PSO",
+      "ontology_id": "pso",
+      "repository": "Planteome/plant-stress-ontology",
+      "release_url": "https://github.com/Planteome/plant-stress-ontology/releases/tag/v2026-01-08",
+      "tag": "v2026-01-08",
+      "commit_sha1": "acb79f0447e35a77d9ecc888dd5bed5dd73e750e",
+      "filename": "pso.obo",
+      "data_version": "releases/2026-01-08",
+      "size_bytes": 1957904,
+      "git_blob_sha1": "6f8d57cbf88907b94febc871dff125eab3921ff6",
+      "sha256": "80310c24bc728143212c66ebd0a454740a5636c76040118edd7b259fef1847f0",
+      "rights_evidence": "ontology_header_only_repo_LICENSE_absent",
+      "rights_status": "review_pending_item_level",
+      "status": "reference_source_not_approved"
+    }
+  ],
+  "policy": {
+    "content_embedded_in_git": false,
+    "source_redistribution_authorised": false,
+    "scientific_equivalence_approved": false,
+    "publication_approved": false,
+    "external_ontology_import_rights_verified": false,
+    "source_licence_policy": "review individual artefacts; independent rights and ontology curator approvals required"
+  }
+}
