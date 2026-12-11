@@ -1,0 +1,3610 @@
+{
+  "mission": "wave2-batch-I",
+  "method": "distinct-scale scan of supplied workbooks (read-only)",
+  "conversion_policy": "no automatic 0-1<->0-100 or unit conversion; equal numbers != equal measurements",
+  "per_code": {
+    "CO_320": {
+      "scales": 401,
+      "classes": {
+        "Nominal": 63,
+        "Ordinal": 152,
+        "Numerical": 181,
+        "Duration": 2,
+        "Date": 3
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 181,
+      "trait_scale_class_conflicts": {
+        "Caryopsis length | Caryopsis length measurement": [
+          [
+            "Numerical",
+            "CO_320:0000432"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000431"
+          ]
+        ],
+        "Caryopsis width | Caryopsis width measurement": [
+          [
+            "Numerical",
+            "CO_320:0000945"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000946"
+          ]
+        ],
+        "Culm diameter - 1st internode | Average culm diameter - cultivated species": [
+          [
+            "Nominal",
+            "CO_320:0000232"
+          ],
+          [
+            "Numerical",
+            "CO_320:0000417"
+          ]
+        ],
+        "Culm diameter - 1st internode | Average culm diameter - wild species": [
+          [
+            "Nominal",
+            "CO_320:0000955"
+          ],
+          [
+            "Numerical",
+            "CO_320:0000956"
+          ]
+        ],
+        "Culm internode anthocyanin | Culm internode anthocyanin examination": [
+          [
+            "Nominal",
+            "CO_320:0000279"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000903"
+          ]
+        ],
+        "Culm length | Average culm length": [
+          [
+            "Numerical",
+            "CO_320:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000230"
+          ]
+        ],
+        "Gel consistency | Gel consistency lab measurement": [
+          [
+            "Numerical",
+            "CO_320:0000456"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000245"
+          ]
+        ],
+        "Glume opening | Glume opening angle": [
+          [
+            "Numerical",
+            "CO_320:0000947"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000948"
+          ]
+        ],
+        "Grain length | Average grain length": [
+          [
+            "Numerical",
+            "CO_320:0000305"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000460"
+          ]
+        ],
+        "Panicle length | Average panicle length - mature": [
+          [
+            "Numerical",
+            "CO_320:0000243"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000242"
+          ],
+          [
+            "Ordinal",
+            "CO_320:0000899"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 18
+    },
+    "CO_321": {
+      "scales": 139,
+      "classes": {
+        "Numerical": 64,
+        "Nominal": 9,
+        "Ordinal": 56,
+        "Text": 5,
+        "Duration": 3,
+        "Date": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 64,
+      "trait_scale_class_conflicts": {
+        "Anther extrusion | AnthExt Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0001018"
+          ]
+        ],
+        "Aphid damage | AphDmg Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000457"
+          ]
+        ],
+        "Barley Helminthosporium leaf stripe incidence | HgramInc Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000446"
+          ],
+          [
+            "Text",
+            "CO_321:0000727"
+          ]
+        ],
+        "Barley yellow dwarf incidence | BYDInc Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000446"
+          ],
+          [
+            "Text",
+            "CO_321:0000727"
+          ]
+        ],
+        "Bird damage | BirdDmg Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000457"
+          ]
+        ],
+        "Black point incidence | BlkPtInc Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000446"
+          ]
+        ],
+        "Cold tolerance | ColdTol Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000464"
+          ]
+        ],
+        "Drought tolerance | DroughtTol Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000464"
+          ]
+        ],
+        "Frost damage | FrostDmg Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000449"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000457"
+          ],
+          [
+            "Ordinal",
+            "CO_321:0000465"
+          ],
+          [
+            "Text",
+            "CO_321:0000794"
+          ]
+        ],
+        "Fusarium graminearum incidence | FgramInc Estimation": [
+          [
+            "Numerical",
+            "CO_321:0000410"
+          ],
+          [
+            "Text",
+            "CO_321:0000727"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 35
+    },
+    "CO_322": {
+      "scales": 85,
+      "classes": {
+        "Nominal": 12,
+        "Ordinal": 28,
+        "Numerical": 42,
+        "Date": 1,
+        "Duration": 1,
+        "Text": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 42,
+      "trait_scale_class_conflicts": {
+        "Aspergillus flavus ear rot severity | AflavERSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Aspergillus ear rot severity | AspERSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Common smut severity | CSmutSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000477"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Fusarium graminearum ear rot severity | FgramERSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Fusarium moniliforme ear rot severity | FmonERSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Fusarium ear rot severity | FusERSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Penicillium ear rot severity | PERSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Stenocarpella ear rot severity | SmaySev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Bacterial leaf stripe severity | BCLSSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ],
+        "Banded leaf and sheath blight severity | BLSBSev - Estimation": [
+          [
+            "Numerical",
+            "CO_322:0000350"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000234"
+          ],
+          [
+            "Ordinal",
+            "CO_322:0000981"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 31
+    },
+    "CO_323": {
+      "scales": 63,
+      "classes": {
+        "Numerical": 23,
+        "Ordinal": 26,
+        "Nominal": 12,
+        "Text": 1,
+        "Date": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 23,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_324": {
+      "scales": 91,
+      "classes": {
+        "Ordinal": 30,
+        "Numerical": 39,
+        "Nominal": 19,
+        "Duration": 1,
+        "Date": 1,
+        "Time": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 39,
+      "trait_scale_class_conflicts": {
+        "Panicle exertion | Panicle exertion - Measurement": [
+          [
+            "Numerical",
+            "CO_324:0000090"
+          ],
+          [
+            "Ordinal",
+            "CO_324:0000617"
+          ]
+        ],
+        "Flag leaf ligulation time | Flag leaf ligulation - date estimation": [
+          [
+            "Date",
+            "CO_324:0000629"
+          ],
+          [
+            "Numerical",
+            "CO_324:0000087"
+          ]
+        ],
+        "Flowering time | Flowering date - Estimation": [
+          [
+            "Date",
+            "CO_324:0000629"
+          ],
+          [
+            "Numerical",
+            "CO_324:0000087"
+          ]
+        ],
+        "Heading time | Heading date - Estimation": [
+          [
+            "Date",
+            "CO_324:0000629"
+          ],
+          [
+            "Numerical",
+            "CO_324:0000087"
+          ]
+        ],
+        "Harvest time | Harvest date - Measurement": [
+          [
+            "Date",
+            "CO_324:0000629"
+          ],
+          [
+            "Numerical",
+            "CO_324:0000087"
+          ]
+        ],
+        "Maturity time | Maturity date - Estimation": [
+          [
+            "Date",
+            "CO_324:0000629"
+          ],
+          [
+            "Numerical",
+            "CO_324:0000087"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 6
+    },
+    "CO_325": {
+      "scales": 165,
+      "classes": {
+        "Nominal": 63,
+        "Numerical": 55,
+        "Ordinal": 25,
+        "Other/Photo": 1,
+        "Date": 3,
+        "Duration": 1,
+        "Text": 17
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 55,
+      "trait_scale_class_conflicts": {
+        "Black leaf streak disease severity | Black leaf streak disease severity - estimation": [
+          [
+            "Nominal",
+            "CO_325:0100093"
+          ],
+          [
+            "Nominal",
+            "CO_325:0100094"
+          ],
+          [
+            "Nominal",
+            "CO_325:0100095"
+          ],
+          [
+            "Nominal",
+            "CO_325:0100096"
+          ],
+          [
+            "Numerical",
+            "CO_325:0000080"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 1
+    },
+    "CO_326": {
+      "scales": 51,
+      "classes": {
+        "Numerical": 19,
+        "Nominal": 24,
+        "Ordinal": 5,
+        "Date": 1,
+        "Text": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 19,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_327": {
+      "scales": 50,
+      "classes": {
+        "Date": 7,
+        "Numerical": 31,
+        "Ordinal": 10,
+        "Nominal": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 31,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_330": {
+      "scales": 184,
+      "classes": {
+        "Ordinal": 86,
+        "Numerical": 43,
+        "Nominal": 55
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 43,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_331": {
+      "scales": 207,
+      "classes": {
+        "Ordinal": 155,
+        "Nominal": 28,
+        "Numerical": 24
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 1,
+      "inverted_limits": [],
+      "numeric_without_limits": 8,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_333": {
+      "scales": 110,
+      "classes": {
+        "Numerical": 22,
+        "Ordinal": 78,
+        "Nominal": 7,
+        "Duration": 2,
+        "Time": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 22,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_334": {
+      "scales": 316,
+      "classes": {
+        "Numerical": 126,
+        "Ordinal": 132,
+        "Nominal": 48,
+        "Duration": 5,
+        "Date": 1,
+        "Scales": 4
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 126,
+      "trait_scale_class_conflicts": {
+        "Flowering | Visual Observation:flowering_method": [
+          [
+            "Nominal",
+            "CO_334:0100513"
+          ],
+          [
+            "Ordinal",
+            "CO_334:0100640"
+          ]
+        ],
+        "Boiled root bitterness after taste | Bitterness after taste method": [
+          [
+            "Nominal",
+            "CO_334:0103015"
+          ],
+          [
+            "Ordinal",
+            "CO_334:0103034"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 2
+    },
+    "CO_335": {
+      "scales": 99,
+      "classes": {
+        "Numerical": 45,
+        "Nominal": 19,
+        "Ordinal": 33,
+        "Rank": 1,
+        "Date": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 45,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_336": {
+      "scales": 86,
+      "classes": {
+        "Nominal": 13,
+        "Numerical": 47,
+        "Ordinal": 20,
+        "Duration": 5,
+        "Date": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 24,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_337": {
+      "scales": 89,
+      "classes": {
+        "Numerical": 33,
+        "Ordinal": 40,
+        "Nominal": 13,
+        "Duration": 1,
+        "Text": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 33,
+      "trait_scale_class_conflicts": {
+        "Peg pigmentation | Peg pigmentation - Method": [
+          [
+            "Ordinal",
+            "CO_337:0000280"
+          ],
+          [
+            "Text",
+            "CO_337:0000101"
+          ]
+        ],
+        "Seed color | Seed color - Method": [
+          [
+            "Nominal",
+            "CO_337:0000117"
+          ],
+          [
+            "Ordinal",
+            "CO_337:0000758"
+          ]
+        ],
+        "Stem pigmentation | Stem pigmentation - Method": [
+          [
+            "Nominal",
+            "CO_337:0000283"
+          ],
+          [
+            "Text",
+            "CO_337:0000099"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 3
+    },
+    "CO_338": {
+      "scales": 84,
+      "classes": {
+        "Nominal": 9,
+        "Numerical": 58,
+        "Ordinal": 13,
+        "Duration": 2,
+        "": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 58,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_339": {
+      "scales": 65,
+      "classes": {
+        "Nominal": 17,
+        "Numerical": 40,
+        "Ordinal": 7,
+        "Duration": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 40,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_340": {
+      "scales": 194,
+      "classes": {
+        "Numerical": 99,
+        "Ordinal": 44,
+        "Nominal": 29,
+        "": 13,
+        "Date": 4,
+        "Duration": 5
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 99,
+      "trait_scale_class_conflicts": {
+        "DYSTRGEM | No method name found": [
+          [
+            "Date",
+            "CO_340:0000805"
+          ],
+          [
+            "Numerical",
+            "CO_340:0000538"
+          ]
+        ],
+        "ALPERPLT | No method name found": [
+          [
+            "",
+            "CO_340:0000634"
+          ],
+          [
+            "Numerical",
+            "CO_340:0000801"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 2
+    },
+    "CO_341": {
+      "scales": 30,
+      "classes": {
+        "Numerical": 14,
+        "Nominal": 10,
+        "Ordinal": 5,
+        "Duration": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 14,
+      "trait_scale_class_conflicts": {
+        "Plant Fertility | Fertility fertility assessment - Method": [
+          [
+            "Nominal",
+            "CO_341:0000149"
+          ],
+          [
+            "Numerical",
+            "CO_341:0000059"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 1
+    },
+    "CO_343": {
+      "scales": 79,
+      "classes": {
+        "Numerical": 31,
+        "Date": 1,
+        "Nominal": 13,
+        "Ordinal": 33,
+        "Duration": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 27,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_345": {
+      "scales": 32,
+      "classes": {
+        "Numerical": 16,
+        "Ordinal": 12,
+        "Nominal": 3,
+        "Date": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 16,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_346": {
+      "scales": 53,
+      "classes": {
+        "Ordinal": 23,
+        "Numerical": 17,
+        "Nominal": 11,
+        "Date": 1,
+        "Duration": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 17,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_347": {
+      "scales": 32,
+      "classes": {
+        "Ordinal": 8,
+        "Numerical": 17,
+        "Nominal": 6,
+        "Date": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 17,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_348": {
+      "scales": 28,
+      "classes": {
+        "Numerical": 18,
+        "Ordinal": 7,
+        "Time": 1,
+        "Text": 1,
+        "Boolean": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 18,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_350": {
+      "scales": 71,
+      "classes": {
+        "Numerical": 44,
+        "Ordinal": 21,
+        "Nominal": 4,
+        "Date": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 37,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_356": {
+      "scales": 18,
+      "classes": {
+        "Duration": 2,
+        "Numerical": 3,
+        "Nominal": 13
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 3,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_357": {
+      "scales": 133,
+      "classes": {
+        "Nominal": 76,
+        "Numerical": 50,
+        "": 2,
+        "Date": 2,
+        "Duration": 1,
+        "Text": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 50,
+      "trait_scale_class_conflicts": {
+        "Harvest | Visual assessment": [
+          [
+            "Numerical",
+            "CO_357:3000123"
+          ],
+          [
+            "Text",
+            "CO_357:3000002"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 1
+    },
+    "CO_358": {
+      "scales": 186,
+      "classes": {
+        "Numerical": 52,
+        "Nominal": 71,
+        "Ordinal": 52,
+        "Code": 2,
+        "Text": 8,
+        "Duration": 1
+      },
+      "percent_0_1": 1,
+      "percent_0_100": 1,
+      "inverted_limits": [],
+      "numeric_without_limits": 0,
+      "trait_scale_class_conflicts": {
+        "Boll size | BS - Estimantion": [
+          [
+            "Nominal",
+            "CO_358:0000123"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0000126"
+          ]
+        ],
+        "Trichome density on leaf | DTL - Estimation": [
+          [
+            "Numerical",
+            "CO_358:0000073"
+          ],
+          [
+            "Numerical",
+            "CO_358:0001050"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0000208"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0000220"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0001040"
+          ]
+        ],
+        "Trichome density on stem | DTS - Estimation": [
+          [
+            "Numerical",
+            "CO_358:0000073"
+          ],
+          [
+            "Numerical",
+            "CO_358:0001046"
+          ],
+          [
+            "Numerical",
+            "CO_358:0001051"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0000285"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0001041"
+          ]
+        ],
+        "Leaf size | LFSZ - Estimation": [
+          [
+            "Nominal",
+            "CO_358:0000303"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0001029"
+          ]
+        ],
+        "Photoperiod | FLWSC - Estimation": [
+          [
+            "Nominal",
+            "CO_358:0001006"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0000326"
+          ],
+          [
+            "Ordinal",
+            "CO_358:0000329"
+          ]
+        ],
+        "Leaf nectaries | LFNEC - Estimation": [
+          [
+            "Code",
+            "CO_358:0000457"
+          ],
+          [
+            "Nominal",
+            "CO_358:0000464"
+          ]
+        ],
+        "Plot plant stand | PlotStd - Estimation": [
+          [
+            "Ordinal",
+            "CO_358:0001012"
+          ],
+          [
+            "Text",
+            "CO_358:0000461"
+          ]
+        ],
+        "Productiveness | PRODUCT - Estimation": [
+          [
+            "Ordinal",
+            "CO_358:0001009"
+          ],
+          [
+            "Text",
+            "CO_358:0000468"
+          ]
+        ],
+        "Leaf shape | LFSP - Estimation": [
+          [
+            "Nominal",
+            "CO_358:0000471"
+          ],
+          [
+            "Nominal",
+            "CO_358:0000480"
+          ],
+          [
+            "Nominal",
+            "CO_358:0000483"
+          ],
+          [
+            "Nominal",
+            "CO_358:0001047"
+          ],
+          [
+            "Text",
+            "CO_358:0000505"
+          ]
+        ],
+        "Fiber spin consistency index | FSCI - Measurement": [
+          [
+            "Numerical",
+            "CO_358:0001058"
+          ],
+          [
+            "Text",
+            "CO_358:0000066"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 16
+    },
+    "CO_359": {
+      "scales": 132,
+      "classes": {
+        "Ordinal": 30,
+        "Nominal": 40,
+        "Numerical": 40,
+        "": 20,
+        "Time": 1,
+        "Duration": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 40,
+      "trait_scale_class_conflicts": {
+        "Salinity tolerance | Salinity tolerance class": [
+          [
+            "Nominal",
+            "CO_359:0000101"
+          ],
+          [
+            "Ordinal",
+            "CO_359:0000114"
+          ]
+        ],
+        "Leaf pubescence | Leaf pubescence class": [
+          [
+            "Nominal",
+            "CO_359:0000653"
+          ],
+          [
+            "Ordinal",
+            "CO_359:0000933"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 2
+    },
+    "CO_360": {
+      "scales": 18,
+      "classes": {
+        "Numerical": 16,
+        "Ordinal": 1,
+        "Nominal": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 16,
+      "trait_scale_class_conflicts": {
+        "Maturity | Maturity - Estimation": [
+          [
+            "Numerical",
+            "CO_360:0000186"
+          ],
+          [
+            "Ordinal",
+            "CO_360:0000038"
+          ]
+        ]
+      },
+      "trait_scale_class_conflict_count": 1
+    },
+    "CO_365": {
+      "scales": 43,
+      "classes": {
+        "Numerical": 22,
+        "Ordinal": 13,
+        "Date": 1,
+        "Duration": 1,
+        "Nominal": 6
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 22,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_366": {
+      "scales": 53,
+      "classes": {
+        "Numerical": 30,
+        "Ordinal": 4,
+        "Nominal": 15,
+        "Date": 1,
+        "Duration": 1,
+        "Text": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 30,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_367": {
+      "scales": 27,
+      "classes": {
+        "Ordinal": 13,
+        "Numerical": 7,
+        "Nominal": 7
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 7,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_369": {
+      "empty": true
+    },
+    "CO_370": {
+      "scales": 11,
+      "classes": {
+        "Numerical": 8,
+        "Interval": 1,
+        "Ordinal": 2
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 8,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_371": {
+      "scales": 64,
+      "classes": {
+        "duration": 3,
+        "numerical": 22,
+        "nominal": 5,
+        "ordinal": 32,
+        "date": 1,
+        "count": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 22,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_372": {
+      "scales": 89,
+      "classes": {
+        "Numerical": 29,
+        "Ordinal": 54,
+        "Text": 2,
+        "Date": 3,
+        "Nominal": 1
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 29,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    },
+    "CO_374": {
+      "scales": 11,
+      "classes": {
+        "Ordinal": 2,
+        "Date": 1,
+        "Duration": 1,
+        "Numerical": 7
+      },
+      "percent_0_1": 0,
+      "percent_0_100": 0,
+      "inverted_limits": [],
+      "numeric_without_limits": 7,
+      "trait_scale_class_conflicts": {},
+      "trait_scale_class_conflict_count": 0
+    }
+  },
+  "suspicious": [
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Caryopsis length | Caryopsis length measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000432"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000431"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Caryopsis width | Caryopsis width measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000945"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000946"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Culm diameter - 1st internode | Average culm diameter - cultivated species",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_320:0000232"
+        ],
+        [
+          "Numerical",
+          "CO_320:0000417"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Culm diameter - 1st internode | Average culm diameter - wild species",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_320:0000955"
+        ],
+        [
+          "Numerical",
+          "CO_320:0000956"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Culm internode anthocyanin | Culm internode anthocyanin examination",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_320:0000279"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000903"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Culm length | Average culm length",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000230"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Gel consistency | Gel consistency lab measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000456"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000245"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Glume opening | Glume opening angle",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000947"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000948"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Grain length | Average grain length",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000305"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000460"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Panicle length | Average panicle length - mature",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000243"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000242"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000899"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Seedling height | Average seedling height",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000233"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000228"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Spikelet sterility | Spikelet sterility calculation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0001340"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0001288"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Sterile lemma length | Average sterile lemma length - shorter",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000223"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000224"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Tiller number per plant | Average - Tiller number per plant",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0001384"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000315"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaf length | Average leaf length",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000267"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000268"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaf width | Average leaf width",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000897"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000269"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaffolder damage | Leaffolder adjusted injury rating",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_320:0000979"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000980"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_320",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maturity | Maturity days after seeding",
+      "severity": "medium",
+      "detail": [
+        [
+          "Duration",
+          "CO_320:0000446"
+        ],
+        [
+          "Ordinal",
+          "CO_320:0000916"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Anther extrusion | AnthExt Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0001018"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Aphid damage | AphDmg Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Barley Helminthosporium leaf stripe incidence | HgramInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000446"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Barley yellow dwarf incidence | BYDInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000446"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Bird damage | BirdDmg Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Black point incidence | BlkPtInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000446"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Cold tolerance | ColdTol Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000464"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Drought tolerance | DroughtTol Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000464"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Frost damage | FrostDmg Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000449"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000465"
+        ],
+        [
+          "Text",
+          "CO_321:0000794"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium graminearum incidence | FgramInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium head blight spike incidence | FHBSpkInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium leaf blotch incidence | FnivLBInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Insect damage | InsectDmg Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Lodging incidence | Lodg Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000446"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000465"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000807"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Loose smut incidence | UtritInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000465"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Plant vegetative period | VgP Computation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Duration",
+          "CO_321:0000434"
+        ],
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Powdery mildew incidence | EgramInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000465"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000782"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000788"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Reproductive period | RepP Computation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Duration",
+          "CO_321:0000434"
+        ],
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Septoria blotch severity | SepSpSev Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Septoria nodorum blotch incidence | SnodoInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Septoria tritici blotch incidence | StritInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Spot blotch incidence | HsatiLInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Take all incidence | GgtriInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Tan spot incidence | TanSpotInc Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Text",
+          "CO_321:0000727"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Winter kill damage | WKill Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_321:0000410"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000449"
+        ],
+        [
+          "Ordinal",
+          "CO_321:0000457"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Grain appearance | GApp Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000824"
+        ],
+        [
+          "Text",
+          "CO_321:0000825"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Barley scald severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium graminearum severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium leaf blotch severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Helminthosporium species severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Powdery mildew severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Septoria blotch severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Septoria tritici blotch severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Spot blotch severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_321",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Tan spot severity | Double digit Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_321:0000470"
+        ],
+        [
+          "Text",
+          "CO_321:0000728"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Aspergillus flavus ear rot severity | AflavERSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Aspergillus ear rot severity | AspERSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Common smut severity | CSmutSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000477"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium graminearum ear rot severity | FgramERSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium moniliforme ear rot severity | FmonERSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium ear rot severity | FusERSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Penicillium ear rot severity | PERSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Stenocarpella ear rot severity | SmaySev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Bacterial leaf stripe severity | BCLSSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Banded leaf and sheath blight severity | BLSBSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maydis leaf blight severity | BmaySev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Brown spot severity | BwSpotSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Curvularia leaf spot severity | CLSSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Common rust severity | CRustSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Downy mildew severity | DMSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Turcicum leaf blight severity | EturcSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Gray leaf spot severity | GLSSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Phaeosphaeria leaf spot severity | PLSSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Polysora rust severity | PpolySev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Rust severity | RustSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Senescence | Sen - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000320"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Tropical rust severity | TRustSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Tar spot complex severity | TSCSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maize bushy stunt severity | CSCMSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Corn stunt spiroplasma severity | CSSSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Sorghum downy mildew severity | DMSSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fusarium moniliforme stalk rot severity | FmonSRSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fungal disease presence | FungDis - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_322:0000504"
+        ],
+        [
+          "Text",
+          "CO_322:0000845"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Head smut severity | HSmutSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maize lethal necrosis severity | MLNSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_322",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maize streak virus severity | MSVSev - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_322:0000350"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000234"
+        ],
+        [
+          "Ordinal",
+          "CO_322:0000981"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_324",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Panicle exertion | Panicle exertion - Measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_324:0000090"
+        ],
+        [
+          "Ordinal",
+          "CO_324:0000617"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_324",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Flag leaf ligulation time | Flag leaf ligulation - date estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Date",
+          "CO_324:0000629"
+        ],
+        [
+          "Numerical",
+          "CO_324:0000087"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_324",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Flowering time | Flowering date - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Date",
+          "CO_324:0000629"
+        ],
+        [
+          "Numerical",
+          "CO_324:0000087"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_324",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Heading time | Heading date - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Date",
+          "CO_324:0000629"
+        ],
+        [
+          "Numerical",
+          "CO_324:0000087"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_324",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Harvest time | Harvest date - Measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Date",
+          "CO_324:0000629"
+        ],
+        [
+          "Numerical",
+          "CO_324:0000087"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_324",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maturity time | Maturity date - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Date",
+          "CO_324:0000629"
+        ],
+        [
+          "Numerical",
+          "CO_324:0000087"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_325",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Black leaf streak disease severity | Black leaf streak disease severity - estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_325:0100093"
+        ],
+        [
+          "Nominal",
+          "CO_325:0100094"
+        ],
+        [
+          "Nominal",
+          "CO_325:0100095"
+        ],
+        [
+          "Nominal",
+          "CO_325:0100096"
+        ],
+        [
+          "Numerical",
+          "CO_325:0000080"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_334",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Flowering | Visual Observation:flowering_method",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_334:0100513"
+        ],
+        [
+          "Ordinal",
+          "CO_334:0100640"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_334",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Boiled root bitterness after taste | Bitterness after taste method",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_334:0103015"
+        ],
+        [
+          "Ordinal",
+          "CO_334:0103034"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_337",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Peg pigmentation | Peg pigmentation - Method",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_337:0000280"
+        ],
+        [
+          "Text",
+          "CO_337:0000101"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_337",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Seed color | Seed color - Method",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_337:0000117"
+        ],
+        [
+          "Ordinal",
+          "CO_337:0000758"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_337",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Stem pigmentation | Stem pigmentation - Method",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_337:0000283"
+        ],
+        [
+          "Text",
+          "CO_337:0000099"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_340",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "DYSTRGEM | No method name found",
+      "severity": "medium",
+      "detail": [
+        [
+          "Date",
+          "CO_340:0000805"
+        ],
+        [
+          "Numerical",
+          "CO_340:0000538"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_340",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "ALPERPLT | No method name found",
+      "severity": "medium",
+      "detail": [
+        [
+          "",
+          "CO_340:0000634"
+        ],
+        [
+          "Numerical",
+          "CO_340:0000801"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_341",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Plant Fertility | Fertility fertility assessment - Method",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_341:0000149"
+        ],
+        [
+          "Numerical",
+          "CO_341:0000059"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_357",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Harvest | Visual assessment",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_357:3000123"
+        ],
+        [
+          "Text",
+          "CO_357:3000002"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Boll size | BS - Estimantion",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_358:0000123"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000126"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Trichome density on leaf | DTL - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_358:0000073"
+        ],
+        [
+          "Numerical",
+          "CO_358:0001050"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000208"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000220"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0001040"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Trichome density on stem | DTS - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_358:0000073"
+        ],
+        [
+          "Numerical",
+          "CO_358:0001046"
+        ],
+        [
+          "Numerical",
+          "CO_358:0001051"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000285"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0001041"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaf size | LFSZ - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_358:0000303"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0001029"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Photoperiod | FLWSC - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_358:0001006"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000326"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000329"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaf nectaries | LFNEC - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Code",
+          "CO_358:0000457"
+        ],
+        [
+          "Nominal",
+          "CO_358:0000464"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Plot plant stand | PlotStd - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_358:0001012"
+        ],
+        [
+          "Text",
+          "CO_358:0000461"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Productiveness | PRODUCT - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_358:0001009"
+        ],
+        [
+          "Text",
+          "CO_358:0000468"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaf shape | LFSP - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_358:0000471"
+        ],
+        [
+          "Nominal",
+          "CO_358:0000480"
+        ],
+        [
+          "Nominal",
+          "CO_358:0000483"
+        ],
+        [
+          "Nominal",
+          "CO_358:0001047"
+        ],
+        [
+          "Text",
+          "CO_358:0000505"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Fiber spin consistency index | FSCI - Measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_358:0001058"
+        ],
+        [
+          "Text",
+          "CO_358:0000066"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Plot homogeneity | PlotHomo - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_358:0001010"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000659"
+        ],
+        [
+          "Text",
+          "CO_358:0000662"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Plot maturity | PM - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_358:0000665"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000668"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0001032"
+        ],
+        [
+          "Text",
+          "CO_358:0001035"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Plant shape | PS - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Code",
+          "CO_358:0000689"
+        ],
+        [
+          "Nominal",
+          "CO_358:0000680"
+        ],
+        [
+          "Nominal",
+          "CO_358:0000683"
+        ],
+        [
+          "Nominal",
+          "CO_358:0000686"
+        ],
+        [
+          "Nominal",
+          "CO_358:0001034"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Stem gossypol glands | STEMGL - Measurement",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_358:0000069"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0001002"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Seed fuzz grade | SDFZGD - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Ordinal",
+          "CO_358:0000735"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000738"
+        ],
+        [
+          "Text",
+          "CO_358:0001007"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Verticillium wilt resistance | VWR - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_358:0000074"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0000790"
+        ],
+        [
+          "Ordinal",
+          "CO_358:0001033"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_358",
+      "kind": "percent_both_0_1_and_0_100",
+      "severity": "medium",
+      "detail": {
+        "n_0_1": 1,
+        "n_0_100": 1
+      }
+    },
+    {
+      "code": "CO_359",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Salinity tolerance | Salinity tolerance class",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_359:0000101"
+        ],
+        [
+          "Ordinal",
+          "CO_359:0000114"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_359",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Leaf pubescence | Leaf pubescence class",
+      "severity": "medium",
+      "detail": [
+        [
+          "Nominal",
+          "CO_359:0000653"
+        ],
+        [
+          "Ordinal",
+          "CO_359:0000933"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    },
+    {
+      "code": "CO_360",
+      "kind": "trait_multiple_scale_classes",
+      "trait_name": "Maturity | Maturity - Estimation",
+      "severity": "medium",
+      "detail": [
+        [
+          "Numerical",
+          "CO_360:0000186"
+        ],
+        [
+          "Ordinal",
+          "CO_360:0000038"
+        ]
+      ],
+      "note": "multi-scale family: variables under one trait+method span scale classes; select by variable ID, never by trait name alone"
+    }
+  ],
+  "totals": {
+    "suspicious_entries": 120,
+    "trait_scale_conflicts": 119,
+    "inverted_limits": 0,
+    "percent_both_domains": 1
+  }
+}

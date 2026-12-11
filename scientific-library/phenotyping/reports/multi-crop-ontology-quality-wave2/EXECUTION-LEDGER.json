@@ -52,6 +52,18 @@
         "CO_348"
       ],
       "outcome": "48 candidates classified: 6 candidate_equivalent_pending_review, 15 scale_mismatch, 20 related, 5 insufficient, 2 taxonomic (approx per summary json); 0 approved"
+    },
+    {
+      "phase": "H-crop-dossiers",
+      "status": "committed",
+      "artifacts": [
+        "crop-dossiers/*.md (8)"
+      ]
+    },
+    {
+      "phase": "I-scale-audit",
+      "status": "committed",
+      "outcome": "119 multi-scale families (medium), 0 inverted limits, CO_358 sole percent-domain mixing; no conversions applied"
     }
   ]
 }
