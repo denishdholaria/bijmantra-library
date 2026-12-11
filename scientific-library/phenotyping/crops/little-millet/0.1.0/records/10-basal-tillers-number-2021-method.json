@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0230001-0000-4000-8000-000000000010",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-little-millet-m023",
+ "local_code": "basal-tillers-number-2021-method",
+ "label": "Basal tillers number (little millet, 2021 application) \u2014 method",
+ "definition": "Count on five randomly selected plants in a plot (\u00a72.2.1).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0230000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 023 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+  "source_release": "2021"
+ },
+ "scope": {
+  "taxon": "Panicum sumatrense Roth ex Roem. & Schult."
+ },
+ "details": {
+  "procedure": "Count on five randomly selected plants in a plot (\u00a72.2.1).",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Five-plant basis."
+  ]
+ }
+}

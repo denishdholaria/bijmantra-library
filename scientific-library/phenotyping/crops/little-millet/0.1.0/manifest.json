@@ -1,0 +1,34 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-little-millet-m023",
+ "version": "0.1.0",
+ "crop": "Little millet",
+ "taxon_scientific_name": "Panicum sumatrense Roth ex Roem. & Schult.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 023 original-source acquisition",
+ "record_files": [
+  "records/01-days-to-fifty-percent-flowering-2021-trait.json",
+  "records/02-days-to-fifty-percent-flowering-2021-method.json",
+  "records/03-days-to-fifty-percent-flowering-2021-scale.json",
+  "records/04-days-to-fifty-percent-flowering-2021-variable.json",
+  "records/05-plant-height-2021-trait.json",
+  "records/06-plant-height-2021-method.json",
+  "records/07-plant-height-2021-scale.json",
+  "records/08-plant-height-2021-variable.json",
+  "records/09-basal-tillers-number-2021-trait.json",
+  "records/10-basal-tillers-number-2021-method.json",
+  "records/11-basal-tillers-number-2021-scale.json",
+  "records/12-basal-tillers-number-2021-variable.json",
+  "records/13-hundred-seed-weight-2021-trait.json",
+  "records/14-hundred-seed-weight-2021-method.json",
+  "records/15-hundred-seed-weight-2021-scale.json",
+  "records/16-hundred-seed-weight-2021-variable.json"
+ ],
+ "source_files": [
+  "sources/vetriventhan2021.json",
+  "sources/ibpgr1985.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}
