@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_334",
+    "name": "Cassava Crop Ontology",
+    "supplied_filename": "CO_334.xlsx",
+    "supplied_path": "scientific-library/resources/CO_334.xlsx",
+    "original_sha256": "d18472aa4e53e3c57d44e38b479b800aa2a0ace98bf3e094b39107c9150c5988",
+    "original_bytes": 105194,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 380,
+    "columns_effective": 47,
+    "publisher_claim": "IITA",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_334-cassava-traits",
+      "latest_release_tag": "v2023-07-14",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2025-05-15T12:01:29Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "b9c371c7cd70d2e231988c69dbbe31c9b3387d01f532203f5d77e3caec51e747",
+    "compressed_sha256": "bbc54e176658b37717e9be3131fdb3f2506c931ee93d0ef78ffda52830672379",
+    "variables": 379,
+    "traits": 285,
+    "methods": 297,
+    "scales": 316,
+    "status": {
+      "other_unreviewed": 379
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

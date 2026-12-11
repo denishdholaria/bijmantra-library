@@ -1,0 +1,69 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_338",
+    "name": "Chickpea Crop Ontology",
+    "supplied_filename": "CO_338.xlsx",
+    "supplied_path": "scientific-library/resources/CO_338.xlsx",
+    "original_sha256": "84d2d889fe749de42675dc915f0d605e31422f813f92a019cd9cd34604afd522",
+    "original_bytes": 32380,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 90,
+    "columns_effective": 58,
+    "publisher_claim": "ICRISAT",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_338-chickpea-traits",
+      "latest_release_tag": "V1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-04T09:41:06Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": true,
+    "pack_slug": "chickpea",
+    "pack_path": "scientific-library/phenotyping/crops/chickpea/0.1.0",
+    "pack_taxon": "Cicer arietinum L.",
+    "pack_record_count": 16
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "4c2f5260dccc998cad5ca8acd81ce879414899700d509a1efc10605f28151c42",
+    "compressed_sha256": "123d9c209768e6a98d194186d52c3210106da6b5fe6d148539f25fe6d3402db8",
+    "variables": 89,
+    "traits": 86,
+    "methods": 85,
+    "scales": 84,
+    "status": {
+      "obsolete": 9,
+      "other_unreviewed": 47,
+      "unspecified": 33
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

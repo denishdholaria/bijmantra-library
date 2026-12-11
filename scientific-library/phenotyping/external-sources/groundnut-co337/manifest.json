@@ -1,0 +1,68 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_337",
+    "name": "Groundnut Crop Ontology",
+    "supplied_filename": "CO_337.xlsx",
+    "supplied_path": "scientific-library/resources/CO_337.xlsx",
+    "original_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+    "original_bytes": 60337,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 192,
+    "columns_effective": 47,
+    "publisher_claim": "ICRISAT/ISRA/DARS",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_337-groundnut-traits",
+      "latest_release_tag": "groundnut",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-05-08T07:35:44Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": true,
+    "pack_slug": "groundnut",
+    "pack_path": "scientific-library/phenotyping/crops/groundnut/0.1.0",
+    "pack_taxon": "Arachis hypogaea L.",
+    "pack_record_count": 35
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "01356c2f552f9dc0956051a7a5975fcb597d2e91dac6d21a669cc2870cb97ea4",
+    "compressed_sha256": "5f5abe7e9592c7a0086056eda6aabe82182a1a5a4cfa47eb60564a986c321837",
+    "variables": 191,
+    "traits": 124,
+    "methods": 159,
+    "scales": 89,
+    "status": {
+      "obsolete": 4,
+      "unspecified": 187
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

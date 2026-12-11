@@ -1,0 +1,64 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_343",
+    "name": "Yam Crop Ontology",
+    "supplied_filename": "CO_343.xlsx",
+    "supplied_path": "scientific-library/resources/CO_343.xlsx",
+    "original_sha256": "5f8ba7b6132b5c22fbdcda577c95e4afa40cd41d2ba85da1befd87515b255c5b",
+    "original_bytes": 73034,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 239,
+    "columns_effective": 47,
+    "publisher_claim": "IITA",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_343-yam-traits",
+      "latest_release_tag": "v2023-08-16",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2025-03-27T17:28:35Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "94ae18d27318594f60fac503e9d590922b99062559a4169ed79b549ba224daa7",
+    "compressed_sha256": "68e0fb6b6ff365c70f08b70b462e79bbb101ffc649202fe453368aa8e3ef0e8f",
+    "variables": 238,
+    "traits": 215,
+    "methods": 224,
+    "scales": 79,
+    "status": {
+      "other_unreviewed": 46,
+      "unspecified": 192
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

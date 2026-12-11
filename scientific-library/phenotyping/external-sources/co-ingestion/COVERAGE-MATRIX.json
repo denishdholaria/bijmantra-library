@@ -1,8 +1,8 @@
 {
   "counts": {
     "empty_defective": 1,
-    "packaged": 12,
-    "pending": 25,
+    "packaged": 21,
+    "pending": 16,
     "with_bijmantra_pack": 8
   },
   "mission": "multi-crop-ontology-ingestion",
@@ -256,8 +256,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/cassava-co334",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 379
       },
@@ -276,8 +276,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/common-bean-co335",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 186
       },
@@ -296,8 +296,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/soybean-co336",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 90
       },
@@ -316,8 +316,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/groundnut-co337",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 4,
         "unspecified": 187
@@ -337,8 +337,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/chickpea-co338",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 9,
         "other_unreviewed": 47,
@@ -359,8 +359,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/lentil-co339",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 2,
         "other_unreviewed": 66
@@ -380,8 +380,8 @@
       "hand_reconciled": false,
       "id_anomalies": 95,
       "package_dir": "scientific-library/phenotyping/external-sources/cowpea-co340",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 31,
         "other_unreviewed": 188,
@@ -402,8 +402,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/pigeonpea-co341",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 5,
         "other_unreviewed": 67,
@@ -424,8 +424,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/yam-co343",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 46,
         "unspecified": 192

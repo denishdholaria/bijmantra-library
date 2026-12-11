@@ -1,0 +1,65 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_340",
+    "name": "Cowpea Crop Ontology",
+    "supplied_filename": "CO_340.xlsx",
+    "supplied_path": "scientific-library/resources/CO_340.xlsx",
+    "original_sha256": "99bb152848363a22d8d7b4d096ca0769007387686e39251eed228530bec95126",
+    "original_bytes": 61565,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 225,
+    "columns_effective": 47,
+    "publisher_claim": "IITA",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_340-cowpea-traits",
+      "latest_release_tag": "v1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-04T11:54:36Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "d59e482398babd5ba32b64fea48b325254d8c4439623442a4ff68d9eba793e8d",
+    "compressed_sha256": "50cbcf70ef956b9b0a71ebe18b7f3bd153c1366e55219fbed251c7d8bac4f88a",
+    "variables": 224,
+    "traits": 201,
+    "methods": 191,
+    "scales": 194,
+    "status": {
+      "obsolete": 31,
+      "other_unreviewed": 188,
+      "unspecified": 5
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 95,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

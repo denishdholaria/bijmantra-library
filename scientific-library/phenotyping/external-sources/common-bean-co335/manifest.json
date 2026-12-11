@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_335",
+    "name": "Common Bean Crop Ontology",
+    "supplied_filename": "CO_335.xlsx",
+    "supplied_path": "scientific-library/resources/CO_335.xlsx",
+    "original_sha256": "fd0e254d99eb4291958b36428be895f7b04c1f170b50f011fadd872221d58f8e",
+    "original_bytes": 57738,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 187,
+    "columns_effective": 47,
+    "publisher_claim": "CIAT",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_335-common-bean-traits",
+      "latest_release_tag": null,
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2023-11-21T12:32:40Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "d05f8e8b5d91432e62a23d719aea0632d68fa93cec3b7174acd3b336db5307a3",
+    "compressed_sha256": "1306e89585e8f37edd3ffb60b9c3e0a6d9f7afc4d2cffbb5cf0679558320613e",
+    "variables": 186,
+    "traits": 170,
+    "methods": 170,
+    "scales": 99,
+    "status": {
+      "other_unreviewed": 186
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
