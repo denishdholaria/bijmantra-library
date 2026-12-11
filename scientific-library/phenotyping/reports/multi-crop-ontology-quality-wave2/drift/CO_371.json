@@ -1,0 +1,37 @@
+{
+  "code": "CO_371",
+  "repo": "Planteome/CO_371-blueberry-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "blueberry_TD.csv",
+  "td_sha256": "d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 178,
+      "workbook_total": 178
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 161,
+      "workbook_total": 161
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 177,
+      "workbook_total": 177
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 64,
+      "workbook_total": 64
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

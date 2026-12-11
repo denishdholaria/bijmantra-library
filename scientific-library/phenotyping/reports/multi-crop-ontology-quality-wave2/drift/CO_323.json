@@ -1,0 +1,37 @@
+{
+  "code": "CO_323",
+  "repo": "Planteome/CO_323-barley-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "barley_TD.csv",
+  "td_sha256": "c74d94982f6a8623f830f7865e40db08e1b7762f1de28157d20dc25a0efdc8c9",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 148,
+      "workbook_total": 148
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 128,
+      "workbook_total": 128
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 148,
+      "workbook_total": 148
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 63,
+      "workbook_total": 63
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

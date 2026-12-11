@@ -1,0 +1,37 @@
+{
+  "code": "CO_366",
+  "repo": "Planteome/CO_366-bambara-groundnut-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "bambara_TD.csv",
+  "td_sha256": "5127786781ed9f99e8073ec343cf234a57440d05c202d489073cd1809104488a",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 163,
+      "workbook_total": 163
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 156,
+      "workbook_total": 156
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 159,
+      "workbook_total": 159
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 53,
+      "workbook_total": 53
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

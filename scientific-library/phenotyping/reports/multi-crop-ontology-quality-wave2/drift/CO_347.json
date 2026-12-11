@@ -1,0 +1,37 @@
+{
+  "code": "CO_347",
+  "repo": "Planteome/CO_347-castorbean-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "castorbean_TD.csv",
+  "td_sha256": "a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 75,
+      "workbook_total": 75
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 70,
+      "workbook_total": 70
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 73,
+      "workbook_total": 73
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 32,
+      "workbook_total": 32
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

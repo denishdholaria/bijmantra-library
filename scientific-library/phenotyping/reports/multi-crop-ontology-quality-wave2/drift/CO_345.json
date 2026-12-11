@@ -1,0 +1,37 @@
+{
+  "code": "CO_345",
+  "repo": "Planteome/CO_345-brachiaria-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "brachiaria_TD.csv",
+  "td_sha256": "125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 82,
+      "workbook_total": 82
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 68,
+      "workbook_total": 68
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 56,
+      "workbook_total": 56
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 32,
+      "workbook_total": 32
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

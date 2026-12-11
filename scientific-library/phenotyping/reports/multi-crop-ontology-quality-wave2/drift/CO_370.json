@@ -1,0 +1,37 @@
+{
+  "code": "CO_370",
+  "repo": "Planteome/CO_370-apple-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "CO_370 TD.xlsx",
+  "td_sha256": "1233fa0b6ef0abd49a529d249e94d51ca8366a0b7c622933473b6205834d5927",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 53,
+      "workbook_total": 53
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 53,
+      "workbook_total": 53
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 53,
+      "workbook_total": 53
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 11,
+      "workbook_total": 11
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

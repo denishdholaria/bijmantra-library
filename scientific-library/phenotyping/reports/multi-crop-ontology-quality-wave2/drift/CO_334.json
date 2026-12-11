@@ -1,0 +1,37 @@
+{
+  "code": "CO_334",
+  "repo": "Planteome/CO_334-cassava-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "CO_334_Cassava_TD.csv",
+  "td_sha256": "bcebf27018e4c92909d117fd1d28245baeec787553921a28631dbf134e9716ce",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 205,
+      "workbook_only": 0,
+      "upstream_total": 584,
+      "workbook_total": 379
+    },
+    "trait": {
+      "upstream_only": 75,
+      "workbook_only": 1,
+      "upstream_total": 359,
+      "workbook_total": 285
+    },
+    "method": {
+      "upstream_only": 121,
+      "workbook_only": 0,
+      "upstream_total": 418,
+      "workbook_total": 297
+    },
+    "scale": {
+      "upstream_only": 36,
+      "workbook_only": 0,
+      "upstream_total": 352,
+      "workbook_total": 316
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 54.09,
+  "severity": "major"
+}

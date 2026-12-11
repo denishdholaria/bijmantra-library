@@ -1,0 +1,37 @@
+{
+  "code": "CO_360",
+  "repo": "Planteome/CO_360-sugar-kelp-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "sugar-kelp_TD.csv",
+  "td_sha256": "bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 81,
+      "workbook_total": 81
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 68,
+      "workbook_total": 68
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 52,
+      "workbook_total": 52
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 18,
+      "workbook_total": 18
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

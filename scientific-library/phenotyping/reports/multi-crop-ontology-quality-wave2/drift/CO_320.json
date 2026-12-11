@@ -1,0 +1,37 @@
+{
+  "code": "CO_320",
+  "repo": "Planteome/CO_320-rice-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Rice_TD.csv",
+  "td_sha256": "07274f616fe3b81b7d9226cbaf03f636edf39e235b9bbe999f6fbc3112ec84c4",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 405,
+      "workbook_total": 405
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 268,
+      "workbook_total": 268
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 364,
+      "workbook_total": 364
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 401,
+      "workbook_total": 401
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

@@ -1,0 +1,37 @@
+{
+  "code": "CO_359",
+  "repo": "Planteome/CO_359-sunflower-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "sunflower_TD.csv",
+  "td_sha256": "941ccdc6234f520555c67ab37aae20f2c864967d2f626fcc9836e13780a30565",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 2,
+      "workbook_only": 0,
+      "upstream_total": 353,
+      "workbook_total": 351
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 268,
+      "workbook_total": 268
+    },
+    "method": {
+      "upstream_only": 1,
+      "workbook_only": 0,
+      "upstream_total": 338,
+      "workbook_total": 337
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 132,
+      "workbook_total": 132
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.57,
+  "severity": "minor"
+}

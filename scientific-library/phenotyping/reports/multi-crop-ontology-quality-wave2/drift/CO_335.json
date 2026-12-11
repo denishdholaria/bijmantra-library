@@ -1,0 +1,37 @@
+{
+  "code": "CO_335",
+  "repo": "Planteome/CO_335-common-bean-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Common_bean_TD.csv",
+  "td_sha256": "17db4fc46adf7e2e936ccb0bfb28deb5dd9b14e5ae9c9884a4cfecb2917e2181",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 2,
+      "workbook_only": 21,
+      "upstream_total": 167,
+      "workbook_total": 186
+    },
+    "trait": {
+      "upstream_only": 146,
+      "workbook_only": 165,
+      "upstream_total": 151,
+      "workbook_total": 170
+    },
+    "method": {
+      "upstream_only": 2,
+      "workbook_only": 6,
+      "upstream_total": 166,
+      "workbook_total": 170
+    },
+    "scale": {
+      "upstream_only": 1,
+      "workbook_only": 3,
+      "upstream_total": 97,
+      "workbook_total": 99
+    }
+  },
+  "variable_status_changes_on_common": 165,
+  "variable_churn_pct_of_common": 13.94,
+  "severity": "major"
+}

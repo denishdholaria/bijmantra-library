@@ -1,0 +1,1211 @@
+{
+  "mission": "wave2-batch-E",
+  "compared_at": "2026-12-11",
+  "method": "upstream TD csv (repo HEAD via gh api) vs supplied workbook ID sets",
+  "rows": [
+    {
+      "code": "CO_320",
+      "repo": "Planteome/CO_320-rice-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Rice_TD.csv",
+      "td_sha256": "07274f616fe3b81b7d9226cbaf03f636edf39e235b9bbe999f6fbc3112ec84c4",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 405,
+          "workbook_total": 405
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 268,
+          "workbook_total": 268
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 364,
+          "workbook_total": 364
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 401,
+          "workbook_total": 401
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_321",
+      "repo": "Planteome/CO_321-wheat-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "wheat_TD.csv",
+      "td_sha256": "dfb7a63310cc24e87e4db48d46b9bd58fe4a704ae6de683d917b4eee1d118b07",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 306,
+          "workbook_only": 0,
+          "upstream_total": 825,
+          "workbook_total": 519
+        },
+        "trait": {
+          "upstream_only": 122,
+          "workbook_only": 0,
+          "upstream_total": 476,
+          "workbook_total": 354
+        },
+        "method": {
+          "upstream_only": 206,
+          "workbook_only": 0,
+          "upstream_total": 571,
+          "workbook_total": 365
+        },
+        "scale": {
+          "upstream_only": 57,
+          "workbook_only": 0,
+          "upstream_total": 196,
+          "workbook_total": 139
+        }
+      },
+      "variable_status_changes_on_common": 1,
+      "variable_churn_pct_of_common": 58.96,
+      "severity": "major"
+    },
+    {
+      "code": "CO_322",
+      "repo": "Planteome/CO_322-maize-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Maize_TD.csv",
+      "td_sha256": "426e537ef0d13d1c763c10c7a45fa347fa7510ec9fc37d4b5207e6425ef8615c",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 16,
+          "upstream_total": 352,
+          "workbook_total": 368
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 11,
+          "upstream_total": 201,
+          "workbook_total": 212
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 3,
+          "upstream_total": 258,
+          "workbook_total": 261
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 2,
+          "upstream_total": 83,
+          "workbook_total": 85
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 4.55,
+      "severity": "moderate"
+    },
+    {
+      "code": "CO_323",
+      "repo": "Planteome/CO_323-barley-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "barley_TD.csv",
+      "td_sha256": "c74d94982f6a8623f830f7865e40db08e1b7762f1de28157d20dc25a0efdc8c9",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 148,
+          "workbook_total": 148
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 128,
+          "workbook_total": 128
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 148,
+          "workbook_total": 148
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 63,
+          "workbook_total": 63
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_324",
+      "repo": "Planteome/CO_324-sorghum-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "sorghum_TD.csv",
+      "td_sha256": "f412cd72ddb613ae6aab4f4a9c5b2411eb69300ab5af390d469ee2888e438b93",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 21,
+          "upstream_total": 324,
+          "workbook_total": 345
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 17,
+          "upstream_total": 244,
+          "workbook_total": 261
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 232,
+          "workbook_total": 233
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 2,
+          "upstream_total": 89,
+          "workbook_total": 91
+        }
+      },
+      "variable_status_changes_on_common": 21,
+      "variable_churn_pct_of_common": 6.48,
+      "severity": "moderate"
+    },
+    {
+      "code": "CO_325",
+      "repo": "Planteome/CO_325-banana-traits",
+      "compared_at": "2026-12-11",
+      "status": "no_td_at_repo_root",
+      "root_files": [
+        ".github",
+        "PULL_REQUEST_TEMPLATE.md",
+        "README.md",
+        "converters",
+        "musabase"
+      ],
+      "severity": "unassessed"
+    },
+    {
+      "code": "CO_326",
+      "repo": "Planteome/CO_326-coconut-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "CO_326_Coconut_TDV5.xlsx",
+      "td_sha256": "de54a0d682a4be53a3dbaf2a13c8bc2011dfb658bcc8b5ff5021fb6d1e6bce00",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 255,
+          "workbook_total": 255
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 161,
+          "workbook_total": 161
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 241,
+          "workbook_total": 241
+        },
+        "scale": {
+          "upstream_only": 1,
+          "workbook_only": 0,
+          "upstream_total": 52,
+          "workbook_total": 51
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_327",
+      "repo": "Planteome/CO_327-pearl-millet-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Pearl-millet_TD.csv",
+      "td_sha256": "0512609ee53c5788932b2baf1286501213cb1bd8f9e2ff613b3bffffee17ddd9",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 20,
+          "upstream_total": 52,
+          "workbook_total": 72
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 18,
+          "upstream_total": 50,
+          "workbook_total": 68
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 49,
+          "workbook_total": 50
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 49,
+          "workbook_total": 50
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 38.46,
+      "severity": "major"
+    },
+    {
+      "code": "CO_330",
+      "repo": "Planteome/CO_330-potato-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Potato_TD.csv",
+      "td_sha256": "519a72af53aebc2cf303938f204d63d8d024b6fc71ea8d0543fe5e0331790701",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 382,
+          "workbook_total": 382
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 273,
+          "upstream_total": 0,
+          "workbook_total": 273
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 341,
+          "upstream_total": 0,
+          "workbook_total": 341
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 184,
+          "upstream_total": 0,
+          "workbook_total": 184
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_331",
+      "repo": "Planteome/CO_331-sweetpotato-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "CO_331_sweetpotato_TD.csv",
+      "td_sha256": "0fdf090aa3a7547067109806f226e84aff6455b2cbdbdcac5ec51ec35079af3b",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 334,
+          "workbook_total": 334
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 281,
+          "workbook_total": 281
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 332,
+          "workbook_total": 332
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 207,
+          "workbook_total": 207
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_333",
+      "repo": null,
+      "compared_at": "2026-12-11",
+      "status": "no_upstream_repo",
+      "severity": "unassessed"
+    },
+    {
+      "code": "CO_334",
+      "repo": "Planteome/CO_334-cassava-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "CO_334_Cassava_TD.csv",
+      "td_sha256": "bcebf27018e4c92909d117fd1d28245baeec787553921a28631dbf134e9716ce",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 205,
+          "workbook_only": 0,
+          "upstream_total": 584,
+          "workbook_total": 379
+        },
+        "trait": {
+          "upstream_only": 75,
+          "workbook_only": 1,
+          "upstream_total": 359,
+          "workbook_total": 285
+        },
+        "method": {
+          "upstream_only": 121,
+          "workbook_only": 0,
+          "upstream_total": 418,
+          "workbook_total": 297
+        },
+        "scale": {
+          "upstream_only": 36,
+          "workbook_only": 0,
+          "upstream_total": 352,
+          "workbook_total": 316
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 54.09,
+      "severity": "major"
+    },
+    {
+      "code": "CO_335",
+      "repo": "Planteome/CO_335-common-bean-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Common_bean_TD.csv",
+      "td_sha256": "17db4fc46adf7e2e936ccb0bfb28deb5dd9b14e5ae9c9884a4cfecb2917e2181",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 2,
+          "workbook_only": 21,
+          "upstream_total": 167,
+          "workbook_total": 186
+        },
+        "trait": {
+          "upstream_only": 146,
+          "workbook_only": 165,
+          "upstream_total": 151,
+          "workbook_total": 170
+        },
+        "method": {
+          "upstream_only": 2,
+          "workbook_only": 6,
+          "upstream_total": 166,
+          "workbook_total": 170
+        },
+        "scale": {
+          "upstream_only": 1,
+          "workbook_only": 3,
+          "upstream_total": 97,
+          "workbook_total": 99
+        }
+      },
+      "variable_status_changes_on_common": 165,
+      "variable_churn_pct_of_common": 13.94,
+      "severity": "major"
+    },
+    {
+      "code": "CO_336",
+      "repo": "Planteome/CO_336-soybean-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Soybean_TD.csv",
+      "td_sha256": "7519f58cc13053b573c17152abb21b8f4950b841d54c598314589ee6e45e1c8c",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 90,
+          "workbook_total": 90
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 83,
+          "workbook_total": 83
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 85,
+          "workbook_total": 85
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 86,
+          "workbook_total": 86
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_337",
+      "repo": "Planteome/CO_337-groundnut-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Groundnut_TD.csv",
+      "td_sha256": "d41061b9a9d241ae88074bff051350f926c218ca79db6fac012b670a3da68ad2",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 23,
+          "upstream_total": 168,
+          "workbook_total": 191
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 13,
+          "upstream_total": 111,
+          "workbook_total": 124
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 158,
+          "workbook_total": 159
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 3,
+          "upstream_total": 86,
+          "workbook_total": 89
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 13.69,
+      "severity": "major"
+    },
+    {
+      "code": "CO_338",
+      "repo": "Planteome/CO_338-chickpea-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "chickpea_TD.csv",
+      "td_sha256": "d1b3350844d965068e612263cd33d1bc1500078020cd4feb8c058ab3b69378d4",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 89,
+          "workbook_total": 89
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 86,
+          "workbook_total": 86
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 85,
+          "workbook_total": 85
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 84,
+          "workbook_total": 84
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_339",
+      "repo": "Planteome/CO_339-lentil-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Lentil_TD.csv",
+      "td_sha256": "b65bd42d8142a26e14a1b48565f91bc4a6db0bc35e764e535ab08dcca0f6b968",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 68,
+          "workbook_total": 68
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 66,
+          "workbook_total": 66
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 66,
+          "workbook_total": 66
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 65,
+          "workbook_total": 65
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_340",
+      "repo": "Planteome/CO_340-cowpea-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "cowpea_TD.csv",
+      "td_sha256": "31dc374d62c6aba89a80cdd108bc9ddb20216f93dc9128a13d4d95d7d77e5bcc",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 20,
+          "upstream_total": 204,
+          "workbook_total": 224
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 19,
+          "upstream_total": 182,
+          "workbook_total": 201
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 190,
+          "workbook_total": 191
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 193,
+          "workbook_total": 194
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 9.8,
+      "severity": "moderate"
+    },
+    {
+      "code": "CO_341",
+      "repo": "Planteome/CO_341-pigeonpea-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Pigeonpea_TD.csv",
+      "td_sha256": "a7ca4d39476cc6a56723bb9fd3da51ff1110d381965cfd0cb946bbae1e752cce",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 73,
+          "workbook_total": 73
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 62,
+          "workbook_total": 62
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 69,
+          "workbook_total": 69
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 30,
+          "workbook_total": 30
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_343",
+      "repo": "Planteome/CO_343-yam-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "yam_TD.csv",
+      "td_sha256": "f760a2982978c25dbded34cd7e05c889a1e3675bd22a4106956f53ce410452dc",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 9,
+          "upstream_total": 229,
+          "workbook_total": 238
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 8,
+          "upstream_total": 207,
+          "workbook_total": 215
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 9,
+          "upstream_total": 215,
+          "workbook_total": 224
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 7,
+          "upstream_total": 72,
+          "workbook_total": 79
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 3.93,
+      "severity": "moderate"
+    },
+    {
+      "code": "CO_345",
+      "repo": "Planteome/CO_345-brachiaria-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "brachiaria_TD.csv",
+      "td_sha256": "125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 82,
+          "workbook_total": 82
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 68,
+          "workbook_total": 68
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 56,
+          "workbook_total": 56
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 32,
+          "workbook_total": 32
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_346",
+      "repo": "Planteome/CO_346-mungbean-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "mungbean_TD.csv",
+      "td_sha256": "f21c0d535dc27aeb29cb2a1b1b1a138ac2d80c7d8575e08980a76152a255e166",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 89,
+          "workbook_total": 89
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 78,
+          "workbook_total": 78
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 73,
+          "workbook_total": 73
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 53,
+          "workbook_total": 53
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_347",
+      "repo": "Planteome/CO_347-castorbean-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "castorbean_TD.csv",
+      "td_sha256": "a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 75,
+          "workbook_total": 75
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 70,
+          "workbook_total": 70
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 73,
+          "workbook_total": 73
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 32,
+          "workbook_total": 32
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_348",
+      "repo": null,
+      "compared_at": "2026-12-11",
+      "status": "no_upstream_repo",
+      "severity": "unassessed"
+    },
+    {
+      "code": "CO_350",
+      "repo": "Planteome/CO_350-oat-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "CO_350.csv",
+      "td_sha256": "5c53c964ee78c891685cbe368571edc70a608f89e93e5bf298d2234428000554",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 328,
+          "workbook_total": 328
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 211,
+          "workbook_total": 211
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 326,
+          "workbook_total": 326
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 71,
+          "workbook_total": 71
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_356",
+      "repo": null,
+      "compared_at": "2026-12-11",
+      "status": "no_upstream_repo",
+      "severity": "unassessed"
+    },
+    {
+      "code": "CO_357",
+      "repo": null,
+      "compared_at": "2026-12-11",
+      "status": "no_upstream_repo",
+      "severity": "unassessed"
+    },
+    {
+      "code": "CO_358",
+      "repo": "Planteome/CO_358-cotton-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "cotton_TD.csv",
+      "td_sha256": "59668c0543d40194a11b4c71967f460d534ef84e585037b7f9175b479415ff8e",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 561,
+          "workbook_total": 561
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 178,
+          "workbook_total": 178
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 420,
+          "workbook_total": 420
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 1,
+          "upstream_total": 185,
+          "workbook_total": 186
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_359",
+      "repo": "Planteome/CO_359-sunflower-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "sunflower_TD.csv",
+      "td_sha256": "941ccdc6234f520555c67ab37aae20f2c864967d2f626fcc9836e13780a30565",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 2,
+          "workbook_only": 0,
+          "upstream_total": 353,
+          "workbook_total": 351
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 268,
+          "workbook_total": 268
+        },
+        "method": {
+          "upstream_only": 1,
+          "workbook_only": 0,
+          "upstream_total": 338,
+          "workbook_total": 337
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 132,
+          "workbook_total": 132
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.57,
+      "severity": "minor"
+    },
+    {
+      "code": "CO_360",
+      "repo": "Planteome/CO_360-sugar-kelp-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "sugar-kelp_TD.csv",
+      "td_sha256": "bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 81,
+          "workbook_total": 81
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 68,
+          "workbook_total": 68
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 52,
+          "workbook_total": 52
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 18,
+          "workbook_total": 18
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_365",
+      "repo": "Planteome/CO_365-faba-bean-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "fababean_TD.csv",
+      "td_sha256": "7d18f7c97a64658fec2d36729b8c6df75517c29e3cc9dfa485cdc249b96c9211",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 94,
+          "workbook_total": 94
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 81,
+          "workbook_total": 81
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 94,
+          "workbook_total": 94
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 43,
+          "workbook_total": 43
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_366",
+      "repo": "Planteome/CO_366-bambara-groundnut-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "bambara_TD.csv",
+      "td_sha256": "5127786781ed9f99e8073ec343cf234a57440d05c202d489073cd1809104488a",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 163,
+          "workbook_total": 163
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 156,
+          "workbook_total": 156
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 159,
+          "workbook_total": 159
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 53,
+          "workbook_total": 53
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_367",
+      "repo": "Planteome/CO_367-quinoa-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "CO_367 _Quinoa_TDV5_23052021.xlsx",
+      "td_sha256": "6a8b91b0c23b2fe913489f3867a845f653a4279f83917025d4afa5b1df717286",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 41,
+          "workbook_total": 41
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 41,
+          "workbook_total": 41
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 41,
+          "workbook_total": 41
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 27,
+          "workbook_total": 27
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_369",
+      "repo": "Planteome/CO_369-sainfoin-traits",
+      "compared_at": "2026-12-11",
+      "status": "workbook_empty",
+      "td_file": "CO_369_trait_dictionary.csv",
+      "severity": "unassessed"
+    },
+    {
+      "code": "CO_370",
+      "repo": "Planteome/CO_370-apple-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "CO_370 TD.xlsx",
+      "td_sha256": "1233fa0b6ef0abd49a529d249e94d51ca8366a0b7c622933473b6205834d5927",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 53,
+          "workbook_total": 53
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 53,
+          "workbook_total": 53
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 53,
+          "workbook_total": 53
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 11,
+          "workbook_total": 11
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_371",
+      "repo": "Planteome/CO_371-blueberry-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "blueberry_TD.csv",
+      "td_sha256": "d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 178,
+          "workbook_total": 178
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 161,
+          "workbook_total": 161
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 177,
+          "workbook_total": 177
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 0,
+          "upstream_total": 64,
+          "workbook_total": 64
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 0.0,
+      "severity": "none"
+    },
+    {
+      "code": "CO_372",
+      "repo": "Planteome/CO_372-strawberry-traits",
+      "compared_at": "2026-12-11",
+      "status": "compared",
+      "td_file": "Strawberry_TD.csv",
+      "td_sha256": "3317d6dabf16511da71c740582059111e5d24218486d7c8664e82b37f4fea222",
+      "set_diffs": {
+        "variable": {
+          "upstream_only": 34,
+          "workbook_only": 80,
+          "upstream_total": 86,
+          "workbook_total": 132
+        },
+        "trait": {
+          "upstream_only": 0,
+          "workbook_only": 98,
+          "upstream_total": 0,
+          "workbook_total": 98
+        },
+        "method": {
+          "upstream_only": 0,
+          "workbook_only": 124,
+          "upstream_total": 0,
+          "workbook_total": 124
+        },
+        "scale": {
+          "upstream_only": 0,
+          "workbook_only": 89,
+          "upstream_total": 0,
+          "workbook_total": 89
+        }
+      },
+      "variable_status_changes_on_common": 0,
+      "variable_churn_pct_of_common": 219.23,
+      "severity": "major"
+    },
+    {
+      "code": "CO_374",
+      "repo": null,
+      "compared_at": "2026-12-11",
+      "status": "no_upstream_repo",
+      "severity": "unassessed"
+    }
+  ]
+}

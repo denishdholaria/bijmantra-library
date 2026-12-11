@@ -1,0 +1,37 @@
+{
+  "code": "CO_341",
+  "repo": "Planteome/CO_341-pigeonpea-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Pigeonpea_TD.csv",
+  "td_sha256": "a7ca4d39476cc6a56723bb9fd3da51ff1110d381965cfd0cb946bbae1e752cce",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 73,
+      "workbook_total": 73
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 62,
+      "workbook_total": 62
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 69,
+      "workbook_total": 69
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 30,
+      "workbook_total": 30
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

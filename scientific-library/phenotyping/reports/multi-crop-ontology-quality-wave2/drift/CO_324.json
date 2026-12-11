@@ -1,0 +1,37 @@
+{
+  "code": "CO_324",
+  "repo": "Planteome/CO_324-sorghum-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "sorghum_TD.csv",
+  "td_sha256": "f412cd72ddb613ae6aab4f4a9c5b2411eb69300ab5af390d469ee2888e438b93",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 21,
+      "upstream_total": 324,
+      "workbook_total": 345
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 17,
+      "upstream_total": 244,
+      "workbook_total": 261
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 1,
+      "upstream_total": 232,
+      "workbook_total": 233
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 2,
+      "upstream_total": 89,
+      "workbook_total": 91
+    }
+  },
+  "variable_status_changes_on_common": 21,
+  "variable_churn_pct_of_common": 6.48,
+  "severity": "moderate"
+}

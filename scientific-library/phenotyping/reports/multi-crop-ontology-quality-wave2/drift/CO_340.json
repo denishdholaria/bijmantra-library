@@ -1,0 +1,37 @@
+{
+  "code": "CO_340",
+  "repo": "Planteome/CO_340-cowpea-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "cowpea_TD.csv",
+  "td_sha256": "31dc374d62c6aba89a80cdd108bc9ddb20216f93dc9128a13d4d95d7d77e5bcc",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 20,
+      "upstream_total": 204,
+      "workbook_total": 224
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 19,
+      "upstream_total": 182,
+      "workbook_total": 201
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 1,
+      "upstream_total": 190,
+      "workbook_total": 191
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 1,
+      "upstream_total": 193,
+      "workbook_total": 194
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 9.8,
+  "severity": "moderate"
+}

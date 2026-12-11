@@ -1,0 +1,37 @@
+{
+  "code": "CO_358",
+  "repo": "Planteome/CO_358-cotton-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "cotton_TD.csv",
+  "td_sha256": "59668c0543d40194a11b4c71967f460d534ef84e585037b7f9175b479415ff8e",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 561,
+      "workbook_total": 561
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 178,
+      "workbook_total": 178
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 420,
+      "workbook_total": 420
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 1,
+      "upstream_total": 185,
+      "workbook_total": 186
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

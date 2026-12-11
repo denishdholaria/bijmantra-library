@@ -1,0 +1,37 @@
+{
+  "code": "CO_321",
+  "repo": "Planteome/CO_321-wheat-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "wheat_TD.csv",
+  "td_sha256": "dfb7a63310cc24e87e4db48d46b9bd58fe4a704ae6de683d917b4eee1d118b07",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 306,
+      "workbook_only": 0,
+      "upstream_total": 825,
+      "workbook_total": 519
+    },
+    "trait": {
+      "upstream_only": 122,
+      "workbook_only": 0,
+      "upstream_total": 476,
+      "workbook_total": 354
+    },
+    "method": {
+      "upstream_only": 206,
+      "workbook_only": 0,
+      "upstream_total": 571,
+      "workbook_total": 365
+    },
+    "scale": {
+      "upstream_only": 57,
+      "workbook_only": 0,
+      "upstream_total": 196,
+      "workbook_total": 139
+    }
+  },
+  "variable_status_changes_on_common": 1,
+  "variable_churn_pct_of_common": 58.96,
+  "severity": "major"
+}

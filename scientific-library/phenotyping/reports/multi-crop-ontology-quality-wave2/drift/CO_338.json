@@ -1,0 +1,37 @@
+{
+  "code": "CO_338",
+  "repo": "Planteome/CO_338-chickpea-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "chickpea_TD.csv",
+  "td_sha256": "d1b3350844d965068e612263cd33d1bc1500078020cd4feb8c058ab3b69378d4",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 89,
+      "workbook_total": 89
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 86,
+      "workbook_total": 86
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 85,
+      "workbook_total": 85
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 84,
+      "workbook_total": 84
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

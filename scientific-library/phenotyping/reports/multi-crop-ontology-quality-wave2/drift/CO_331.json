@@ -1,0 +1,37 @@
+{
+  "code": "CO_331",
+  "repo": "Planteome/CO_331-sweetpotato-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "CO_331_sweetpotato_TD.csv",
+  "td_sha256": "0fdf090aa3a7547067109806f226e84aff6455b2cbdbdcac5ec51ec35079af3b",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 334,
+      "workbook_total": 334
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 281,
+      "workbook_total": 281
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 332,
+      "workbook_total": 332
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 207,
+      "workbook_total": 207
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

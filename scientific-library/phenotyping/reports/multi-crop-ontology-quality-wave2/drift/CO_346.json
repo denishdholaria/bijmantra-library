@@ -1,0 +1,37 @@
+{
+  "code": "CO_346",
+  "repo": "Planteome/CO_346-mungbean-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "mungbean_TD.csv",
+  "td_sha256": "f21c0d535dc27aeb29cb2a1b1b1a138ac2d80c7d8575e08980a76152a255e166",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 89,
+      "workbook_total": 89
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 78,
+      "workbook_total": 78
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 73,
+      "workbook_total": 73
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 53,
+      "workbook_total": 53
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

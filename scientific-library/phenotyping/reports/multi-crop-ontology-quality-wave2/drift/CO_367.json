@@ -1,0 +1,37 @@
+{
+  "code": "CO_367",
+  "repo": "Planteome/CO_367-quinoa-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "CO_367 _Quinoa_TDV5_23052021.xlsx",
+  "td_sha256": "6a8b91b0c23b2fe913489f3867a845f653a4279f83917025d4afa5b1df717286",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 41,
+      "workbook_total": 41
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 41,
+      "workbook_total": 41
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 41,
+      "workbook_total": 41
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 27,
+      "workbook_total": 27
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

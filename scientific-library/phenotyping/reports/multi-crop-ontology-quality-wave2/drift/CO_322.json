@@ -1,0 +1,37 @@
+{
+  "code": "CO_322",
+  "repo": "Planteome/CO_322-maize-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Maize_TD.csv",
+  "td_sha256": "426e537ef0d13d1c763c10c7a45fa347fa7510ec9fc37d4b5207e6425ef8615c",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 16,
+      "upstream_total": 352,
+      "workbook_total": 368
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 11,
+      "upstream_total": 201,
+      "workbook_total": 212
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 3,
+      "upstream_total": 258,
+      "workbook_total": 261
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 2,
+      "upstream_total": 83,
+      "workbook_total": 85
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 4.55,
+  "severity": "moderate"
+}

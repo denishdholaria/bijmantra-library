@@ -1,0 +1,37 @@
+{
+  "code": "CO_327",
+  "repo": "Planteome/CO_327-pearl-millet-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Pearl-millet_TD.csv",
+  "td_sha256": "0512609ee53c5788932b2baf1286501213cb1bd8f9e2ff613b3bffffee17ddd9",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 20,
+      "upstream_total": 52,
+      "workbook_total": 72
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 18,
+      "upstream_total": 50,
+      "workbook_total": 68
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 1,
+      "upstream_total": 49,
+      "workbook_total": 50
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 1,
+      "upstream_total": 49,
+      "workbook_total": 50
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 38.46,
+  "severity": "major"
+}

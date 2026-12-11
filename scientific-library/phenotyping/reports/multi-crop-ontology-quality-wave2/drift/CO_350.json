@@ -1,0 +1,37 @@
+{
+  "code": "CO_350",
+  "repo": "Planteome/CO_350-oat-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "CO_350.csv",
+  "td_sha256": "5c53c964ee78c891685cbe368571edc70a608f89e93e5bf298d2234428000554",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 328,
+      "workbook_total": 328
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 211,
+      "workbook_total": 211
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 326,
+      "workbook_total": 326
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 71,
+      "workbook_total": 71
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

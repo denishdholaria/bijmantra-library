@@ -1,0 +1,37 @@
+{
+  "code": "CO_330",
+  "repo": "Planteome/CO_330-potato-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Potato_TD.csv",
+  "td_sha256": "519a72af53aebc2cf303938f204d63d8d024b6fc71ea8d0543fe5e0331790701",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 382,
+      "workbook_total": 382
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 273,
+      "upstream_total": 0,
+      "workbook_total": 273
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 341,
+      "upstream_total": 0,
+      "workbook_total": 341
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 184,
+      "upstream_total": 0,
+      "workbook_total": 184
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

@@ -26,6 +26,11 @@
       "phase": "D-five-upstreams",
       "status": "committed",
       "outcome": "33->38 upstream identities all resolved: 4 publisher_verified via portal OWL+AgroPortal, CO_348 also GitHub brato (stale); CO_374 identity verified, curator unknown"
+    },
+    {
+      "phase": "E-upstream-drift",
+      "status": "committed",
+      "outcome": "31 compared (20 none, 1 minor, 4 moderate, 6 major), 7 unassessed with reasons; CO_369 workbook_empty vs recovered TD"
     }
   ]
 }

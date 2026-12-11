@@ -1,0 +1,37 @@
+{
+  "code": "CO_336",
+  "repo": "Planteome/CO_336-soybean-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Soybean_TD.csv",
+  "td_sha256": "7519f58cc13053b573c17152abb21b8f4950b841d54c598314589ee6e45e1c8c",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 90,
+      "workbook_total": 90
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 83,
+      "workbook_total": 83
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 85,
+      "workbook_total": 85
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 86,
+      "workbook_total": 86
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

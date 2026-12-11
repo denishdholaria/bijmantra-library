@@ -1,0 +1,37 @@
+{
+  "code": "CO_365",
+  "repo": "Planteome/CO_365-faba-bean-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "fababean_TD.csv",
+  "td_sha256": "7d18f7c97a64658fec2d36729b8c6df75517c29e3cc9dfa485cdc249b96c9211",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 94,
+      "workbook_total": 94
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 81,
+      "workbook_total": 81
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 94,
+      "workbook_total": 94
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 43,
+      "workbook_total": 43
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}

@@ -1,0 +1,37 @@
+{
+  "code": "CO_372",
+  "repo": "Planteome/CO_372-strawberry-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "Strawberry_TD.csv",
+  "td_sha256": "3317d6dabf16511da71c740582059111e5d24218486d7c8664e82b37f4fea222",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 34,
+      "workbook_only": 80,
+      "upstream_total": 86,
+      "workbook_total": 132
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 98,
+      "upstream_total": 0,
+      "workbook_total": 98
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 124,
+      "upstream_total": 0,
+      "workbook_total": 124
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 89,
+      "upstream_total": 0,
+      "workbook_total": 89
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 219.23,
+  "severity": "major"
+}

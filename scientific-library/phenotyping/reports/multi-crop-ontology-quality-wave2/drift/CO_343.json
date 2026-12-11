@@ -1,0 +1,37 @@
+{
+  "code": "CO_343",
+  "repo": "Planteome/CO_343-yam-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "yam_TD.csv",
+  "td_sha256": "f760a2982978c25dbded34cd7e05c889a1e3675bd22a4106956f53ce410452dc",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 9,
+      "upstream_total": 229,
+      "workbook_total": 238
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 8,
+      "upstream_total": 207,
+      "workbook_total": 215
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 9,
+      "upstream_total": 215,
+      "workbook_total": 224
+    },
+    "scale": {
+      "upstream_only": 0,
+      "workbook_only": 7,
+      "upstream_total": 72,
+      "workbook_total": 79
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 3.93,
+  "severity": "moderate"
+}

@@ -1,0 +1,37 @@
+{
+  "code": "CO_326",
+  "repo": "Planteome/CO_326-coconut-traits",
+  "compared_at": "2026-12-11",
+  "status": "compared",
+  "td_file": "CO_326_Coconut_TDV5.xlsx",
+  "td_sha256": "de54a0d682a4be53a3dbaf2a13c8bc2011dfb658bcc8b5ff5021fb6d1e6bce00",
+  "set_diffs": {
+    "variable": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 255,
+      "workbook_total": 255
+    },
+    "trait": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 161,
+      "workbook_total": 161
+    },
+    "method": {
+      "upstream_only": 0,
+      "workbook_only": 0,
+      "upstream_total": 241,
+      "workbook_total": 241
+    },
+    "scale": {
+      "upstream_only": 1,
+      "workbook_only": 0,
+      "upstream_total": 52,
+      "workbook_total": 51
+    }
+  },
+  "variable_status_changes_on_common": 0,
+  "variable_churn_pct_of_common": 0.0,
+  "severity": "none"
+}
