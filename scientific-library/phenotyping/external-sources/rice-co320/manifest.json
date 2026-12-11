@@ -1,0 +1,69 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_320",
+    "name": "Rice Crop Ontology",
+    "supplied_filename": "CO_320.xlsx",
+    "supplied_path": "scientific-library/resources/CO_320.xlsx",
+    "original_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "original_bytes": 137283,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 406,
+    "columns_effective": 50,
+    "publisher_claim": "IRRI",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_320-rice-traits",
+      "latest_release_tag": "v2023-08-16",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2025-01-15T20:56:57Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": true,
+    "pack_slug": "rice",
+    "pack_path": "scientific-library/phenotyping/crops/rice/0.1.0",
+    "pack_taxon": "Oryza sativa L.",
+    "pack_record_count": 92
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "f86ebaf8c4a8f892e8895df31b2bbaae424200499ecf168099b1f482c056b433",
+    "compressed_sha256": "80883c14000550c94ff1a36fa5678e214dadb5a37f9a2990c8be9387d44ae320",
+    "variables": 405,
+    "traits": 268,
+    "methods": 364,
+    "scales": 401,
+    "status": {
+      "obsolete": 6,
+      "other_unreviewed": 198,
+      "unspecified": 201
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

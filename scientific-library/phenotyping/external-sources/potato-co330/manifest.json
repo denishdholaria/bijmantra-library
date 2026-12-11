@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_330",
+    "name": "Potato Crop Ontology",
+    "supplied_filename": "CO_330.xlsx",
+    "supplied_path": "scientific-library/resources/CO_330.xlsx",
+    "original_sha256": "ad307b216b765ee799fcedd2262d110c732f734ef2feaf466d2cfdd08e563b49",
+    "original_bytes": 101185,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 383,
+    "columns_effective": 47,
+    "publisher_claim": "CIP",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_330-potato-traits",
+      "latest_release_tag": "v2023-07-14",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2025-01-22T21:44:18Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "aa98e56a3a36ae927327713e4ec44a0b2f73e5216dfcf7063b823428c2763a1b",
+    "compressed_sha256": "77d72f82e16da7f84d51ce50bd5e7cb8e27fcd6f3aea1d8b527272a79f3c5f4d",
+    "variables": 382,
+    "traits": 273,
+    "methods": 341,
+    "scales": 184,
+    "status": {
+      "other_unreviewed": 382
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

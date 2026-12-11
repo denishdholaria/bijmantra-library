@@ -1,0 +1,65 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_325",
+    "name": "Banana Crop Ontology",
+    "supplied_filename": "CO_325.xlsx",
+    "supplied_path": "scientific-library/resources/CO_325.xlsx",
+    "original_sha256": "acb84a116f7937d4d8d6b934dbe41d2957d0aea0bef7d72f0f2ccf777b5b0304",
+    "original_bytes": 113266,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 391,
+    "columns_effective": 47,
+    "publisher_claim": "Bioversity International",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_325-banana-traits",
+      "latest_release_tag": "v1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2026-09-17T18:53:44Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "cca157fe6f52d75a22ba2b306c66e97d6f224ef8d7159fcde63b2db652318ea0",
+    "compressed_sha256": "b150b9c114ca8af07b92d062e063a2e31f834108b1a49a17907e61abcb09b8dd",
+    "variables": 390,
+    "traits": 331,
+    "methods": 338,
+    "scales": 165,
+    "status": {
+      "obsolete": 29,
+      "other_unreviewed": 78,
+      "unspecified": 283
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

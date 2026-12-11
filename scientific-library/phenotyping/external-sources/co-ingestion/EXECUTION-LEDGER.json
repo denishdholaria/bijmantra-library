@@ -13,12 +13,28 @@
     },
     {
       "phase": "B-framework",
-      "status": "in_progress",
+      "status": "committed",
       "artifacts": [
         "ingest_co.py",
         "build_consolidated.py"
       ],
       "regression": "framework reproduces CO358/CO321/CO322 committed indexes byte-for-byte"
+    },
+    {
+      "phase": "C-batch-1",
+      "codes": [
+        "CO_320",
+        "CO_323",
+        "CO_324",
+        "CO_325",
+        "CO_326",
+        "CO_327",
+        "CO_330",
+        "CO_331",
+        "CO_333"
+      ],
+      "status": "committed",
+      "validation": "framework tests OK"
     }
   ]
 }

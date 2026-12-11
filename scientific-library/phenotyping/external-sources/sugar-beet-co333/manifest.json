@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_333",
+    "name": "Sugar_beet Crop Ontology",
+    "supplied_filename": "CO_333.xlsx",
+    "supplied_path": "scientific-library/resources/CO_333.xlsx",
+    "original_sha256": "f6dada25abb9b78d537ddb913d76ebbe499c956cd398583dcb6bdaa5c0959b65",
+    "original_bytes": 97807,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 370,
+    "columns_effective": 50,
+    "publisher_claim": "Institut Technique de la Betterave",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": null,
+      "latest_release_tag": null,
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": null,
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "356049a224c22fcc56ac02956bdc82d10851b8663d6786df05032b9eea01ed48",
+    "compressed_sha256": "9d42f470bd304d8fe92c04b5ab53b9ea001dc2dd10fa680286c31f7cb208f95c",
+    "variables": 369,
+    "traits": 248,
+    "methods": 335,
+    "scales": 110,
+    "status": {
+      "unspecified": 369
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

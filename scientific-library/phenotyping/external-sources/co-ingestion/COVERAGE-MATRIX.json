@@ -1,8 +1,8 @@
 {
   "counts": {
     "empty_defective": 1,
-    "packaged": 3,
-    "pending": 34,
+    "packaged": 12,
+    "pending": 25,
     "with_bijmantra_pack": 8
   },
   "mission": "multi-crop-ontology-ingestion",
@@ -19,8 +19,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/rice-co320",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 6,
         "other_unreviewed": 198,
@@ -83,8 +83,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/barley-co323",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "source_claimed_standard": 83,
         "unspecified": 65
@@ -105,8 +105,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/sorghum-co324",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 37,
         "source_claimed_standard": 130,
@@ -128,8 +128,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/banana-co325",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 29,
         "other_unreviewed": 78,
@@ -150,8 +150,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/coconut-co326",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 255
       },
@@ -170,8 +170,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/pearl-millet-co327",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 9,
         "other_unreviewed": 51,
@@ -192,8 +192,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/potato-co330",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 382
       },
@@ -213,8 +213,8 @@
       "hand_reconciled": false,
       "id_anomalies": 1,
       "package_dir": "scientific-library/phenotyping/external-sources/sweetpotato-co331",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 1,
         "other_unreviewed": 319,
@@ -236,8 +236,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/sugar-beet-co333",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 369
       },

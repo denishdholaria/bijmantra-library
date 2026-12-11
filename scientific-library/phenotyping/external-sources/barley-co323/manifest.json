@@ -1,0 +1,64 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_323",
+    "name": "Barley Crop Ontology",
+    "supplied_filename": "CO_323.xlsx",
+    "supplied_path": "scientific-library/resources/CO_323.xlsx",
+    "original_sha256": "cbbe44454c3075e0a609ff2ccbda74fea8650270763d0f72e3df705706ec2400",
+    "original_bytes": 46727,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 149,
+    "columns_effective": 47,
+    "publisher_claim": "ICARDA, IBP",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_323-barley-traits",
+      "latest_release_tag": "barleyontology",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-04T07:47:27Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "a2da2298add131e8cd3d5204206d93eee02fdc7994faa321acbdefcb6573718d",
+    "compressed_sha256": "e1a27c43e3b882729b31189b39dad0eb95424beea24a182c71d09b0965451c6b",
+    "variables": 148,
+    "traits": 128,
+    "methods": 148,
+    "scales": 63,
+    "status": {
+      "source_claimed_standard": 83,
+      "unspecified": 65
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
