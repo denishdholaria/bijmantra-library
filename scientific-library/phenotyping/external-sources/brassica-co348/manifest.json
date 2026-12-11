@@ -1,0 +1,69 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_348",
+    "name": "Brassica Crop Ontology",
+    "supplied_filename": "CO_348.xlsx",
+    "supplied_path": "scientific-library/resources/CO_348.xlsx",
+    "original_sha256": "31a5ed486492a1999a85e2b645f6060f923bcf079dd8ce8fb7d21e49b7d0002d",
+    "original_bytes": 47000,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 152,
+    "columns_effective": 47,
+    "publisher_claim": "Nottingham",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": null,
+      "latest_release_tag": null,
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": null,
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": true,
+    "pack_slug": "indian-mustard",
+    "pack_path": "scientific-library/phenotyping/crops/indian-mustard/0.1.0",
+    "pack_taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "pack_record_count": 16,
+    "coverage_note": "CO_348 labels Brassica/Brassica napus; pack is Brassica juncea -- taxon mismatch, reviewer ruling required"
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "0456f373bb4370e1561fac0575be7dd38fa7bfcc40199403417ab464eba53f75",
+    "compressed_sha256": "7c964d7b98a14d35cd13521fa49921eebf094679f854d10c28f0591971faae84",
+    "variables": 151,
+    "traits": 149,
+    "methods": 80,
+    "scales": 28,
+    "status": {
+      "other_unreviewed": 144,
+      "unspecified": 7
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_350",
+    "name": "Oat Crop Ontology",
+    "supplied_filename": "CO_350.xlsx",
+    "supplied_path": "scientific-library/resources/CO_350.xlsx",
+    "original_sha256": "0106bda6290714c1bd11999e360949f65cf3e3e8cc2e7e38c501c35d66285102",
+    "original_bytes": 75574,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 329,
+    "columns_effective": 47,
+    "publisher_claim": "GlobalTrials.network",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_350-oat-traits",
+      "latest_release_tag": "v.1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2025-01-30T23:35:14Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "cad9dd696a4558905d50cf638bd93e6ea1515310e23462a87923154af0623fea",
+    "compressed_sha256": "235b976b47993a7111566d82c230406b56e5730e3c0028698777d36e43449742",
+    "variables": 328,
+    "traits": 211,
+    "methods": 326,
+    "scales": 71,
+    "status": {
+      "unspecified": 328
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

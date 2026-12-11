@@ -1,8 +1,8 @@
 {
   "counts": {
     "empty_defective": 1,
-    "packaged": 21,
-    "pending": 16,
+    "packaged": 30,
+    "pending": 7,
     "with_bijmantra_pack": 8
   },
   "mission": "multi-crop-ontology-ingestion",
@@ -445,8 +445,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/brachiaria-co345",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 82
       },
@@ -465,8 +465,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/mungbean-co346",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 89
       },
@@ -485,8 +485,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/castorbean-co347",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 75
       },
@@ -506,8 +506,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/brassica-co348",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 144,
         "unspecified": 7
@@ -527,8 +527,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/oat-co350",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 328
       },
@@ -547,8 +547,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/vitis-co356",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 165
       },
@@ -567,8 +567,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/woody-plant-co357",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 74,
         "source_claimed_standard": 425
@@ -610,8 +610,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/sunflower-co359",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 143,
         "unspecified": 208
@@ -631,8 +631,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/sugar-kelp-co360",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "obsolete": 10,
         "unspecified": 71

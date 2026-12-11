@@ -1,0 +1,64 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_360",
+    "name": "Sugar Kelp Crop Ontology",
+    "supplied_filename": "CO_360.xlsx",
+    "supplied_path": "scientific-library/resources/CO_360.xlsx",
+    "original_sha256": "4ec65d5c2907cfb08b2cd024c86c2d60bc3f5b0fad6e068fd99ba2085247d69b",
+    "original_bytes": 21005,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 82,
+    "columns_effective": 47,
+    "publisher_claim": "Cornell University",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_360-sugar-kelp-traits",
+      "latest_release_tag": "V1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-05T05:27:47Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "bc9ac951133dd6176765234144e001da63bf668987b90dd6b2e531bda12a7f4a",
+    "compressed_sha256": "797f916a9f59f8a7e988dfe273eadb94c42887b11c4cdea0bc37e4276fc2e9ea",
+    "variables": 81,
+    "traits": 68,
+    "methods": 52,
+    "scales": 18,
+    "status": {
+      "obsolete": 10,
+      "unspecified": 71
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

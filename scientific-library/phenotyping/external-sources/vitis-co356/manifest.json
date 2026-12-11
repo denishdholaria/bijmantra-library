@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_356",
+    "name": "VITIS Crop Ontology",
+    "supplied_filename": "CO_356.xlsx",
+    "supplied_path": "scientific-library/resources/CO_356.xlsx",
+    "original_sha256": "28eae3dc6dec259730fb818c41e634a3a60ef3271869d512204953bef8d9406f",
+    "original_bytes": 39346,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 166,
+    "columns_effective": 47,
+    "publisher_claim": "INRA",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": null,
+      "latest_release_tag": null,
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": null,
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "ff8f8e679b93b06c73193a41a6152fc7293e536489e93d46a0dc680f24e2f760",
+    "compressed_sha256": "b3b31f7a8af5b499f9f469b093fb6a655b43b977c67f4855b7076a1d58e0751e",
+    "variables": 165,
+    "traits": 156,
+    "methods": 145,
+    "scales": 18,
+    "status": {
+      "unspecified": 165
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

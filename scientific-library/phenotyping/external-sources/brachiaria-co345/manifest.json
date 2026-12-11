@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_345",
+    "name": "Brachiaria Crop Ontology",
+    "supplied_filename": "CO_345.xlsx",
+    "supplied_path": "scientific-library/resources/CO_345.xlsx",
+    "original_sha256": "b64fe2e0895920923ac11ce3bf1f3d0d9fde86470991c1423537a1bb1230472e",
+    "original_bytes": 24978,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 83,
+    "columns_effective": 47,
+    "publisher_claim": "CIAT",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_345-brachiaria-traits",
+      "latest_release_tag": "v1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-04T09:17:22Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "dd548bea35476526269633a97d9e05f582a41171d2d8bc84708cbc76023725fd",
+    "compressed_sha256": "35e15975ea5f98fe32a792c5696fad6fd10de0a91c9a6a91e18ca9a20327ab95",
+    "variables": 82,
+    "traits": 68,
+    "methods": 56,
+    "scales": 32,
+    "status": {
+      "unspecified": 82
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

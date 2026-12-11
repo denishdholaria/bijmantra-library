@@ -52,6 +52,22 @@
       "status": "committed",
       "note": "CO_340: 95 eight-digit IDs recorded as anomalies",
       "validation": "framework tests OK"
+    },
+    {
+      "phase": "C-batch-3",
+      "codes": [
+        "CO_345",
+        "CO_346",
+        "CO_347",
+        "CO_348",
+        "CO_350",
+        "CO_356",
+        "CO_357",
+        "CO_359",
+        "CO_360"
+      ],
+      "status": "committed",
+      "validation": "framework tests OK"
     }
   ]
 }

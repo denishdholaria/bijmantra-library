@@ -1,0 +1,64 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_359",
+    "name": "Sunflower Crop Ontology",
+    "supplied_filename": "CO_359.xlsx",
+    "supplied_path": "scientific-library/resources/CO_359.xlsx",
+    "original_sha256": "c78b80eafff328424de33745ea9f0bb84c2bb688b625e5eafcba4d6c05ac2872",
+    "original_bytes": 88639,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 352,
+    "columns_effective": 47,
+    "publisher_claim": "ISU",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_359-sunflower-traits",
+      "latest_release_tag": "v1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-04T14:49:58Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "a8dd97edd8670687715359a263b91712a9b45e95f8310aff0bff93fdc37a2fbd",
+    "compressed_sha256": "0bb23fffd0873a368d0d0a1280f04c6f37664cb45c2660848f7204218f774a1f",
+    "variables": 351,
+    "traits": 268,
+    "methods": 337,
+    "scales": 132,
+    "status": {
+      "other_unreviewed": 143,
+      "unspecified": 208
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
