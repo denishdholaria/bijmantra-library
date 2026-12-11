@@ -1,0 +1,28 @@
+name: Planteome release lock integrity (candidate research)
+
+on:
+  pull_request:
+    paths:
+      - 'scientific-library/phenotyping/external-sources/planteome-releases/**'
+      - '.github/workflows/planteome-release-locks.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scientific-library/phenotyping/external-sources/planteome-releases/**'
+      - '.github/workflows/planteome-release-locks.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  offline-lock-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate manifest only (no ontology downloads)
+        run: python scientific-library/phenotyping/external-sources/planteome-releases/verify_release_locks.py
+      - name: Run synthetic integrity regression tests
+        run: python -m unittest discover -s scientific-library/phenotyping/external-sources/planteome-releases -p 'test_*.py' -v
