@@ -124,8 +124,15 @@ def analyze() -> dict[str, Any]:
         require(q["review_state"] == "unreviewed", "Source claim incorrectly approved")
         require(q["review_priority"] in ("P0", "P1", "P2"), "Invalid review priority")
         priorities[q["review_priority"]] += 1
-    require(priorities == {"P0": 6, "P1": 9, "P2": 40},
+    require(priorities == {"P0": 7, "P1": 9, "P2": 39},
             f"Unexpected review priorities: {priorities}")
+    conflict = next((q for q in queue if q["variable_id"] == "CO_358:0001345"), None)
+    require(conflict is not None and conflict["review_priority"] == "P0" and
+            conflict["review_reason"] == "source_scale_conflict",
+            "The source-versus-workbook fibre mature ratio scale conflict must be escalated")
+    require(all(q["review_reason"] in ("source_scale_conflict", "local_variable_comparison",
+                                      "local_trait_comparison", "source_only_candidate")
+                for q in queue), "Unknown review priority rationale")
 
     review = json.loads(RECONCILIATION.read_text(encoding="utf-8"))
     require(review["status"] == "research_candidate", "Candidate review promoted")
