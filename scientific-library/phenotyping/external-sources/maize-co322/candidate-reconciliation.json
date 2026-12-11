@@ -1,0 +1,63 @@
+{
+  "mission": "047",
+  "status": "candidate mappings only -- no exact equivalence, no approval",
+  "base_pack": "scientific-library/phenotyping/crops/maize/0.1.0 (Mission 046 v2 merged)",
+  "source_workbook_sha256": "2410794000c65c047ca0aa06912566ad3e69a61e0e89df438bf65d44bf6d40af",
+  "verdict_vocabulary": "Mission 042 comparability verdicts; reviewed_equivalent requires a signed human decision (none here)",
+  "reviewed_equivalent_count": 0,
+  "candidates": [
+    {
+      "pack_record": {"local_code": "anthesis-50-variable", "version": 2},
+      "co_variable": "CO_322:0000798", "co_name": "Ant_DT_day",
+      "co_trait": "CO_322:0000030", "co_method": "CO_322:0000189", "co_scale": "CO_322:0000352 (day)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "Same 50% pollen-shedding event in days from sowing/planting; CO ref is DTMA 2009 CIMMYT protocol.",
+      "conditions_conflicts": "CO prescribes observing a known subsample (guideline N=20 inbred/hybrid, N=35 OPV) at the same time daily; pack v2 (2016 manuals) is whole-plot eligible denominator, clock undeclared. Denominators differ -- values not interchangeable without study-level reconciliation."
+    },
+    {
+      "pack_record": {"local_code": "anthesis-50-variable", "version": 2},
+      "co_variable": "CO_322:0000797", "co_name": "Ant_Date_ymd",
+      "co_trait": "CO_322:0000030", "co_method": "CO_322:0000795", "co_scale": "CO_322:0000796 (yyyymmdd)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "Same event recorded as a calendar date; same DTMA subsample/time-of-day method family as 0000798.",
+      "conditions_conflicts": "Date output vs pack days-after-planting value (convertible only with documented planting date); subsample denominator differs from pack whole-plot basis."
+    },
+    {
+      "pack_record": {"local_code": "anthesis-50-variable", "version": 2},
+      "co_variable": "CO_322:0000794", "co_name": "Ant_Cmp_Cday",
+      "co_trait": "CO_322:0000030", "co_method": "CO_322:0000260", "co_scale": "CO_322:0000510 (degree C day)",
+      "verdict": "incompatible_scale",
+      "agreement": "Growing-degree days to 50% anthesis (manuals offer GDD as alternative expression).",
+      "conditions_conflicts": "Thermal scale vs calendar days; would need a separate GDD pack family (Mission 046 packet Q5), not a mapping of the calendar variable."
+    },
+    {
+      "pack_record": {"local_code": "silking-50-variable", "version": 2},
+      "co_variable": "CO_322:0000908", "co_name": "Silk_DT_day",
+      "co_trait": "CO_322:0000031", "co_method": "CO_322:0000191", "co_scale": "CO_322:0000352 (day)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "Days from sowing to 50% silking (DTMA 2009).",
+      "conditions_conflicts": "CO method text is sparse (no denominator/sample rule stated there); pack v2 denominator is whole-plot eligible plants with barren/missing-ear policy per study. Comparable only under declared conditions."
+    },
+    {
+      "pack_record": {"local_code": "silking-50-variable", "version": 2},
+      "co_variable": "CO_322:0000907", "co_name": "Silk_Date_ymd",
+      "co_trait": "CO_322:0000031", "co_method": "CO_322:0000905", "co_scale": "CO_322:0000796 (yyyymmdd)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "Date when >=50% of plot plants have >=1 visible silk (DTMA 2009) -- matches pack event definition.",
+      "conditions_conflicts": "Date vs elapsed-day output; planting-date convention undeclared in both CO and manuals."
+    },
+    {
+      "pack_record": {"local_code": "asi-50-variable", "version": 2},
+      "also_pack_record": {"local_code": "asi-50-derivation", "version": 2},
+      "co_variable": "CO_322:0000800", "co_name": "ASI_Cmp_day",
+      "co_trait": "CO_322:0000001", "co_method": "CO_322:0000181", "co_scale": "CO_322:0000352 (day)",
+      "verdict": "conditionally_comparable_unapproved",
+      "agreement": "Closest candidate in this reconciliation: CO computes ASI = DTS - DTA from planting date, identical formula and signed-day scale to pack derivation v2.",
+      "conditions_conflicts": "Input methods differ (CO subsample denominator for anthesis; see 0000798), so ASI values inherit that incompatibility. Not exact; reviewer ruling on denominator harmonisation required."
+    }
+  ],
+  "reviewer_questions": [
+    "Q-M1: Which denominator governs future data -- CO/DTMA known-number subsample (N=20/35, fixed time) or 2016-manual whole-plot basis? Values must not be pooled unlabelled.",
+    "Q-M2: Should GDD variants (e.g. CO_322:0000794) be commissioned as separate pack families (Mission 046 Q5)?"
+  ]
+}

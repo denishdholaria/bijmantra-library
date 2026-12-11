@@ -1,0 +1,43 @@
+{
+  "mission": "047 (following CO358-001 intake pattern)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_322",
+    "name": "Maize Crop Ontology",
+    "supplied_filename": "CO_322.xlsx",
+    "original_sha256": "2410794000c65c047ca0aa06912566ad3e69a61e0e89df438bf65d44bf6d40af",
+    "original_bytes": 97614,
+    "original_in_repo": false,
+    "worksheet": "Template for submission",
+    "rows_including_header": 369,
+    "columns_effective": 47,
+    "publisher_claim": "CIMMYT (347/368 rows; GxE 4; blank 17)",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal declaration, cropontology.org/about)",
+      "upstream_declaration_url": "https://cropontology.org/about",
+      "exact_source_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "b33d71f069cc287b66f5cb0149e1245382be022b6cde9ac6746bc8dd2e1a2680",
+    "compressed_sha256": "e1fb59213edfb0415bdda565e8cb9b458579362d36fa9cff7fa9c17cf1e47d3f",
+    "variables": 368,
+    "traits": 212,
+    "methods": 261,
+    "scales": 85,
+    "status": {"obsolete": 8, "unspecified": 360},
+    "definition_conflicts": 0,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
