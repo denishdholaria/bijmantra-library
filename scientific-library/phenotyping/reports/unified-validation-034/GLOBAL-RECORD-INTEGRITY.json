@@ -1,0 +1,27 @@
+{
+  "mission": "034",
+  "combined_tree": "cf5f43517684299392ec76baef9afd58b369cfb4",
+  "packs": 18,
+  "records_total": 619,
+  "records_expected": 619,
+  "sources_total": 122,
+  "unique_id_version": 619,
+  "duplicate_id_version": 0,
+  "lock_mismatches": 0,
+  "all_candidate_status": true,
+  "historical_versions": {"finger-millet": {"v1": 61, "v2": 10}, "all_others": {"v1": "all"}},
+  "per_pack_records": {
+    "bm-barnyard-millet-m024": 16, "bm-chickpea-scientific-knowledge-006": 16,
+    "bm-cotton-scientific-002": 50, "bm-finger-millet-m011": 71,
+    "bm-foxtail-millet-m022": 20, "bm-groundnut-scientific-knowledge-008": 35,
+    "bm-indian-mustard-m031": 16, "bm-kodo-millet-m025": 16,
+    "bm-little-millet-m023": 16, "bm-maize-mission005": 56,
+    "bm-pearl-millet-m010": 53, "bm-pigeonpea-scientific-knowledge-007": 36,
+    "bm-proso-millet-m026": 16, "bm-rice-scientific-003": 92,
+    "bm-sesame-m030": 16, "bm-sorghum-scientific-m009": 48,
+    "bm-soybean-m029": 16, "bm-wheat-mission004": 30
+  },
+  "validator": "PASS: 20 locked fixtures, 2 synthetic examples, 18 independent candidate packs, 9 legacy mutations",
+  "unit_tests": "Ran 30 tests OK",
+  "note": "Counts independently computed by walking manifests/records/locks on the disposable tree — not hardcoded from expectations. Structural integrity only; NOT scientific validity, rights clearance or approval (see UNRESOLVED-SCIENTIFIC-GATES.md)."
+}

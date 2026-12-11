@@ -1,0 +1,21 @@
+{
+  "mission": "034",
+  "base_main": "8259a47ceeddcd8b79dc4f41644a4c960d8be255",
+  "method": "disposable worktree from origin/main; sequential --no-ff merges; validated after each stage; worktree discarded, nothing pushed/merged",
+  "stages": [
+    {"n": 0, "source": "origin/main", "head": "8259a47ceeddcd8b79dc4f41644a4c960d8be255", "validator": "PASS 10 packs"},
+    {"n": 1, "source": "origin/research/foxtail-millet-science-022 (PR #40)", "head": "e266f480a794885b16e52eb69a53ed2129d69b06", "tree_after": "09db220f9d1686aac552c1c774ed901e73854d6d", "validator": "PASS 11 packs"},
+    {"n": 2, "source": "origin/research/little-millet-science-023 (PR #41)", "head": "700b7f0d54ae68eb6e27cbdb174ba0d329e44c98", "tree_after": "6c69561ff00ceec8b09c28acc568cf6364f3d4ee", "validator": "PASS 12 packs"},
+    {"n": 3, "source": "origin/research/barnyard-millet-science-024 (PR #42)", "head": "6a1c72cdd0eb05380ac9ff82582df9509211b640", "tree_after": "5bf1ce7b3ae53b4ace189e62f53b951797c29f6f", "validator": "PASS 13 packs"},
+    {"n": 4, "source": "origin/research/kodo-millet-science-025 (PR #43)", "head": "1539c7dc817040eb565a10261efc33e43a77f475", "tree_after": "e87d1543308cd9e9578c186c5d8c387a4fb639fb", "validator": "PASS 14 packs"},
+    {"n": 5, "source": "origin/research/proso-millet-science-026 (PR #44)", "head": "59d3193db83037ded805ebc0ad59a33b5695a57d", "tree_after": "5099272797a2b01ad200bede49ec992e3a9dec26", "validator": "PASS 15 packs"},
+    {"n": 6, "source": "origin/research/soybean-science-029 (PR #47)", "head": "a35014467d33e9b5462e618e027f5bd0c2371651", "tree_after": "105797e3f241d3a90e2c292b1d7e604fdd730b0c", "validator": "PASS 16 packs"},
+    {"n": 7, "source": "origin/research/sesame-science-030 (PR #48)", "head": "b84f9ce797a7b5374a1dc8c96b6bc7b3ed55acf6", "tree_after": "ef8bf678e0957db00ba72c50a779c086bb960ad6", "validator": "PASS 17 packs"},
+    {"n": 8, "source": "origin/research/rapeseed-mustard-science-031 (PR #49)", "head": "ad710f021992914f8119dd20ffbc75645a1d6822", "tree_after": "cf5f43517684299392ec76baef9afd58b369cfb4", "validator": "PASS 18 packs"}
+  ],
+  "final_disposable_head": "99ecd2ed2c2787b131f40fa06816f18bf5c89e6e",
+  "final_disposable_tree": "cf5f43517684299392ec76baef9afd58b369cfb4",
+  "conflicts": 0,
+  "review_report_prs_included": false,
+  "note": "Review/audit PRs #36-39,45,46,50,51 deliberately excluded; only the 8 crop branches merged, per mission §3."
+}

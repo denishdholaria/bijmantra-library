@@ -1,0 +1,99 @@
+{
+ "analysis": {
+  "grouped_coverage_leave_one_batch_out": 0.8764044943820225,
+  "successful_folds": 6
+ },
+ "candidate_next_experiment": {
+  "factors": [
+   1.0,
+   0.0
+  ],
+  "future_std_new_batch_new_donor": 0.2827047786901548,
+  "interval90": [
+   1.0287388279539205,
+   1.9587547891239494
+  ],
+  "latent_function_std": 0.11503083586107739,
+  "predicted_mean": 1.493746808538935
+ },
+ "contract": "reevu-result-contract-proposal-0.1.0",
+ "definitions": {
+  "approved_operational_term": false,
+  "external_identifier": null,
+  "response_definition_class": "local-synthetic-demonstration"
+ },
+ "design_summary": {
+  "batches": 6,
+  "donors": 5,
+  "independent_unit": "vessel",
+  "independent_units": 89,
+  "vessels_total": 90
+ },
+ "input_snapshot": {
+  "fixture_sha256": "853d895cfb1fd76f896f1db8e56c8778e6763a77ef73c376160e2de34994ce98"
+ },
+ "limitations": [
+  "synthetic data only; no biological efficacy claim",
+  "quadratic fixed-effect surface assumed by BTO-006 reference model",
+  "predict_new intervals model-based, calibration not established",
+  "BTO-003 GP acquisition NOT composed (iid assumption conflicts with crossed batch/donor dependence); UCB adapter disclosed above",
+  "proposal is a mathematical candidate, not an approved treatment"
+ ],
+ "mission": "034",
+ "model": {
+  "beta": [
+   1.1188434498639812,
+   0.5338449298158602,
+   -0.1643517897801256,
+   -0.1589415711409064,
+   -0.23805005060868983,
+   0.20123510363857885
+  ],
+  "module": "bto006",
+  "variance_sd": [
+   0.15253128646554465,
+   0.1963481387608898,
+   0.06979623019656313
+  ],
+  "version": "bto006-research-0.1.0"
+ },
+ "provenance": {
+  "environment": {
+   "python": "3.13.5",
+   "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+   }
+  },
+  "generator": {
+   "batch_sd": 0.35,
+   "donor_sd": 0.2,
+   "explant_jitter_sd": 0.05,
+   "explant_jitter_seed": 2026,
+   "module": "bto006.synthetic_hierarchy",
+   "noise_sd": 0.08,
+   "note": "Explants generated with zero-sum jitter around vessel latent response; vessel response recomputed as mean of observed explants in run_demo.py.",
+   "seed": 41,
+   "truth_variance_components": {
+    "batch_variance": 0.12249999999999998,
+    "donor_variance": 0.04000000000000001,
+    "independent_units": 90,
+    "residual_variance": 0.0064,
+    "seed": 41
+   }
+  }
+ },
+ "required_human_approval": [
+  "tissue-culture scientist",
+  "independent statistician",
+  "safety reviewer",
+  "owner authorization"
+ ],
+ "research_question": "Demonstrate end-to-end synthetic workflow only: estimate a two-factor response surface with batch/donor variation.",
+ "scientific_approval": false,
+ "synthetic_only": true,
+ "uncertainty": {
+  "calibration": "not established",
+  "estimand": "new batch + new donor"
+ }
+}

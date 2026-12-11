@@ -1,0 +1,246 @@
+{
+ "audit": {
+  "corrections_applied": [
+   {
+    "explant_id": "u3-0-e0",
+    "reason": "transcription correction (synthetic)",
+    "superseded_value": 1.6375333642
+   }
+  ],
+  "explants_excluded": [
+   {
+    "explant_id": "u0-0-e2",
+    "status": "missing",
+    "vessel": "u0-0"
+   },
+   {
+    "explant_id": "u1-1-e0",
+    "status": "missing",
+    "vessel": "u1-1"
+   },
+   {
+    "explant_id": "u1-1-e1",
+    "status": "missing",
+    "vessel": "u1-1"
+   },
+   {
+    "explant_id": "u1-1-e2",
+    "status": "missing",
+    "vessel": "u1-1"
+   },
+   {
+    "explant_id": "u2-2-e1",
+    "status": "contaminated",
+    "vessel": "u2-2"
+   }
+  ],
+  "explants_total": 270,
+  "independent_unit": "vessel",
+  "vessels_excluded": [
+   {
+    "reason": "only 0 observed explants (<2)",
+    "unit_id": "u1-1"
+   }
+  ],
+  "vessels_included": 89,
+  "vessels_total": 90
+ },
+ "candidate_next_experiment_proposal": {
+  "adapter": "grid UCB over bto006.predict_new (demo adapter, not BTO-003 GP acquisition)",
+  "beta_ucb": 1.2815515655446004,
+  "grid_n_per_axis": 41,
+  "grid_points": 1681,
+  "mean_optimum_candidate": {
+   "factors": [
+    1.0,
+    0.07500000000000001
+   ],
+   "latent_function_std": 0.11326527263642845,
+   "predicted_mean": 1.495174025543645
+  },
+  "ucb_candidate": {
+   "factors": [
+    1.0,
+    0.0
+   ],
+   "future_std_new_batch_new_donor": 0.2827047786901548,
+   "interval90": [
+    1.0287388279539205,
+    1.9587547891239494
+   ],
+   "latent_function_std": 0.11503083586107739,
+   "predicted_mean": 1.493746808538935
+  },
+  "warning": "Mathematical candidate only; NOT an approved laboratory treatment."
+ },
+ "environment": {
+  "python": "3.13.5",
+  "versions": {
+   "numpy": "2.3.5",
+   "scipy": "1.17.0"
+  }
+ },
+ "fixture_sha256": "853d895cfb1fd76f896f1db8e56c8778e6763a77ef73c376160e2de34994ce98",
+ "generator": {
+  "batch_sd": 0.35,
+  "donor_sd": 0.2,
+  "explant_jitter_sd": 0.05,
+  "explant_jitter_seed": 2026,
+  "module": "bto006.synthetic_hierarchy",
+  "noise_sd": 0.08,
+  "note": "Explants generated with zero-sum jitter around vessel latent response; vessel response recomputed as mean of observed explants in run_demo.py.",
+  "seed": 41,
+  "truth_variance_components": {
+   "batch_variance": 0.12249999999999998,
+   "donor_variance": 0.04000000000000001,
+   "independent_units": 90,
+   "residual_variance": 0.0064,
+   "seed": 41
+  }
+ },
+ "grouped_validation_leave_one_batch_out": {
+  "calibration": "synthetic cross-validation only; grouped folds share training data",
+  "coverage": 0.8764044943820225,
+  "failed_folds": 0,
+  "folds": [
+   {
+    "coverage": 1.0,
+    "held_out_group": "batch0",
+    "mean_log_predictive_density": 0.03838082784670143,
+    "n": 14,
+    "rmse": 0.2161970498559054,
+    "variance_estimates": [
+     0.026184494891755058,
+     0.04082343454401174,
+     0.004367178446065172
+    ]
+   },
+   {
+    "coverage": 0.7333333333333333,
+    "held_out_group": "batch1",
+    "mean_log_predictive_density": -0.21074851665289843,
+    "n": 15,
+    "rmse": 0.29743103720703923,
+    "variance_estimates": [
+     0.02149487911861518,
+     0.03824909553303601,
+     0.00553891718380216
+    ]
+   },
+   {
+    "coverage": 0.6666666666666666,
+    "held_out_group": "batch2",
+    "mean_log_predictive_density": -0.585752448251496,
+    "n": 15,
+    "rmse": 0.3624420042075314,
+    "variance_estimates": [
+     0.010319648866153684,
+     0.03712311894045221,
+     0.004856025955515094
+    ]
+   },
+   {
+    "coverage": 1.0,
+    "held_out_group": "batch3",
+    "mean_log_predictive_density": 0.1024573744275599,
+    "n": 16,
+    "rmse": 0.18763208583786334,
+    "variance_estimates": [
+     0.029081333545618433,
+     0.03878998228889086,
+     0.004339526597041445
+    ]
+   },
+   {
+    "coverage": 0.9333333333333333,
+    "held_out_group": "batch4",
+    "mean_log_predictive_density": 0.04165894083931689,
+    "n": 15,
+    "rmse": 0.21595765878072523,
+    "variance_estimates": [
+     0.02752699552035602,
+     0.03817081222115693,
+     0.0048955718328329125
+    ]
+   },
+   {
+    "coverage": 0.9285714285714286,
+    "held_out_group": "batch5",
+    "mean_log_predictive_density": 0.07468964580103853,
+    "n": 14,
+    "rmse": 0.20548329581191943,
+    "variance_estimates": [
+     0.024964918804022598,
+     0.03866674247890143,
+     0.005135461016433048
+    ]
+   }
+  ],
+  "group": "batch_id",
+  "successful_folds": 6
+ },
+ "limitations": [
+  "synthetic data only; no biological efficacy claim",
+  "quadratic fixed-effect surface assumed by BTO-006 reference model",
+  "predict_new intervals model-based, calibration not established",
+  "BTO-003 GP acquisition NOT composed (iid assumption conflicts with crossed batch/donor dependence); UCB adapter disclosed above",
+  "proposal is a mathematical candidate, not an approved treatment"
+ ],
+ "mission": "034",
+ "model": {
+  "beta": [
+   1.1188434498639812,
+   0.5338449298158602,
+   -0.1643517897801256,
+   -0.1589415711409064,
+   -0.23805005060868983,
+   0.20123510363857885
+  ],
+  "converged": true,
+  "estimand": "new batch + new donor marginal prediction (predict_new); calibration not established",
+  "module": "bto006",
+  "n_batches": 6,
+  "n_donors": 5,
+  "n_vessels": 89,
+  "variance_components_batch_donor_residual": [
+   0.023265793350834046,
+   0.03855259159486563,
+   0.004871513749651631
+  ],
+  "variance_sd": [
+   0.15253128646554465,
+   0.1963481387608898,
+   0.06979623019656313
+  ],
+  "version": "bto006-research-0.1.0"
+ },
+ "research_question": {
+  "approved_operational_term": false,
+  "external_identifier": null,
+  "factors": [
+   {
+    "domain": [
+     0,
+     1
+    ],
+    "name": "factor_a",
+    "unit": "dimensionless"
+   },
+   {
+    "domain": [
+     0,
+     1
+    ],
+    "name": "factor_b",
+    "unit": "dimensionless"
+   }
+  ],
+  "independent_unit": "culture vessel (randomized assignment); explants and repeated measures are nested",
+  "objective": "Demonstrate end-to-end synthetic workflow only: estimate a two-factor response surface with batch/donor variation.",
+  "optimisation_objective": "computational exploration only \u2014 propose next synthetic factor coordinates; NOT a laboratory treatment",
+  "response": "dimensionless synthetic vessel response (mean of observed nested explant scores)",
+  "response_definition_class": "local-synthetic-demonstration"
+ },
+ "scientific_approval": false,
+ "synthetic_only": true
+}
