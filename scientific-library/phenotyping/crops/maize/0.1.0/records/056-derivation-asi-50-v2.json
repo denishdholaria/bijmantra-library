@@ -1,0 +1,67 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000056",
+  "version": 2,
+  "kind": "derivation",
+  "namespace": "bm-maize-mission005",
+  "local_code": "asi-50-derivation",
+  "label": "Maize 50 percent ASI derived days",
+  "definition": "Compute signed ASI = silking day (SD) minus anthesis day (AD) for matched plot-level 50% events only: same plot, same planting-date origin convention, matched 50% thresholds, compatible eligible cohorts, documented calendar dates. Inputs pin anthesis variable v2 and silking variable v2. Missing/censored input -> not computable (never zero); interval-censored input -> ASI bounds, no exact value.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 046 maize phenology source verification",
+    "accessed_date": "2026-12-11",
+    "evidence_locator": "CIMMYT drought manual printed pp.18-19 trait 2 (PDF pp.24-25) and heat manual printed pp.13-14 trait 2 (PDF pp.19-20), inspected 2026-12-11: ASI = SD - AD; mostly positive (protandrous), may be negative (protogyny); synchrony indicator, select <5 days in manual context. Frontiers 2012 ASI sections: interpretation (kernel-set/yield associations in literature), not field procedure.",
+    "source_release": "Zaman-Allah et al. 2016 drought manual; Zaidi et al. 2016 heat manual (CIMMYT)"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "Reproductive synchrony"
+  },
+  "details": {
+    "output_variable_ref": {
+      "id": "7a400000-0000-4000-8000-000000000014",
+      "version": 2
+    },
+    "expression_language": "bijmantra-arithmetic-v1",
+    "formula": "sd - ad",
+    "input_refs": [
+      {
+        "symbol": "sd",
+        "variable_ref": {
+          "id": "7a400000-0000-4000-8000-000000000009",
+          "version": 2
+        }
+      },
+      {
+        "symbol": "ad",
+        "variable_ref": {
+          "id": "7a400000-0000-4000-8000-000000000004",
+          "version": 2
+        }
+      }
+    ],
+    "zero_policy": "not-computable",
+    "missing_policy": "not-computable",
+    "notes": "Formula unchanged (sd - ad, manuals p.19/p.14). Negative and zero preserved. Common offset cancels only under identical origin conventions. Compatibility gates are enforced by protocol/tests, not by arithmetic alone.",
+    "compatibility_mission046": {
+      "same_plot": true,
+      "same_day_origin_or_explicitly_normalized": true,
+      "matched_threshold": 0.5,
+      "input_variables": "anthesis-50-variable v2, silking-50-variable v2",
+      "missing_policy_detail": "either input missing/censored -> not computable; never substitute 0",
+      "interval_censored_detail": "report [sd_low-ad_high, sd_high-ad_low] bounds; no exact estimate"
+    }
+  },
+  "predecessor": {
+    "id": "7a400000-0000-4000-8000-000000000056",
+    "version": 1
+  }
+}

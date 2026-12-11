@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000004",
+  "version": 2,
+  "kind": "variable",
+  "namespace": "bm-maize-mission005",
+  "local_code": "anthesis-50-variable",
+  "label": "Days to 50 percent anthesis / variable",
+  "definition": "The maize observation variable for Days to 50 percent anthesis: Plot-level 50% anthesis day (days after planting): first observed date on which at least half of the eligible plants in the plot have extruded at least one anther (pollen shedding begins on that plant). Individual-plant first-anther state and the plot 50% event are distinct levels; tassel emergence or a visible tassel alone is not anthesis. Daily plot-basis monitoring from first tassel emergence until all entries complete flowering; calendar date retained alongside the day value.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000001",
+    "7a500000-0000-4000-8000-000000000002",
+    "7a500000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "Mission 046 maize phenology source verification",
+    "accessed_date": "2026-12-11",
+    "evidence_locator": "CIMMYT drought manual (Zaman-Allah et al. 2016) printed p.18 trait 1 (PDF p.24) and heat manual (Zaidi et al. 2016) printed p.13 trait 1 (PDF p.19), inspected 2026-12-11: monitored/observed daily from first tassel emergence until all entries complete anthesis+silking; plot basis not a few plants; date at least half of plants extruded first anther (pollen shedding begins) = 50% anthesis; converted to days after planting; GDD alternative if daily Tmax/Tmin from planting day; leaf-whorl opening exception if shedding starts inside whorl. Frontiers 2012: interpretation only.",
+    "source_release": "Zaman-Allah et al. 2016 drought manual; Zaidi et al. 2016 heat manual (CIMMYT); Frontiers 2012 interpretation only"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "anatomy": "Tassels on plot plants",
+    "stage": "Individual plant: first extruded anther on one plant; plot event: first date >=50% of eligible plants (distinct from tassel emergence)",
+    "environment": "reproductive-phenology"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "7a400000-0000-4000-8000-000000000001",
+      "version": 2
+    },
+    "method_ref": {
+      "id": "7a400000-0000-4000-8000-000000000002",
+      "version": 2
+    },
+    "scale_ref": {
+      "id": "7a400000-0000-4000-8000-000000000003",
+      "version": 2
+    },
+    "semantics_mission046": {
+      "observation_level": "plot_assigned_event_date",
+      "individual_state": "Individual: one plant with >=1 extruded anther. Plot rule (manuals): date >=half of plot plants at that state.",
+      "distinct_from": [
+        "tassel emergence (different event)",
+        "50% silking (different endpoint)",
+        "GDD scale (different scale)"
+      ],
+      "time_origin": "days after planting; manuals state no day-zero/day-one convention -- declare per study, retain calendar dates",
+      "mission046_evidence_class": "verified_original (CIMMYT manuals directly inspected 2026-12-11)"
+    }
+  },
+  "predecessor": {
+    "id": "7a400000-0000-4000-8000-000000000004",
+    "version": 1
+  }
+}
