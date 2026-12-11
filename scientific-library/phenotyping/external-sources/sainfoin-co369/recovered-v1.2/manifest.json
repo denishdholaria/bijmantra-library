@@ -1,0 +1,58 @@
+{
+  "snapshot": "recovered-v1.2",
+  "state": "source_candidate_unapproved",
+  "reason": "supplied CO_369.xlsx is an empty openpyxl export; this snapshot is the authentic upstream TD at pinned commit",
+  "source": {
+    "ontology_id": "CO_369",
+    "crop": "Sainfoin",
+    "taxonomy_in_upstream_readme": "Onobrychis spp.",
+    "description_taxon": "Onobrychis viciifolia (upstream README description text)",
+    "publisher_repo": "https://github.com/Planteome/CO_369-sainfoin-traits",
+    "release_tag": "v1.2",
+    "release_published_at": "2025-05-29T18:43:37Z",
+    "commit_sha1": "67c476d9157a639f5d04c8033643f0b8971963e6",
+    "zenodo_doi": "10.5281/zenodo.11475143",
+    "td_filename": "CO_369_trait_dictionary.csv",
+    "td_sha256": "bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a",
+    "td_bytes": 144266,
+    "td_committed_in_repo": false,
+    "curators": [
+      "Bryce (Bo) Meyering, The Land Institute",
+      "Muhammet Sakiroglu, Adana Alparslan Turkes University"
+    ],
+    "first_submitted": "2022-11-02",
+    "publication": "Front. Plant Sci. 2023, doi:10.3389/fpls.2023.1177406",
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal, Mission 048)",
+      "exact_snapshot_reviewed": false
+    }
+  },
+  "original_defective_workbook": {
+    "path": "scientific-library/resources/CO_369.xlsx",
+    "sha256": "50f5233ef1ee18a060409d2fcee3ff1eda45523ef8ac1f2a82e3fe43227f015c",
+    "bytes": 4778,
+    "status": "empty_worksheet_preserved_unchanged"
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "decompressed_sha256": "2c6b9c5e3794bca11c704ccbcbcf692b831ab428dbf59657d2ccde1a446ef523",
+    "compressed_sha256": "dfcddaf70f5533ba79bd2cd4599ababd76b41768203d2f1e4d20b55e300509fb",
+    "variables": 141,
+    "traits": 118,
+    "methods": 111,
+    "scales": 43,
+    "status_buckets": {
+      "other_unreviewed": 140,
+      "unspecified": 1
+    },
+    "definition_conflicts": 0,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

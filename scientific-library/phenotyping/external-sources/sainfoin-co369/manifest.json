@@ -57,5 +57,10 @@
     "rights": false,
     "publication": false,
     "application_import": false
+  },
+  "recovered_snapshot": {
+    "dir": "recovered-v1.2",
+    "upstream": "Planteome/CO_369-sainfoin-traits v1.2 @ 67c476d9157a",
+    "status": "see RECOVERY.md"
   }
 }

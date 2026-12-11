@@ -4,6 +4,7 @@
   "co_workbook_sha256": "50f5233ef1ee18a060409d2fcee3ff1eda45523ef8ac1f2a82e3fe43227f015c",
   "mission": "multi-crop-ontology-ingestion",
   "phase": "D-reconciliation-candidates",
+  "recovered_snapshot_note": "Authentic upstream v1.2 snapshot recovered (141 vars) in recovered-v1.2/; still no BijMantra sainfoin pack, so no_supported_counterpart stands.",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "empty_worksheet_no_content_to_reconcile"

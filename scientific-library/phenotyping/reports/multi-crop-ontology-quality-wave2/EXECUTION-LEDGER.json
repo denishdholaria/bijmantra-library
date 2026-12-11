@@ -11,6 +11,11 @@
         "BASELINE-AUDIT.md",
         "DEPENDENCY-OWNERSHIP-MAP.md"
       ]
+    },
+    {
+      "phase": "B-CO369-recovery",
+      "status": "committed",
+      "outcome": "empty export defective (no hidden data); authentic upstream v1.2 snapshot recovered (141 vars, commit 67c476d9, Zenodo DOI); original preserved"
     }
   ]
 }
