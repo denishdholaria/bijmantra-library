@@ -1,0 +1,284 @@
+{
+  "mission": "045",
+  "base_commit": "e10f45d48fc32f9d3f7d4f99fb5ded457aa3be81",
+  "branch": "research/wheat-phenology-scientific-corrections-045",
+  "method": "Mission 037 field set extended with mission-045 fields; states: present_with_evidence|missing|ambiguous|requires_expert_review|unresolved. Unknown stays unknown -- no plausible fill-ins. Tool-037 baseline recomputed live.",
+  "source_editions": {
+    "CIMMYT": "Physiological Breeding II, 2012 original guide; repository dataset v2.1 (2017), Ch.14 printed pp.72-77",
+    "UPOV": "TG/3/12 Rev., 2017-04-05 revised 2022-10-25, s.8.3 printed p.22"
+  },
+  "variables": [
+    {
+      "variable_local_code": "heading-gs55-variable",
+      "title": "Zadoks GS55 plot heading event",
+      "indep_sampling_unit_note": "plot is the event/reporting unit; culms/spikes are counted sub-units -- not independent plots",
+      "mission037_tool_baseline_v1": {
+        "completeness_ratio": 0.6364,
+        "missing_fields": [
+          "time_origin",
+          "sampling_population_replication",
+          "exclusion_missingness_rules",
+          "source_edition"
+        ],
+        "note": "tool time_origin/missing calls are regex-over-method-text artefacts: v1 scale already states DAE; manual assessment below supersedes tool gaps"
+      },
+      "v1_gaps_source_checked": [
+        "sampling_population (50/100 or whole-plot alternative absent; 'prespecify' only)",
+        "evidence_locator precision (generic Ch.1/14/18 span)",
+        "individual-vs-plot semantics unstated",
+        "DAE offset convention unstated",
+        "source_edition absent from records (pack-level only)"
+      ],
+      "after_assessment": {
+        "version": 2,
+        "fields": {
+          "biological_endpoint": {
+            "state": "present_with_evidence",
+            "reason": "half-spike emergence on a shoot (individual GS55)"
+          },
+          "organ": {
+            "state": "present_with_evidence",
+            "reason": "spike/culm"
+          },
+          "developmental_stage": {
+            "state": "present_with_evidence",
+            "reason": "individual GS55 vs plot-assigned date separated in v2"
+          },
+          "time_origin": {
+            "state": "present_with_evidence",
+            "reason": "DAE, 1 DAE = emergence day (CIMMYT p.73)"
+          },
+          "unit": {
+            "state": "present_with_evidence",
+            "reason": "days after emergence (integer)"
+          },
+          "sampling_population": {
+            "state": "present_with_evidence",
+            "reason": "whole plot same-observer OR 50/100 culms (p.74)"
+          },
+          "independent_sampling_unit": {
+            "state": "present_with_evidence",
+            "reason": "culm within plot; plot is event unit"
+          },
+          "numerator_denominator": {
+            "state": "present_with_evidence",
+            "reason": "culms >=half emerged / all eligible culms (p.74: 50% of stems)"
+          },
+          "observation_schedule": {
+            "state": "present_with_evidence",
+            "reason": "every 2-3 days leading up to stage (p.72)"
+          },
+          "scoring_method": {
+            "state": "present_with_evidence",
+            "reason": "visual counting/assessment"
+          },
+          "missingness_exclusions": {
+            "state": "unresolved",
+            "reason": "sterile/damaged eligibility and missed visits not in source"
+          },
+          "instrument": {
+            "state": "present_with_evidence",
+            "reason": "visual assessment; field tally (no instrument in source)"
+          },
+          "source_edition": {
+            "state": "present_with_evidence",
+            "reason": "CIMMYT 2012 / dataset v2.1 2017"
+          },
+          "evidence_locator": {
+            "state": "present_with_evidence",
+            "reason": "Ch.14 printed pp.72-74,76"
+          },
+          "uncertainty": {
+            "state": "ambiguous",
+            "reason": "2-3 day interval censoring of first-observed date"
+          },
+          "comparability_restrictions": {
+            "state": "present_with_evidence",
+            "reason": "not GS59; not anthesis; DAE offset must be stated"
+          }
+        }
+      }
+    },
+    {
+      "variable_local_code": "anthesis-gs61-variable",
+      "title": "Zadoks GS61 plot beginning-of-anthesis event",
+      "indep_sampling_unit_note": "plot is the event/reporting unit; culms/spikes are counted sub-units -- not independent plots",
+      "mission037_tool_baseline_v1": {
+        "completeness_ratio": 0.6364,
+        "missing_fields": [
+          "time_origin",
+          "sampling_population_replication",
+          "exclusion_missingness_rules",
+          "source_edition"
+        ],
+        "note": "tool time_origin/missing calls are regex-over-method-text artefacts: v1 scale already states DAE; manual assessment below supersedes tool gaps"
+      },
+      "v1_gaps_source_checked": [
+        "mid-spike floret origin absent from trait",
+        "drought/heat exceptions absent from trait/method",
+        "UPOV GS60 numbering conflict unflagged",
+        "individual-vs-plot semantics unstated",
+        "evidence_locator precision",
+        "source_edition absent from records"
+      ],
+      "after_assessment": {
+        "version": 2,
+        "fields": {
+          "biological_endpoint": {
+            "state": "present_with_evidence",
+            "reason": "anther extrusion from mid-spike florets (individual GS61 start of flowering)"
+          },
+          "organ": {
+            "state": "present_with_evidence",
+            "reason": "spike (anthers)"
+          },
+          "developmental_stage": {
+            "state": "present_with_evidence",
+            "reason": "individual GS61 vs plot-assigned date separated in v2; UPOV GS60 numbering flagged"
+          },
+          "time_origin": {
+            "state": "present_with_evidence",
+            "reason": "DAE, 1 DAE = emergence day (CIMMYT p.73)"
+          },
+          "unit": {
+            "state": "present_with_evidence",
+            "reason": "days after emergence (integer)"
+          },
+          "sampling_population": {
+            "state": "present_with_evidence",
+            "reason": "spikes in plot; whole-plot or 50/100 culms per general Ch.14 advice p.72"
+          },
+          "independent_sampling_unit": {
+            "state": "present_with_evidence",
+            "reason": "spike within plot; plot is event unit"
+          },
+          "numerator_denominator": {
+            "state": "present_with_evidence",
+            "reason": "spikes with >=1 extruded anther / eligible spikes (p.74)"
+          },
+          "observation_schedule": {
+            "state": "present_with_evidence",
+            "reason": "every 2-3 days as anthesis approaches (p.72)"
+          },
+          "scoring_method": {
+            "state": "present_with_evidence",
+            "reason": "visual counting of extruded anthers"
+          },
+          "missingness_exclusions": {
+            "state": "unresolved",
+            "reason": "sterile/spikeless eligibility, drought-in-boot and heat non-extrusion handling per study"
+          },
+          "instrument": {
+            "state": "present_with_evidence",
+            "reason": "visual assessment; field tally (no instrument in source)"
+          },
+          "source_edition": {
+            "state": "present_with_evidence",
+            "reason": "CIMMYT 2012 / dataset v2.1 2017; UPOV Rev. corroboration for descriptors"
+          },
+          "evidence_locator": {
+            "state": "present_with_evidence",
+            "reason": "Ch.14 printed pp.72-74,76-77; UPOV s.8.3 p.22"
+          },
+          "uncertainty": {
+            "state": "ambiguous",
+            "reason": "2-3 day interval censoring; drought/heat expression exceptions"
+          },
+          "comparability_restrictions": {
+            "state": "present_with_evidence",
+            "reason": "not GS65; not heading; not UPOV GS60 code; not maize anthesis"
+          }
+        }
+      }
+    },
+    {
+      "variable_local_code": "maturity-gs87-variable",
+      "title": "GS87 yellow-peduncle maturity proxy (contextual, retained)",
+      "indep_sampling_unit_note": "plot is the event/reporting unit; culms/spikes are counted sub-units -- not independent plots",
+      "mission037_tool_baseline_v1": {
+        "completeness_ratio": 0.7,
+        "missing_fields": [
+          "sampling_population_replication",
+          "exclusion_missingness_rules",
+          "source_edition"
+        ],
+        "note": "tool time_origin/missing calls are regex-over-method-text artefacts: v1 scale already states DAE; manual assessment below supersedes tool gaps"
+      },
+      "v1_gaps_source_checked": [
+        "observation interval absent",
+        "sampling alternatives absent from protocol",
+        "evidence_locator precision"
+      ],
+      "after_assessment": {
+        "version": 1,
+        "disposition": "retain_unchanged (contextual)",
+        "fields": {
+          "biological_endpoint": {
+            "state": "present_with_evidence",
+            "reason": "peduncle yellowing as field proxy for physiological maturity (max grain dry weight)"
+          },
+          "organ": {
+            "state": "present_with_evidence",
+            "reason": "peduncle"
+          },
+          "developmental_stage": {
+            "state": "present_with_evidence",
+            "reason": "GS87 hard dough / physiological maturity proxy (CIMMYT p.75)"
+          },
+          "time_origin": {
+            "state": "present_with_evidence",
+            "reason": "DAE scale in v1; emergence retained in protocol"
+          },
+          "unit": {
+            "state": "present_with_evidence",
+            "reason": "days after emergence (integer)"
+          },
+          "sampling_population": {
+            "state": "present_with_evidence",
+            "reason": "whole plot same-observer or 50/100 culms (p.75) -- not in v1 protocol text"
+          },
+          "independent_sampling_unit": {
+            "state": "present_with_evidence",
+            "reason": "peduncle/culm within plot"
+          },
+          "numerator_denominator": {
+            "state": "present_with_evidence",
+            "reason": "yellow peduncles / eligible peduncles (50% p.75)"
+          },
+          "observation_schedule": {
+            "state": "ambiguous",
+            "reason": "general 2-3 day advice p.72; v1 maturity protocol states no interval"
+          },
+          "scoring_method": {
+            "state": "present_with_evidence",
+            "reason": "visual assessment"
+          },
+          "missingness_exclusions": {
+            "state": "unresolved",
+            "reason": "stress senescence vs maturity conflation risk; exclusions unstated"
+          },
+          "instrument": {
+            "state": "present_with_evidence",
+            "reason": "visual assessment (no instrument in source)"
+          },
+          "source_edition": {
+            "state": "present_with_evidence",
+            "reason": "CIMMYT 2012 / dataset v2.1 2017"
+          },
+          "evidence_locator": {
+            "state": "present_with_evidence",
+            "reason": "Ch.14 printed p.75 (v1 locator spans pp.73-75 generically)"
+          },
+          "uncertainty": {
+            "state": "ambiguous",
+            "reason": "yellow peduncle is proxy, not measured grain dry-weight plateau"
+          },
+          "comparability_restrictions": {
+            "state": "present_with_evidence",
+            "reason": "proxy date != direct dry-mass maturity measurement"
+          }
+        }
+      }
+    }
+  ]
+}

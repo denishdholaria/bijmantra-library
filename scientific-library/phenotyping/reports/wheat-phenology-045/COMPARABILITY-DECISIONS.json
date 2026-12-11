@@ -1,0 +1,85 @@
+{
+  "mission": "045",
+  "engine": "Mission 042 comparability.compare (live, read-only)",
+  "reviewed_equivalent_count": 0,
+  "engine_pairs": [
+    {
+      "a_ref": "wheat:heading-gs55-trait:1",
+      "b_ref": "wheat:anthesis-gs61-trait:1",
+      "verdict": "different_endpoint",
+      "source": "Mission 020 crosswalk (candidate, frozen)",
+      "conditions": "GS55 heading != GS61 first anthesis (same crop, distinct events).",
+      "reason": null,
+      "reviewed_equivalent_count": 0,
+      "mission045_note": "GS55 heading vs GS61 anthesis: distinct biological endpoints (Mission 020 + CIMMYT p.74)."
+    },
+    {
+      "a_ref": "wheat:heading-gs55-variable:1",
+      "b_ref": "wheat:anthesis-gs61-variable:1",
+      "verdict": "different_endpoint",
+      "source": "knowledge-operations semantics profiles (M038-M041)",
+      "conditions": null,
+      "reason": null,
+      "reviewed_equivalent_count": 0,
+      "mission045_note": "Variable-level pair must also never be equivalent."
+    },
+    {
+      "a_ref": "wheat:anthesis-gs61-trait:1",
+      "b_ref": "maize:anthesis-50-trait:1",
+      "verdict": "unknown",
+      "source": "Mission 042 engine",
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission045_note": "Wheat GS61 vs maize 50% anthesis: contextual only. Different taxon/organ (spike vs tassel), time origin (DAE vs days after planting), schedule (2-3d vs daily) -- no equivalence authorised."
+    },
+    {
+      "a_ref": "wheat:heading-gs55-trait:2",
+      "b_ref": "wheat:anthesis-gs61-trait:2",
+      "verdict": "unknown",
+      "source": "Mission 042 engine",
+      "conditions": null,
+      "reason": "no crosswalk relation, domain profile, or signed decision — similarity of names/units/tags is not equivalence evidence",
+      "reviewed_equivalent_count": 0,
+      "mission045_note": "v2 pair: separation preserved (falls back to semantics/crosswalk, never equivalent)."
+    },
+    {
+      "a_ref": "wheat:heading-gs55-variable:2",
+      "b_ref": "wheat:anthesis-gs61-variable:2",
+      "verdict": "different_endpoint",
+      "source": "knowledge-operations semantics profiles (M038-M041)",
+      "conditions": null,
+      "reason": null,
+      "reviewed_equivalent_count": 0,
+      "mission045_note": "v2 variable pair: separation preserved."
+    }
+  ],
+  "manual_pairs_source_justified": [
+    {
+      "comparison": "GS55 individual descriptor vs GS59 full heading",
+      "verdict": "different_endpoint",
+      "evidence": "CIMMYT p.74: GS55 half spike on 50% stems vs GS59 base emerged on 50% spikes; UPOV s.8.3 p.22 descriptors differ. No pack records for GS59 exist -- cannot be marked equivalent by any engine path."
+    },
+    {
+      "comparison": "GS61 individual descriptor vs GS65 mid-anthesis",
+      "verdict": "different_endpoint",
+      "evidence": "CIMMYT p.74: GS61 >=1 anther on 50% spikes vs GS65 50% anthers on 50% spikes. No GS65 pack records exist."
+    },
+    {
+      "comparison": "individual growth stage vs plot-level 50% threshold date",
+      "verdict": "different_observation_level (not equivalent)",
+      "evidence": "UPOV s.8.3 p.22 descriptors are per-inflorescence; CIMMYT p.73-74 adds the separate 50%-of-culms/spikes plot-assignment rule. v2 records encode both levels explicitly."
+    },
+    {
+      "comparison": "days after sowing (DAS) vs days after emergence (DAE)",
+      "verdict": "incompatible_scale",
+      "evidence": "CIMMYT p.73: DAS for emergence, DAE for following stages, 1 DAE = emergence day. Different zero; conversion needs both dates, never assumed."
+    },
+    {
+      "comparison": "wheat anthesis vs maize reproductive phenology",
+      "verdict": "unknown (engine) / contextual only",
+      "evidence": "Mission 042 returns unknown for wheat GS61 vs maize anthesis-50 (no crosswalk relation, no signed decision). Maize uses days after planting + daily visits + tassel/plants."
+    }
+  ],
+  "warning": "No automatic cross-crop equivalence is authorised by this mission."
+}
