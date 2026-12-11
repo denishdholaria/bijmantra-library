@@ -242,7 +242,8 @@ def main() -> int:
     compressed, info = audit(args.workbook)
     if args.verify_dir:
         got = (args.verify_dir / INDEX_FILE).read_bytes()
-        if got != compressed:
+        # Compare decompressed content: gzip header OS byte varies by Python version.
+        if gzip.decompress(got) != gzip.decompress(compressed):
             ap.error(f"Index in {args.verify_dir} differs from deterministic regeneration")
         print(f"Verified {args.verify_dir}/{INDEX_FILE} ({len(compressed)} bytes, sha256 workbook ok)")
         return 0

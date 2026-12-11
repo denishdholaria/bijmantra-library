@@ -16,7 +16,8 @@ class FrameworkRegressionTests(unittest.TestCase):
         for code, pkg in [("CO_358", "cotton-co358"), ("CO_321", "wheat-co321"), ("CO_322", "maize-co322")]:
             compressed, info = ingest_co.audit(RES / f"{code}.xlsx")
             committed = (PHENO / "external-sources" / pkg / "variables.tsv.gz").read_bytes()
-            self.assertEqual(compressed, committed, code)
+            # Decompressed-content equality (gzip header OS byte is Python-version dependent).
+            self.assertEqual(gzip.decompress(compressed), gzip.decompress(committed), code)
             self.assertEqual(info["definition_conflicts"], 0, code)
 
     def test_empty_workbook_handled(self):
