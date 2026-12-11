@@ -9,6 +9,57 @@
           "CO_341:0000254"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Flowering pattern",
+          "entity": "Plant",
+          "growth_stage": "Flowering",
+          "method_description_present": true,
+          "method_name": "Flowering pattern - Method",
+          "scale_class": "Nominal",
+          "scale_name": "Visual observation Flowering pattern scale",
+          "trait_class": "Morphological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Flowering pattern (method)",
+            "procedure": "Observe flowering pattern in an actively flowering plant and assign the original categorical state; repeat plants and stage window must be supplied by the study.",
+            "sampling_unit": "flowering plant; source does not specify number of plants"
+          },
+          "scale": {
+            "label": "Flowering pattern (scale)",
+            "scale_type": "nominal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                2,
+                3
+              ],
+              "description": "1993: 1 determinate; 2 semi-determinate; 3 indeterminate. Categorical codes must never be averaged as continuous measures."
+            }
+          },
+          "scope": {
+            "stage": "flowering",
+            "taxon": "Cajanus cajan (L.) Millsp."
+          },
+          "trait_definition": "Pattern of reproductive continuation along pigeonpea axes: determinate, semi-determinate or indeterminate.",
+          "variable_label": "Flowering pattern (variable)"
+        },
+        "reasons": [
+          "definition token Jaccard 0.18",
+          "entity/token overlap ['pattern']",
+          "scale classes compatible"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "candidate_equivalent_pending_review"
+      },
       "matched_tokens": [
         "flowering",
         "pattern"
@@ -30,6 +81,51 @@
           "CO_341:0000246"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Selection score at flowering stage",
+          "entity": "Plant",
+          "growth_stage": "Flowering",
+          "method_description_present": true,
+          "method_name": "Visual selection scores at flowering stage - Method",
+          "scale_class": "Ordinal",
+          "scale_name": "Visual scores in 1-5 scale",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Days to 50 percent flowering (method)",
+            "procedure": "Record elapsed days from the source-allowed sowing or first irrigation/rainfall reference event until 50 percent of plants flower; document which reference event was used, eligible plant denominator and observation cadence.",
+            "sampling_unit": "plant population / row or plot; source does not define observation frequency"
+          },
+          "scale": {
+            "label": "Days to 50 percent flowering (scale)",
+            "scale_type": "continuous",
+            "unit": "days",
+            "value_domain": {
+              "description": "Elapsed days; reference event MUST be specified (sowing versus first irrigation or rainfall). Not a universal days-after-sowing variable.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "50 percent of plants flowering",
+            "taxon": "Cajanus cajan (L.) Millsp."
+          },
+          "trait_definition": "Elapsed days to the event at which 50 percent of plants in the assessed population have flowered.",
+          "variable_label": "Days to 50 percent flowering (variable)"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class ordinal"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "flowering"
       ],
@@ -49,6 +145,51 @@
         "variable_ids_sample": [
           "CO_341:0000244"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Selection score at maturity stage",
+          "entity": "Plant",
+          "growth_stage": "Maturity",
+          "method_description_present": true,
+          "method_name": "Visual selection scores at maturity stage - Method",
+          "scale_class": "Ordinal",
+          "scale_name": "Visual scores in 1-5 scale",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Days to 75 percent maturity (method)",
+            "procedure": "Identify the 75 percent maturity event and compute days from the explicitly recorded sowing or first irrigation/rainfall origin; record maturity criterion and observation cadence as study-specific parameters.",
+            "sampling_unit": "plant population / row or plot; underlying physiological threshold incompletely specified"
+          },
+          "scale": {
+            "label": "Days to 75 percent maturity (scale)",
+            "scale_type": "continuous",
+            "unit": "days",
+            "value_domain": {
+              "description": "Elapsed days to 75 percent maturity; do not assume identical end stage or time zero across studies.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "stage": "75 percent maturity",
+            "taxon": "Cajanus cajan (L.) Millsp."
+          },
+          "trait_definition": "Elapsed days until 75 percent maturity under the source's phenological convention; maturity definition needs source-linked study interpretation.",
+          "variable_label": "Days to 75 percent maturity (variable)"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class ordinal"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
       },
       "matched_tokens": [
         "maturity"
@@ -70,6 +211,57 @@
           "CO_341:0000246"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Selection score at flowering stage",
+          "entity": "Plant",
+          "growth_stage": "Flowering",
+          "method_description_present": true,
+          "method_name": "Visual selection scores at flowering stage - Method",
+          "scale_class": "Ordinal",
+          "scale_name": "Visual scores in 1-5 scale",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Historical Indian 2007 DUS 50 percent flowering class (method)",
+            "procedure": "Visually assess flowering of the test plant population according to the 2007 group-characteristic rule; assign historic ordinal category; current 2026 guideline may differ and is not represented here.",
+            "sampling_unit": "group of test plants, historic DUS; source row does not establish a complete monitoring cadence"
+          },
+          "scale": {
+            "label": "Historical Indian 2007 DUS 50 percent flowering class (scale)",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Historical 2007 categories: 1 very early (<60 days); 3 early (61-90); 5 medium (91-130); 7 late (131-160); 9 very late (>160). Check exact endpoint for 60-day boundary; do not interpolate or use as current legal standard."
+            }
+          },
+          "scope": {
+            "stage": "half of plants with an open flower",
+            "taxon": "Cajanus cajan (L.) Millsp."
+          },
+          "trait_definition": "Historical Indian variety-testing time-to-flowering class, threshold when at least half of plants each have one or more open flowers.",
+          "variable_label": "Historical Indian 2007 DUS 50 percent flowering class (variable)"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.05, tokens ['flowering'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "flowering"
       ],
@@ -88,7 +280,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "pigeonpea",
   "pack_traits_considered": 9,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"

@@ -9,6 +9,50 @@
           "CO_336:0000321"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Reaction to Soybean anthracnose",
+          "entity": "Plant",
+          "growth_stage": "V1-R8",
+          "method_description_present": true,
+          "method_name": "Anthracnose assessment",
+          "scale_class": "Nominal",
+          "scale_name": "1-5 infection score",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Days to flowering at R1 (soybean, IBPGR 1984) — method",
+            "procedure": "Count days from planting until 50% of plants have at least one open flower (descriptor 6.2.2, printed p.33).",
+            "sampling_unit": "as stated in source; see definition"
+          },
+          "scale": {
+            "label": "Days to flowering at R1 (soybean, IBPGR 1984) — scale",
+            "scale_type": "continuous",
+            "unit": "days",
+            "value_domain": {
+              "description": "Number of days from planting to 50% of plants with at least one open flower (growth stage R1).",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "taxon": "Glycine max (L.) Merr."
+          },
+          "trait_definition": "Number of days from planting to 50% of plants with at least one open flower (growth stage R1).",
+          "variable_label": "Days to flowering at R1 (soybean, IBPGR 1984) — variable"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class nominal"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "soybean"
       ],
@@ -28,6 +72,50 @@
         "variable_ids_sample": [
           "CO_336:0000321"
         ]
+      },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Reaction to Soybean anthracnose",
+          "entity": "Plant",
+          "growth_stage": "V1-R8",
+          "method_description_present": true,
+          "method_name": "Anthracnose assessment",
+          "scale_class": "Nominal",
+          "scale_name": "1-5 infection score",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Plant height at R1 (soybean, IBPGR 1984) — method",
+            "procedure": "Measure in cm, mean of 20 randomly selected plants at R1 (descriptor 6.1.6, printed p.32).",
+            "sampling_unit": "as stated in source; see definition"
+          },
+          "scale": {
+            "label": "Plant height at R1 (soybean, IBPGR 1984) — scale",
+            "scale_type": "continuous",
+            "unit": "cm",
+            "value_domain": {
+              "description": "Actual measurement in cm as mean of 20 randomly selected plants, at R1. Distinct from height at R8 (descriptor 6.1.9, not encoded).",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "taxon": "Glycine max (L.) Merr."
+          },
+          "trait_definition": "Actual measurement in cm as mean of 20 randomly selected plants, at R1. Distinct from height at R8 (descriptor 6.1.9, not encoded).",
+          "variable_label": "Plant height at R1 (soybean, IBPGR 1984) — variable"
+        },
+        "reasons": [
+          "pack scale continuous vs CO scale class nominal"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
       },
       "matched_tokens": [
         "soybean"
@@ -49,6 +137,59 @@
           "CO_336:0000321"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Reaction to Soybean anthracnose",
+          "entity": "Plant",
+          "growth_stage": "V1-R8",
+          "method_description_present": true,
+          "method_name": "Anthracnose assessment",
+          "scale_class": "Nominal",
+          "scale_name": "1-5 infection score",
+          "trait_class": "Biotic stress"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Stem determination (soybean, IBPGR 1984) — method",
+            "procedure": "Classify per descriptor 4.1.1 (printed p.28); determination method not further specified there.",
+            "sampling_unit": "as stated in source; see definition"
+          },
+          "scale": {
+            "label": "Stem determination (soybean, IBPGR 1984) — scale",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                3,
+                5,
+                7
+              ],
+              "description": "Stem determination: 3 Determinate, 5 Semi-determinate, 7 Indeterminate.",
+              "value_meanings": [
+                "3 = Determinate",
+                "5 = Semi-determinate",
+                "7 = Indeterminate"
+              ]
+            }
+          },
+          "scope": {
+            "taxon": "Glycine max (L.) Merr."
+          },
+          "trait_definition": "Stem determination: 3 Determinate, 5 Semi-determinate, 7 Indeterminate.",
+          "variable_label": "Stem determination (soybean, IBPGR 1984) — variable"
+        },
+        "reasons": [
+          "low definition overlap (Jaccard 0.00)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "insufficient_evidence"
+      },
       "matched_tokens": [
         "soybean"
       ],
@@ -69,6 +210,50 @@
           "CO_336:0000318"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Moisture content",
+          "entity": "Seed",
+          "growth_stage": "R8",
+          "method_description_present": true,
+          "method_name": "Moisture content measurement",
+          "scale_class": "Numerical",
+          "scale_name": "Percentage",
+          "trait_class": "Biochemical"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) — method",
+            "procedure": "Weigh 100 seeds in g at 13-15% moisture (descriptor 4.3.6, printed p.30); moisture basis is part of construct.",
+            "sampling_unit": "as stated in source; see definition"
+          },
+          "scale": {
+            "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) — scale",
+            "scale_type": "continuous",
+            "unit": "g",
+            "value_domain": {
+              "description": "Absolute values in g normally measured at 13-15% moisture content.",
+              "minimum": 0
+            }
+          },
+          "scope": {
+            "taxon": "Glycine max (L.) Merr."
+          },
+          "trait_definition": "Absolute values in g normally measured at 13-15% moisture content.",
+          "variable_label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) — variable"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.12, tokens ['moisture'])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "moisture",
         "seed"
@@ -88,7 +273,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "soybean",
   "pack_traits_considered": 4,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"

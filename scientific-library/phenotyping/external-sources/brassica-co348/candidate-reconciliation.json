@@ -10,6 +10,60 @@
           "CO_348:1000008"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Development stage",
+          "entity": "Plant",
+          "growth_stage": "BBCH 61",
+          "method_description_present": true,
+          "method_name": "Beginning of flowering (BBCH 61) date - Estimation",
+          "scale_class": "Time",
+          "scale_name": "day-of-year",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Flowering time band, B. juncea (PPV&FRA char.8) — method",
+            "procedure": "Assess per PPV&FRA char.8 B. juncea column: measurement by single observation of group (MG), stages 60-62. Band assigned from days as tabled.",
+            "sampling_unit": "as stated in source; see definition"
+          },
+          "scale": {
+            "label": "Flowering time band, B. juncea (PPV&FRA char.8) — scale",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                3,
+                5,
+                7
+              ],
+              "description": "Time of flowering: 50% of plants with at least one open flower — B. juncea bands: 3 Early (<40 days), 5 Medium (41-<50 days), 7 Late (>50 days); MG at stage 60-62.",
+              "value_meanings": [
+                "3 = Early (<40 days)",
+                "5 = Medium (41-<50 days)",
+                "7 = Late (>50 days)"
+              ]
+            }
+          },
+          "scope": {
+            "taxon": "Brassica juncea (L.) Czern. & Coss."
+          },
+          "trait_definition": "Time of flowering: 50% of plants with at least one open flower — B. juncea bands: 3 Early (<40 days), 5 Medium (41-<50 days), 7 Late (>50 days); MG at stage 60-62.",
+          "variable_label": "Flowering time band, B. juncea (PPV&FRA char.8) — variable"
+        },
+        "reasons": [
+          "CO_348 Brassica/napus vs pack Brassica juncea (safeguard preserved)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics",
+          "Cross-taxon ruling required"
+        ],
+        "verdict_proposal": "taxonomic_mismatch"
+      },
       "exact_mapping_eligible": false,
       "matched_tokens": [
         "flowering"
@@ -32,6 +86,62 @@
           "CO_348:1000014"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Development stage",
+          "entity": "Plant",
+          "growth_stage": "BBCH 81",
+          "method_description_present": true,
+          "method_name": "Beginning of pod maturity (BBCH 81) date – Estimation",
+          "scale_class": "Time",
+          "scale_name": "day-of-year",
+          "trait_class": "Phenological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Maturity period band, B. juncea (PPV&FRA char.21) — method",
+            "procedure": "Group observation (MG) per char.21 B. juncea column at stage 90.",
+            "sampling_unit": "as stated in source; see definition"
+          },
+          "scale": {
+            "label": "Maturity period band, B. juncea (PPV&FRA char.21) — scale",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                3,
+                5,
+                7,
+                9
+              ],
+              "description": "Maturity period B. juncea: 3 Early (<110 days), 5 Medium (111-<130), 7 Late (131-<150), 9 Very late (>150); MG at stage 90.",
+              "value_meanings": [
+                "3 = Early (<110 days)",
+                "5 = Medium (111-<130 days)",
+                "7 = Late (131-<150 days)",
+                "9 = Very late (>150 days)"
+              ]
+            }
+          },
+          "scope": {
+            "taxon": "Brassica juncea (L.) Czern. & Coss."
+          },
+          "trait_definition": "Maturity period B. juncea: 3 Early (<110 days), 5 Medium (111-<130), 7 Late (131-<150), 9 Very late (>150); MG at stage 90.",
+          "variable_label": "Maturity period band, B. juncea (PPV&FRA char.21) — variable"
+        },
+        "reasons": [
+          "CO_348 Brassica/napus vs pack Brassica juncea (safeguard preserved)"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics",
+          "Cross-taxon ruling required"
+        ],
+        "verdict_proposal": "taxonomic_mismatch"
+      },
       "exact_mapping_eligible": false,
       "matched_tokens": [
         "maturity"
@@ -52,7 +162,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "indian-mustard",
   "pack_traits_considered": 4,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "taxon_compatibility": "cross_taxon_review_required",

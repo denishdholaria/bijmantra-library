@@ -1,0 +1,45 @@
+{
+  "mission": "wave2-F/G",
+  "by_code": {
+    "CO_320": {
+      "related_concept": 7,
+      "scale_mismatch": 4,
+      "candidate_equivalent_pending_review": 2,
+      "insufficient_evidence": 2
+    },
+    "CO_324": {
+      "scale_mismatch": 1,
+      "related_concept": 6,
+      "candidate_equivalent_pending_review": 2
+    },
+    "CO_327": {
+      "scale_mismatch": 3,
+      "insufficient_evidence": 2,
+      "related_concept": 2
+    },
+    "CO_336": {
+      "scale_mismatch": 2,
+      "insufficient_evidence": 1,
+      "related_concept": 1
+    },
+    "CO_337": {
+      "scale_mismatch": 2,
+      "related_concept": 2,
+      "candidate_equivalent_pending_review": 1
+    },
+    "CO_338": {
+      "related_concept": 1,
+      "scale_mismatch": 1
+    },
+    "CO_341": {
+      "candidate_equivalent_pending_review": 1,
+      "scale_mismatch": 2,
+      "related_concept": 1
+    },
+    "CO_348": {
+      "taxonomic_mismatch": 2
+    }
+  },
+  "total_candidates": 48,
+  "reviewed_equivalent_count": 0
+}

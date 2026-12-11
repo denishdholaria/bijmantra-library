@@ -31,6 +31,27 @@
       "phase": "E-upstream-drift",
       "status": "committed",
       "outcome": "31 compared (20 none, 1 minor, 4 moderate, 6 major), 7 unassessed with reasons; CO_369 workbook_empty vs recovered TD"
+    },
+    {
+      "phase": "F-deep-reconciliation-first-half",
+      "status": "committed",
+      "codes": [
+        "CO_320",
+        "CO_324",
+        "CO_327",
+        "CO_337"
+      ]
+    },
+    {
+      "phase": "G-deep-reconciliation-second-half",
+      "status": "committed",
+      "codes": [
+        "CO_336",
+        "CO_338",
+        "CO_341",
+        "CO_348"
+      ],
+      "outcome": "48 candidates classified: 6 candidate_equivalent_pending_review, 15 scale_mismatch, 20 related, 5 insufficient, 2 taxonomic (approx per summary json); 0 approved"
     }
   ]
 }

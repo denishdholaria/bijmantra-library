@@ -9,6 +9,55 @@
           "CO_338:0000290"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Variety type",
+          "entity": "Plant",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Variety group - Method",
+          "scale_class": "Nominal",
+          "scale_name": "variety group scale",
+          "trait_class": "Morphological"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Variety group visual estimation (Crop Ontology)",
+            "procedure": "Perform visual assessment to classify the chickpea variety group; numbers of plants, stage and adjudication are not specified on the source method page.",
+            "sampling_unit": "genotype characterization"
+          },
+          "scale": {
+            "label": "Chickpea desi/kabuli/intermediate nominal scale",
+            "scale_type": "nominal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                2,
+                3
+              ],
+              "description": "1 = desi; 2 = kabuli; 3 = intermediate (Crop Ontology 0000130 only)."
+            }
+          },
+          "scope": {
+            "anatomy": "whole plant and seed phenotype",
+            "taxon": "Cicer arietinum L."
+          },
+          "trait_definition": "Publisher-defined chickpea morphological type, distinguishing desi, kabuli and intermediate categories; not automatically equivalent to Indian seed type grades.",
+          "variable_label": "Variety group visual classification variable"
+        },
+        "reasons": [
+          "partial overlap (Jaccard 0.33, tokens [])"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "related_concept"
+      },
       "matched_tokens": [
         "group",
         "variety"
@@ -30,6 +79,57 @@
           "CO_338:0000279"
         ]
       },
+      "deep_review": {
+        "co_evidence": {
+          "attribute": "Flowering time",
+          "entity": "Plant",
+          "growth_stage": "",
+          "method_description_present": true,
+          "method_name": "Days to 50% flowering - Method",
+          "scale_class": "Duration",
+          "scale_name": "day",
+          "trait_class": "Agronomic"
+        },
+        "missing_evidence": [],
+        "pack_evidence": {
+          "found": true,
+          "method": {
+            "label": "Plot/group flowering threshold visual assessment",
+            "procedure": "Assess the plot/group for the date on which half the plants have at least one open flower; apply source categories only after confirming the study's time-zero convention.",
+            "sampling_unit": "plant population in plot; visual group assessment"
+          },
+          "scale": {
+            "label": "Indian 2007 flowering-time classes",
+            "scale_type": "ordinal",
+            "unit": null,
+            "value_domain": {
+              "allowed_values": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "description": "1 extra early (<40 d); 3 early (40–60 d); 5 medium (61–80 d); 7 late (>80 d). Day-zero basis not established in printed characteristic table."
+            }
+          },
+          "scope": {
+            "anatomy": "flowers",
+            "stage": "first flowering",
+            "taxon": "Cicer arietinum L."
+          },
+          "trait_definition": "Historic Indian DUS trait measures when at least half the plants have at least one open flower; this is a plant threshold rather than fraction of flowers.",
+          "variable_label": "Historical DUS 50%-flowering class variable"
+        },
+        "reasons": [
+          "pack scale ordinal vs CO scale class duration"
+        ],
+        "reviewer_questions": [
+          "Confirm organ/entity and growth-stage equivalence from original sources",
+          "Confirm method/sampling denominator compatibility",
+          "Confirm scale class and unit semantics"
+        ],
+        "verdict_proposal": "scale_mismatch"
+      },
       "matched_tokens": [
         "flowering"
       ],
@@ -48,7 +148,7 @@
   "mission": "multi-crop-ontology-ingestion",
   "pack": "chickpea",
   "pack_traits_considered": 4,
-  "phase": "D-reconciliation-candidates",
+  "phase": "D-reconciliation-candidates + Wave2 deep_review (Batch F/G)",
   "reviewed_equivalent_count": 0,
   "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
   "verdict_basis": "token-candidate generation; all relationships remain candidates"
