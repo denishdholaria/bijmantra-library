@@ -1,0 +1,3123 @@
+{
+ "schema_version": "mission034-demo-0.1.0",
+ "study_id": "synthetic-bto006-demo-034",
+ "synthetic": true,
+ "generator": {
+  "module": "bto006.synthetic_hierarchy",
+  "seed": 41,
+  "batch_sd": 0.35,
+  "donor_sd": 0.2,
+  "noise_sd": 0.08,
+  "truth_variance_components": {
+   "batch_variance": 0.12249999999999998,
+   "donor_variance": 0.04000000000000001,
+   "residual_variance": 0.0064,
+   "seed": 41,
+   "independent_units": 90
+  },
+  "explant_jitter_seed": 2026,
+  "explant_jitter_sd": 0.05,
+  "note": "Explants generated with zero-sum jitter around vessel latent response; vessel response recomputed as mean of observed explants in run_demo.py."
+ },
+ "research_question": {
+  "objective": "Demonstrate end-to-end synthetic workflow only: estimate a two-factor response surface with batch/donor variation.",
+  "response": "dimensionless synthetic vessel response (mean of observed nested explant scores)",
+  "response_definition_class": "local-synthetic-demonstration",
+  "external_identifier": null,
+  "approved_operational_term": false,
+  "factors": [
+   {
+    "name": "factor_a",
+    "domain": [
+     0,
+     1
+    ],
+    "unit": "dimensionless"
+   },
+   {
+    "name": "factor_b",
+    "domain": [
+     0,
+     1
+    ],
+    "unit": "dimensionless"
+   }
+  ],
+  "independent_unit": "culture vessel (randomized assignment); explants and repeated measures are nested",
+  "optimisation_objective": "computational exploration only \u2014 propose next synthetic factor coordinates; NOT a laboratory treatment"
+ },
+ "policy": {
+  "min_observed_explants_per_vessel": 2,
+  "missing_never_zero": true,
+  "contaminated_explants_excluded": true
+ },
+ "vessels": [
+  {
+   "unit_id": "u0-0",
+   "assignment_id": "a0-0",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u0-0-e0",
+     "vessel_ref": "u0-0",
+     "endpoint_status": "observed",
+     "value": 1.1114807514,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-0-e1",
+     "vessel_ref": "u0-0",
+     "endpoint_status": "observed",
+     "value": 1.1631654393,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-0-e2",
+     "vessel_ref": "u0-0",
+     "endpoint_status": "missing",
+     "value": null,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-1",
+   "assignment_id": "a0-1",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u0-1-e0",
+     "vessel_ref": "u0-1",
+     "endpoint_status": "observed",
+     "value": 1.3112543218,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-1-e1",
+     "vessel_ref": "u0-1",
+     "endpoint_status": "observed",
+     "value": 1.4758592247,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-1-e2",
+     "vessel_ref": "u0-1",
+     "endpoint_status": "observed",
+     "value": 1.4310983712,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-2",
+   "assignment_id": "a0-2",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u0-2-e0",
+     "vessel_ref": "u0-2",
+     "endpoint_status": "observed",
+     "value": 1.4879019159,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-2-e1",
+     "vessel_ref": "u0-2",
+     "endpoint_status": "observed",
+     "value": 1.4413848046,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-2-e2",
+     "vessel_ref": "u0-2",
+     "endpoint_status": "observed",
+     "value": 1.4386748161,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-3",
+   "assignment_id": "a0-3",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u0-3-e0",
+     "vessel_ref": "u0-3",
+     "endpoint_status": "observed",
+     "value": 1.3996238436,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-3-e1",
+     "vessel_ref": "u0-3",
+     "endpoint_status": "observed",
+     "value": 1.4304130784,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-3-e2",
+     "vessel_ref": "u0-3",
+     "endpoint_status": "observed",
+     "value": 1.415627008,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-4",
+   "assignment_id": "a0-4",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u0-4-e0",
+     "vessel_ref": "u0-4",
+     "endpoint_status": "observed",
+     "value": 1.4841173184,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-4-e1",
+     "vessel_ref": "u0-4",
+     "endpoint_status": "observed",
+     "value": 1.4862048904,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-4-e2",
+     "vessel_ref": "u0-4",
+     "endpoint_status": "observed",
+     "value": 1.5221787916,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-5",
+   "assignment_id": "a0-5",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u0-5-e0",
+     "vessel_ref": "u0-5",
+     "endpoint_status": "observed",
+     "value": 1.2847775829,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-5-e1",
+     "vessel_ref": "u0-5",
+     "endpoint_status": "observed",
+     "value": 1.2745094521,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-5-e2",
+     "vessel_ref": "u0-5",
+     "endpoint_status": "observed",
+     "value": 1.1870355406,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-6",
+   "assignment_id": "a0-6",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u0-6-e0",
+     "vessel_ref": "u0-6",
+     "endpoint_status": "observed",
+     "value": 1.1995954099,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-6-e1",
+     "vessel_ref": "u0-6",
+     "endpoint_status": "observed",
+     "value": 1.1985279785,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-6-e2",
+     "vessel_ref": "u0-6",
+     "endpoint_status": "observed",
+     "value": 1.2102820316,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-7",
+   "assignment_id": "a0-7",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u0-7-e0",
+     "vessel_ref": "u0-7",
+     "endpoint_status": "observed",
+     "value": 1.7959728951,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-7-e1",
+     "vessel_ref": "u0-7",
+     "endpoint_status": "observed",
+     "value": 1.7572261592,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-7-e2",
+     "vessel_ref": "u0-7",
+     "endpoint_status": "observed",
+     "value": 1.8105821826,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u0-8",
+   "assignment_id": "a0-8",
+   "treatment_id": "t0",
+   "factors": [
+    0.8814869264880839,
+    0.7250629561339035
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u0-8-e0",
+     "vessel_ref": "u0-8",
+     "endpoint_status": "observed",
+     "value": 0.9127753788,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-8-e1",
+     "vessel_ref": "u0-8",
+     "endpoint_status": "observed",
+     "value": 0.9603759011,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u0-8-e2",
+     "vessel_ref": "u0-8",
+     "endpoint_status": "observed",
+     "value": 0.9257373963,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-0",
+   "assignment_id": "a1-0",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u1-0-e0",
+     "vessel_ref": "u1-0",
+     "endpoint_status": "observed",
+     "value": 1.467242212,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-0-e1",
+     "vessel_ref": "u1-0",
+     "endpoint_status": "observed",
+     "value": 1.4050450429,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-0-e2",
+     "vessel_ref": "u1-0",
+     "endpoint_status": "observed",
+     "value": 1.5490118001,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-1",
+   "assignment_id": "a1-1",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u1-1-e0",
+     "vessel_ref": "u1-1",
+     "endpoint_status": "missing",
+     "value": null,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-1-e1",
+     "vessel_ref": "u1-1",
+     "endpoint_status": "missing",
+     "value": null,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-1-e2",
+     "vessel_ref": "u1-1",
+     "endpoint_status": "missing",
+     "value": null,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-2",
+   "assignment_id": "a1-2",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u1-2-e0",
+     "vessel_ref": "u1-2",
+     "endpoint_status": "observed",
+     "value": 0.8884450516,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-2-e1",
+     "vessel_ref": "u1-2",
+     "endpoint_status": "observed",
+     "value": 0.8926225497,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-2-e2",
+     "vessel_ref": "u1-2",
+     "endpoint_status": "observed",
+     "value": 0.9191099694,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-3",
+   "assignment_id": "a1-3",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u1-3-e0",
+     "vessel_ref": "u1-3",
+     "endpoint_status": "observed",
+     "value": 0.9938883054,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-3-e1",
+     "vessel_ref": "u1-3",
+     "endpoint_status": "observed",
+     "value": 1.0530269892,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-3-e2",
+     "vessel_ref": "u1-3",
+     "endpoint_status": "observed",
+     "value": 0.8384741273,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-4",
+   "assignment_id": "a1-4",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u1-4-e0",
+     "vessel_ref": "u1-4",
+     "endpoint_status": "observed",
+     "value": 0.8810352249,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-4-e1",
+     "vessel_ref": "u1-4",
+     "endpoint_status": "observed",
+     "value": 0.9841049992,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-4-e2",
+     "vessel_ref": "u1-4",
+     "endpoint_status": "observed",
+     "value": 0.8849437514,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-5",
+   "assignment_id": "a1-5",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u1-5-e0",
+     "vessel_ref": "u1-5",
+     "endpoint_status": "observed",
+     "value": 1.168285318,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-5-e1",
+     "vessel_ref": "u1-5",
+     "endpoint_status": "observed",
+     "value": 1.2385348379,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-5-e2",
+     "vessel_ref": "u1-5",
+     "endpoint_status": "observed",
+     "value": 1.2825377144,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-6",
+   "assignment_id": "a1-6",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u1-6-e0",
+     "vessel_ref": "u1-6",
+     "endpoint_status": "observed",
+     "value": 0.9898823405,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-6-e1",
+     "vessel_ref": "u1-6",
+     "endpoint_status": "observed",
+     "value": 1.1159317257,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-6-e2",
+     "vessel_ref": "u1-6",
+     "endpoint_status": "observed",
+     "value": 1.0392623833,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-7",
+   "assignment_id": "a1-7",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u1-7-e0",
+     "vessel_ref": "u1-7",
+     "endpoint_status": "observed",
+     "value": 0.7297367313,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-7-e1",
+     "vessel_ref": "u1-7",
+     "endpoint_status": "observed",
+     "value": 0.7449264207,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-7-e2",
+     "vessel_ref": "u1-7",
+     "endpoint_status": "observed",
+     "value": 0.5894585924,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u1-8",
+   "assignment_id": "a1-8",
+   "treatment_id": "t1",
+   "factors": [
+    0.18581542730208978,
+    0.7746699921818256
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u1-8-e0",
+     "vessel_ref": "u1-8",
+     "endpoint_status": "observed",
+     "value": 0.8097311941,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-8-e1",
+     "vessel_ref": "u1-8",
+     "endpoint_status": "observed",
+     "value": 0.8882356031,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u1-8-e2",
+     "vessel_ref": "u1-8",
+     "endpoint_status": "observed",
+     "value": 0.8640567582,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-0",
+   "assignment_id": "a2-0",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u2-0-e0",
+     "vessel_ref": "u2-0",
+     "endpoint_status": "observed",
+     "value": 1.1485620351,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-0-e1",
+     "vessel_ref": "u2-0",
+     "endpoint_status": "observed",
+     "value": 1.151643436,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-0-e2",
+     "vessel_ref": "u2-0",
+     "endpoint_status": "observed",
+     "value": 1.2233326336,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-1",
+   "assignment_id": "a2-1",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u2-1-e0",
+     "vessel_ref": "u2-1",
+     "endpoint_status": "observed",
+     "value": 1.2034385484,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-1-e1",
+     "vessel_ref": "u2-1",
+     "endpoint_status": "observed",
+     "value": 1.221947603,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-1-e2",
+     "vessel_ref": "u2-1",
+     "endpoint_status": "observed",
+     "value": 1.1089489318,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-2",
+   "assignment_id": "a2-2",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u2-2-e0",
+     "vessel_ref": "u2-2",
+     "endpoint_status": "observed",
+     "value": 1.2755242649,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-2-e1",
+     "vessel_ref": "u2-2",
+     "endpoint_status": "contaminated",
+     "value": null,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-2-e2",
+     "vessel_ref": "u2-2",
+     "endpoint_status": "observed",
+     "value": 1.2864815984,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-3",
+   "assignment_id": "a2-3",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u2-3-e0",
+     "vessel_ref": "u2-3",
+     "endpoint_status": "observed",
+     "value": 1.8019745117,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-3-e1",
+     "vessel_ref": "u2-3",
+     "endpoint_status": "observed",
+     "value": 1.915481189,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-3-e2",
+     "vessel_ref": "u2-3",
+     "endpoint_status": "observed",
+     "value": 1.8123403125,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-4",
+   "assignment_id": "a2-4",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u2-4-e0",
+     "vessel_ref": "u2-4",
+     "endpoint_status": "observed",
+     "value": 1.2627681562,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-4-e1",
+     "vessel_ref": "u2-4",
+     "endpoint_status": "observed",
+     "value": 1.2690572575,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-4-e2",
+     "vessel_ref": "u2-4",
+     "endpoint_status": "observed",
+     "value": 1.1673871684,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-5",
+   "assignment_id": "a2-5",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u2-5-e0",
+     "vessel_ref": "u2-5",
+     "endpoint_status": "observed",
+     "value": 1.59767762,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-5-e1",
+     "vessel_ref": "u2-5",
+     "endpoint_status": "observed",
+     "value": 1.4477100654,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-5-e2",
+     "vessel_ref": "u2-5",
+     "endpoint_status": "observed",
+     "value": 1.4201219531,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-6",
+   "assignment_id": "a2-6",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u2-6-e0",
+     "vessel_ref": "u2-6",
+     "endpoint_status": "observed",
+     "value": 1.0025394143,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-6-e1",
+     "vessel_ref": "u2-6",
+     "endpoint_status": "observed",
+     "value": 1.0321119311,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-6-e2",
+     "vessel_ref": "u2-6",
+     "endpoint_status": "observed",
+     "value": 0.5890482278,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-7",
+   "assignment_id": "a2-7",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u2-7-e0",
+     "vessel_ref": "u2-7",
+     "endpoint_status": "observed",
+     "value": 1.2435909729,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-7-e1",
+     "vessel_ref": "u2-7",
+     "endpoint_status": "observed",
+     "value": 1.2040256435,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-7-e2",
+     "vessel_ref": "u2-7",
+     "endpoint_status": "observed",
+     "value": 1.0403943343,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u2-8",
+   "assignment_id": "a2-8",
+   "treatment_id": "t2",
+   "factors": [
+    0.7932205416822042,
+    0.37381758279824173
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u2-8-e0",
+     "vessel_ref": "u2-8",
+     "endpoint_status": "observed",
+     "value": 1.8439468395,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-8-e1",
+     "vessel_ref": "u2-8",
+     "endpoint_status": "observed",
+     "value": 1.9268622187,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u2-8-e2",
+     "vessel_ref": "u2-8",
+     "endpoint_status": "observed",
+     "value": 1.8606047536,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-0",
+   "assignment_id": "a3-0",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u3-0-e0",
+     "vessel_ref": "u3-0",
+     "endpoint_status": "observed",
+     "value": 1.1375333642,
+     "measured_at_day": 14,
+     "corrections": [
+      {
+       "superseded_value": 1.6375333642,
+       "reason": "transcription correction (synthetic)",
+       "value": 1.1375333642
+      }
+     ]
+    },
+    {
+     "explant_id": "u3-0-e1",
+     "vessel_ref": "u3-0",
+     "endpoint_status": "observed",
+     "value": 1.1585854321,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-0-e2",
+     "vessel_ref": "u3-0",
+     "endpoint_status": "observed",
+     "value": 1.1828851186,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-1",
+   "assignment_id": "a3-1",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u3-1-e0",
+     "vessel_ref": "u3-1",
+     "endpoint_status": "observed",
+     "value": 1.586261693,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-1-e1",
+     "vessel_ref": "u3-1",
+     "endpoint_status": "observed",
+     "value": 1.6149748497,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-1-e2",
+     "vessel_ref": "u3-1",
+     "endpoint_status": "observed",
+     "value": 1.6011135129,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-2",
+   "assignment_id": "a3-2",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u3-2-e0",
+     "vessel_ref": "u3-2",
+     "endpoint_status": "observed",
+     "value": 1.3909676206,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-2-e1",
+     "vessel_ref": "u3-2",
+     "endpoint_status": "observed",
+     "value": 1.298784532,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-2-e2",
+     "vessel_ref": "u3-2",
+     "endpoint_status": "observed",
+     "value": 1.289939052,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-3",
+   "assignment_id": "a3-3",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u3-3-e0",
+     "vessel_ref": "u3-3",
+     "endpoint_status": "observed",
+     "value": 1.1035698154,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-3-e1",
+     "vessel_ref": "u3-3",
+     "endpoint_status": "observed",
+     "value": 1.1026921795,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-3-e2",
+     "vessel_ref": "u3-3",
+     "endpoint_status": "observed",
+     "value": 1.2522580264,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-4",
+   "assignment_id": "a3-4",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u3-4-e0",
+     "vessel_ref": "u3-4",
+     "endpoint_status": "observed",
+     "value": 1.1703854623,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-4-e1",
+     "vessel_ref": "u3-4",
+     "endpoint_status": "observed",
+     "value": 1.1472441795,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-4-e2",
+     "vessel_ref": "u3-4",
+     "endpoint_status": "observed",
+     "value": 1.3387683442,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-5",
+   "assignment_id": "a3-5",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u3-5-e0",
+     "vessel_ref": "u3-5",
+     "endpoint_status": "observed",
+     "value": 0.833874785,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-5-e1",
+     "vessel_ref": "u3-5",
+     "endpoint_status": "observed",
+     "value": 0.9441847696,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-5-e2",
+     "vessel_ref": "u3-5",
+     "endpoint_status": "observed",
+     "value": 0.8605049117,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-6",
+   "assignment_id": "a3-6",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u3-6-e0",
+     "vessel_ref": "u3-6",
+     "endpoint_status": "observed",
+     "value": 1.6402231374,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-6-e1",
+     "vessel_ref": "u3-6",
+     "endpoint_status": "observed",
+     "value": 1.6827441187,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-6-e2",
+     "vessel_ref": "u3-6",
+     "endpoint_status": "observed",
+     "value": 1.6866989514,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-7",
+   "assignment_id": "a3-7",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u3-7-e0",
+     "vessel_ref": "u3-7",
+     "endpoint_status": "observed",
+     "value": 1.2233782008,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-7-e1",
+     "vessel_ref": "u3-7",
+     "endpoint_status": "observed",
+     "value": 1.2927054281,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-7-e2",
+     "vessel_ref": "u3-7",
+     "endpoint_status": "observed",
+     "value": 1.3365850684,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u3-8",
+   "assignment_id": "a3-8",
+   "treatment_id": "t3",
+   "factors": [
+    0.5095837571609861,
+    0.58609992313718
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u3-8-e0",
+     "vessel_ref": "u3-8",
+     "endpoint_status": "observed",
+     "value": 1.3620380051,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-8-e1",
+     "vessel_ref": "u3-8",
+     "endpoint_status": "observed",
+     "value": 1.4141392827,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u3-8-e2",
+     "vessel_ref": "u3-8",
+     "endpoint_status": "observed",
+     "value": 1.5710539448,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-0",
+   "assignment_id": "a4-0",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u4-0-e0",
+     "vessel_ref": "u4-0",
+     "endpoint_status": "observed",
+     "value": 1.3209800056,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-0-e1",
+     "vessel_ref": "u4-0",
+     "endpoint_status": "observed",
+     "value": 1.1791045747,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-0-e2",
+     "vessel_ref": "u4-0",
+     "endpoint_status": "observed",
+     "value": 1.1246745974,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-1",
+   "assignment_id": "a4-1",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u4-1-e0",
+     "vessel_ref": "u4-1",
+     "endpoint_status": "observed",
+     "value": 1.3224588614,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-1-e1",
+     "vessel_ref": "u4-1",
+     "endpoint_status": "observed",
+     "value": 1.2892127484,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-1-e2",
+     "vessel_ref": "u4-1",
+     "endpoint_status": "observed",
+     "value": 1.1877085166,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-2",
+   "assignment_id": "a4-2",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u4-2-e0",
+     "vessel_ref": "u4-2",
+     "endpoint_status": "observed",
+     "value": 0.848949803,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-2-e1",
+     "vessel_ref": "u4-2",
+     "endpoint_status": "observed",
+     "value": 0.8239937508,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-2-e2",
+     "vessel_ref": "u4-2",
+     "endpoint_status": "observed",
+     "value": 0.8968537218,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-3",
+   "assignment_id": "a4-3",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u4-3-e0",
+     "vessel_ref": "u4-3",
+     "endpoint_status": "observed",
+     "value": 1.2658544585,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-3-e1",
+     "vessel_ref": "u4-3",
+     "endpoint_status": "observed",
+     "value": 1.1926398156,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-3-e2",
+     "vessel_ref": "u4-3",
+     "endpoint_status": "observed",
+     "value": 1.1460326916,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-4",
+   "assignment_id": "a4-4",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u4-4-e0",
+     "vessel_ref": "u4-4",
+     "endpoint_status": "observed",
+     "value": 1.2926415242,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-4-e1",
+     "vessel_ref": "u4-4",
+     "endpoint_status": "observed",
+     "value": 1.1803163487,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-4-e2",
+     "vessel_ref": "u4-4",
+     "endpoint_status": "observed",
+     "value": 1.1758530278,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-5",
+   "assignment_id": "a4-5",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u4-5-e0",
+     "vessel_ref": "u4-5",
+     "endpoint_status": "observed",
+     "value": 1.0657192006,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-5-e1",
+     "vessel_ref": "u4-5",
+     "endpoint_status": "observed",
+     "value": 1.0861272075,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-5-e2",
+     "vessel_ref": "u4-5",
+     "endpoint_status": "observed",
+     "value": 1.0367103455,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-6",
+   "assignment_id": "a4-6",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u4-6-e0",
+     "vessel_ref": "u4-6",
+     "endpoint_status": "observed",
+     "value": 1.2058446035,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-6-e1",
+     "vessel_ref": "u4-6",
+     "endpoint_status": "observed",
+     "value": 1.1254965192,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-6-e2",
+     "vessel_ref": "u4-6",
+     "endpoint_status": "observed",
+     "value": 1.2302186618,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-7",
+   "assignment_id": "a4-7",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u4-7-e0",
+     "vessel_ref": "u4-7",
+     "endpoint_status": "observed",
+     "value": 1.1738418645,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-7-e1",
+     "vessel_ref": "u4-7",
+     "endpoint_status": "observed",
+     "value": 1.1972459904,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-7-e2",
+     "vessel_ref": "u4-7",
+     "endpoint_status": "observed",
+     "value": 1.2500471484,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u4-8",
+   "assignment_id": "a4-8",
+   "treatment_id": "t4",
+   "factors": [
+    0.3646221671196078,
+    0.6023173767934694
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u4-8-e0",
+     "vessel_ref": "u4-8",
+     "endpoint_status": "observed",
+     "value": 1.039379923,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-8-e1",
+     "vessel_ref": "u4-8",
+     "endpoint_status": "observed",
+     "value": 1.1159311439,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u4-8-e2",
+     "vessel_ref": "u4-8",
+     "endpoint_status": "observed",
+     "value": 1.0908835985,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-0",
+   "assignment_id": "a5-0",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u5-0-e0",
+     "vessel_ref": "u5-0",
+     "endpoint_status": "observed",
+     "value": 1.270002598,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-0-e1",
+     "vessel_ref": "u5-0",
+     "endpoint_status": "observed",
+     "value": 1.1427474162,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-0-e2",
+     "vessel_ref": "u5-0",
+     "endpoint_status": "observed",
+     "value": 1.3090549026,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-1",
+   "assignment_id": "a5-1",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u5-1-e0",
+     "vessel_ref": "u5-1",
+     "endpoint_status": "observed",
+     "value": 1.0435157577,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-1-e1",
+     "vessel_ref": "u5-1",
+     "endpoint_status": "observed",
+     "value": 1.0697002974,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-1-e2",
+     "vessel_ref": "u5-1",
+     "endpoint_status": "observed",
+     "value": 1.2881193287,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-2",
+   "assignment_id": "a5-2",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u5-2-e0",
+     "vessel_ref": "u5-2",
+     "endpoint_status": "observed",
+     "value": 1.7078976365,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-2-e1",
+     "vessel_ref": "u5-2",
+     "endpoint_status": "observed",
+     "value": 1.8036932865,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-2-e2",
+     "vessel_ref": "u5-2",
+     "endpoint_status": "observed",
+     "value": 1.594513057,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-3",
+   "assignment_id": "a5-3",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u5-3-e0",
+     "vessel_ref": "u5-3",
+     "endpoint_status": "observed",
+     "value": 0.8871630727,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-3-e1",
+     "vessel_ref": "u5-3",
+     "endpoint_status": "observed",
+     "value": 0.9188134228,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-3-e2",
+     "vessel_ref": "u5-3",
+     "endpoint_status": "observed",
+     "value": 0.9128661903,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-4",
+   "assignment_id": "a5-4",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u5-4-e0",
+     "vessel_ref": "u5-4",
+     "endpoint_status": "observed",
+     "value": 1.0890763799,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-4-e1",
+     "vessel_ref": "u5-4",
+     "endpoint_status": "observed",
+     "value": 1.0898901544,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-4-e2",
+     "vessel_ref": "u5-4",
+     "endpoint_status": "observed",
+     "value": 1.2477293612,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-5",
+   "assignment_id": "a5-5",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u5-5-e0",
+     "vessel_ref": "u5-5",
+     "endpoint_status": "observed",
+     "value": 1.078982557,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-5-e1",
+     "vessel_ref": "u5-5",
+     "endpoint_status": "observed",
+     "value": 1.1754267354,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-5-e2",
+     "vessel_ref": "u5-5",
+     "endpoint_status": "observed",
+     "value": 1.2761225509,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-6",
+   "assignment_id": "a5-6",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u5-6-e0",
+     "vessel_ref": "u5-6",
+     "endpoint_status": "observed",
+     "value": 1.3280822074,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-6-e1",
+     "vessel_ref": "u5-6",
+     "endpoint_status": "observed",
+     "value": 1.2628856572,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-6-e2",
+     "vessel_ref": "u5-6",
+     "endpoint_status": "observed",
+     "value": 1.2511962551,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-7",
+   "assignment_id": "a5-7",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u5-7-e0",
+     "vessel_ref": "u5-7",
+     "endpoint_status": "observed",
+     "value": 1.5493064663,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-7-e1",
+     "vessel_ref": "u5-7",
+     "endpoint_status": "observed",
+     "value": 1.4893765546,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-7-e2",
+     "vessel_ref": "u5-7",
+     "endpoint_status": "observed",
+     "value": 1.399768415,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u5-8",
+   "assignment_id": "a5-8",
+   "treatment_id": "t5",
+   "factors": [
+    0.695287126225552,
+    0.8033141555455781
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u5-8-e0",
+     "vessel_ref": "u5-8",
+     "endpoint_status": "observed",
+     "value": 1.3602518264,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-8-e1",
+     "vessel_ref": "u5-8",
+     "endpoint_status": "observed",
+     "value": 1.3879351454,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u5-8-e2",
+     "vessel_ref": "u5-8",
+     "endpoint_status": "observed",
+     "value": 1.3380303805,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-0",
+   "assignment_id": "a6-0",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u6-0-e0",
+     "vessel_ref": "u6-0",
+     "endpoint_status": "observed",
+     "value": 1.3442634224,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-0-e1",
+     "vessel_ref": "u6-0",
+     "endpoint_status": "observed",
+     "value": 1.3772848624,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-0-e2",
+     "vessel_ref": "u6-0",
+     "endpoint_status": "observed",
+     "value": 1.2381353469,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-1",
+   "assignment_id": "a6-1",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u6-1-e0",
+     "vessel_ref": "u6-1",
+     "endpoint_status": "observed",
+     "value": 1.2449611005,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-1-e1",
+     "vessel_ref": "u6-1",
+     "endpoint_status": "observed",
+     "value": 1.1706563558,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-1-e2",
+     "vessel_ref": "u6-1",
+     "endpoint_status": "observed",
+     "value": 1.4395589849,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-2",
+   "assignment_id": "a6-2",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u6-2-e0",
+     "vessel_ref": "u6-2",
+     "endpoint_status": "observed",
+     "value": 0.9741448208,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-2-e1",
+     "vessel_ref": "u6-2",
+     "endpoint_status": "observed",
+     "value": 0.9378237281,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-2-e2",
+     "vessel_ref": "u6-2",
+     "endpoint_status": "observed",
+     "value": 0.9932539087,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-3",
+   "assignment_id": "a6-3",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u6-3-e0",
+     "vessel_ref": "u6-3",
+     "endpoint_status": "observed",
+     "value": 1.122783321,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-3-e1",
+     "vessel_ref": "u6-3",
+     "endpoint_status": "observed",
+     "value": 1.2073571825,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-3-e2",
+     "vessel_ref": "u6-3",
+     "endpoint_status": "observed",
+     "value": 1.0422860407,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-4",
+   "assignment_id": "a6-4",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u6-4-e0",
+     "vessel_ref": "u6-4",
+     "endpoint_status": "observed",
+     "value": 1.027532562,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-4-e1",
+     "vessel_ref": "u6-4",
+     "endpoint_status": "observed",
+     "value": 1.1209145191,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-4-e2",
+     "vessel_ref": "u6-4",
+     "endpoint_status": "observed",
+     "value": 1.0995768757,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-5",
+   "assignment_id": "a6-5",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u6-5-e0",
+     "vessel_ref": "u6-5",
+     "endpoint_status": "observed",
+     "value": 1.7034579639,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-5-e1",
+     "vessel_ref": "u6-5",
+     "endpoint_status": "observed",
+     "value": 1.6792013986,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-5-e2",
+     "vessel_ref": "u6-5",
+     "endpoint_status": "observed",
+     "value": 1.5858343975,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-6",
+   "assignment_id": "a6-6",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u6-6-e0",
+     "vessel_ref": "u6-6",
+     "endpoint_status": "observed",
+     "value": 0.9294060816,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-6-e1",
+     "vessel_ref": "u6-6",
+     "endpoint_status": "observed",
+     "value": 0.8505625597,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-6-e2",
+     "vessel_ref": "u6-6",
+     "endpoint_status": "observed",
+     "value": 0.8404733796,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-7",
+   "assignment_id": "a6-7",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u6-7-e0",
+     "vessel_ref": "u6-7",
+     "endpoint_status": "observed",
+     "value": 1.4074307979,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-7-e1",
+     "vessel_ref": "u6-7",
+     "endpoint_status": "observed",
+     "value": 1.4934554231,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-7-e2",
+     "vessel_ref": "u6-7",
+     "endpoint_status": "observed",
+     "value": 1.4236326285,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u6-8",
+   "assignment_id": "a6-8",
+   "treatment_id": "t6",
+   "factors": [
+    0.36377249025608643,
+    0.4406029654551088
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u6-8-e0",
+     "vessel_ref": "u6-8",
+     "endpoint_status": "observed",
+     "value": 0.8191456504,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-8-e1",
+     "vessel_ref": "u6-8",
+     "endpoint_status": "observed",
+     "value": 0.8526495565,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u6-8-e2",
+     "vessel_ref": "u6-8",
+     "endpoint_status": "observed",
+     "value": 0.6775967411,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-0",
+   "assignment_id": "a7-0",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u7-0-e0",
+     "vessel_ref": "u7-0",
+     "endpoint_status": "observed",
+     "value": 1.3468368212,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-0-e1",
+     "vessel_ref": "u7-0",
+     "endpoint_status": "observed",
+     "value": 1.4174004983,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-0-e2",
+     "vessel_ref": "u7-0",
+     "endpoint_status": "observed",
+     "value": 1.2444297074,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-1",
+   "assignment_id": "a7-1",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u7-1-e0",
+     "vessel_ref": "u7-1",
+     "endpoint_status": "observed",
+     "value": 0.6458879511,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-1-e1",
+     "vessel_ref": "u7-1",
+     "endpoint_status": "observed",
+     "value": 0.6069755063,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-1-e2",
+     "vessel_ref": "u7-1",
+     "endpoint_status": "observed",
+     "value": 0.727112435,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-2",
+   "assignment_id": "a7-2",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u7-2-e0",
+     "vessel_ref": "u7-2",
+     "endpoint_status": "observed",
+     "value": 0.9665880583,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-2-e1",
+     "vessel_ref": "u7-2",
+     "endpoint_status": "observed",
+     "value": 1.0133724537,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-2-e2",
+     "vessel_ref": "u7-2",
+     "endpoint_status": "observed",
+     "value": 1.2253670426,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-3",
+   "assignment_id": "a7-3",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u7-3-e0",
+     "vessel_ref": "u7-3",
+     "endpoint_status": "observed",
+     "value": 1.5888576684,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-3-e1",
+     "vessel_ref": "u7-3",
+     "endpoint_status": "observed",
+     "value": 1.4746860587,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-3-e2",
+     "vessel_ref": "u7-3",
+     "endpoint_status": "observed",
+     "value": 1.5802537522,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-4",
+   "assignment_id": "a7-4",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u7-4-e0",
+     "vessel_ref": "u7-4",
+     "endpoint_status": "observed",
+     "value": 1.1204429586,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-4-e1",
+     "vessel_ref": "u7-4",
+     "endpoint_status": "observed",
+     "value": 1.2483903691,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-4-e2",
+     "vessel_ref": "u7-4",
+     "endpoint_status": "observed",
+     "value": 1.0603501859,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-5",
+   "assignment_id": "a7-5",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u7-5-e0",
+     "vessel_ref": "u7-5",
+     "endpoint_status": "observed",
+     "value": 1.0100994062,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-5-e1",
+     "vessel_ref": "u7-5",
+     "endpoint_status": "observed",
+     "value": 1.057308837,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-5-e2",
+     "vessel_ref": "u7-5",
+     "endpoint_status": "observed",
+     "value": 0.8358705841,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-6",
+   "assignment_id": "a7-6",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u7-6-e0",
+     "vessel_ref": "u7-6",
+     "endpoint_status": "observed",
+     "value": 1.0585136975,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-6-e1",
+     "vessel_ref": "u7-6",
+     "endpoint_status": "observed",
+     "value": 0.9850930583,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-6-e2",
+     "vessel_ref": "u7-6",
+     "endpoint_status": "observed",
+     "value": 1.2806686648,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-7",
+   "assignment_id": "a7-7",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u7-7-e0",
+     "vessel_ref": "u7-7",
+     "endpoint_status": "observed",
+     "value": 0.8680306614,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-7-e1",
+     "vessel_ref": "u7-7",
+     "endpoint_status": "observed",
+     "value": 0.7213644877,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-7-e2",
+     "vessel_ref": "u7-7",
+     "endpoint_status": "observed",
+     "value": 0.7872396946,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u7-8",
+   "assignment_id": "a7-8",
+   "treatment_id": "t7",
+   "factors": [
+    0.5791123265830562,
+    0.8995694645031846
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u7-8-e0",
+     "vessel_ref": "u7-8",
+     "endpoint_status": "observed",
+     "value": 1.3898154329,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-8-e1",
+     "vessel_ref": "u7-8",
+     "endpoint_status": "observed",
+     "value": 1.3961239175,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u7-8-e2",
+     "vessel_ref": "u7-8",
+     "endpoint_status": "observed",
+     "value": 1.3698684174,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-0",
+   "assignment_id": "a8-0",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u8-0-e0",
+     "vessel_ref": "u8-0",
+     "endpoint_status": "observed",
+     "value": 1.1877019754,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-0-e1",
+     "vessel_ref": "u8-0",
+     "endpoint_status": "observed",
+     "value": 1.3127784493,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-0-e2",
+     "vessel_ref": "u8-0",
+     "endpoint_status": "observed",
+     "value": 1.2049599634,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-1",
+   "assignment_id": "a8-1",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u8-1-e0",
+     "vessel_ref": "u8-1",
+     "endpoint_status": "observed",
+     "value": 1.8687371311,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-1-e1",
+     "vessel_ref": "u8-1",
+     "endpoint_status": "observed",
+     "value": 1.8188424634,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-1-e2",
+     "vessel_ref": "u8-1",
+     "endpoint_status": "observed",
+     "value": 1.6862311695,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-2",
+   "assignment_id": "a8-2",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u8-2-e0",
+     "vessel_ref": "u8-2",
+     "endpoint_status": "observed",
+     "value": 1.4389391725,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-2-e1",
+     "vessel_ref": "u8-2",
+     "endpoint_status": "observed",
+     "value": 1.4499855471,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-2-e2",
+     "vessel_ref": "u8-2",
+     "endpoint_status": "observed",
+     "value": 1.4323163968,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-3",
+   "assignment_id": "a8-3",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u8-3-e0",
+     "vessel_ref": "u8-3",
+     "endpoint_status": "observed",
+     "value": 1.5028766381,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-3-e1",
+     "vessel_ref": "u8-3",
+     "endpoint_status": "observed",
+     "value": 1.5457188508,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-3-e2",
+     "vessel_ref": "u8-3",
+     "endpoint_status": "observed",
+     "value": 1.6244206272,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-4",
+   "assignment_id": "a8-4",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u8-4-e0",
+     "vessel_ref": "u8-4",
+     "endpoint_status": "observed",
+     "value": 1.1692281018,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-4-e1",
+     "vessel_ref": "u8-4",
+     "endpoint_status": "observed",
+     "value": 1.1318631165,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-4-e2",
+     "vessel_ref": "u8-4",
+     "endpoint_status": "observed",
+     "value": 1.222333059,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-5",
+   "assignment_id": "a8-5",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u8-5-e0",
+     "vessel_ref": "u8-5",
+     "endpoint_status": "observed",
+     "value": 1.5647736558,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-5-e1",
+     "vessel_ref": "u8-5",
+     "endpoint_status": "observed",
+     "value": 1.4509888427,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-5-e2",
+     "vessel_ref": "u8-5",
+     "endpoint_status": "observed",
+     "value": 1.5511762387,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-6",
+   "assignment_id": "a8-6",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u8-6-e0",
+     "vessel_ref": "u8-6",
+     "endpoint_status": "observed",
+     "value": 1.5835996537,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-6-e1",
+     "vessel_ref": "u8-6",
+     "endpoint_status": "observed",
+     "value": 1.4936267118,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-6-e2",
+     "vessel_ref": "u8-6",
+     "endpoint_status": "observed",
+     "value": 1.7415854421,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-7",
+   "assignment_id": "a8-7",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u8-7-e0",
+     "vessel_ref": "u8-7",
+     "endpoint_status": "observed",
+     "value": 1.3593005346,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-7-e1",
+     "vessel_ref": "u8-7",
+     "endpoint_status": "observed",
+     "value": 1.3715898831,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-7-e2",
+     "vessel_ref": "u8-7",
+     "endpoint_status": "observed",
+     "value": 1.2724884105,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u8-8",
+   "assignment_id": "a8-8",
+   "treatment_id": "t8",
+   "factors": [
+    0.8594101062005453,
+    0.1291252800600881
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u8-8-e0",
+     "vessel_ref": "u8-8",
+     "endpoint_status": "observed",
+     "value": 1.6009604096,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-8-e1",
+     "vessel_ref": "u8-8",
+     "endpoint_status": "observed",
+     "value": 1.7158001218,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u8-8-e2",
+     "vessel_ref": "u8-8",
+     "endpoint_status": "observed",
+     "value": 1.3929268429,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-0",
+   "assignment_id": "a9-0",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u9-0-e0",
+     "vessel_ref": "u9-0",
+     "endpoint_status": "observed",
+     "value": 1.3436479292,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-0-e1",
+     "vessel_ref": "u9-0",
+     "endpoint_status": "observed",
+     "value": 1.2495588421,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-0-e2",
+     "vessel_ref": "u9-0",
+     "endpoint_status": "observed",
+     "value": 1.2967683583,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-1",
+   "assignment_id": "a9-1",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u9-1-e0",
+     "vessel_ref": "u9-1",
+     "endpoint_status": "observed",
+     "value": 1.651830316,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-1-e1",
+     "vessel_ref": "u9-1",
+     "endpoint_status": "observed",
+     "value": 1.4726374069,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-1-e2",
+     "vessel_ref": "u9-1",
+     "endpoint_status": "observed",
+     "value": 1.4314921939,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-2",
+   "assignment_id": "a9-2",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u9-2-e0",
+     "vessel_ref": "u9-2",
+     "endpoint_status": "observed",
+     "value": 1.3368562669,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-2-e1",
+     "vessel_ref": "u9-2",
+     "endpoint_status": "observed",
+     "value": 1.3345757197,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-2-e2",
+     "vessel_ref": "u9-2",
+     "endpoint_status": "observed",
+     "value": 1.2208260287,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-3",
+   "assignment_id": "a9-3",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch0",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u9-3-e0",
+     "vessel_ref": "u9-3",
+     "endpoint_status": "observed",
+     "value": 1.2092249736,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-3-e1",
+     "vessel_ref": "u9-3",
+     "endpoint_status": "observed",
+     "value": 1.322978556,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-3-e2",
+     "vessel_ref": "u9-3",
+     "endpoint_status": "observed",
+     "value": 1.227429844,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-4",
+   "assignment_id": "a9-4",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch1",
+   "donor_id": "donor2",
+   "explants": [
+    {
+     "explant_id": "u9-4-e0",
+     "vessel_ref": "u9-4",
+     "endpoint_status": "observed",
+     "value": 1.9964346622,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-4-e1",
+     "vessel_ref": "u9-4",
+     "endpoint_status": "observed",
+     "value": 2.0072527058,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-4-e2",
+     "vessel_ref": "u9-4",
+     "endpoint_status": "observed",
+     "value": 1.9324275608,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-5",
+   "assignment_id": "a9-5",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch2",
+   "donor_id": "donor3",
+   "explants": [
+    {
+     "explant_id": "u9-5-e0",
+     "vessel_ref": "u9-5",
+     "endpoint_status": "observed",
+     "value": 1.1593809017,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-5-e1",
+     "vessel_ref": "u9-5",
+     "endpoint_status": "observed",
+     "value": 1.2582992202,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-5-e2",
+     "vessel_ref": "u9-5",
+     "endpoint_status": "observed",
+     "value": 1.1618225327,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-6",
+   "assignment_id": "a9-6",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch3",
+   "donor_id": "donor4",
+   "explants": [
+    {
+     "explant_id": "u9-6-e0",
+     "vessel_ref": "u9-6",
+     "endpoint_status": "observed",
+     "value": 1.4208884154,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-6-e1",
+     "vessel_ref": "u9-6",
+     "endpoint_status": "observed",
+     "value": 1.3749773468,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-6-e2",
+     "vessel_ref": "u9-6",
+     "endpoint_status": "observed",
+     "value": 1.5959401783,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-7",
+   "assignment_id": "a9-7",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch4",
+   "donor_id": "donor0",
+   "explants": [
+    {
+     "explant_id": "u9-7-e0",
+     "vessel_ref": "u9-7",
+     "endpoint_status": "observed",
+     "value": 1.2890215033,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-7-e1",
+     "vessel_ref": "u9-7",
+     "endpoint_status": "observed",
+     "value": 1.196428715,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-7-e2",
+     "vessel_ref": "u9-7",
+     "endpoint_status": "observed",
+     "value": 1.1678452447,
+     "measured_at_day": 14
+    }
+   ]
+  },
+  {
+   "unit_id": "u9-8",
+   "assignment_id": "a9-8",
+   "treatment_id": "t9",
+   "factors": [
+    0.7226183288296781,
+    0.21233788509125973
+   ],
+   "batch_id": "batch5",
+   "donor_id": "donor1",
+   "explants": [
+    {
+     "explant_id": "u9-8-e0",
+     "vessel_ref": "u9-8",
+     "endpoint_status": "observed",
+     "value": 1.4027570961,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-8-e1",
+     "vessel_ref": "u9-8",
+     "endpoint_status": "observed",
+     "value": 1.4967264394,
+     "measured_at_day": 14
+    },
+    {
+     "explant_id": "u9-8-e2",
+     "vessel_ref": "u9-8",
+     "endpoint_status": "observed",
+     "value": 1.3022822397,
+     "measured_at_day": 14
+    }
+   ]
+  }
+ ]
+}
