@@ -24,7 +24,7 @@ class UpstreamSnapshotReviewTests(unittest.TestCase):
 
     def test_priority_queue_and_approval_separation(self):
         a = self.audit
-        self.assertEqual(a["priority_review_count"], {"P0": 6, "P1": 9, "P2": 40})
+        self.assertEqual(a["priority_review_count"], {"P0": 7, "P1": 9, "P2": 39})
         self.assertEqual(a["status"], "candidate_evidence_not_approved")
         self.assertTrue(a["no_exact_semantic_mappings_approved"])
 
@@ -34,6 +34,22 @@ class UpstreamSnapshotReviewTests(unittest.TestCase):
         self.assertEqual(a["status_distribution"][""], 224)
         self.assertEqual(sum(n for k, n in a["status_distribution"].items()
                              if k.startswith("Standard for ")), 55)
+
+    def test_six_known_source_differences_remain_explicit(self):
+        a = self.audit
+        self.assertEqual(a["differences_by_field"], {"scale_id": 1, "trait_class": 5})
+        self.assertEqual(len(a["differences"]), 6)
+        scale = [d for d in a["differences"] if d["field"] == "scale_id"]
+        self.assertEqual(scale, [{
+            "variable_id": "CO_358:0001345", "field": "scale_id",
+            "workbook_value": "CO_358:0001066",
+            "upstream_value": "CO_358:0000054",
+        }])
+        self.assertEqual(
+            {d["variable_id"] for d in a["differences"] if d["field"] == "trait_class"},
+            {"CO_358:0000079", "CO_358:0000082", "CO_358:0000132",
+             "CO_358:0000416", "CO_358:0000430"},
+        )
 
     def test_classification_mismatches_are_reported(self):
         a = self.audit
