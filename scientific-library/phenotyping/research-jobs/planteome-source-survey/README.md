@@ -47,6 +47,6 @@ The 33 crop repositories discovered include [cotton CO_358](https://github.com/P
 
 ## Intended boundaries and review
 
-Store immutable, attributable **candidate knowledge** here. BrAPI adapters and execution runtime belong in AuMatiKaya, not this repository. The Trait/Method/Scale/Variable catalogue authority and experiment observations remain separated under the [Scientific Library architecture](../../../../README.md). Source provenance should include issuer, original IRI/identifier, retrieval timestamp, source commit/release, checksum after actual download, term status/obsolete flag, relationship type, rights evidence and curator decision.
+Store immutable, attributable **candidate knowledge** here. BrAPI adapters and execution runtime belong in AuMatiKaya, not this repository. The Trait/Method/Scale/Variable catalogue authority and experiment observations remain separated under the [Scientific Library architecture](../../../README.md). Source provenance should include issuer, original IRI/identifier, retrieval timestamp, source commit/release, checksum after actual download, term status/obsolete flag, relationship type, rights evidence and curator decision.
 
 **Research-only deliverable:** no licensing permission, ontology approval, source merge, trait promotion or application integration is claimed. Independent terminology-science review and a source-rights steward must authorize content ingestion. See [ADOPTION-ROADMAP.md](ADOPTION-ROADMAP.md) for bounded follow-on work.
