@@ -1,0 +1,47 @@
+{
+  "mission": "CO358-001",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_358",
+    "name": "Cotton Crop Ontology",
+    "supplied_filename": "CO_358.xlsx",
+    "original_sha256": "58e9c89e6c48561e3ebc23c8351b3779d26ea0e1e18176ccd6164db13560d7ee",
+    "original_bytes": 143123,
+    "original_in_repo": false,
+    "worksheet": "Template for submission",
+    "rows_including_header": 562,
+    "columns": 47,
+    "publisher_claim": "CottonGen",
+    "upstream_url": "https://cropontology.org/",
+    "cotton_description": "Cotton ontology from CottonGen database - June 2019",
+    "exact_release_verified": false,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0",
+      "upstream_declaration_url": "https://cropontology.org/about",
+      "exact_source_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "156dec5658f5e3b18ae139d8928a4e1608571d3977c68e1cd786aba2b47b42f1",
+    "compressed_sha256": "cb934c6c93163f63a24938949ca3bc391531ba9a72197f78b9c0b3a1a583b94e",
+    "variables": 561,
+    "traits": 178,
+    "methods": 420,
+    "scales": 186,
+    "status": {
+      "obsolete": 282,
+      "unspecified": 224,
+      "source_claimed_standard": 55
+    },
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
