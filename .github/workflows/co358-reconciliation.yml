@@ -1,0 +1,24 @@
+name: CO358 cotton ontology research checks
+on:
+  push:
+    paths:
+      - "scientific-library/phenotyping/external-sources/cotton-co358/**"
+      - ".github/workflows/co358-reconciliation.yml"
+  pull_request:
+    paths:
+      - "scientific-library/phenotyping/external-sources/cotton-co358/**"
+      - ".github/workflows/co358-reconciliation.yml"
+permissions:
+  contents: read
+jobs:
+  research-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify cotton ontology intake and candidate review
+        run: |
+          python3 -m unittest discover -s scientific-library/phenotyping/external-sources/cotton-co358 -p 'test_*.py' -v
+          python3 scientific-library/phenotyping/external-sources/cotton-co358/validate_reconciliation.py
