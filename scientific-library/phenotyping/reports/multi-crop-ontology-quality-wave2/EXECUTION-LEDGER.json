@@ -64,6 +64,16 @@
       "phase": "I-scale-audit",
       "status": "committed",
       "outcome": "119 multi-scale families (medium), 0 inverted limits, CO_358 sole percent-domain mixing; no conversions applied"
+    },
+    {
+      "phase": "J-ranking-improvement",
+      "status": "committed",
+      "outcome": "IDF+verdict+entity ranking; 48/48 preserved; P1 top matches are exact-name multi-token pairs"
+    },
+    {
+      "phase": "K-quality-scoring",
+      "status": "committed",
+      "outcome": "38 ontologies scored on 11 evidence dimensions; CO_369 lowest (0.30), missing drift excluded not zeroed; scores are not approvals"
     }
   ]
 }

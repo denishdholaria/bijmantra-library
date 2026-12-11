@@ -1,0 +1,818 @@
+{
+  "mission": "wave2-batch-K",
+  "rubric": "mean of available 0..1 evidence dimensions; null = missing evidence (excluded, listed); score != approval",
+  "rows_lowest_first": [
+    {
+      "code": "CO_369",
+      "variables": 0,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 0.0,
+        "definition_completeness": 0.0,
+        "method_completeness": 0.0,
+        "scale_completeness": 0.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 0.0,
+        "upstream_availability": 1.0,
+        "drift_status": null,
+        "contradictions": 0.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.3,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_356",
+      "variables": 165,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 0.0606,
+        "method_completeness": 0.1333,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 0.7,
+        "drift_status": null,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.6894,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_340",
+      "variables": 224,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 0.5759,
+        "definition_completeness": 1.0,
+        "method_completeness": 0.9509,
+        "scale_completeness": 0.942,
+        "growth_stage_populated": 0.0045,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.5,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.8158,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_333",
+      "variables": 369,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 0.9946,
+        "method_completeness": 0.9783,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 0.5,
+        "upstream_availability": 0.7,
+        "drift_status": null,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.8173,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_357",
+      "variables": 499,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 0.8257,
+        "scale_completeness": 0.9379,
+        "growth_stage_populated": 0.0842,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 0.7,
+        "drift_status": null,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.8548,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_374",
+      "variables": 28,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 0.7,
+        "drift_status": null,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.87,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_334",
+      "variables": 379,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.3958,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.2,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.8723,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_324",
+      "variables": 345,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 0.9739,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.7884,
+        "taxon_specificity": 0.5,
+        "upstream_availability": 1.0,
+        "drift_status": 0.5,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.8875,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_327",
+      "variables": 72,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 0.8194,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.7917,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.2,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.8919,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_348",
+      "variables": 151,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.7947,
+        "taxon_specificity": 0.5,
+        "upstream_availability": 0.7,
+        "drift_status": null,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.8995,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_359",
+      "variables": 351,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 0.943,
+        "growth_stage_populated": 0.1795,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.8,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.902,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_367",
+      "variables": 41,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 0.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.9512,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9047,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_338",
+      "variables": 89,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 0.9775,
+        "scale_completeness": 0.9775,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.905,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_339",
+      "variables": 68,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9091,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_346",
+      "variables": 89,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9091,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_365",
+      "variables": 94,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9091,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_371",
+      "variables": 178,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9091,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_321",
+      "variables": 519,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.815,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.2,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9105,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_358",
+      "variables": 561,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.025,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9114,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_337",
+      "variables": 191,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.9162,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.2,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9197,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_345",
+      "variables": 82,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.122,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9202,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_335",
+      "variables": 186,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.9355,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.2,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9214,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_322",
+      "variables": 368,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.6875,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.5,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9261,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_372",
+      "variables": 132,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 1.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.2,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9273,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_347",
+      "variables": 75,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.2933,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9358,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_320",
+      "variables": 405,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.3481,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9407,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_325",
+      "variables": 390,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 0.9974,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.9385,
+        "taxon_specificity": 0.5,
+        "upstream_availability": 1.0,
+        "drift_status": null,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 10,
+      "dimensions_missing": [
+        "drift_status"
+      ],
+      "overall_evidence_score": 0.9436,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_343",
+      "variables": 238,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.8908,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 0.5,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9446,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_331",
+      "variables": 334,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 0.997,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.9222,
+        "taxon_specificity": 0.5,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9472,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_366",
+      "variables": 163,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.638,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9671,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_341",
+      "variables": 73,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.6849,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9714,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_330",
+      "variables": 382,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.7932,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9812,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_323",
+      "variables": 148,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 0.9054,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.9914,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_350",
+      "variables": 328,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 0.9665,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 1.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 0.997,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_326",
+      "variables": 255,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 1.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 1.0,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_336",
+      "variables": 90,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 1.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 1.0,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_360",
+      "variables": 81,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 1.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 1.0,
+      "score_is_approval": false
+    },
+    {
+      "code": "CO_370",
+      "variables": 53,
+      "dimensions": {
+        "source_identity": 1.0,
+        "version_evidence": 1.0,
+        "identifier_integrity": 1.0,
+        "definition_completeness": 1.0,
+        "method_completeness": 1.0,
+        "scale_completeness": 1.0,
+        "growth_stage_populated": 1.0,
+        "taxon_specificity": 1.0,
+        "upstream_availability": 1.0,
+        "drift_status": 1.0,
+        "contradictions": 1.0
+      },
+      "dimensions_scored": 11,
+      "dimensions_missing": [],
+      "overall_evidence_score": 1.0,
+      "score_is_approval": false
+    }
+  ]
+}
