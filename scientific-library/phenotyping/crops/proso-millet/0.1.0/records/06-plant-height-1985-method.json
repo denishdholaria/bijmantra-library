@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0260001-0000-4000-8000-000000000006",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-proso-millet-m026",
+ "local_code": "plant-height-1985-method",
+ "label": "Plant height (proso, IBPGR 1985) \u2014 method",
+ "definition": "Measure in cm per descriptor 4.1.2 (printed p.7); sampling unstated.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0260000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 026 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.1.2, printed p.7",
+  "source_release": "1985"
+ },
+ "scope": {
+  "taxon": "Panicum miliaceum L."
+ },
+ "details": {
+  "procedure": "Measure in cm per descriptor 4.1.2 (printed p.7); sampling unstated.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Sampling basis unstated."
+  ]
+ }
+}

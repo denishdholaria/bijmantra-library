@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0260001-0000-4000-8000-000000000014",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-proso-millet-m026",
+ "local_code": "inflorescence-compactness-1985-method",
+ "label": "Compactness of inflorescence (proso, IBPGR 1985) \u2014 method",
+ "definition": "Classify per descriptor 4.2.8 (printed p.9); figure not reproduced.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0260000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 026 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.2.8, printed p.9",
+  "source_release": "1985"
+ },
+ "scope": {
+  "taxon": "Panicum miliaceum L."
+ },
+ "details": {
+  "procedure": "Classify per descriptor 4.2.8 (printed p.9); figure not reproduced.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Figure-dependent; shape (4.2.7) not encoded here."
+  ]
+ }
+}
