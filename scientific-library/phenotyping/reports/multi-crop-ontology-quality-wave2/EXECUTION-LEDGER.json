@@ -1,0 +1,16 @@
+{
+  "mission": "multi-crop-ontology-quality-wave2",
+  "namespace": "WAVE2",
+  "started_base": "c69529a0e27aec3d925fdc7d52bdbae2f2f3d59c",
+  "direct_branch": "main",
+  "batches": [
+    {
+      "phase": "A-baseline-audit",
+      "status": "committed",
+      "artifacts": [
+        "BASELINE-AUDIT.md",
+        "DEPENDENCY-OWNERSHIP-MAP.md"
+      ]
+    }
+  ]
+}
