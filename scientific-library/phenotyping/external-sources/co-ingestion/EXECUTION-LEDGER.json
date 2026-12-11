@@ -68,6 +68,22 @@
       ],
       "status": "committed",
       "validation": "framework tests OK"
+    },
+    {
+      "phase": "C-batch-4",
+      "codes": [
+        "CO_365",
+        "CO_366",
+        "CO_367",
+        "CO_369",
+        "CO_370",
+        "CO_371",
+        "CO_372",
+        "CO_374"
+      ],
+      "status": "committed",
+      "note": "CO_369 empty worksheet packaged as header-only index with anomaly manifest",
+      "validation": "framework tests OK"
     }
   ]
 }

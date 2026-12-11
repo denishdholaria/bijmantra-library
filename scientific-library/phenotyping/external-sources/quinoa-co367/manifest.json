@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_367",
+    "name": "Quinoa Crop Ontology",
+    "supplied_filename": "CO_367.xlsx",
+    "supplied_path": "scientific-library/resources/CO_367.xlsx",
+    "original_sha256": "a5d941bcc3b88b5b2d85de26a8b81a4391d3201452e4750ce4b0512e498c6b2c",
+    "original_bytes": 16538,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 42,
+    "columns_effective": 47,
+    "publisher_claim": "KAUST",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_367-quinoa-traits",
+      "latest_release_tag": "v1.0",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-07-04T15:02:32Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "c4993d1c316ad2f5090d95f5a446e9e0cdd78860cd93d78f2bf8ff5d30b618c2",
+    "compressed_sha256": "bc13c01b4305ebf7add38107d7c575f73237619fa9dc34b8548c2c4be5ccb946",
+    "variables": 41,
+    "traits": 41,
+    "methods": 41,
+    "scales": 27,
+    "status": {
+      "unspecified": 41
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

@@ -1,8 +1,8 @@
 {
   "counts": {
     "empty_defective": 1,
-    "packaged": 30,
-    "pending": 7,
+    "packaged": 37,
+    "pending": 0,
     "with_bijmantra_pack": 8
   },
   "mission": "multi-crop-ontology-ingestion",
@@ -652,8 +652,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/faba-bean-co365",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 94
       },
@@ -672,8 +672,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/bambara-groundnut-co366",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 163
       },
@@ -692,8 +692,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/quinoa-co367",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 41
       },
@@ -710,7 +710,7 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/sainfoin-co369",
-      "package_present": false,
+      "package_present": true,
       "readiness": "empty_defective",
       "status_buckets": {},
       "upstream_latest_release": "v1.2",
@@ -728,8 +728,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/apple-co370",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "source_claimed_standard": 53
       },
@@ -748,8 +748,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/blueberry-co371",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 178
       },
@@ -768,8 +768,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/strawberry-co372",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "other_unreviewed": 132
       },
@@ -788,8 +788,8 @@
       "hand_reconciled": false,
       "id_anomalies": 0,
       "package_dir": "scientific-library/phenotyping/external-sources/red-clover-co374",
-      "package_present": false,
-      "readiness": "pending_ingestion",
+      "package_present": true,
+      "readiness": "packaged",
       "status_buckets": {
         "unspecified": 28
       },

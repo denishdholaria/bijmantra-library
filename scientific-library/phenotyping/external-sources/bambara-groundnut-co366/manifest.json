@@ -1,0 +1,63 @@
+{
+  "mission": "multi-crop-ontology-ingestion (framework generalised from CO358-001)",
+  "state": "source_candidate_unapproved",
+  "source": {
+    "ontology_id": "CO_366",
+    "name": "Bambara groundnut Crop Ontology",
+    "supplied_filename": "CO_366.xlsx",
+    "supplied_path": "scientific-library/resources/CO_366.xlsx",
+    "original_sha256": "94e7bb427c42a53b5b6b4a356e837c660eb56ffa4a129310e3a028b9a0194afe",
+    "original_bytes": 43686,
+    "original_in_repo": true,
+    "worksheet": "Template for submission",
+    "rows_including_header": 164,
+    "columns_effective": 47,
+    "publisher_claim": "UoN",
+    "upstream_url": "https://cropontology.org/",
+    "exact_release_verified": false,
+    "internal_export_provenance": {
+      "creator": "openpyxl",
+      "created": "2025-04-10T16:59:21Z",
+      "modified": "2025-04-10T16:59:21Z"
+    },
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal About, verified 2026-12-11 in Mission 048)",
+      "exact_source_reviewed": false
+    },
+    "upstream_observed": {
+      "github_repo": "Planteome/CO_366-bambara-groundnut-traits",
+      "latest_release_tag": "bambaragroundnutontology",
+      "observed_date": "2026-12-11",
+      "repo_pushed_at": "2024-06-04T07:51:09Z",
+      "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+    },
+    "spot_check": null
+  },
+  "bijmantra_coverage": {
+    "has_bijmantra_pack": false
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "encoding": "gzip TSV UTF-8",
+    "decompressed_sha256": "952560889f5ba5acebae85392d84ea52bcfd6debee07aec41b881ecbef73feec",
+    "compressed_sha256": "4e621116467229a9fb9e9e40fa4b8a0f95950b0adf3304660c6f95d49f2208df",
+    "variables": 163,
+    "traits": 156,
+    "methods": 159,
+    "scales": 53,
+    "status": {
+      "unspecified": 163
+    },
+    "definition_conflicts": 0,
+    "id_pattern_anomaly_count": 0,
+    "empty_worksheet": false,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
