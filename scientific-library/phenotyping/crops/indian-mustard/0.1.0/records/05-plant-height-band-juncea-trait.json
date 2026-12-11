@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000005",
+ "version": 1,
+ "kind": "trait",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "plant-height-band-juncea-trait",
+ "label": "Plant height band, B. juncea (PPV&FRA char.13)",
+ "definition": "Plant height (cm) B. juncea bands: 3 Short (<130), 5 Medium (131-<150), 7 Tall (151-<170), 9 Very tall (>170); MS at stage 79.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.13, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "trait_domains": [
+   "phenology"
+  ],
+  "research_purposes": [
+   "source-specific fingerprinting and experimental phenotyping"
+  ],
+  "documentation_level": "D2"
+ }
+}

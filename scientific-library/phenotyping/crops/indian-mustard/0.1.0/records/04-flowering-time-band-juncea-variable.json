@@ -1,0 +1,43 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000004",
+ "version": 1,
+ "kind": "variable",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "flowering-time-band-juncea-variable",
+ "label": "Flowering time band, B. juncea (PPV&FRA char.8) \u2014 variable",
+ "definition": "Source-specific combination of trait, method and scale: Flowering time band, B. juncea (PPV&FRA char.8).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.8, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "trait_ref": {
+   "id": "f0310001-0000-4000-8000-000000000001",
+   "version": 1
+  },
+  "method_ref": {
+   "id": "f0310001-0000-4000-8000-000000000002",
+   "version": 1
+  },
+  "scale_ref": {
+   "id": "f0310001-0000-4000-8000-000000000003",
+   "version": 1
+  },
+  "documentation_level": "D2",
+  "experimental_verification": "none",
+  "comparability": "insufficient evidence"
+ }
+}

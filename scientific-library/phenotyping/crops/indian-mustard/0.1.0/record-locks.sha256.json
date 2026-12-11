@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-flowering-time-band-juncea-trait.json": "b1090f8c3d87815d13ea97fba32d89a4037c5bd1ffe1c59696e978d4329af761",
+    "records/02-flowering-time-band-juncea-method.json": "98a3fb589a43e4b24d9c6983b64b17e02c27599aafcc20a59ac8a5c879e8dc49",
+    "records/03-flowering-time-band-juncea-scale.json": "b19660dab301a732215058d65146c432aeff23dba34821148fc03875688ac730",
+    "records/04-flowering-time-band-juncea-variable.json": "a38c781e5354a9c83e9cd01efdfc84df3967b071dedb9eae02c12ac1c7919db2",
+    "records/05-plant-height-band-juncea-trait.json": "26787e1fb7f3c461a38f477c083e912dfd201777a9df04baefe6edce477702d5",
+    "records/06-plant-height-band-juncea-method.json": "d711410324dfb7358971f5dc73ff2974e8b9b22f1c37c1c829cd36c55aab79e6",
+    "records/07-plant-height-band-juncea-scale.json": "645df626368e6cab94deb42e2b629cfa444ca38665c747b5c7e3fb0757f7e826",
+    "records/08-plant-height-band-juncea-variable.json": "f634e123db2f4ee2625615e52bfb3f5b7f270c416349d743e50eaa0c8939130b",
+    "records/09-siliqua-length-band-juncea-trait.json": "4922a5a6838bf995d211321fa1db4e262719704269dd0176bb020ae45469a73c",
+    "records/10-siliqua-length-band-juncea-method.json": "182ad02bef084477f00397ffe6b65220c58cef74ee39751580c721fd4afc72b0",
+    "records/11-siliqua-length-band-juncea-scale.json": "fd71f3e822c8c983f4c16ec474067b3725f554db337ee285ddc3eb1739d47209",
+    "records/12-siliqua-length-band-juncea-variable.json": "984687def99a539fe9fb96669f06c259bc64bbe603c712ef49772020b9d22310",
+    "records/13-maturity-period-band-juncea-trait.json": "de6bfc6cd1042576198d57e263a72051ee59fc9892c420942d3f281a08c3cf2b",
+    "records/14-maturity-period-band-juncea-method.json": "7e15eec30a54407286208199d5a50f638f01f840af1ca9deddc0a9294aebff15",
+    "records/15-maturity-period-band-juncea-scale.json": "acab7c1d97bea7f392b0cbbbcacead96012fe5cdf2eb6699bbc2d878788d252b",
+    "records/16-maturity-period-band-juncea-variable.json": "4f615a786591b94aadbae0f5377197c1cc8ea16e2f0ef88ec9532579355cbc1b"
+  }
+}

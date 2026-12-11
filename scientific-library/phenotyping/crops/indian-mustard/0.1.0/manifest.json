@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-indian-mustard-m031",
+ "version": "0.1.0",
+ "crop": "Indian mustard",
+ "taxon_scientific_name": "Brassica juncea (L.) Czern. & Coss.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 031 original-source acquisition",
+ "record_files": [
+  "records/01-flowering-time-band-juncea-trait.json",
+  "records/02-flowering-time-band-juncea-method.json",
+  "records/03-flowering-time-band-juncea-scale.json",
+  "records/04-flowering-time-band-juncea-variable.json",
+  "records/05-plant-height-band-juncea-trait.json",
+  "records/06-plant-height-band-juncea-method.json",
+  "records/07-plant-height-band-juncea-scale.json",
+  "records/08-plant-height-band-juncea-variable.json",
+  "records/09-siliqua-length-band-juncea-trait.json",
+  "records/10-siliqua-length-band-juncea-method.json",
+  "records/11-siliqua-length-band-juncea-scale.json",
+  "records/12-siliqua-length-band-juncea-variable.json",
+  "records/13-maturity-period-band-juncea-trait.json",
+  "records/14-maturity-period-band-juncea-method.json",
+  "records/15-maturity-period-band-juncea-scale.json",
+  "records/16-maturity-period-band-juncea-variable.json"
+ ],
+ "source_files": [
+  "sources/ppvfra-juncea.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}

@@ -1,0 +1,44 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0310001-0000-4000-8000-000000000015",
+ "version": 1,
+ "kind": "scale",
+ "namespace": "bm-indian-mustard-m031",
+ "local_code": "maturity-period-band-juncea-scale",
+ "label": "Maturity period band, B. juncea (PPV&FRA char.21) \u2014 scale",
+ "definition": "Maturity period B. juncea: 3 Early (<110 days), 5 Medium (111-<130), 7 Late (131-<150), 9 Very late (>150); MG at stage 90.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0310000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 031 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "PPV&FRA DUS guideline (Indian mustard), char.21, B. juncea states",
+  "source_release": "2009/2010 (guideline as published)"
+ },
+ "scope": {
+  "taxon": "Brassica juncea (L.) Czern. & Coss."
+ },
+ "details": {
+  "scale_type": "ordinal",
+  "value_domain": {
+   "description": "Maturity period B. juncea: 3 Early (<110 days), 5 Medium (111-<130), 7 Late (131-<150), 9 Very late (>150); MG at stage 90.",
+   "allowed_values": [
+    3,
+    5,
+    7,
+    9
+   ],
+   "value_meanings": [
+    "3 = Early (<110 days)",
+    "5 = Medium (111-<130 days)",
+    "7 = Late (131-<150 days)",
+    "9 = Very late (>150 days)"
+   ]
+  }
+ }
+}
