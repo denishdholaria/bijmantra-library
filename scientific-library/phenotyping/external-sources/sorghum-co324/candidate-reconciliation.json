@@ -1,0 +1,206 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000027",
+        "trait_name": "Flowering time",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_324:0000635",
+          "CO_324:0000636",
+          "CO_324:0000638"
+        ]
+      },
+      "matched_tokens": [
+        "flowering"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Days from emergence to 50% flowering",
+        "local_code": "days-to-fifty-percent-flowering",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000974",
+        "trait_name": "Main shoot stem height based on the position of the base of the panicle",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000976"
+        ]
+      },
+      "matched_tokens": [
+        "height",
+        "main"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Main-stalk height at 50% flowering",
+        "local_code": "main-stalk-height-at-flowering",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000050",
+        "trait_name": "Panicle compactness and shape",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000614"
+        ]
+      },
+      "matched_tokens": [
+        "compactness",
+        "panicle",
+        "shape"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Inflorescence compactness and shape",
+        "local_code": "panicle-compactness-and-shape-1993",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000405",
+        "trait_name": "Grain moisture content",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_324:0000408",
+          "CO_324:0000412"
+        ]
+      },
+      "matched_tokens": [
+        "moisture"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "100-seed mass at 12% moisture",
+        "local_code": "hundred-seed-mass-twelve-percent",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000009",
+        "trait_name": "Grain number per panicle",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_324:0000413",
+          "CO_324:0000414"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "panicle"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Grains per panicle",
+        "local_code": "grain-number-per-panicle-five",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000067",
+        "trait_name": "Sorghum shoot fly incidence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000582"
+        ]
+      },
+      "matched_tokens": [
+        "incidence",
+        "shoot"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Shoot fly deadheart incidence at 28 days",
+        "local_code": "shootfly-deadheart-incidence-28dae",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000006",
+        "trait_name": "Grain dry matter basis yield",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_324:0000399",
+          "CO_324:0000400"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "yield"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Grain mass per plant (2021 study)",
+        "local_code": "grain-yield-per-plant-ten-2021",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000063",
+        "trait_name": "Sorghum rust incidence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000578"
+        ]
+      },
+      "matched_tokens": [
+        "sorghum"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Sweet sorghum stalk soluble solids",
+        "local_code": "sweet-stalk-soluble-solids",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_324:0000106",
+        "trait_name": "Grain anthracnose severity",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000572"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "severity"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Grain mould visual symptom severity",
+        "local_code": "grain-mould-visual-symptoms",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_324",
+  "co_traits_considered": 261,
+  "co_workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "sorghum",
+  "pack_traits_considered": 15,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

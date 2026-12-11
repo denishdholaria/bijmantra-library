@@ -1,0 +1,349 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000073",
+        "trait_name": "Grain yield",
+        "variable_id_count": 6,
+        "variable_ids_sample": [
+          "CO_320:0000745",
+          "CO_320:0000746",
+          "CO_320:0001457"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "yield"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Paddy grain yield",
+        "local_code": "grain-yield",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000176",
+        "trait_name": "Leaf blast damage",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0001007",
+          "CO_320:0001008",
+          "CO_320:0001009"
+        ]
+      },
+      "matched_tokens": [
+        "blast",
+        "leaf"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Rice leaf blast injury",
+        "local_code": "leaf-blast",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000173",
+        "trait_name": "Bacterial blight damage",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_320:0000654",
+          "CO_320:0000655",
+          "CO_320:0000656"
+        ]
+      },
+      "matched_tokens": [
+        "bacterial",
+        "blight",
+        "damage"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Bacterial blight leaf damage",
+        "local_code": "bacterial-blight",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000060",
+        "trait_name": "Drought injury",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_320:0000712",
+          "CO_320:0000713",
+          "CO_320:0000714"
+        ]
+      },
+      "matched_tokens": [
+        "drought",
+        "injury"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Drought injury",
+        "local_code": "drought-injury",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000058",
+        "trait_name": "Drought recovery",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0000715"
+        ]
+      },
+      "matched_tokens": [
+        "drought",
+        "recovery"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Recovery after drought",
+        "local_code": "drought-recovery",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000067",
+        "trait_name": "Submergence tolerance",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_320:0000881",
+          "CO_320:0000882"
+        ]
+      },
+      "matched_tokens": [
+        "submergence"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Submergence survival response",
+        "local_code": "submergence-survival",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000090",
+        "trait_name": "Spikelet fertility",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000863",
+          "CO_320:0000864",
+          "CO_320:0000865"
+        ]
+      },
+      "matched_tokens": [
+        "fertility",
+        "spikelet"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Spikelet fertility",
+        "local_code": "spikelet-fertility",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000004",
+        "trait_name": "Grain length",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_320:0000736",
+          "CO_320:0000737",
+          "CO_320:0000738"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "length"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Intact paddy grain length",
+        "local_code": "grain-length",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000005",
+        "trait_name": "Grain width",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000743",
+          "CO_320:0000744",
+          "CO_320:0001507"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "width"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Intact paddy grain width",
+        "local_code": "grain-width",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000100",
+        "trait_name": "Grain weight",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000740",
+          "CO_320:0000741",
+          "CO_320:0000742"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "weight"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "One hundred grain mass",
+        "local_code": "grain-weight",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0001125",
+        "trait_name": "Head milled rice rate",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0001512"
+        ]
+      },
+      "matched_tokens": [
+        "milled",
+        "rice"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Milled rice chalkiness",
+        "local_code": "chalkiness",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000111",
+        "trait_name": "Brown rice protein content",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0000669"
+        ]
+      },
+      "matched_tokens": [
+        "brown",
+        "rice"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Brown rice kernel length",
+        "local_code": "brown-kernel-length",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000084",
+        "trait_name": "Culm strength",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_320:0000708",
+          "CO_320:0000709"
+        ]
+      },
+      "matched_tokens": [
+        "culm",
+        "strength"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Culm mechanical strength",
+        "local_code": "culm-strength",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000085",
+        "trait_name": "Leaf senescence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0001014"
+        ]
+      },
+      "matched_tokens": [
+        "leaf",
+        "senescence"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Leaf senescence at harvest",
+        "local_code": "leaf-senescence",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_320:0000090",
+        "trait_name": "Spikelet fertility",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000863",
+          "CO_320:0000864",
+          "CO_320:0000865"
+        ]
+      },
+      "matched_tokens": [
+        "fertility",
+        "spikelet"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Heat-linked spikelet fertility injury",
+        "local_code": "heat-injury",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_320",
+  "co_traits_considered": 268,
+  "co_workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "rice",
+  "pack_traits_considered": 16,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

@@ -84,6 +84,11 @@
       "status": "committed",
       "note": "CO_369 empty worksheet packaged as header-only index with anomaly manifest",
       "validation": "framework tests OK"
+    },
+    {
+      "phase": "D-reconciliation",
+      "status": "committed",
+      "note": "48 name-token candidates (rice15 sorghum9 pearl-millet7 groundnut5 pigeonpea4 soybean4 chickpea2 brassica2); all label_similarity_only; 321/322/358 hand reconciliations preserved; non-pack crops no_supported_counterpart"
     }
   ]
 }

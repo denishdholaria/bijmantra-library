@@ -1,0 +1,10 @@
+{
+  "candidates": [],
+  "co_code": "CO_371",
+  "co_workbook_sha256": "880fdcc01ce363e6d0223558601abf77648c5752c6a6b6053a95a3123c4e8ed8",
+  "mission": "multi-crop-ontology-ingestion",
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "no_supported_counterpart (no BijMantra crop pack for this crop)"
+}

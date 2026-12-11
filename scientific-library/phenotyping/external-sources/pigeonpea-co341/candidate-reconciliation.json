@@ -1,0 +1,95 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_341:0000000",
+        "trait_name": "Flowering pattern",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000254"
+        ]
+      },
+      "matched_tokens": [
+        "flowering",
+        "pattern"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Flowering pattern (trait)",
+        "local_code": "flowering-pattern-1993-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_341:0000045",
+        "trait_name": "Visual selection scores at flowering stage",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000246"
+        ]
+      },
+      "matched_tokens": [
+        "flowering"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Days to 50 percent flowering (trait)",
+        "local_code": "half-flowering-days-1993-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_341:0000051",
+        "trait_name": "Visual selection scores at maturity stage",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000244"
+        ]
+      },
+      "matched_tokens": [
+        "maturity"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Days to 75 percent maturity (trait)",
+        "local_code": "maturity-75-days-1993-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_341:0000045",
+        "trait_name": "Visual selection scores at flowering stage",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000246"
+        ]
+      },
+      "matched_tokens": [
+        "flowering"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+        "local_code": "dus07-half-flowering-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_341",
+  "co_traits_considered": 62,
+  "co_workbook_sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "pigeonpea",
+  "pack_traits_considered": 9,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

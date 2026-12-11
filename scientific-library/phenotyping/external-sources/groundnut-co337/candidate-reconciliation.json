@@ -1,0 +1,123 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_337:0000603",
+        "trait_name": "Main stem",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_337:0000680",
+          "CO_337:0000683"
+        ]
+      },
+      "matched_tokens": [
+        "main",
+        "stem"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Main-stem height at descriptor window (trait)",
+        "local_code": "main-stem-height-1992-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_337:0000601",
+        "trait_name": "Groundnut bruchid",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_337:0000633",
+          "CO_337:0000638",
+          "CO_337:0000635"
+        ]
+      },
+      "matched_tokens": [
+        "groundnut"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Groundnut lateral plant spread (trait)",
+        "local_code": "plant-spread-1992-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_337:0000010",
+        "trait_name": "Seed sound mature proportion",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_337:0000583"
+        ]
+      },
+      "matched_tokens": [
+        "mature",
+        "seed"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Mass of 100 mature groundnut seeds (trait)",
+        "local_code": "hundred-seed-mass-1992-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_337:0000242",
+        "trait_name": "Late leaf spot severity",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_337:0000540"
+        ]
+      },
+      "matched_tokens": [
+        "late",
+        "leaf",
+        "severity",
+        "spot"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Late leaf spot modified ordinal disease severity (trait)",
+        "local_code": "late-leaf-spot-modified-1995-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_337:0000004",
+        "trait_name": "Harvest time",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_337:0000530",
+          "CO_337:0000647"
+        ]
+      },
+      "matched_tokens": [
+        "harvest"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "At-harvest whole-structure peg to pod fraction (trait)",
+        "local_code": "whole-structure-peg-to-pod-2013-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_337",
+  "co_traits_considered": 124,
+  "co_workbook_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "groundnut",
+  "pack_traits_considered": 8,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

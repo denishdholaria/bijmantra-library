@@ -1,0 +1,95 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_336:0000204",
+        "trait_name": "Soybean anthracnose",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000321"
+        ]
+      },
+      "matched_tokens": [
+        "soybean"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Days to flowering at R1 (soybean, IBPGR 1984)",
+        "local_code": "days-to-flowering-r1-1984-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_336:0000204",
+        "trait_name": "Soybean anthracnose",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000321"
+        ]
+      },
+      "matched_tokens": [
+        "soybean"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Plant height at R1 (soybean, IBPGR 1984)",
+        "local_code": "plant-height-at-r1-1984-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_336:0000204",
+        "trait_name": "Soybean anthracnose",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000321"
+        ]
+      },
+      "matched_tokens": [
+        "soybean"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Stem determination (soybean, IBPGR 1984)",
+        "local_code": "stem-determination-1984-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_336:0000195",
+        "trait_name": "Seed moisture content",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000318"
+        ]
+      },
+      "matched_tokens": [
+        "moisture",
+        "seed"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984)",
+        "local_code": "hundred-seed-weight-1984-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_336",
+  "co_traits_considered": 83,
+  "co_workbook_sha256": "5a5ec1237bf24e4c319217667427ed9897e2361fecc33a573c782f73e30717c7",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "soybean",
+  "pack_traits_considered": 4,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

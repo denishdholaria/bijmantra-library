@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_338:0000053",
+        "trait_name": "Variety group",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_338:0000290"
+        ]
+      },
+      "matched_tokens": [
+        "group",
+        "variety"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Chickpea variety group (Crop Ontology)",
+        "local_code": "co-variety-group-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_338:0000043",
+        "trait_name": "Days to 50% flowering",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_338:0000279"
+        ]
+      },
+      "matched_tokens": [
+        "flowering"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Time to 50% flowering (2007 Indian DUS)",
+        "local_code": "dus07-flowering-threshold-trait",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_338",
+  "co_traits_considered": 86,
+  "co_workbook_sha256": "84d2d889fe749de42675dc915f0d605e31422f813f92a019cd9cd34604afd522",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "chickpea",
+  "pack_traits_considered": 4,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

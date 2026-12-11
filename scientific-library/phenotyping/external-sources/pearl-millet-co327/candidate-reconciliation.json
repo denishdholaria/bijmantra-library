@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000003",
+        "trait_name": "Date of emergence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000148"
+        ]
+      },
+      "matched_tokens": [
+        "emergence"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Early seedling vigour at 18 days after emergence",
+        "local_code": "seedling-vigour-18-days",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000015",
+        "trait_name": "Date of physiological maturity",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000152"
+        ]
+      },
+      "matched_tokens": [
+        "maturity"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Visual spike density at maturity",
+        "local_code": "spike-density-at-maturity",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000018",
+        "trait_name": "Date of harvest",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000153"
+        ]
+      },
+      "matched_tokens": [
+        "harvest"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Panicle harvest index under drought",
+        "local_code": "panicle-harvest-index",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000003",
+        "trait_name": "Date of emergence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000148"
+        ]
+      },
+      "matched_tokens": [
+        "emergence"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "First visible stigma emergence",
+        "local_code": "first-stigma-emergence",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000039",
+        "trait_name": "Downy mildew infected plant number",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000160"
+        ]
+      },
+      "matched_tokens": [
+        "downy",
+        "mildew"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Downy mildew incidence under defined challenge",
+        "local_code": "downy-mildew-incidence",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000039",
+        "trait_name": "Downy mildew infected plant number",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000160"
+        ]
+      },
+      "matched_tokens": [
+        "downy",
+        "mildew"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Infector-row screened downy mildew response",
+        "local_code": "infector-row-downy-mildew-response",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    },
+    {
+      "co_trait": {
+        "trait_id": "CO_327:0000229",
+        "trait_name": "Grain Yield (Qualitative)",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000228"
+        ]
+      },
+      "matched_tokens": [
+        "grain",
+        "yield"
+      ],
+      "note": "Heuristic name-token candidate; reviewer must compare method/scale/stage before any stronger claim.",
+      "pack_trait": {
+        "label": "Harvested grain mass per net unit area",
+        "local_code": "grain-yield-per-area",
+        "version": 1
+      },
+      "verdict": "label_similarity_only"
+    }
+  ],
+  "co_code": "CO_327",
+  "co_traits_considered": 68,
+  "co_workbook_sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+  "mission": "multi-crop-ontology-ingestion",
+  "pack": "pearl-millet",
+  "pack_traits_considered": 19,
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "token-candidate generation; all relationships remain candidates"
+}

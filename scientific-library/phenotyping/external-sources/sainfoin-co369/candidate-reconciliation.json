@@ -1,0 +1,10 @@
+{
+  "candidates": [],
+  "co_code": "CO_369",
+  "co_workbook_sha256": "50f5233ef1ee18a060409d2fcee3ff1eda45523ef8ac1f2a82e3fe43227f015c",
+  "mission": "multi-crop-ontology-ingestion",
+  "phase": "D-reconciliation-candidates",
+  "reviewed_equivalent_count": 0,
+  "status": "name-token candidates for reviewer queue only -- NOT exact equivalence",
+  "verdict_basis": "empty_worksheet_no_content_to_reconcile"
+}
