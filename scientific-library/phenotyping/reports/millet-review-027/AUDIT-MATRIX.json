@@ -1,0 +1,246 @@
+{
+ "mission": "027",
+ "note": "Agent candidate audit only \u2014 NOT independent human review. No record edited.",
+ "packs": [
+  {
+   "branch": "origin/research/foxtail-millet-science-022",
+   "head": "e266f480a794885b16e52eb69a53ed2129d69b06",
+   "pack_id": "bm-foxtail-millet-m022",
+   "records": 20,
+   "slug": "foxtail-millet",
+   "sources": 2,
+   "variables": [
+    {
+     "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 2, printed p.7",
+     "id": "f0220001-0000-4000-8000-000000000004",
+     "local_code": "days-to-fifty-percent-flowering-2023-variable",
+     "source_ids": [
+      "f0220000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 3, printed p.7",
+     "id": "f0220001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-2023-variable",
+     "source_ids": [
+      "f0220000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 4, printed p.7",
+     "id": "f0220001-0000-4000-8000-000000000012",
+     "local_code": "basal-tiller-number-2023-variable",
+     "source_ids": [
+      "f0220000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 1, printed p.7",
+     "id": "f0220001-0000-4000-8000-000000000016",
+     "local_code": "growth-habit-2023-variable",
+     "source_ids": [
+      "f0220000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 20, printed p.9",
+     "id": "f0220001-0000-4000-8000-000000000020",
+     "local_code": "inflorescence-compactness-2023-variable",
+     "source_ids": [
+      "f0220000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ]
+  },
+  {
+   "branch": "origin/research/little-millet-science-023",
+   "head": "700b7f0",
+   "pack_id": "bm-little-millet-m023",
+   "records": 16,
+   "slug": "little-millet",
+   "sources": 2,
+   "variables": [
+    {
+     "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+     "id": "f0230001-0000-4000-8000-000000000004",
+     "local_code": "days-to-fifty-percent-flowering-2021-variable",
+     "source_ids": [
+      "f0230000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+     "id": "f0230001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-2021-variable",
+     "source_ids": [
+      "f0230000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+     "id": "f0230001-0000-4000-8000-000000000012",
+     "local_code": "basal-tillers-number-2021-variable",
+     "source_ids": [
+      "f0230000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "Vetriventhan et al. 2021, Crop Sci \u00a72.2.1",
+     "id": "f0230001-0000-4000-8000-000000000016",
+     "local_code": "hundred-seed-weight-2021-variable",
+     "source_ids": [
+      "f0230000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ]
+  },
+  {
+   "branch": "origin/research/barnyard-millet-science-024",
+   "head": "6a1c72c",
+   "pack_id": "bm-barnyard-millet-m024",
+   "records": 16,
+   "slug": "barnyard-millet",
+   "sources": 1,
+   "variables": [
+    {
+     "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.2.5",
+     "id": "f0240001-0000-4000-8000-000000000004",
+     "local_code": "days-to-flowering-1983-variable",
+     "source_ids": [
+      "f0240000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.1.2",
+     "id": "f0240001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-1983-variable",
+     "source_ids": [
+      "f0240000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.2.6 + Fig.1",
+     "id": "f0240001-0000-4000-8000-000000000012",
+     "local_code": "inflorescence-shape-1983-variable",
+     "source_ids": [
+      "f0240000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1983) Echinochloa millet descriptors, \u00a74.2.7 + Fig.2",
+     "id": "f0240001-0000-4000-8000-000000000016",
+     "local_code": "inflorescence-compactness-1983-variable",
+     "source_ids": [
+      "f0240000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ]
+  },
+  {
+   "branch": "origin/research/kodo-millet-science-025",
+   "head": "1539c7d",
+   "pack_id": "bm-kodo-millet-m025",
+   "records": 16,
+   "slug": "kodo-millet",
+   "sources": 1,
+   "variables": [
+    {
+     "evidence_locator": "IBPGR (1983) Kodo millet descriptors, \u00a74.2.4, printed p.12",
+     "id": "f0250001-0000-4000-8000-000000000004",
+     "local_code": "days-to-flowering-1983-variable",
+     "source_ids": [
+      "f0250000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1983) Kodo millet descriptors, \u00a74.1.2, printed p.11",
+     "id": "f0250001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-1983-variable",
+     "source_ids": [
+      "f0250000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1983) Kodo millet descriptors, \u00a74.1.1, printed p.11",
+     "id": "f0250001-0000-4000-8000-000000000012",
+     "local_code": "growth-habit-1983-variable",
+     "source_ids": [
+      "f0250000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1983) Kodo millet descriptors, \u00a74.2.2, printed p.12",
+     "id": "f0250001-0000-4000-8000-000000000016",
+     "local_code": "inflorescence-length-1983-variable",
+     "source_ids": [
+      "f0250000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ]
+  },
+  {
+   "branch": "origin/research/proso-millet-science-026",
+   "head": "59d3193",
+   "pack_id": "bm-proso-millet-m026",
+   "records": 16,
+   "slug": "proso-millet",
+   "sources": 1,
+   "variables": [
+    {
+     "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.2.13, printed p.9",
+     "id": "f0260001-0000-4000-8000-000000000004",
+     "local_code": "days-to-flowering-1985-variable",
+     "source_ids": [
+      "f0260000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.1.2, printed p.7",
+     "id": "f0260001-0000-4000-8000-000000000008",
+     "local_code": "plant-height-1985-variable",
+     "source_ids": [
+      "f0260000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.1.1, printed p.7",
+     "id": "f0260001-0000-4000-8000-000000000012",
+     "local_code": "growth-habit-1985-variable",
+     "source_ids": [
+      "f0260000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    },
+    {
+     "evidence_locator": "IBPGR (1985) Descriptors for Panicum miliaceum and P. sumatrense, \u00a74.2.8, printed p.9",
+     "id": "f0260001-0000-4000-8000-000000000016",
+     "local_code": "inflorescence-compactness-1985-variable",
+     "source_ids": [
+      "f0260000-0000-4000-8000-000000000001"
+     ],
+     "version": 1
+    }
+   ]
+  }
+ ],
+ "status": "BLOCKED_HUMAN_REVIEW"
+}
