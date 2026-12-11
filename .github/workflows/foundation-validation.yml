@@ -1,7 +1,7 @@
 name: Scientific library validation
 on:
   push:
-    branches: ["research/**"]
+    branches: ["research/**", "main"]
   pull_request:
     paths:
       - "scientific-library/**"
