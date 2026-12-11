@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0290001-0000-4000-8000-000000000013",
+ "version": 1,
+ "kind": "trait",
+ "namespace": "bm-soybean-m029",
+ "local_code": "hundred-seed-weight-1984-trait",
+ "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984)",
+ "definition": "Absolute values in g normally measured at 13-15% moisture content.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0290000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 029 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a74.3.6, printed p.30",
+  "source_release": "1984"
+ },
+ "scope": {
+  "taxon": "Glycine max (L.) Merr."
+ },
+ "details": {
+  "trait_domains": [
+   "morphology"
+  ],
+  "research_purposes": [
+   "source-specific fingerprinting and experimental phenotyping"
+  ],
+  "documentation_level": "D2"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0290001-0000-4000-8000-000000000006",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-soybean-m029",
+ "local_code": "plant-height-at-r1-1984-method",
+ "label": "Plant height at R1 (soybean, IBPGR 1984) \u2014 method",
+ "definition": "Measure in cm, mean of 20 randomly selected plants at R1 (descriptor 6.1.6, printed p.32).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0290000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 029 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a76.1.6, printed p.32",
+  "source_release": "1984"
+ },
+ "scope": {
+  "taxon": "Glycine max (L.) Merr."
+ },
+ "details": {
+  "procedure": "Measure in cm, mean of 20 randomly selected plants at R1 (descriptor 6.1.6, printed p.32).",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Twenty-plant mean; R1 stage explicit."
+  ]
+ }
+}

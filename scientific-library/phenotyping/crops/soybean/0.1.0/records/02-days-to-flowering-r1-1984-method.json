@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0290001-0000-4000-8000-000000000002",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-soybean-m029",
+ "local_code": "days-to-flowering-r1-1984-method",
+ "label": "Days to flowering at R1 (soybean, IBPGR 1984) \u2014 method",
+ "definition": "Count days from planting until 50% of plants have at least one open flower (descriptor 6.2.2, printed p.33).",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0290000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 029 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1984) Descriptors for soyabean, \u00a76.2.2, printed p.33",
+  "source_release": "1984"
+ },
+ "scope": {
+  "taxon": "Glycine max (L.) Merr."
+ },
+ "details": {
+  "procedure": "Count days from planting until 50% of plants have at least one open flower (descriptor 6.2.2, printed p.33).",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Plant-level 50% criterion preserved."
+  ]
+ }
+}
