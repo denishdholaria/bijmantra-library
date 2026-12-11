@@ -39,7 +39,7 @@
   "index": {
     "path": "variables.tsv.gz",
     "encoding": "gzip TSV UTF-8",
-    "decompressed_sha256": null,
+    "decompressed_sha256": "69a2820728628dab3b22343e782254a3dac58992ab77c48f0589060b4e927f86",
     "compressed_sha256": "f1f6316c292df3ad50f868866c1be84c6f62d99db544db5fd0b0383fe15c6816",
     "variables": 0,
     "traits": 0,

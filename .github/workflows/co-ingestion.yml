@@ -1,0 +1,27 @@
+name: CO ingestion framework and packages
+
+on:
+  push:
+    paths:
+      - "scientific-library/resources/**"
+      - "scientific-library/phenotyping/external-sources/**"
+      - "scientific-library/phenotyping/validation/test_co_ingestion_packages.py"
+      - ".github/workflows/co-ingestion.yml"
+  pull_request:
+    paths:
+      - "scientific-library/resources/**"
+      - "scientific-library/phenotyping/external-sources/**"
+      - "scientific-library/phenotyping/validation/test_co_ingestion_packages.py"
+      - ".github/workflows/co-ingestion.yml"
+
+jobs:
+  co-ingestion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s scientific-library/phenotyping/external-sources/co-ingestion -p 'test_*.py' -v
+      - run: python -m unittest discover -s scientific-library/phenotyping/external-sources/crop-ontology-workbooks -p 'test_*.py' -v
+      - run: python -m unittest discover -s scientific-library/phenotyping/validation -p 'test_co_ingestion_packages.py' -v

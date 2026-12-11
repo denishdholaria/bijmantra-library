@@ -89,6 +89,27 @@
       "phase": "D-reconciliation",
       "status": "committed",
       "note": "48 name-token candidates (rice15 sorghum9 pearl-millet7 groundnut5 pigeonpea4 soybean4 chickpea2 brassica2); all label_similarity_only; 321/322/358 hand reconciliations preserved; non-pack crops no_supported_counterpart"
+    },
+    {
+      "phase": "E-consolidation",
+      "status": "committed",
+      "artifacts": [
+        "CONSOLIDATED-REPORT.md",
+        "SCIENTIFIC-REVIEW-BACKLOG.md",
+        "VALIDATION-REPORT.md",
+        "MISSION-HANDOFF.md",
+        ".github/workflows/co-ingestion.yml",
+        "validation/test_co_ingestion_packages.py"
+      ],
+      "validation": "validate PASS; phenotyping 55 OK; KO 28 OK; co358 14 OK; wheat/maize packages 5+5 OK; registry 5 OK; framework 3 OK"
     }
-  ]
+  ],
+  "outcome": {
+    "workbooks": 38,
+    "packaged": 37,
+    "empty_defective": 1,
+    "definition_conflicts_total": 0,
+    "token_candidates": 48,
+    "reviewed_equivalent": 0
+  }
 }

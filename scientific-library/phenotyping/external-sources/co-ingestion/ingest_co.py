@@ -121,6 +121,7 @@ def audit(path: Path):
                      "status_buckets": {}, "definition_conflicts": 0, "id_pattern_anomaly_count": 0,
                      "crops": {}, "institutions_top": []})
         raw = out.getvalue().encode("utf-8")
+        info["index_decompressed_sha256"] = hashlib.sha256(raw).hexdigest()
         return gzip.compress(raw, mtime=0), info
     header = list(rows[0])
     while header and not header[-1].strip():
