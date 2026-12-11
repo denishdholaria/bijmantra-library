@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "id": "f0250001-0000-4000-8000-000000000002",
+ "version": 1,
+ "kind": "method",
+ "namespace": "bm-kodo-millet-m025",
+ "local_code": "days-to-flowering-1983-method",
+ "label": "Days to flowering (kodo, IBPGR 1983) \u2014 method",
+ "definition": "Count days per descriptor 4.2.4 (printed p.12); dual origin preserved.",
+ "status": "candidate",
+ "origin": "bijmantra",
+ "evidence_class": "verified-primary",
+ "source_ids": [
+  "f0250000-0000-4000-8000-000000000001"
+ ],
+ "provenance": {
+  "created_by_type": "agent",
+  "created_by": "BijMantra Mission 025 original-source acquisition",
+  "accessed_date": "2026-12-10",
+  "evidence_locator": "IBPGR (1983) Kodo millet descriptors, \u00a74.2.4, printed p.12",
+  "source_release": "1983"
+ },
+ "scope": {
+  "taxon": "Paspalum scrobiculatum L."
+ },
+ "details": {
+  "procedure": "Count days per descriptor 4.2.4 (printed p.12); dual origin preserved.",
+  "sampling_unit": "as stated in source; see definition",
+  "assumptions": [
+   "Dual time-origin."
+  ]
+ }
+}

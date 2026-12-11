@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1.0",
+ "pack_id": "bm-kodo-millet-m025",
+ "version": "0.1.0",
+ "crop": "Kodo millet",
+ "taxon_scientific_name": "Paspalum scrobiculatum L.",
+ "status": "candidate",
+ "generated_at": "2026-12-10",
+ "research_agent": "BijMantra Mission 025 original-source acquisition",
+ "record_files": [
+  "records/01-days-to-flowering-1983-trait.json",
+  "records/02-days-to-flowering-1983-method.json",
+  "records/03-days-to-flowering-1983-scale.json",
+  "records/04-days-to-flowering-1983-variable.json",
+  "records/05-plant-height-1983-trait.json",
+  "records/06-plant-height-1983-method.json",
+  "records/07-plant-height-1983-scale.json",
+  "records/08-plant-height-1983-variable.json",
+  "records/09-growth-habit-1983-trait.json",
+  "records/10-growth-habit-1983-method.json",
+  "records/11-growth-habit-1983-scale.json",
+  "records/12-growth-habit-1983-variable.json",
+  "records/13-inflorescence-length-1983-trait.json",
+  "records/14-inflorescence-length-1983-method.json",
+  "records/15-inflorescence-length-1983-scale.json",
+  "records/16-inflorescence-length-1983-variable.json"
+ ],
+ "source_files": [
+  "sources/ibpgr1983.json"
+ ],
+ "dependencies": [],
+ "report_file": "report.json"
+}
