@@ -1,0 +1,2506 @@
+{
+  "entries": [
+    {
+      "blank_variable_ids": 0,
+      "bytes": 137283,
+      "code": "CO_320",
+      "columns_effective": 50,
+      "core_headers_present": true,
+      "crops": {
+        "Rice": 405
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_320.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "IRRI",
+          "rows": 402
+        },
+        {
+          "institution": "CIAT",
+          "rows": 3
+        }
+      ],
+      "methods": 364,
+      "rows_including_header": 406,
+      "scales": 401,
+      "sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+      "status_buckets": {
+        "obsolete": 6,
+        "other_unreviewed": 198,
+        "unspecified": 201
+      },
+      "traits": 268,
+      "unique_variable_ids": 405,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_320-rice-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-15T20:56:57Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 405,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 281201,
+      "code": "CO_321",
+      "columns_effective": 128,
+      "core_headers_present": true,
+      "crops": {
+        "Wheat": 519
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_321.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIMMYT",
+          "rows": 498
+        },
+        {
+          "institution": "JIC",
+          "rows": 21
+        }
+      ],
+      "methods": 365,
+      "rows_including_header": 520,
+      "scales": 139,
+      "sha256": "03664c69f6caf13ec0fee755ad42c959874187998c71de4354bba410c56b6688",
+      "status_buckets": {
+        "obsolete": 54,
+        "unspecified": 465
+      },
+      "traits": 354,
+      "unique_variable_ids": 519,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_321-wheat-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-20T21:42:16Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "upstream_spot_check": "upstream HEAD wheat_TD.csv (825 variable IDs) is a strict superset of workbook IDs (519/519 overlap)",
+      "variables": 519,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 97614,
+      "code": "CO_322",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "MAIZE": 368
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_322.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIMMYT",
+          "rows": 347
+        },
+        {
+          "institution": "GxE",
+          "rows": 4
+        }
+      ],
+      "methods": 261,
+      "rows_including_header": 369,
+      "scales": 85,
+      "sha256": "2410794000c65c047ca0aa06912566ad3e69a61e0e89df438bf65d44bf6d40af",
+      "status_buckets": {
+        "obsolete": 8,
+        "unspecified": 360
+      },
+      "traits": 212,
+      "unique_variable_ids": 368,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_322-maize-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-22T22:18:45Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "upstream_spot_check": "upstream HEAD Maize_TD.csv (352 IDs) overlaps workbook 352/352 upstream IDs; workbook has 16 IDs absent upstream HEAD",
+      "variables": 368,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 46727,
+      "code": "CO_323",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Barley": 148
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_323.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICARDA, IBP",
+          "rows": 83
+        }
+      ],
+      "methods": 148,
+      "rows_including_header": 149,
+      "scales": 63,
+      "sha256": "cbbe44454c3075e0a609ff2ccbda74fea8650270763d0f72e3df705706ec2400",
+      "status_buckets": {
+        "source_claimed_standard": 83,
+        "unspecified": 65
+      },
+      "traits": 128,
+      "unique_variable_ids": 148,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_323-barley-traits",
+        "latest_release_tag": "barleyontology",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T07:47:27Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 148,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 97506,
+      "code": "CO_324",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Sorghum": 147,
+        "sorghum": 198
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_324.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIRAD",
+          "rows": 217
+        },
+        {
+          "institution": "ICRISAT",
+          "rows": 32
+        },
+        {
+          "institution": "ICRISAT Bamako",
+          "rows": 22
+        }
+      ],
+      "methods": 233,
+      "rows_including_header": 346,
+      "scales": 91,
+      "sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+      "status_buckets": {
+        "other_unreviewed": 37,
+        "source_claimed_standard": 130,
+        "unspecified": 178
+      },
+      "traits": 261,
+      "unique_variable_ids": 345,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_324-sorghum-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-22T23:39:47Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 345,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 113266,
+      "code": "CO_325",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Banana": 384,
+        "Plantain": 6
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_325.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "Bioversity International",
+          "rows": 218
+        },
+        {
+          "institution": "IITA",
+          "rows": 47
+        },
+        {
+          "institution": "KU Leuven",
+          "rows": 38
+        }
+      ],
+      "methods": 338,
+      "rows_including_header": 391,
+      "scales": 165,
+      "sha256": "acb84a116f7937d4d8d6b934dbe41d2957d0aea0bef7d72f0f2ccf777b5b0304",
+      "status_buckets": {
+        "obsolete": 29,
+        "other_unreviewed": 78,
+        "unspecified": 283
+      },
+      "traits": 331,
+      "unique_variable_ids": 390,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_325-banana-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2026-09-17T18:53:44Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 390,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 68110,
+      "code": "CO_326",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Coconut": 255
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_326.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIRAD",
+          "rows": 255
+        }
+      ],
+      "methods": 241,
+      "rows_including_header": 256,
+      "scales": 51,
+      "sha256": "3e4811167b60d7cccfe3d96774c5b6ef08a5a2ba4e8bce35ea79d93ba6026df8",
+      "status_buckets": {
+        "other_unreviewed": 255
+      },
+      "traits": 161,
+      "unique_variable_ids": 255,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_326-coconut-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-11T09:07:35Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 255,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 24895,
+      "code": "CO_327",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Pearl millet": 72
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_327.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICRISAT-Niger",
+          "rows": 35
+        },
+        {
+          "institution": "ClimMob",
+          "rows": 20
+        },
+        {
+          "institution": "INERA-Burkina Faso",
+          "rows": 17
+        }
+      ],
+      "methods": 50,
+      "rows_including_header": 73,
+      "scales": 50,
+      "sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+      "status_buckets": {
+        "obsolete": 9,
+        "other_unreviewed": 51,
+        "unspecified": 12
+      },
+      "traits": 68,
+      "unique_variable_ids": 72,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_327-pearl-millet-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T13:11:22Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 72,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 101185,
+      "code": "CO_330",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Potato": 382
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_330.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIP",
+          "rows": 337
+        },
+        {
+          "institution": "CIP, CIRAD",
+          "rows": 23
+        },
+        {
+          "institution": "CLIMMOB",
+          "rows": 5
+        }
+      ],
+      "methods": 341,
+      "rows_including_header": 383,
+      "scales": 184,
+      "sha256": "ad307b216b765ee799fcedd2262d110c732f734ef2feaf466d2cfdd08e563b49",
+      "status_buckets": {
+        "other_unreviewed": 382
+      },
+      "traits": 273,
+      "unique_variable_ids": 382,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_330-potato-traits",
+        "latest_release_tag": "v2023-07-14",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-22T21:44:18Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 382,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 96989,
+      "code": "CO_331",
+      "columns_effective": 51,
+      "core_headers_present": true,
+      "crops": {
+        "Sweet potato": 26,
+        "Sweetpotato": 308
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_331.xlsx",
+      "id_pattern_anomalies": {
+        "CO_331:20000": 1
+      },
+      "id_pattern_anomaly_count": 1,
+      "institutions_top": [
+        {
+          "institution": "CIP, FAO, IPGRI",
+          "rows": 101
+        },
+        {
+          "institution": "CIP",
+          "rows": 77
+        },
+        {
+          "institution": "CIP, SASHA",
+          "rows": 58
+        }
+      ],
+      "methods": 332,
+      "rows_including_header": 335,
+      "scales": 207,
+      "sha256": "51f941040f74399250ea8a429d2a8092e8a0896c1ea7f1012db90ec2b71ef724",
+      "status_buckets": {
+        "obsolete": 1,
+        "other_unreviewed": 319,
+        "unspecified": 14
+      },
+      "traits": 281,
+      "unique_variable_ids": 334,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_331-sweetpotato-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-03-24T20:43:59Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 334,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local_with_id_anomalies",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 97807,
+      "code": "CO_333",
+      "columns_effective": 50,
+      "core_headers_present": true,
+      "crops": {
+        "Fodder_beet": 7,
+        "Sugar_beet": 362
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_333.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "Institut Technique de la Betterave",
+          "rows": 125
+        },
+        {
+          "institution": "Florimond Desprez",
+          "rows": 95
+        },
+        {
+          "institution": "GEVES/INRA",
+          "rows": 67
+        }
+      ],
+      "methods": 335,
+      "rows_including_header": 370,
+      "scales": 110,
+      "sha256": "f6dada25abb9b78d537ddb913d76ebbe499c956cd398583dcb6bdaa5c0959b65",
+      "status_buckets": {
+        "unspecified": 369
+      },
+      "traits": 248,
+      "unique_variable_ids": 369,
+      "upstream_observed": {
+        "github_repo": null,
+        "latest_release_tag": null,
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": null,
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 369,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "no_planteome_repo_found_by_code_search"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 105194,
+      "code": "CO_334",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Cassava": 379
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_334.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "IITA",
+          "rows": 245
+        },
+        {
+          "institution": "NaCRRI, Uganda",
+          "rows": 20
+        },
+        {
+          "institution": "CNRA, Côte d’Ivoire",
+          "rows": 14
+        }
+      ],
+      "methods": 297,
+      "rows_including_header": 380,
+      "scales": 316,
+      "sha256": "d18472aa4e53e3c57d44e38b479b800aa2a0ace98bf3e094b39107c9150c5988",
+      "status_buckets": {
+        "other_unreviewed": 379
+      },
+      "traits": 285,
+      "unique_variable_ids": 379,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_334-cassava-traits",
+        "latest_release_tag": "v2023-07-14",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-05-15T12:01:29Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 379,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 57738,
+      "code": "CO_335",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Common Bean": 186
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_335.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIAT",
+          "rows": 170
+        }
+      ],
+      "methods": 170,
+      "rows_including_header": 187,
+      "scales": 99,
+      "sha256": "fd0e254d99eb4291958b36428be895f7b04c1f170b50f011fadd872221d58f8e",
+      "status_buckets": {
+        "other_unreviewed": 186
+      },
+      "traits": 170,
+      "unique_variable_ids": 186,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_335-common-bean-traits",
+        "latest_release_tag": null,
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2023-11-21T12:32:40Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 186,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 33022,
+      "code": "CO_336",
+      "columns_effective": 50,
+      "core_headers_present": true,
+      "crops": {
+        "Soybean": 90
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_336.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "IITA",
+          "rows": 83
+        },
+        {
+          "institution": "NCRI",
+          "rows": 4
+        },
+        {
+          "institution": "USDA",
+          "rows": 3
+        }
+      ],
+      "methods": 85,
+      "rows_including_header": 91,
+      "scales": 86,
+      "sha256": "5a5ec1237bf24e4c319217667427ed9897e2361fecc33a573c782f73e30717c7",
+      "status_buckets": {
+        "unspecified": 90
+      },
+      "traits": 83,
+      "unique_variable_ids": 90,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_336-soybean-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-22T23:15:40Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 90,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 60337,
+      "code": "CO_337",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Groundnut": 185
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_337.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICRISAT/ISRA/DARS",
+          "rows": 72
+        },
+        {
+          "institution": "USDA-ARS",
+          "rows": 43
+        },
+        {
+          "institution": "BMS",
+          "rows": 29
+        }
+      ],
+      "methods": 159,
+      "rows_including_header": 192,
+      "scales": 89,
+      "sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+      "status_buckets": {
+        "obsolete": 4,
+        "unspecified": 187
+      },
+      "traits": 124,
+      "unique_variable_ids": 191,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_337-groundnut-traits",
+        "latest_release_tag": "groundnut",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-05-08T07:35:44Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 191,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 32380,
+      "code": "CO_338",
+      "columns_effective": 58,
+      "core_headers_present": true,
+      "crops": {
+        "Chickpea": 89
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_338.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICRISAT",
+          "rows": 86
+        },
+        {
+          "institution": "EIAR",
+          "rows": 3
+        }
+      ],
+      "methods": 85,
+      "rows_including_header": 90,
+      "scales": 84,
+      "sha256": "84d2d889fe749de42675dc915f0d605e31422f813f92a019cd9cd34604afd522",
+      "status_buckets": {
+        "obsolete": 9,
+        "other_unreviewed": 47,
+        "unspecified": 33
+      },
+      "traits": 86,
+      "unique_variable_ids": 89,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_338-chickpea-traits",
+        "latest_release_tag": "V1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T09:41:06Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 89,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 27484,
+      "code": "CO_339",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Lentil": 68
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_339.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICARDA",
+          "rows": 66
+        },
+        {
+          "institution": "IIPR, Kanpur",
+          "rows": 2
+        }
+      ],
+      "methods": 66,
+      "rows_including_header": 69,
+      "scales": 65,
+      "sha256": "b8d5bd5bacaaf9c7b3744f3085b65797101108827978e831c215ecdbdca22534",
+      "status_buckets": {
+        "obsolete": 2,
+        "other_unreviewed": 66
+      },
+      "traits": 66,
+      "unique_variable_ids": 68,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_339-lentil-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-20T21:40:51Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 68,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 61565,
+      "code": "CO_340",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Cowpea": 224
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_340.xlsx",
+      "id_pattern_anomalies": {
+        "CO_340:00001000": 1,
+        "CO_340:00001001": 1,
+        "CO_340:00001002": 1,
+        "CO_340:00001003": 1,
+        "CO_340:00001004": 1,
+        "CO_340:00001005": 1,
+        "CO_340:00001006": 1,
+        "CO_340:00001007": 1,
+        "CO_340:00001008": 1,
+        "CO_340:00001009": 1,
+        "CO_340:00001010": 1,
+        "CO_340:00001011": 1,
+        "CO_340:00001012": 1,
+        "CO_340:00001013": 1,
+        "CO_340:00001014": 1,
+        "CO_340:00001015": 1,
+        "CO_340:00001016": 1,
+        "CO_340:00001017": 1,
+        "CO_340:00001018": 1,
+        "CO_340:00001019": 1,
+        "CO_340:00001020": 1,
+        "CO_340:00001021": 1,
+        "CO_340:00001022": 1,
+        "CO_340:00001023": 1,
+        "CO_340:00001024": 1,
+        "CO_340:00001025": 1,
+        "CO_340:00001026": 1,
+        "CO_340:00001027": 1,
+        "CO_340:00001028": 1,
+        "CO_340:00001029": 1,
+        "CO_340:00001030": 1,
+        "CO_340:00001031": 1,
+        "CO_340:00001032": 1,
+        "CO_340:00001033": 1,
+        "CO_340:00001034": 1,
+        "CO_340:00001035": 1,
+        "CO_340:00001036": 1,
+        "CO_340:00001037": 1,
+        "CO_340:00001038": 1,
+        "CO_340:00001039": 1,
+        "CO_340:00001040": 1,
+        "CO_340:00001041": 1,
+        "CO_340:00001042": 1,
+        "CO_340:00001043": 1,
+        "CO_340:00001044": 1,
+        "CO_340:00001045": 1,
+        "CO_340:00001046": 1,
+        "CO_340:00001047": 1,
+        "CO_340:00001048": 1,
+        "CO_340:00001049": 1,
+        "CO_340:00001050": 1,
+        "CO_340:00001051": 1,
+        "CO_340:00001052": 1,
+        "CO_340:00001053": 1,
+        "CO_340:00001054": 1,
+        "CO_340:00001055": 1,
+        "CO_340:00001056": 1,
+        "CO_340:00001057": 1,
+        "CO_340:00001058": 1,
+        "CO_340:00001059": 1,
+        "CO_340:00001060": 1,
+        "CO_340:00001061": 1,
+        "CO_340:00001062": 1,
+        "CO_340:00001063": 1,
+        "CO_340:00001064": 1,
+        "CO_340:00001065": 1,
+        "CO_340:00001066": 1,
+        "CO_340:00001067": 1,
+        "CO_340:00001068": 1,
+        "CO_340:00001069": 1,
+        "CO_340:00001070": 1,
+        "CO_340:00001071": 1,
+        "CO_340:00001072": 1,
+        "CO_340:00001073": 1,
+        "CO_340:00001074": 1,
+        "CO_340:00001075": 1,
+        "CO_340:00001076": 1,
+        "CO_340:00001077": 1,
+        "CO_340:00001078": 1,
+        "CO_340:00001079": 1,
+        "CO_340:00001080": 1,
+        "CO_340:00001081": 1,
+        "CO_340:00001082": 1,
+        "CO_340:00001083": 1,
+        "CO_340:00001084": 1,
+        "CO_340:00001085": 1,
+        "CO_340:00001086": 1,
+        "CO_340:00001087": 1,
+        "CO_340:00001088": 1,
+        "CO_340:00001089": 1,
+        "CO_340:00001090": 1,
+        "CO_340:00001091": 1,
+        "CO_340:00001092": 1,
+        "CO_340:00001093": 1,
+        "CO_340:00001094": 1
+      },
+      "id_pattern_anomaly_count": 95,
+      "institutions_top": [
+        {
+          "institution": "IITA",
+          "rows": 167
+        },
+        {
+          "institution": "UC Riverside",
+          "rows": 35
+        },
+        {
+          "institution": "IAR, Samaru",
+          "rows": 2
+        }
+      ],
+      "methods": 191,
+      "rows_including_header": 225,
+      "scales": 194,
+      "sha256": "99bb152848363a22d8d7b4d096ca0769007387686e39251eed228530bec95126",
+      "status_buckets": {
+        "obsolete": 31,
+        "other_unreviewed": 188,
+        "unspecified": 5
+      },
+      "traits": 201,
+      "unique_variable_ids": 224,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_340-cowpea-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T11:54:36Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 224,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local_with_id_anomalies",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 24424,
+      "code": "CO_341",
+      "columns_effective": 49,
+      "core_headers_present": true,
+      "crops": {
+        "Pigeonpea": 73
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_341.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICRISAT",
+          "rows": 73
+        }
+      ],
+      "methods": 69,
+      "rows_including_header": 74,
+      "scales": 30,
+      "sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+      "status_buckets": {
+        "obsolete": 5,
+        "other_unreviewed": 67,
+        "unspecified": 1
+      },
+      "traits": 62,
+      "unique_variable_ids": 73,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_341-pigeonpea-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-22T23:15:50Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 73,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 73034,
+      "code": "CO_343",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Yam": 238
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_343.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "IITA",
+          "rows": 192
+        },
+        {
+          "institution": "Cirad",
+          "rows": 26
+        },
+        {
+          "institution": "FSA-UAC, BÃˆnin",
+          "rows": 14
+        }
+      ],
+      "methods": 224,
+      "rows_including_header": 239,
+      "scales": 79,
+      "sha256": "5f8ba7b6132b5c22fbdcda577c95e4afa40cd41d2ba85da1befd87515b255c5b",
+      "status_buckets": {
+        "other_unreviewed": 46,
+        "unspecified": 192
+      },
+      "traits": 215,
+      "unique_variable_ids": 238,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_343-yam-traits",
+        "latest_release_tag": "v2023-08-16",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-03-27T17:28:35Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 238,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 24978,
+      "code": "CO_345",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Brachiaria": 82
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_345.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CIAT",
+          "rows": 82
+        }
+      ],
+      "methods": 56,
+      "rows_including_header": 83,
+      "scales": 32,
+      "sha256": "b64fe2e0895920923ac11ce3bf1f3d0d9fde86470991c1423537a1bb1230472e",
+      "status_buckets": {
+        "unspecified": 82
+      },
+      "traits": 68,
+      "unique_variable_ids": 82,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_345-brachiaria-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T09:17:22Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 82,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 26303,
+      "code": "CO_346",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Mungbean": 89
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_346.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICRISAT, IBP",
+          "rows": 89
+        }
+      ],
+      "methods": 73,
+      "rows_including_header": 90,
+      "scales": 53,
+      "sha256": "9e43c2dd2ce9395558b81b700542f3f43e126c1d2a839a5efe3131073752a8bd",
+      "status_buckets": {
+        "unspecified": 89
+      },
+      "traits": 78,
+      "unique_variable_ids": 89,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_346-mungbean-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-10T08:03:09Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 89,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 22137,
+      "code": "CO_347",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Castorbean": 75
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_347.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "NCRI, IBP",
+          "rows": 75
+        }
+      ],
+      "methods": 73,
+      "rows_including_header": 76,
+      "scales": 32,
+      "sha256": "a201cfda2032054edcecb8d994dbbb6e5a8c13217cac903e065ee3b68503ebb6",
+      "status_buckets": {
+        "unspecified": 75
+      },
+      "traits": 70,
+      "unique_variable_ids": 75,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_347-castorbean-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T09:29:48Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 75,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 47000,
+      "code": "CO_348",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Brassica": 140,
+        "Brassica napus": 11
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_348.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "Nottingham",
+          "rows": 56
+        },
+        {
+          "institution": "INRA",
+          "rows": 42
+        },
+        {
+          "institution": "Rothamsted",
+          "rows": 23
+        }
+      ],
+      "methods": 80,
+      "rows_including_header": 152,
+      "scales": 28,
+      "sha256": "31a5ed486492a1999a85e2b645f6060f923bcf079dd8ce8fb7d21e49b7d0002d",
+      "status_buckets": {
+        "other_unreviewed": 144,
+        "unspecified": 7
+      },
+      "traits": 149,
+      "unique_variable_ids": 151,
+      "upstream_observed": {
+        "github_repo": null,
+        "latest_release_tag": null,
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": null,
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 151,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "no_planteome_repo_found_by_code_search"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 75574,
+      "code": "CO_350",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Oat": 328
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_350.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "GlobalTrials.network",
+          "rows": 187
+        },
+        {
+          "institution": "T3",
+          "rows": 100
+        },
+        {
+          "institution": "Oat Global",
+          "rows": 41
+        }
+      ],
+      "methods": 326,
+      "rows_including_header": 329,
+      "scales": 71,
+      "sha256": "0106bda6290714c1bd11999e360949f65cf3e3e8cc2e7e38c501c35d66285102",
+      "status_buckets": {
+        "unspecified": 328
+      },
+      "traits": 211,
+      "unique_variable_ids": 328,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_350-oat-traits",
+        "latest_release_tag": "v.1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-01-30T23:35:14Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 328,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 39346,
+      "code": "CO_356",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "VITIS": 165
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_356.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "INRA",
+          "rows": 165
+        }
+      ],
+      "methods": 145,
+      "rows_including_header": 166,
+      "scales": 18,
+      "sha256": "28eae3dc6dec259730fb818c41e634a3a60ef3271869d512204953bef8d9406f",
+      "status_buckets": {
+        "unspecified": 165
+      },
+      "traits": 156,
+      "unique_variable_ids": 165,
+      "upstream_observed": {
+        "github_repo": null,
+        "latest_release_tag": null,
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": null,
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 165,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "no_planteome_repo_found_by_code_search"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 150767,
+      "code": "CO_357",
+      "columns_effective": 57,
+      "core_headers_present": true,
+      "crops": {
+        "WoodyPlant": 499
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_357.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "INRA",
+          "rows": 367
+        },
+        {
+          "institution": "IBET",
+          "rows": 100
+        },
+        {
+          "institution": "INRA/IBET",
+          "rows": 32
+        }
+      ],
+      "methods": 218,
+      "rows_including_header": 500,
+      "scales": 133,
+      "sha256": "396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296",
+      "status_buckets": {
+        "other_unreviewed": 74,
+        "source_claimed_standard": 425
+      },
+      "traits": 297,
+      "unique_variable_ids": 499,
+      "upstream_observed": {
+        "github_repo": null,
+        "latest_release_tag": null,
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": null,
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 499,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "no_planteome_repo_found_by_code_search"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 143123,
+      "code": "CO_358",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Cotton": 561
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_358.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "CottonGen",
+          "rows": 561
+        }
+      ],
+      "methods": 420,
+      "rows_including_header": 562,
+      "scales": 186,
+      "sha256": "58e9c89e6c48561e3ebc23c8351b3779d26ea0e1e18176ccd6164db13560d7ee",
+      "status_buckets": {
+        "obsolete": 282,
+        "source_claimed_standard": 55,
+        "unspecified": 224
+      },
+      "traits": 178,
+      "unique_variable_ids": 561,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_358-cotton-traits",
+        "latest_release_tag": "V1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T11:44:11Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "upstream_spot_check": "see merged CO358-003 pinned comparison (upstream-2021-metadata.tsv) -- not repeated here",
+      "variables": 561,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 88639,
+      "code": "CO_359",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Sunflower": 351
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_359.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ISU",
+          "rows": 126
+        },
+        {
+          "institution": "IBP",
+          "rows": 93
+        },
+        {
+          "institution": "INRA",
+          "rows": 49
+        }
+      ],
+      "methods": 337,
+      "rows_including_header": 352,
+      "scales": 132,
+      "sha256": "c78b80eafff328424de33745ea9f0bb84c2bb688b625e5eafcba4d6c05ac2872",
+      "status_buckets": {
+        "other_unreviewed": 143,
+        "unspecified": 208
+      },
+      "traits": 268,
+      "unique_variable_ids": 351,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_359-sunflower-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T14:49:58Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 351,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 21005,
+      "code": "CO_360",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Sugar Kelp": 81
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_360.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "Cornell University",
+          "rows": 81
+        }
+      ],
+      "methods": 52,
+      "rows_including_header": 82,
+      "scales": 18,
+      "sha256": "4ec65d5c2907cfb08b2cd024c86c2d60bc3f5b0fad6e068fd99ba2085247d69b",
+      "status_buckets": {
+        "obsolete": 10,
+        "unspecified": 71
+      },
+      "traits": 68,
+      "unique_variable_ids": 81,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_360-sugar-kelp-traits",
+        "latest_release_tag": "V1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-05T05:27:47Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 81,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 28226,
+      "code": "CO_365",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Faba bean": 94
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_365.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "ICARDA, IBP",
+          "rows": 94
+        }
+      ],
+      "methods": 94,
+      "rows_including_header": 95,
+      "scales": 43,
+      "sha256": "116076b420c4c07232277036b0605ffe7c9800fc19ee44eff1732df8cdeb54e3",
+      "status_buckets": {
+        "unspecified": 94
+      },
+      "traits": 81,
+      "unique_variable_ids": 94,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_365-faba-bean-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T12:18:51Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 94,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 43686,
+      "code": "CO_366",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Bambara groundnut": 163
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_366.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "UoN",
+          "rows": 52
+        },
+        {
+          "institution": "IBP",
+          "rows": 34
+        },
+        {
+          "institution": "SCU",
+          "rows": 14
+        }
+      ],
+      "methods": 159,
+      "rows_including_header": 164,
+      "scales": 53,
+      "sha256": "94e7bb427c42a53b5b6b4a356e837c660eb56ffa4a129310e3a028b9a0194afe",
+      "status_buckets": {
+        "unspecified": 163
+      },
+      "traits": 156,
+      "unique_variable_ids": 163,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_366-bambara-groundnut-traits",
+        "latest_release_tag": "bambaragroundnutontology",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T07:51:09Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 163,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 16538,
+      "code": "CO_367",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Quinoa": 41
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_367.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "KAUST",
+          "rows": 41
+        }
+      ],
+      "methods": 41,
+      "rows_including_header": 42,
+      "scales": 27,
+      "sha256": "a5d941bcc3b88b5b2d85de26a8b81a4391d3201452e4750ce4b0512e498c6b2c",
+      "status_buckets": {
+        "unspecified": 41
+      },
+      "traits": 41,
+      "unique_variable_ids": 41,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_367-quinoa-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-07-04T15:02:32Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 41,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "bytes": 4778,
+      "code": "CO_369",
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": true,
+      "filename": "CO_369.xlsx",
+      "sha256": "50f5233ef1ee18a060409d2fcee3ff1eda45523ef8ac1f2a82e3fe43227f015c",
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_369-sainfoin-traits",
+        "latest_release_tag": "v1.2",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2025-05-29T18:46:04Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 0,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "anomaly_empty_worksheet",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 17270,
+      "code": "CO_370",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Apple (Malus domestica)": 53
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_370.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "Laimburg Research, EURAC",
+          "rows": 53
+        }
+      ],
+      "methods": 53,
+      "rows_including_header": 54,
+      "scales": 11,
+      "sha256": "2272295f71f8c8a5cca917cd4717022392c92228d90bf7722d2e9711c38d913c",
+      "status_buckets": {
+        "source_claimed_standard": 53
+      },
+      "traits": 53,
+      "unique_variable_ids": 53,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_370-apple-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T08:51:48Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 53,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 55013,
+      "code": "CO_371",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Blueberry": 178
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_371.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "USDA-ARS-TCHSL",
+          "rows": 46
+        },
+        {
+          "institution": "USDA-ARS-HCRL",
+          "rows": 43
+        },
+        {
+          "institution": "USDA-ARS",
+          "rows": 28
+        }
+      ],
+      "methods": 177,
+      "rows_including_header": 179,
+      "scales": 64,
+      "sha256": "880fdcc01ce363e6d0223558601abf77648c5752c6a6b6053a95a3123c4e8ed8",
+      "status_buckets": {
+        "other_unreviewed": 178
+      },
+      "traits": 161,
+      "unique_variable_ids": 178,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_371-blueberry-traits",
+        "latest_release_tag": "v1.0",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-06-04T08:53:17Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 178,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 44269,
+      "code": "CO_372",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Strawberry": 132
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_372.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [
+        {
+          "institution": "USDA",
+          "rows": 57
+        },
+        {
+          "institution": "GDR",
+          "rows": 41
+        },
+        {
+          "institution": "UPOV",
+          "rows": 13
+        }
+      ],
+      "methods": 124,
+      "rows_including_header": 133,
+      "scales": 89,
+      "sha256": "e7d8578dcb0d73e459360408bebada3cc816324a64b2640fb11dd9bd7dbc9b19",
+      "status_buckets": {
+        "other_unreviewed": 132
+      },
+      "traits": 98,
+      "unique_variable_ids": 132,
+      "upstream_observed": {
+        "github_repo": "Planteome/CO_372-strawberry-traits",
+        "latest_release_tag": "v1.1",
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": "2024-09-19T07:48:36Z",
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 132,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "repo_found"
+      },
+      "worksheet": "Template for submission"
+    },
+    {
+      "blank_variable_ids": 0,
+      "bytes": 12499,
+      "code": "CO_374",
+      "columns_effective": 47,
+      "core_headers_present": true,
+      "crops": {
+        "Red clover": 28
+      },
+      "definition_conflicts_reused_ids": 0,
+      "doc_props": {
+        "created": "2025-04-10T16:59:21Z",
+        "creator": "openpyxl",
+        "modified": "2025-04-10T16:59:21Z"
+      },
+      "empty_worksheet": false,
+      "filename": "CO_374.xlsx",
+      "id_pattern_anomalies": {},
+      "id_pattern_anomaly_count": 0,
+      "institutions_top": [],
+      "methods": 28,
+      "rows_including_header": 29,
+      "scales": 11,
+      "sha256": "7405667176d2a2dade0f9a7189f46708df1fb2deada4cc13afb72ba8c4a2f359",
+      "status_buckets": {
+        "unspecified": 28
+      },
+      "traits": 24,
+      "unique_variable_ids": 28,
+      "upstream_observed": {
+        "github_repo": null,
+        "latest_release_tag": null,
+        "observed_date": "2026-12-11",
+        "repo_pushed_at": null,
+        "source": "GitHub REST API repos/Planteome/<repo> (+/releases/latest)"
+      },
+      "variables": 28,
+      "verdicts": {
+        "approvals": {
+          "publication": false,
+          "rights": false,
+          "scientific": false,
+          "terminology": false
+        },
+        "byte_identical_to_upstream_release": "not_verifiable (upstream artifacts are TD/ontology files, not this xlsx; no xlsx release asset identified)",
+        "integrity": "verified_local",
+        "internal_export_provenance": "openpyxl export (docProps creator/created) -- see doc_props",
+        "rights_project_claim": "Crop Ontology portal About page (accessed 2026-12-11) states the CO provides crop ontologies under a CC BY 4.0 license; per-snapshot coverage remains steward-review",
+        "snapshot_rights": "unverified -- steward review required per workbook",
+        "upstream_identity": "no_planteome_repo_found_by_code_search"
+      },
+      "worksheet": "Template for submission"
+    }
+  ],
+  "method": "stdlib zip/XML audit: SHA-256, counts, ID uniqueness/pattern, status buckets, reused-ID definition conflicts, docProps; upstream GitHub observations embedded",
+  "mission": "048",
+  "observed_date": "2026-12-11",
+  "summary": {
+    "empty_worksheet": [
+      "CO_369"
+    ],
+    "internal_created_values": [
+      "2025-04-10T16:59:21Z"
+    ],
+    "internal_creators": [
+      "openpyxl"
+    ],
+    "no_upstream_repo": [
+      "CO_333",
+      "CO_348",
+      "CO_356",
+      "CO_357",
+      "CO_374"
+    ],
+    "with_definition_conflicts": {},
+    "with_id_anomalies": {
+      "CO_331": 1,
+      "CO_340": 95
+    }
+  },
+  "workbook_dir": "resources",
+  "workbooks_found": 38
+}
