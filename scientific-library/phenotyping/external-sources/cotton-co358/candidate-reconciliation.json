@@ -1,0 +1,297 @@
+{
+  "mission": "CO358-002",
+  "status": "research_candidate",
+  "as_of": "2026-12-11",
+  "source_index_sha256": "156dec5658f5e3b18ae139d8928a4e1608571d3977c68e1cd786aba2b47b42f1",
+  "original_workbook_sha256": "58e9c89e6c48561e3ebc23c8351b3779d26ea0e1e18176ccd6164db13560d7ee",
+  "local_pack_path": "scientific-library/phenotyping/crops/cotton/0.1.0",
+  "local_pack_status": "candidate",
+  "approvals": {
+    "semantic_equivalence": false,
+    "scientific": false,
+    "rights": false,
+    "publication": false,
+    "production_import": false
+  },
+  "caveats": [
+    "External IDs are source-authored and are not BijMantra local UUIDs.",
+    "A source-language identifier reference is not an exact trait-method-scale mapping.",
+    "The 55 Standard for ... variable statuses describe specific source contexts, not global approval.",
+    "The live Crop Ontology term page renders some variable_status values as a placeholder, so term-page visibility is not independent status verification."
+  ],
+  "local_traits": [
+    {
+      "local_record_file": "records/001-half-plants-first-open-boll.json",
+      "local_code": "half-plants-first-open-boll",
+      "source_trait_id": "CO_358:0000008",
+      "source_variable_example": null,
+      "relation": "not_equivalent",
+      "blocker": "A milestone defined by a fraction of plants differs from elapsed days to 50% boll opening.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000008"
+    },
+    {
+      "local_record_file": "records/002-boll-opening-habit-india.json",
+      "local_code": "boll-opening-habit-india",
+      "source_trait_id": "CO_358:0000130",
+      "source_variable_example": "CO_358:0001126",
+      "relation": "not_equivalent",
+      "blocker": "Indian semi-open/open ordinal assessment differs from visually rated boll-open percentage near defoliation.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000130"
+    },
+    {
+      "local_record_file": "records/003-open-bolls-sampled-section.json",
+      "local_code": "open-bolls-sampled-section",
+      "source_trait_id": "CO_358:0000130",
+      "source_variable_example": "CO_358:0001126",
+      "relation": "not_equivalent",
+      "blocker": "Counted open/(open+closed) bolls in a fixed section differs from a visual boll-open rating.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000130"
+    },
+    {
+      "local_record_file": "records/004-fibre-uhml.json",
+      "local_code": "fibre-uhml",
+      "source_trait_id": "CO_358:0000011",
+      "source_variable_example": "CO_358:0001162",
+      "relation": "candidate_related",
+      "blocker": "Source upper-half-mean length uses inches, while the local classing variable uses hundredths of inches; instrument and scale semantics must be verified.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000011"
+    },
+    {
+      "local_record_file": "records/005-fibre-2p5-span-length.json",
+      "local_code": "fibre-2p5-span-length",
+      "source_trait_id": "CO_358:0000755",
+      "source_variable_example": "CO_358:0001230",
+      "relation": "candidate_related",
+      "blocker": "Both refer to 2.5-percent span length in millimetres, but the source HVI procedure must not be assumed equivalent to the Indian examination protocol.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000755"
+    },
+    {
+      "local_record_file": "records/006-fibre-bundle-strength.json",
+      "local_code": "fibre-bundle-strength",
+      "source_trait_id": "CO_358:0000015",
+      "source_variable_example": "CO_358:0001156",
+      "relation": "existing_identifier_reference",
+      "blocker": "The local trait already records this external trait ID; source T1 g/tex strength procedure, jaw configuration and conditioning still require review.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000015"
+    },
+    {
+      "local_record_file": "records/007-fibre-micronaire.json",
+      "local_code": "fibre-micronaire",
+      "source_trait_id": "CO_358:0000829",
+      "source_variable_example": "CO_358:0001242",
+      "relation": "candidate_related",
+      "blocker": "The source describes micronaire as a fineness indicator; local scientific definition retains combined fineness-and-maturity sensitivity.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000829"
+    },
+    {
+      "local_record_file": "records/008-ginning-lint-content.json",
+      "local_code": "ginning-lint-content",
+      "source_trait_id": "CO_358:0000024",
+      "source_variable_example": "CO_358:0001078",
+      "relation": "candidate_related",
+      "blocker": "The source lint-percent computation uses 25 bolls; the local trait encompasses independently sampled ginning lint fractions.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000024"
+    },
+    {
+      "local_record_file": "records/009-hundred-delinted-seed-mass.json",
+      "local_code": "hundred-delinted-seed-mass",
+      "source_trait_id": "CO_358:0000042",
+      "source_variable_example": "CO_358:0001333",
+      "relation": "not_equivalent",
+      "blocker": "The source seed-index definition explicitly weighs 100 fuzzy seeds; the local candidate explicitly requires 100 delinted seeds.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000042"
+    },
+    {
+      "local_record_file": "records/010-lint-yield.json",
+      "local_code": "lint-yield",
+      "source_trait_id": "CO_358:0000025",
+      "source_variable_example": null,
+      "relation": "existing_identifier_reference",
+      "blocker": "The local trait already cites this external ID; plot, plant, boll and land-area denominators differ among source variables.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000025"
+    },
+    {
+      "local_record_file": "records/011-seed-yield.json",
+      "local_code": "seed-yield",
+      "source_trait_id": "CO_358:0000541",
+      "source_variable_example": null,
+      "relation": "existing_identifier_reference",
+      "blocker": "The local trait already cites this external ID; cottonseed yield must not be conflated with unginned seed-cotton yield.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000541"
+    },
+    {
+      "local_record_file": "records/012-seed-cotton-boll-weight.json",
+      "local_code": "seed-cotton-boll-weight",
+      "source_trait_id": "CO_358:0000408",
+      "source_variable_example": "CO_358:0001144",
+      "relation": "candidate_related",
+      "blocker": "The source computes mean weight from a 25-boll sample; the local trait is broader and lacks an approved aligned sampling procedure.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000408"
+    },
+    {
+      "local_record_file": "records/013-fibre-uniformity.json",
+      "local_code": "fibre-uniformity",
+      "source_trait_id": "CO_358:0000016",
+      "source_variable_example": "CO_358:0001108",
+      "relation": "candidate_related",
+      "blocker": "Fibre uniformity indices require the exact instrument, computation and scale before asserting numerical equivalence.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000016"
+    },
+    {
+      "local_record_file": "records/014-fibre-maturity.json",
+      "local_code": "fibre-maturity",
+      "source_trait_id": "CO_358:0000013",
+      "source_variable_example": null,
+      "relation": "candidate_related",
+      "blocker": "Source fibre mature content is not interchangeable with unspecified maturity testing or micronaire.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000013"
+    },
+    {
+      "local_record_file": "records/015-half-plants-flowering.json",
+      "local_code": "half-plants-flowering",
+      "source_trait_id": "CO_358:0000518",
+      "source_variable_example": null,
+      "relation": "not_equivalent",
+      "blocker": "A plot's 50% flowering event is distinct from elapsed days to 50% flowering, which requires a time-zero anchor.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000518"
+    },
+    {
+      "local_record_file": "records/016-cotton-trash-fraction.json",
+      "local_code": "cotton-trash-fraction",
+      "source_trait_id": "CO_358:0000216",
+      "source_variable_example": "CO_358:0001094",
+      "relation": "candidate_related",
+      "blocker": "The source HVI area-percent measure is potentially related, but image segmentation and sample/instrument definitions must be checked.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000216"
+    },
+    {
+      "local_record_file": "records/017-first-harvest-earliness.json",
+      "local_code": "first-harvest-earliness",
+      "source_trait_id": null,
+      "source_variable_example": null,
+      "relation": "no_supported_candidate",
+      "blocker": "No item-level Crop Ontology counterpart established for the fraction of total yield collected at first harvest.",
+      "review_state": "unreviewed",
+      "source_url": null
+    },
+    {
+      "local_record_file": "records/018-leaf-shape.json",
+      "local_code": "leaf-shape",
+      "source_trait_id": "CO_358:0000022",
+      "source_variable_example": "CO_358:0001320",
+      "relation": "candidate_related",
+      "blocker": "Local morphological leaf shape requires review against the source 1-to-8 categorical scale and scoring stage.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000022"
+    },
+    {
+      "local_record_file": "records/019-plant-height.json",
+      "local_code": "plant-height",
+      "source_trait_id": "CO_358:0000032",
+      "source_variable_example": "CO_358:0001138",
+      "relation": "candidate_related",
+      "blocker": "The source centimetre variable is measured at maturity; local height measurement stage, reference points and sampling unit are unresolved.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0000032"
+    }
+  ],
+  "local_variables": [
+    {
+      "local_record_file": "records/036-upov-half-plants-open-percent.json",
+      "local_code": "upov-half-plants-open-percent",
+      "source_variable_example": null,
+      "relation": "no_supported_candidate",
+      "blocker": "UPOV plot percentage is not a days-to-50%-open-boll variable or visually scored boll-open percentage.",
+      "review_state": "unreviewed",
+      "source_url": null
+    },
+    {
+      "local_record_file": "records/037-india-boll-opening-code.json",
+      "local_code": "india-boll-opening-code",
+      "source_variable_example": "CO_358:0001126",
+      "relation": "not_equivalent",
+      "blocker": "Ordinal semi-open/open score differs from source visual percentage near defoliation.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001126"
+    },
+    {
+      "local_record_file": "records/038-north-carolina-open-boll-percent.json",
+      "local_code": "north-carolina-open-boll-percent",
+      "source_variable_example": "CO_358:0001126",
+      "relation": "not_equivalent",
+      "blocker": "Manual count-derived fraction differs from source subjective visual estimation.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001126"
+    },
+    {
+      "local_record_file": "records/039-usda-uhml-variable.json",
+      "local_code": "usda-uhml-variable",
+      "source_variable_example": "CO_358:0001162",
+      "relation": "candidate_related",
+      "blocker": "Source unit inch vs local hundredth-inch; method and scale must be independently reconciled.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001162"
+    },
+    {
+      "local_record_file": "records/040-india-2p5-span-variable.json",
+      "local_code": "india-2p5-span-variable",
+      "source_variable_example": "CO_358:0001230",
+      "relation": "candidate_related",
+      "blocker": "Both cite 2.5% span length; HVI procedure does not establish Indian protocol equivalence.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001230"
+    },
+    {
+      "local_record_file": "records/041-usda-fibre-strength-variable.json",
+      "local_code": "usda-fibre-strength-variable",
+      "source_variable_example": "CO_358:0001156",
+      "relation": "candidate_related",
+      "blocker": "Source T1 strength g/tex; conditioning, clamps and classing protocol require review.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001156"
+    },
+    {
+      "local_record_file": "records/042-india-micronaire-variable.json",
+      "local_code": "india-micronaire-variable",
+      "source_variable_example": "CO_358:0001242",
+      "relation": "candidate_related",
+      "blocker": "Source HVI-derived micronaire and Indian airflow protocol require inter-instrument validation.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001242"
+    },
+    {
+      "local_record_file": "records/043-upov-lint-content-variable.json",
+      "local_code": "upov-lint-content-variable",
+      "source_variable_example": "CO_358:0001078",
+      "relation": "not_equivalent",
+      "blocker": "UPOV 500 g raw-cotton replicate is not the source 25-boll sample computation.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001078"
+    },
+    {
+      "local_record_file": "records/044-india-hundred-seed-mass-variable.json",
+      "local_code": "india-hundred-seed-mass-variable",
+      "source_variable_example": "CO_358:0001333",
+      "relation": "not_equivalent",
+      "blocker": "Indian local delinted 100-seed mass differs from source 100 fuzzy seeds.",
+      "review_state": "unreviewed",
+      "source_url": "https://cropontology.org/term/CO_358:0001333"
+    }
+  ]
+}
