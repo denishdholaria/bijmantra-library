@@ -1,0 +1,562 @@
+source_csv_row	variable_id	variable_status	trait_id	method_id	scale_id	trait_class	method_class	scale_class	source_date	trait_status
+2	CO_358:0000079	Obsolete	CO_358:0000077	CO_358:0000078	CO_358:0000054	Morphological	Computation	Numerical	20-May-19	Standard for CottonGen
+3	CO_358:0000082	Obsolete	CO_358:0000080	CO_358:0000081	CO_358:0000054	Morphological	Computation	Numerical	20-May-19	Standard for CottonGen
+4	CO_358:0000084	Obsolete	CO_358:0000009	CO_358:0000083	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+5	CO_358:0000086	Obsolete	CO_358:0000009	CO_358:0000085	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+6	CO_358:0000088	Obsolete	CO_358:0000013	CO_358:0000087	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+7	CO_358:0000090	Obsolete	CO_358:0000013	CO_358:0000089	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+8	CO_358:0000092	Obsolete	CO_358:0000014	CO_358:0000091	CO_358:0000054	Quality	Computation	Numerical	20-May-19	Standard for CottonGen
+9	CO_358:0000094	Obsolete	CO_358:0000014	CO_358:0000093	CO_358:0000054	Quality	Computation	Numerical	20-May-19	Standard for CottonGen
+10	CO_358:0000096	Obsolete	CO_358:0000014	CO_358:0000095	CO_358:0000054	Quality	Computation	Numerical	20-May-19	Standard for CottonGen
+11	CO_358:0000098	Obsolete	CO_358:0000014	CO_358:0000097	CO_358:0000054	Quality	Computation	Numerical	20-May-19	Standard for CottonGen
+12	CO_358:0000101	Obsolete	CO_358:0000003	CO_358:0000099	CO_358:0000100	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+13	CO_358:0000104	Obsolete	CO_358:0000003	CO_358:0000102	CO_358:0000103	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+14	CO_358:0000107	Obsolete	CO_358:0000004	CO_358:0000105	CO_358:0000106	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+15	CO_358:0000110	Obsolete	CO_358:0000004	CO_358:0000108	CO_358:0000109	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+16	CO_358:0000113	Obsolete	CO_358:0000004	CO_358:0000111	CO_358:0000112	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+17	CO_358:0000117	Obsolete	CO_358:0000114	CO_358:0000115	CO_358:0000116	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+18	CO_358:0000119	Obsolete	CO_358:0000014	CO_358:0000118	CO_358:0000054	Quality	Computation	Numerical	20-May-19	Standard for CottonGen
+19	CO_358:0000121	Obsolete	CO_358:0000016	CO_358:0000120	CO_358:0000054	Quality	Computation	Numerical	20-May-19	Standard for CottonGen
+20	CO_358:0000124	Obsolete	CO_358:0000005	CO_358:0000122	CO_358:0000123	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+21	CO_358:0000127	Obsolete	CO_358:0000005	CO_358:0000125	CO_358:0000126	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+22	CO_358:0000129	Obsolete	CO_358:0000016	CO_358:0000128	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+23	CO_358:0000132	Obsolete	CO_358:0000130	CO_358:0000131	CO_358:0000054	Agronomic	Estimation	Numerical	20-May-19	Standard for CottonGen
+24	CO_358:0000134	Obsolete	CO_358:0000024	CO_358:0000133	CO_358:0000054	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+25	CO_358:0000137	Obsolete	CO_358:0000135	CO_358:0000136	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+26	CO_358:0000140	Obsolete	CO_358:0000138	CO_358:0000139	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+27	CO_358:0000143	Obsolete	CO_358:0000141	CO_358:0000142	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+28	CO_358:0000146	Obsolete	CO_358:0000144	CO_358:0000145	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+29	CO_358:0000150	Obsolete	CO_358:0000147	CO_358:0000148	CO_358:0000149	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+30	CO_358:0000154	Obsolete	CO_358:0000151	CO_358:0000152	CO_358:0000153	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+31	CO_358:0000157	Obsolete	CO_358:0000155	CO_358:0000156	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Obsolete
+32	CO_358:0000160	Obsolete	CO_358:0000158	CO_358:0000159	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+33	CO_358:0000163	Obsolete	CO_358:0000161	CO_358:0000162	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+34	CO_358:0000166	Obsolete	CO_358:0000164	CO_358:0000165	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+35	CO_358:0000169	Obsolete	CO_358:0000167	CO_358:0000168	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+36	CO_358:0000172	Obsolete	CO_358:0000170	CO_358:0000171	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+37	CO_358:0000176	Obsolete	CO_358:0000173	CO_358:0000174	CO_358:0000175	Morphological	Counting	Numerical	20-May-19	Standard for CottonGen
+38	CO_358:0000179	Obsolete	CO_358:0000177	CO_358:0000178	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+39	CO_358:0000182	Obsolete	CO_358:0000180	CO_358:0000181	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+40	CO_358:0000185	Obsolete	CO_358:0000010	CO_358:0000183	CO_358:0000184	Quality	Estimation	Ordinal	20-May-19	Standard for CottonGen
+41	CO_358:0000188	Obsolete	CO_358:0000186	CO_358:0000187	CO_358:0000054	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+42	CO_358:0000191	Obsolete	CO_358:0000189	CO_358:0000190	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+43	CO_358:0000194	Obsolete	CO_358:0000192	CO_358:0000193	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+44	CO_358:0000197	Obsolete	CO_358:0000010	CO_358:0000195	CO_358:0000196	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+45	CO_358:0000200	Obsolete	CO_358:0000011	CO_358:0000198	CO_358:0000199	Quality	Estimation	Ordinal	20-May-19	Standard for CottonGen
+46	CO_358:0000203	Obsolete	CO_358:0000201	CO_358:0000202	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+47	CO_358:0000206	Obsolete	CO_358:0000204	CO_358:0000205	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+48	CO_358:0000209	Obsolete	CO_358:0000050	CO_358:0000207	CO_358:0000208	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+49	CO_358:0000212	Obsolete	CO_358:0000210	CO_358:0000211	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+50	CO_358:0000215	Obsolete	CO_358:0000213	CO_358:0000214	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+51	CO_358:0000218	Obsolete	CO_358:0000216	CO_358:0000217	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+52	CO_358:0000221	Obsolete	CO_358:0000050	CO_358:0000219	CO_358:0000220	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+53	CO_358:0000224	Obsolete	CO_358:0000222	CO_358:0000223	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+54	CO_358:0000228	Obsolete	CO_358:0000225	CO_358:0000226	CO_358:0000227	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+55	CO_358:0000232	Obsolete	CO_358:0000229	CO_358:0000230	CO_358:0000231	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+56	CO_358:0000236	Obsolete	CO_358:0000233	CO_358:0000234	CO_358:0000235	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+57	CO_358:0000239	Obsolete	CO_358:0000237	CO_358:0000238	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+58	CO_358:0000242	Obsolete	CO_358:0000240	CO_358:0000241	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+59	CO_358:0000244	Obsolete	CO_358:0000043	CO_358:0000243	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+60	CO_358:0000246	Obsolete	CO_358:0000044	CO_358:0000245	CO_358:0000054	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+61	CO_358:0000250	Obsolete	CO_358:0000247	CO_358:0000248	CO_358:0000249	Morphological	Estimation	Nominal	20/05/2019	Standard for CottonGen
+62	CO_358:0000254	Obsolete	CO_358:0000251	CO_358:0000252	CO_358:0000253	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+63	CO_358:0000258	Obsolete	CO_358:0000255	CO_358:0000256	CO_358:0000257	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+64	CO_358:0000262	Obsolete	CO_358:0000259	CO_358:0000260	CO_358:0000261	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+65	CO_358:0000266	Obsolete	CO_358:0000263	CO_358:0000264	CO_358:0000265	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+66	CO_358:0000270	Obsolete	CO_358:0000267	CO_358:0000268	CO_358:0000269	Physiological	Estimation	Nominal	20-May-19	Standard for CottonGen
+67	CO_358:0000274	Obsolete	CO_358:0000271	CO_358:0000272	CO_358:0000273	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+68	CO_358:0000276	Obsolete	CO_358:0000046	CO_358:0000275	CO_358:0000054	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+69	CO_358:0000278	Obsolete	CO_358:0000045	CO_358:0000277	CO_358:0000054	Physiological	Measurement	Numerical	20-May-19	Standard for CottonGen
+70	CO_358:0000280	Obsolete	CO_358:0000045	CO_358:0000279	CO_358:0000054	Physiological	Measurement	Numerical	20-May-19	Standard for CottonGen
+71	CO_358:0000283	Obsolete	CO_358:0000015	CO_358:0000281	CO_358:0000282	Quality	Estimation	Ordinal	20-May-19	Standard for CottonGen
+72	CO_358:0000286	Obsolete	CO_358:0000051	CO_358:0000284	CO_358:0000285	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+73	CO_358:0000288	Obsolete	CO_358:0000002	CO_358:0000287	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+74	CO_358:0000292	Obsolete	CO_358:0000289	CO_358:0000290	CO_358:0000291	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+75	CO_358:0000294	Obsolete	CO_358:0000002	CO_358:0000293	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+76	CO_358:0000296	Obsolete	CO_358:0000002	CO_358:0000295	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+77	CO_358:0000298	Obsolete	CO_358:0000002	CO_358:0000297	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+78	CO_358:0000300	Obsolete	CO_358:0000002	CO_358:0000299	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+79	CO_358:0000304	Obsolete	CO_358:0000301	CO_358:0000302	CO_358:0000303	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+80	CO_358:0000306	Obsolete	CO_358:0000002	CO_358:0000305	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+81	CO_358:0000308	Obsolete	CO_358:0000001	CO_358:0000307	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+82	CO_358:0000310	Obsolete	CO_358:0000001	CO_358:0000309	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+83	CO_358:0000312	Obsolete	CO_358:0000001	CO_358:0000311	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+84	CO_358:0000314	Obsolete	CO_358:0000001	CO_358:0000313	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+85	CO_358:0000316	Obsolete	CO_358:0000001	CO_358:0000315	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+86	CO_358:0000318	Obsolete	CO_358:0000001	CO_358:0000317	CO_358:0000054	Biotic stress	Computation	Numerical	20-May-19	Standard for CottonGen
+87	CO_358:0000320	Obsolete	CO_358:0000022	CO_358:0000319	CO_358:0000055	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+88	CO_358:0000322	Obsolete	CO_358:0000022	CO_358:0000321	CO_358:0000055	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+89	CO_358:0000324	Obsolete	CO_358:0000022	CO_358:0000323	CO_358:0000055	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+90	CO_358:0000327	Obsolete	CO_358:0000031	CO_358:0000325	CO_358:0000326	Phenological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+91	CO_358:0000330	Obsolete	CO_358:0000031	CO_358:0000328	CO_358:0000329	Phenological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+92	CO_358:0000334	Obsolete	CO_358:0000331	CO_358:0000332	CO_358:0000333	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+93	CO_358:0000338	Obsolete	CO_358:0000335	CO_358:0000336	CO_358:0000337	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+94	CO_358:0000340	Obsolete	CO_358:0000022	CO_358:0000339	CO_358:0000055	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+95	CO_358:0000342	Obsolete	CO_358:0000022	CO_358:0000341	CO_358:0000055	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+96	CO_358:0000345	Obsolete	CO_358:0000018	CO_358:0000343	CO_358:0000344	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+97	CO_358:0000348	Obsolete	CO_358:0000018	CO_358:0000346	CO_358:0000347	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+98	CO_358:0000350	Obsolete	CO_358:0000022	CO_358:0000349	CO_358:0000055	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+99	CO_358:0000354	Obsolete	CO_358:0000351	CO_358:0000352	CO_358:0000353	Biotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+100	CO_358:0000358	Obsolete	CO_358:0000355	CO_358:0000356	CO_358:0000357	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+101	CO_358:0000361	Obsolete	CO_358:0000359	CO_358:0000360	CO_358:0000055	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+102	CO_358:0000365	Obsolete	CO_358:0000362	CO_358:0000363	CO_358:0000364	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+103	CO_358:0000369	Obsolete	CO_358:0000366	CO_358:0000367	CO_358:0000368	Biotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+104	CO_358:0000373	Obsolete	CO_358:0000370	CO_358:0000371	CO_358:0000372	Abiotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+105	CO_358:0000376	Obsolete	CO_358:0000374	CO_358:0000375	CO_358:0000055	Physiological	Measurement	Numerical	20-May-19	Standard for CottonGen
+106	CO_358:0000379	Obsolete	CO_358:0000015	CO_358:0000377	CO_358:0000378	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+107	CO_358:0000383	Obsolete	CO_358:0000380	CO_358:0000381	CO_358:0000382	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+108	CO_358:0000385	Obsolete	CO_358:0000032	CO_358:0000384	CO_358:0000055	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+109	CO_358:0000387	Obsolete	CO_358:0000015	CO_358:0000386	CO_358:0000056	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+110	CO_358:0000389	Obsolete	CO_358:0000015	CO_358:0000388	CO_358:0000056	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+111	CO_358:0000392	Obsolete	CO_358:0000390	CO_358:0000391	CO_358:0000057	Biochemical	Measurement	Numerical	20-May-19	Obsolete
+112	CO_358:0000395	Obsolete	CO_358:0000393	CO_358:0000394	CO_358:0000057	Biochemical	Measurement	Numerical	20-May-19	Obsolete
+113	CO_358:0000397	Obsolete	CO_358:0000022	CO_358:0000396	CO_358:0000058	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+114	CO_358:0000401	Obsolete	CO_358:0000398	CO_358:0000399	CO_358:0000400	Biotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+115	CO_358:0000405	Obsolete	CO_358:0000402	CO_358:0000403	CO_358:0000404	Morphological	Estimation	Ordinal	20-May-19	Obsolete
+116	CO_358:0000407	Obsolete	CO_358:0000022	CO_358:0000406	CO_358:0000058	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+117	CO_358:0000410	Obsolete	CO_358:0000408	CO_358:0000409	CO_358:0000059	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+118	CO_358:0000413	Obsolete	CO_358:0000411	CO_358:0000412	CO_358:0000059	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+119	CO_358:0000416	Obsolete	CO_358:0000414	CO_358:0000415	CO_358:0000059	Morphological	Computation	Numerical	20-May-19	Standard for CottonGen
+120	CO_358:0000419	Obsolete	CO_358:0000417	CO_358:0000418	CO_358:0000059	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+121	CO_358:0000423	Obsolete	CO_358:0000420	CO_358:0000421	CO_358:0000422	Biotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+122	CO_358:0000427	Obsolete	CO_358:0000424	CO_358:0000425	CO_358:0000426	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+123	CO_358:0000430	Obsolete	CO_358:0000428	CO_358:0000429	CO_358:0000059	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+124	CO_358:0000432	Obsolete	CO_358:0000046	CO_358:0000431	CO_358:0000059	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+125	CO_358:0000435	Obsolete	CO_358:0000024	CO_358:0000433	CO_358:0000434	Agronomic	Estimation	Ordinal	20-May-19	Standard for CottonGen
+126	CO_358:0000439	Obsolete	CO_358:0000436	CO_358:0000437	CO_358:0000438	Abiotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+127	CO_358:0000441	Obsolete	CO_358:0000046	CO_358:0000440	CO_358:0000059	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+128	CO_358:0000444	Obsolete	CO_358:0000020	CO_358:0000442	CO_358:0000443	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+129	CO_358:0000448	Obsolete	CO_358:0000445	CO_358:0000446	CO_358:0000447	Biotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+130	CO_358:0000451	Obsolete	CO_358:0000020	CO_358:0000449	CO_358:0000450	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+131	CO_358:0000455	Obsolete	CO_358:0000452	CO_358:0000453	CO_358:0000454	Abiotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+132	CO_358:0000458	Obsolete	CO_358:0000021	CO_358:0000456	CO_358:0000457	Morphological	Estimation	Code	20-May-19	Standard for CottonGen
+133	CO_358:0000462	Obsolete	CO_358:0000459	CO_358:0000460	CO_358:0000461	Physiological	Estimation	Text	20-May-19	Standard for CottonGen
+134	CO_358:0000465	Obsolete	CO_358:0000021	CO_358:0000463	CO_358:0000464	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+135	CO_358:0000469	Obsolete	CO_358:0000466	CO_358:0000467	CO_358:0000468	Agronomic	Estimation	Text	20-May-19	Standard for CottonGen
+136	CO_358:0000472	Obsolete	CO_358:0000022	CO_358:0000470	CO_358:0000471	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+137	CO_358:0000476	Obsolete	CO_358:0000473	CO_358:0000474	CO_358:0000475	Morphological	Measurement	Nominal	20-May-19	Standard for CottonGen
+138	CO_358:0000478	Obsolete	CO_358:0000042	CO_358:0000477	CO_358:0000059	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+139	CO_358:0000481	Obsolete	CO_358:0000022	CO_358:0000479	CO_358:0000480	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+140	CO_358:0000484	Obsolete	CO_358:0000022	CO_358:0000482	CO_358:0000483	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+141	CO_358:0000486	Obsolete	CO_358:0000042	CO_358:0000485	CO_358:0000059	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+142	CO_358:0000489	Obsolete	CO_358:0000487	CO_358:0000488	CO_358:0000060	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+143	CO_358:0000492	Obsolete	CO_358:0000490	CO_358:0000491	CO_358:0000060	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+144	CO_358:0000495	Obsolete	CO_358:0000493	CO_358:0000494	CO_358:0000060	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+145	CO_358:0000497	Obsolete	CO_358:0000025	CO_358:0000496	CO_358:0000061	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+146	CO_358:0000499	Obsolete	CO_358:0000039	CO_358:0000498	CO_358:0000061	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+147	CO_358:0000501	Obsolete	CO_358:0000025	CO_358:0000500	CO_358:0000062	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+148	CO_358:0000503	Obsolete	CO_358:0000039	CO_358:0000502	CO_358:0000062	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+149	CO_358:0000506	Obsolete	CO_358:0000022	CO_358:0000504	CO_358:0000505	Morphological	Estimation	Text	20-May-19	Standard for CottonGen
+150	CO_358:0000508	Obsolete	CO_358:0000015	CO_358:0000507	CO_358:0000063	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+151	CO_358:0000510	Obsolete	CO_358:0000015	CO_358:0000509	CO_358:0000063	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+152	CO_358:0000512	Obsolete	CO_358:0000008	CO_358:0000511	CO_358:0000064	Phenological	Estimation	Duration	20-May-19	Standard for CottonGen
+153	CO_358:0000514	Obsolete	CO_358:0000008	CO_358:0000513	CO_358:0000064	Phenological	Estimation	Duration	20-May-19	Standard for CottonGen
+154	CO_358:0000517	Obsolete	CO_358:0000515	CO_358:0000516	CO_358:0000064	Phenological	Estimation	Duration	20-May-19	Standard for CottonGen
+155	CO_358:0000520	Obsolete	CO_358:0000518	CO_358:0000519	CO_358:0000064	Phenological	Estimation	Duration	20-May-19	Standard for CottonGen
+156	CO_358:0000523	Obsolete	CO_358:0000521	CO_358:0000522	CO_358:0000064	Phenological	Estimation	Duration	20-May-19	Standard for CottonGen
+157	CO_358:0000525	Obsolete	CO_358:0000011	CO_358:0000524	CO_358:0000065	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+158	CO_358:0000527	Obsolete	CO_358:0000012	CO_358:0000526	CO_358:0000065	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+159	CO_358:0000530	Obsolete	CO_358:0000528	CO_358:0000529	CO_358:0000065	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+160	CO_358:0000533	Obsolete	CO_358:0000531	CO_358:0000532	CO_358:0000066	Quality	Measurement	Text	20-May-19	Standard for CottonGen
+161	CO_358:0000536	Obsolete	CO_358:0000534	CO_358:0000535	CO_358:0000066	Quality	Measurement	Text	20-May-19	Standard for CottonGen
+162	CO_358:0000538	Obsolete	CO_358:0000025	CO_358:0000537	CO_358:0000067	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+163	CO_358:0000540	Obsolete	CO_358:0000039	CO_358:0000539	CO_358:0000067	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+164	CO_358:0000543	Obsolete	CO_358:0000541	CO_358:0000542	CO_358:0000068	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+165	CO_358:0000545	Obsolete	CO_358:0000025	CO_358:0000544	CO_358:0000068	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+166	CO_358:0000547	Obsolete	CO_358:0000039	CO_358:0000546	CO_358:0000068	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+167	CO_358:0000549	Obsolete	CO_358:0000006	CO_358:0000548	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+168	CO_358:0000552	Obsolete	CO_358:0000023	CO_358:0000550	CO_358:0000551	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+169	CO_358:0000554	Obsolete	CO_358:0000006	CO_358:0000553	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+170	CO_358:0000556	Obsolete	CO_358:0000006	CO_358:0000555	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+171	CO_358:0000559	Obsolete	CO_358:0000023	CO_358:0000557	CO_358:0000558	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+172	CO_358:0000561	Obsolete	CO_358:0000006	CO_358:0000560	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+173	CO_358:0000563	Obsolete	CO_358:0000006	CO_358:0000562	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+174	CO_358:0000566	Obsolete	CO_358:0000023	CO_358:0000564	CO_358:0000565	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+175	CO_358:0000569	Obsolete	CO_358:0000025	CO_358:0000567	CO_358:0000568	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+176	CO_358:0000571	Obsolete	CO_358:0000006	CO_358:0000570	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+177	CO_358:0000573	Obsolete	CO_358:0000006	CO_358:0000572	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+178	CO_358:0000575	Obsolete	CO_358:0000006	CO_358:0000574	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+179	CO_358:0000577	Obsolete	CO_358:0000006	CO_358:0000576	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+180	CO_358:0000579	Obsolete	CO_358:0000006	CO_358:0000578	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+181	CO_358:0000581	Obsolete	CO_358:0000007	CO_358:0000580	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+182	CO_358:0000583	Obsolete	CO_358:0000007	CO_358:0000582	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+183	CO_358:0000585	Obsolete	CO_358:0000007	CO_358:0000584	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+184	CO_358:0000587	Obsolete	CO_358:0000007	CO_358:0000586	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+185	CO_358:0000589	Obsolete	CO_358:0000007	CO_358:0000588	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+186	CO_358:0000591	Obsolete	CO_358:0000019	CO_358:0000590	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+187	CO_358:0000593	Obsolete	CO_358:0000019	CO_358:0000592	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+188	CO_358:0000595	Obsolete	CO_358:0000019	CO_358:0000594	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+189	CO_358:0000597	Obsolete	CO_358:0000019	CO_358:0000596	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+190	CO_358:0000599	Obsolete	CO_358:0000019	CO_358:0000598	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+191	CO_358:0000601	Obsolete	CO_358:0000037	CO_358:0000600	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+192	CO_358:0000603	Obsolete	CO_358:0000037	CO_358:0000602	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+193	CO_358:0000605	Obsolete	CO_358:0000037	CO_358:0000604	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+194	CO_358:0000607	Obsolete	CO_358:0000037	CO_358:0000606	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+195	CO_358:0000609	Obsolete	CO_358:0000037	CO_358:0000608	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+196	CO_358:0000611	Obsolete	CO_358:0000026	CO_358:0000610	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+197	CO_358:0000613	Obsolete	CO_358:0000026	CO_358:0000612	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+198	CO_358:0000615	Obsolete	CO_358:0000026	CO_358:0000614	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+199	CO_358:0000617	Obsolete	CO_358:0000026	CO_358:0000616	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+200	CO_358:0000619	Obsolete	CO_358:0000026	CO_358:0000618	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+201	CO_358:0000621	Obsolete	CO_358:0000027	CO_358:0000620	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+202	CO_358:0000623	Obsolete	CO_358:0000027	CO_358:0000622	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+203	CO_358:0000625	Obsolete	CO_358:0000027	CO_358:0000624	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+204	CO_358:0000627	Obsolete	CO_358:0000027	CO_358:0000626	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+205	CO_358:0000629	Obsolete	CO_358:0000027	CO_358:0000628	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+206	CO_358:0000631	Obsolete	CO_358:0000047	CO_358:0000630	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+207	CO_358:0000633	Obsolete	CO_358:0000047	CO_358:0000632	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+208	CO_358:0000636	Obsolete	CO_358:0000028	CO_358:0000634	CO_358:0000635	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+209	CO_358:0000639	Obsolete	CO_358:0000028	CO_358:0000637	CO_358:0000638	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+210	CO_358:0000642	Obsolete	CO_358:0000028	CO_358:0000640	CO_358:0000641	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+211	CO_358:0000646	Obsolete	CO_358:0000643	CO_358:0000644	CO_358:0000645	Physiological	Measurement	Numerical	20-May-19	Standard for CottonGen
+212	CO_358:0000649	Obsolete	CO_358:0000029	CO_358:0000647	CO_358:0000648	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+213	CO_358:0000652	Obsolete	CO_358:0000029	CO_358:0000650	CO_358:0000651	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+214	CO_358:0000654	Obsolete	CO_358:0000047	CO_358:0000653	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+215	CO_358:0000657	Obsolete	CO_358:0000032	CO_358:0000655	CO_358:0000656	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+216	CO_358:0000660	Obsolete	CO_358:0000034	CO_358:0000658	CO_358:0000659	Physiological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+217	CO_358:0000663	Obsolete	CO_358:0000034	CO_358:0000661	CO_358:0000662	Physiological	Estimation	Text	20-May-19	Standard for CottonGen
+218	CO_358:0000666	Obsolete	CO_358:0000035	CO_358:0000664	CO_358:0000665	Phenological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+219	CO_358:0000669	Obsolete	CO_358:0000035	CO_358:0000667	CO_358:0000668	Phenological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+220	CO_358:0000672	Obsolete	CO_358:0000036	CO_358:0000670	CO_358:0000671	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+221	CO_358:0000675	Obsolete	CO_358:0000036	CO_358:0000673	CO_358:0000674	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+222	CO_358:0000678	Obsolete	CO_358:0000036	CO_358:0000676	CO_358:0000677	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+223	CO_358:0000681	Obsolete	CO_358:0000033	CO_358:0000679	CO_358:0000680	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+224	CO_358:0000684	Obsolete	CO_358:0000033	CO_358:0000682	CO_358:0000683	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+225	CO_358:0000687	Obsolete	CO_358:0000033	CO_358:0000685	CO_358:0000686	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+226	CO_358:0000690	Obsolete	CO_358:0000033	CO_358:0000688	CO_358:0000689	Morphological	Measurement	Code	20-May-19	Standard for CottonGen
+227	CO_358:0000692	Obsolete	CO_358:0000047	CO_358:0000691	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+228	CO_358:0000695	Obsolete	CO_358:0000043	CO_358:0000693	CO_358:0000694	Biochemical	Estimation	Ordinal	20-May-19	Standard for CottonGen
+229	CO_358:0000697	Obsolete	CO_358:0000047	CO_358:0000696	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+230	CO_358:0000700	Obsolete	CO_358:0000044	CO_358:0000698	CO_358:0000699	Biochemical	Estimation	Ordinal	20-May-19	Standard for CottonGen
+231	CO_358:0000702	Obsolete	CO_358:0000030	CO_358:0000701	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+232	CO_358:0000704	Obsolete	CO_358:0000030	CO_358:0000703	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+233	CO_358:0000706	Obsolete	CO_358:0000030	CO_358:0000705	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+234	CO_358:0000708	Obsolete	CO_358:0000030	CO_358:0000707	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+235	CO_358:0000710	Obsolete	CO_358:0000030	CO_358:0000709	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+236	CO_358:0000713	Obsolete	CO_358:0000711	CO_358:0000712	CO_358:0000069	Morphological	Measurement	Numerical	20-May-19	Standard for CottonGen
+237	CO_358:0000715	Obsolete	CO_358:0000049	CO_358:0000714	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+238	CO_358:0000717	Obsolete	CO_358:0000049	CO_358:0000716	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+239	CO_358:0000719	Obsolete	CO_358:0000049	CO_358:0000718	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+240	CO_358:0000721	Obsolete	CO_358:0000049	CO_358:0000720	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+241	CO_358:0000723	Obsolete	CO_358:0000049	CO_358:0000722	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+242	CO_358:0000725	Obsolete	CO_358:0000053	CO_358:0000724	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+243	CO_358:0000727	Obsolete	CO_358:0000053	CO_358:0000726	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+244	CO_358:0000730	Obsolete	CO_358:0000040	CO_358:0000728	CO_358:0000729	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+245	CO_358:0000733	Obsolete	CO_358:0000040	CO_358:0000731	CO_358:0000732	Morphological	Estimation	Nominal	20-May-19	Standard for CottonGen
+246	CO_358:0000736	Obsolete	CO_358:0000041	CO_358:0000734	CO_358:0000735	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+247	CO_358:0000739	Obsolete	CO_358:0000041	CO_358:0000737	CO_358:0000738	Morphological	Estimation	Ordinal	20-May-19	Standard for CottonGen
+248	CO_358:0000741	Obsolete	CO_358:0000053	CO_358:0000740	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+249	CO_358:0000743	Obsolete	CO_358:0000053	CO_358:0000742	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+250	CO_358:0000745	Obsolete	CO_358:0000053	CO_358:0000744	CO_358:0000069	Biochemical	Measurement	Numerical	20-May-19	Standard for CottonGen
+251	CO_358:0000747	Obsolete	CO_358:0000011	CO_358:0000746	CO_358:0000070	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+252	CO_358:0000749	Obsolete	CO_358:0000011	CO_358:0000748	CO_358:0000070	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+253	CO_358:0000751	Obsolete	CO_358:0000012	CO_358:0000750	CO_358:0000070	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+254	CO_358:0000754	Obsolete	CO_358:0000752	CO_358:0000753	CO_358:0000070	Agronomic	Measurement	Numerical	20-May-19	Standard for CottonGen
+255	CO_358:0000757	Obsolete	CO_358:0000755	CO_358:0000756	CO_358:0000070	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+256	CO_358:0000760	Obsolete	CO_358:0000758	CO_358:0000759	CO_358:0000070	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+257	CO_358:0000763	Obsolete	CO_358:0000761	CO_358:0000762	CO_358:0000070	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+258	CO_358:0000766	Obsolete	CO_358:0000764	CO_358:0000765	CO_358:0000071	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+259	CO_358:0000769	Obsolete	CO_358:0000767	CO_358:0000768	CO_358:0000071	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+260	CO_358:0000772	Obsolete	CO_358:0000770	CO_358:0000771	CO_358:0000072	Agronomic	Computation	Numerical	20-May-19	Standard for CottonGen
+261	CO_358:0000775	Obsolete	CO_358:0000773	CO_358:0000774	CO_358:0000072	Agronomic	Counting	Numerical	20-May-19	Standard for CottonGen
+262	CO_358:0000778	Obsolete	CO_358:0000776	CO_358:0000777	CO_358:0000072	Morphological	Counting	Numerical	20-May-19	Standard for CottonGen
+263	CO_358:0000781	Obsolete	CO_358:0000779	CO_358:0000780	CO_358:0000072	Agronomic	Counting	Numerical	20-May-19	Standard for CottonGen
+264	CO_358:0000784	Obsolete	CO_358:0000782	CO_358:0000783	CO_358:0000072	Morphological	Counting	Numerical	20-May-19	Standard for CottonGen
+265	CO_358:0000786	Obsolete	CO_358:0000017	CO_358:0000785	CO_358:0000072	Physiological	Counting	Numerical	20-May-19	Standard for CottonGen
+266	CO_358:0000788	Obsolete	CO_358:0000017	CO_358:0000787	CO_358:0000072	Physiological	Counting	Numerical	20-May-19	Standard for CottonGen
+267	CO_358:0000791	Obsolete	CO_358:0000052	CO_358:0000789	CO_358:0000790	Biotic stress	Estimation	Ordinal	20-May-19	Standard for CottonGen
+268	CO_358:0000793	Obsolete	CO_358:0000048	CO_358:0000792	CO_358:0000072	Agronomic	Counting	Numerical	20-May-19	Standard for CottonGen
+269	CO_358:0000795	Obsolete	CO_358:0000048	CO_358:0000794	CO_358:0000072	Agronomic	Counting	Numerical	20-May-19	Standard for CottonGen
+270	CO_358:0000797	Obsolete	CO_358:0000050	CO_358:0000796	CO_358:0000073	Morphological	Estimation	Numerical	20-May-19	Standard for CottonGen
+271	CO_358:0000799	Obsolete	CO_358:0000051	CO_358:0000798	CO_358:0000073	Morphological	Estimation	Numerical	20-May-19	Standard for CottonGen
+272	CO_358:0000802	Obsolete	CO_358:0000800	CO_358:0000801	CO_358:0000074	Biotic stress	Estimation	Numerical	20-May-19	Obsolete
+273	CO_358:0000804	Obsolete	CO_358:0000052	CO_358:0000803	CO_358:0000074	Biotic stress	Estimation	Numerical	20-May-19	Standard for CottonGen
+274	CO_358:0000806	Obsolete	CO_358:0000038	CO_358:0000805	CO_358:0000075	Biochemical	Computation	Numerical	20-May-19	Standard for CottonGen
+275	CO_358:0000808	Obsolete	CO_358:0000038	CO_358:0000807	CO_358:0000075	Biochemical	Computation	Numerical	20-May-19	Standard for CottonGen
+276	CO_358:0000810	Obsolete	CO_358:0000038	CO_358:0000809	CO_358:0000075	Biochemical	Computation	Numerical	20-May-19	Standard for CottonGen
+277	CO_358:0000814	Obsolete	CO_358:0000811	CO_358:0000812	CO_358:0000813	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+278	CO_358:0000816	Obsolete	CO_358:0000038	CO_358:0000815	CO_358:0000075	Biochemical	Computation	Numerical	20-May-19	Standard for CottonGen
+279	CO_358:0000820	Obsolete	CO_358:0000817	CO_358:0000818	CO_358:0000819	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+280	CO_358:0000822	Obsolete	CO_358:0000038	CO_358:0000821	CO_358:0000075	Biochemical	Computation	Numerical	20-May-19	Standard for CottonGen
+281	CO_358:0000824	Obsolete	CO_358:0000015	CO_358:0000823	CO_358:0000076	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+282	CO_358:0000828	Obsolete	CO_358:0000825	CO_358:0000826	CO_358:0000827	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+283	CO_358:0000831	Obsolete	CO_358:0000829	CO_358:0000830	CO_358:0000076	Quality	Measurement	Numerical	20-May-19	Standard for CottonGen
+284	CO_358:0001067		CO_358:0000077	CO_358:0000078	CO_358:0000054	Agronomic	Computation	Numerical	30/08/2021	
+285	CO_358:0001068		CO_358:0000080	CO_358:0000081	CO_358:0000054	Agronomic	Computation	Numerical	30/08/2021	
+286	CO_358:0001069		CO_358:0000009	CO_358:0000083	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+287	CO_358:0001070	Standard for NCVT, RBTN	CO_358:0000009	CO_358:0000085	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+288	CO_358:0001071		CO_358:0000013	CO_358:0000089	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+289	CO_358:0001072	Standard for RBTN	CO_358:0000014	CO_358:0000091	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+290	CO_358:0001073	Standard for RBTN	CO_358:0000014	CO_358:0000093	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+291	CO_358:0001074	Standard for RBTN	CO_358:0000014	CO_358:0000095	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+292	CO_358:0001075	Standard for RBTN	CO_358:0000014	CO_358:0000097	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+293	CO_358:0001076	Standard for RBTN	CO_358:0000014	CO_358:0000118	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+294	CO_358:0001077	Standard for NCVT	CO_358:0000016	CO_358:0000120	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+295	CO_358:0001078	Standard for Cotton	CO_358:0000024	CO_358:0000133	CO_358:0000054	Agronomic	Computation	Numerical	30/08/2021	
+296	CO_358:0001079		CO_358:0000135	CO_358:0000136	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+297	CO_358:0001080		CO_358:0000138	CO_358:0000139	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+298	CO_358:0001081		CO_358:0000141	CO_358:0000142	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+299	CO_358:0001082		CO_358:0000144	CO_358:0000145	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+300	CO_358:0001083		CO_358:0000158	CO_358:0000159	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+301	CO_358:0001084		CO_358:0000161	CO_358:0000162	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+302	CO_358:0001085		CO_358:0000164	CO_358:0000165	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+303	CO_358:0001086	Standard for NCVT	CO_358:0000167	CO_358:0000168	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+304	CO_358:0001087	Standard for NCVT	CO_358:0000170	CO_358:0000171	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+305	CO_358:0001088		CO_358:0000186	CO_358:0000187	CO_358:0000054	Agronomic	Measurement	Numerical	30/08/2021	
+306	CO_358:0001089	Standard for NCVT	CO_358:0000192	CO_358:0000193	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+307	CO_358:0001090		CO_358:0000201	CO_358:0000202	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+308	CO_358:0001091		CO_358:0000204	CO_358:0000205	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+309	CO_358:0001092		CO_358:0000210	CO_358:0000211	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+310	CO_358:0001093		CO_358:0000213	CO_358:0000214	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+311	CO_358:0001094		CO_358:0000216	CO_358:0000217	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+312	CO_358:0001095		CO_358:0000222	CO_358:0000223	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+313	CO_358:0001096		CO_358:0000237	CO_358:0000238	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+314	CO_358:0001097	Standard for NCVT	CO_358:0000240	CO_358:0000241	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+315	CO_358:0001098	Standard for NCVT, RBTN	CO_358:0000043	CO_358:0000243	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+316	CO_358:0001099		CO_358:0000044	CO_358:0000245	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+317	CO_358:0001100	Standard for NCVT	CO_358:0000046	CO_358:0000275	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
+318	CO_358:0001101		CO_358:0000045	CO_358:0000277	CO_358:0000054	Physiological	Measurement	Numerical	30/08/2021	
+319	CO_358:0001102		CO_358:0000045	CO_358:0000279	CO_358:0000054	Physiological	Measurement	Numerical	30/08/2021	
+320	CO_358:0001103		CO_358:0000002	CO_358:0000293	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+321	CO_358:0001104		CO_358:0000002	CO_358:0000295	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+322	CO_358:0001105		CO_358:0000002	CO_358:0000297	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+323	CO_358:0001106		CO_358:0000002	CO_358:0000299	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+324	CO_358:0001107		CO_358:0000002	CO_358:0000305	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+325	CO_358:0001108	Standard for NCVT, RBTN, NCGC	CO_358:0000016	CO_358:0000883	CO_358:0000054	Quality	Computation	Numerical	30/08/2021	
+326	CO_358:0001109	Standard for NCVT	CO_358:0000840	CO_358:0000886	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+327	CO_358:0001110		CO_358:0000838	CO_358:0000917	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+328	CO_358:0001111		CO_358:0000838	CO_358:0000918	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+329	CO_358:0001112		CO_358:0000858	CO_358:0000932	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+330	CO_358:0001113		CO_358:0000177	CO_358:0000941	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+331	CO_358:0001114		CO_358:0000180	CO_358:0000942	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+332	CO_358:0001115		CO_358:0000189	CO_358:0000945	CO_358:0000054	Biochemical	Measurement	Numerical	30/08/2021	
+333	CO_358:0001116		CO_358:0000833	CO_358:0000976	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+334	CO_358:0001117		CO_358:0000833	CO_358:0000977	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+335	CO_358:0001118		CO_358:0000859	CO_358:0000986	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+336	CO_358:0001119		CO_358:0000001	CO_358:0000991	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+337	CO_358:0001120		CO_358:0000002	CO_358:0000992	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+338	CO_358:0001121		CO_358:0000001	CO_358:0000993	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+339	CO_358:0001122		CO_358:0000001	CO_358:0000993	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+340	CO_358:0001123		CO_358:0000001	CO_358:0000994	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+341	CO_358:0001124		CO_358:0000001	CO_358:0000995	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+342	CO_358:0001125		CO_358:0000001	CO_358:0000996	CO_358:0000054	Biotic stress	Computation	Numerical	30/08/2021	
+343	CO_358:0001126		CO_358:0000130	CO_358:0000997	CO_358:0000054	Phenological	Computation	Numerical	30/08/2021	
+344	CO_358:0001127		CO_358:0000359	CO_358:0000360	CO_358:0000055	Agronomic	Measurement	Numerical	30/08/2021	
+345	CO_358:0001128		CO_358:0000374	CO_358:0000375	CO_358:0000055	Physiological	Measurement	Numerical	30/08/2021	
+346	CO_358:0001129	Standard for NCVT	CO_358:0000761	CO_358:0000762	CO_358:0000055	Quality	Measurement	Numerical	30/08/2021	
+347	CO_358:0001130		CO_358:0000847	CO_358:0000899	CO_358:0000055	Morphological	Measurement	Numerical	30/08/2021	
+348	CO_358:0001131		CO_358:0000849	CO_358:0000900	CO_358:0000055	Morphological	Measurement	Numerical	30/08/2021	
+349	CO_358:0001132		CO_358:0000845	CO_358:0000901	CO_358:0000055	Morphological	Measurement	Numerical	30/08/2021	
+350	CO_358:0001133		CO_358:0000848	CO_358:0000902	CO_358:0000055	Morphological	Measurement	Numerical	30/08/2021	
+351	CO_358:0001134		CO_358:0000850	CO_358:0000903	CO_358:0000055	Morphological	Measurement	Numerical	30/08/2021	
+352	CO_358:0001135		CO_358:0000846	CO_358:0000904	CO_358:0000055	Morphological	Measurement	Numerical	30/08/2021	
+353	CO_358:0001136		CO_358:0000853	CO_358:0000920	CO_358:0000055	Agronomic	Measurement	Numerical	30/08/2021	
+354	CO_358:0001137		CO_358:0000853	CO_358:0000921	CO_358:0000055	Agronomic	Measurement	Numerical	30/08/2021	
+355	CO_358:0001138	Standard for RBTN, UZ	CO_358:0000032	CO_358:0000922	CO_358:0000055	Agronomic	Measurement	Numerical	30/08/2021	
+356	CO_358:0001139		CO_358:0000015	CO_358:0000892	CO_358:0000056	Quality	Measurement	Numerical	30/08/2021	
+357	CO_358:0001140	Standard for NCVT	CO_358:0000842	CO_358:0000391	CO_358:0000057	Biochemical	Measurement	Numerical	30/08/2021	
+358	CO_358:0001141	Standard for NCVT	CO_358:0000841	CO_358:0000394	CO_358:0000057	Biochemical	Measurement	Numerical	30/08/2021	
+359	CO_358:0001142		CO_358:0000843	CO_358:0000897	CO_358:0000058	Morphological	Measurement	Numerical	30/08/2021	
+360	CO_358:0001143		CO_358:0000844	CO_358:0000898	CO_358:0000058	Morphological	Measurement	Numerical	30/08/2021	
+361	CO_358:0001144	Standard for Cotton	CO_358:0000408	CO_358:0000409	CO_358:0000059	Agronomic	Computation	Numerical	30/08/2021	
+362	CO_358:0001145		CO_358:0000414	CO_358:0000415	CO_358:0000059	Agronomic	Computation	Numerical	30/08/2021	
+363	CO_358:0001146		CO_358:0000417	CO_358:0000418	CO_358:0000059	Quality	Measurement	Numerical	30/08/2021	
+364	CO_358:0001147	Standard for NCVT	CO_358:0000046	CO_358:0000431	CO_358:0000059	Quality	Measurement	Numerical	30/08/2021	
+365	CO_358:0001148		CO_358:0000487	CO_358:0000488	CO_358:0000060	Quality	Measurement	Numerical	30/08/2021	
+366	CO_358:0001149	Standard for NCVT	CO_358:0000490	CO_358:0000491	CO_358:0000060	Quality	Measurement	Numerical	30/08/2021	
+367	CO_358:0001150	Standard for NCVT	CO_358:0000493	CO_358:0000494	CO_358:0000060	Quality	Measurement	Numerical	30/08/2021	
+368	CO_358:0001151		CO_358:0000025	CO_358:0000496	CO_358:0000061	Agronomic	Measurement	Numerical	30/08/2021	
+369	CO_358:0001152		CO_358:0000039	CO_358:0000498	CO_358:0000061	Agronomic	Measurement	Numerical	30/08/2021	
+370	CO_358:0001153		CO_358:0000025	CO_358:0000500	CO_358:0000062	Agronomic	Measurement	Numerical	30/08/2021	
+371	CO_358:0001154		CO_358:0000039	CO_358:0000502	CO_358:0000062	Agronomic	Measurement	Numerical	30/08/2021	
+372	CO_358:0001155	Standard for UZ	CO_358:0000015	CO_358:0000882	CO_358:0000063	Quality	Measurement	Numerical	30/08/2021	
+373	CO_358:0001156	Standard for NCVT, RBTN, NCGC	CO_358:0000015	CO_358:0000893	CO_358:0000063	Quality	Measurement	Numerical	30/08/2021	
+374	CO_358:0001157		CO_358:0000008	CO_358:0000511	CO_358:0000064	Phenological	Estimation	Duration	30/08/2021	
+375	CO_358:0001158		CO_358:0000008	CO_358:0000513	CO_358:0000064	Phenological	Estimation	Duration	30/08/2021	
+376	CO_358:0001159		CO_358:0000515	CO_358:0000516	CO_358:0000064	Phenological	Estimation	Duration	30/08/2021	
+377	CO_358:0001160		CO_358:0000518	CO_358:0000519	CO_358:0000064	Phenological	Estimation	Duration	30/08/2021	
+378	CO_358:0001161		CO_358:0000521	CO_358:0000522	CO_358:0000064	Phenological	Estimation	Duration	30/08/2021	
+379	CO_358:0001162	Standard for NCVT, RBTN	CO_358:0000011	CO_358:0000524	CO_358:0000065	Quality	Measurement	Numerical	30/08/2021	
+380	CO_358:0001163	Standard for NCVT	CO_358:0000528	CO_358:0000529	CO_358:0000065	Quality	Measurement	Numerical	30/08/2021	
+381	CO_358:0001164	Standard for NCVT	CO_358:0000012	CO_358:0000750	CO_358:0000065	Quality	Measurement	Numerical	30/08/2021	
+382	CO_358:0001165		CO_358:0000534	CO_358:0000535	CO_358:0000066	Quality	Measurement	Text	30/08/2021	
+383	CO_358:0001166		CO_358:0000025	CO_358:0000537	CO_358:0000067	Agronomic	Measurement	Numerical	30/08/2021	
+384	CO_358:0001167		CO_358:0000039	CO_358:0000539	CO_358:0000067	Agronomic	Measurement	Numerical	30/08/2021	
+385	CO_358:0001168	Standard for NCVT	CO_358:0000541	CO_358:0000542	CO_358:0000068	Agronomic	Computation	Numerical	30/08/2021	
+386	CO_358:0001169	Standard for NCVT, RBTN	CO_358:0000025	CO_358:0000544	CO_358:0000068	Agronomic	Computation	Numerical	30/08/2021	
+387	CO_358:0001170		CO_358:0000039	CO_358:0000546	CO_358:0000068	Agronomic	Measurement	Numerical	30/08/2021	
+388	CO_358:0001171		CO_358:0000836	CO_358:0000548	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+389	CO_358:0001172		CO_358:0000836	CO_358:0000560	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+390	CO_358:0001173		CO_358:0000836	CO_358:0000562	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+391	CO_358:0001174		CO_358:0000006	CO_358:0000570	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+392	CO_358:0001175		CO_358:0000006	CO_358:0000576	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+393	CO_358:0001176		CO_358:0000006	CO_358:0000578	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+394	CO_358:0001177		CO_358:0000007	CO_358:0000580	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+395	CO_358:0001178		CO_358:0000007	CO_358:0000586	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+396	CO_358:0001179		CO_358:0000007	CO_358:0000588	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+397	CO_358:0001180		CO_358:0000019	CO_358:0000590	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+398	CO_358:0001181		CO_358:0000019	CO_358:0000596	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+399	CO_358:0001182		CO_358:0000019	CO_358:0000598	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+400	CO_358:0001183		CO_358:0000037	CO_358:0000606	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+401	CO_358:0001184		CO_358:0000037	CO_358:0000608	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+402	CO_358:0001185		CO_358:0000026	CO_358:0000610	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+403	CO_358:0001186		CO_358:0000026	CO_358:0000616	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+404	CO_358:0001187		CO_358:0000026	CO_358:0000618	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+405	CO_358:0001188		CO_358:0000027	CO_358:0000620	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+406	CO_358:0001189		CO_358:0000027	CO_358:0000626	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+407	CO_358:0001190		CO_358:0000027	CO_358:0000628	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+408	CO_358:0001191		CO_358:0000047	CO_358:0000630	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+409	CO_358:0001192		CO_358:0000047	CO_358:0000691	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+410	CO_358:0001193		CO_358:0000047	CO_358:0000696	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+411	CO_358:0001194		CO_358:0000030	CO_358:0000701	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+412	CO_358:0001195		CO_358:0000030	CO_358:0000707	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+413	CO_358:0001196		CO_358:0000030	CO_358:0000709	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+414	CO_358:0001197		CO_358:0000049	CO_358:0000714	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+415	CO_358:0001198		CO_358:0000049	CO_358:0000720	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+416	CO_358:0001199		CO_358:0000049	CO_358:0000722	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+417	CO_358:0001200		CO_358:0000053	CO_358:0000724	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+418	CO_358:0001201		CO_358:0000053	CO_358:0000742	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+419	CO_358:0001202		CO_358:0000053	CO_358:0000744	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+420	CO_358:0001203		CO_358:0000027	CO_358:0000939	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+421	CO_358:0001204		CO_358:0000027	CO_358:0000940	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+422	CO_358:0001205		CO_358:0000030	CO_358:0000943	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+423	CO_358:0001206		CO_358:0000030	CO_358:0000944	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+424	CO_358:0001207		CO_358:0000836	CO_358:0000946	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+425	CO_358:0001208		CO_358:0000836	CO_358:0000947	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+426	CO_358:0001209		CO_358:0000006	CO_358:0000948	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+427	CO_358:0001210		CO_358:0000006	CO_358:0000949	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+428	CO_358:0001211		CO_358:0000007	CO_358:0000950	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+429	CO_358:0001212		CO_358:0000007	CO_358:0000951	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+430	CO_358:0001213		CO_358:0000019	CO_358:0000952	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+431	CO_358:0001214		CO_358:0000019	CO_358:0000953	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+432	CO_358:0001215		CO_358:0000026	CO_358:0000954	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+433	CO_358:0001216		CO_358:0000026	CO_358:0000955	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+434	CO_358:0001217		CO_358:0000037	CO_358:0000956	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+435	CO_358:0001218		CO_358:0000854	CO_358:0000957	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+436	CO_358:0001219		CO_358:0000037	CO_358:0000958	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+437	CO_358:0001220		CO_358:0000047	CO_358:0000959	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+438	CO_358:0001221		CO_358:0000047	CO_358:0000960	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+439	CO_358:0001222		CO_358:0000049	CO_358:0000961	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+440	CO_358:0001223		CO_358:0000049	CO_358:0000962	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+441	CO_358:0001224		CO_358:0000053	CO_358:0000963	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+442	CO_358:0001225		CO_358:0000053	CO_358:0000964	CO_358:0000069	Biochemical	Measurement	Numerical	30/08/2021	
+443	CO_358:0001226	Standard for NCVT, RBTN	CO_358:0000011	CO_358:0000746	CO_358:0000070	Quality	Measurement	Numerical	30/08/2021	
+444	CO_358:0001227		CO_358:0000011	CO_358:0000748	CO_358:0000070	Quality	Measurement	Numerical	30/08/2021	
+445	CO_358:0001228		CO_358:0000012	CO_358:0000750	CO_358:0000070	Quality	Measurement	Numerical	30/08/2021	
+446	CO_358:0001229		CO_358:0000752	CO_358:0000753	CO_358:0000070	Agronomic	Measurement	Numerical	30/08/2021	
+447	CO_358:0001230	Standard for Cotton	CO_358:0000755	CO_358:0000860	CO_358:0000070	Quality	Measurement	Numerical	30/08/2021	
+448	CO_358:0001231	Standard for Cotton	CO_358:0000758	CO_358:0000861	CO_358:0000070	Quality	Measurement	Numerical	30/08/2021	
+449	CO_358:0001232		CO_358:0000764	CO_358:0000765	CO_358:0000071	Quality	Measurement	Numerical	30/08/2021	
+450	CO_358:0001233		CO_358:0000767	CO_358:0000768	CO_358:0000071	Quality	Measurement	Numerical	30/08/2021	
+451	CO_358:0001234		CO_358:0000017	CO_358:0000785	CO_358:0000072	Physiological	Counting	Numerical	30/08/2021	
+452	CO_358:0001235		CO_358:0000017	CO_358:0000787	CO_358:0000072	Physiological	Counting	Numerical	30/08/2021	
+453	CO_358:0001236	Standard for NCVT	CO_358:0000046	CO_358:0000934	CO_358:0000072	Quality	Measurement	Numerical	30/08/2021	
+454	CO_358:0001237		CO_358:0000038	CO_358:0000978	CO_358:0000075	Biochemical	Computation	Numerical	30/08/2021	
+455	CO_358:0001238		CO_358:0000855	CO_358:0000979	CO_358:0000075	Biochemical	Computation	Numerical	30/08/2021	
+456	CO_358:0001239		CO_358:0000038	CO_358:0000980	CO_358:0000075	Biochemical	Computation	Numerical	30/08/2021	
+457	CO_358:0001240		CO_358:0000038	CO_358:0000981	CO_358:0000075	Biochemical	Computation	Numerical	30/08/2021	
+458	CO_358:0001241		CO_358:0000038	CO_358:0000982	CO_358:0000075	Biochemical	Computation	Numerical	30/08/2021	
+459	CO_358:0001242	Standard for Cotton	CO_358:0000829	CO_358:0000830	CO_358:0000076	Quality	Measurement	Numerical	30/08/2021	
+460	CO_358:0001243		CO_358:0000015	CO_358:0000881	CO_358:0000076	Quality	Measurement	Numerical	30/08/2021	
+461	CO_358:0001244		CO_358:0000114	CO_358:0000115	CO_358:0000116	Agronomic	Computation	Numerical	30/08/2021	
+462	CO_358:0001245		CO_358:0000147	CO_358:0000148	CO_358:0000149	Agronomic	Computation	Numerical	30/08/2021	
+463	CO_358:0001246		CO_358:0000151	CO_358:0000152	CO_358:0000153	Agronomic	Computation	Numerical	30/08/2021	
+464	CO_358:0001247		CO_358:0000173	CO_358:0000174	CO_358:0000175	Morphological	Counting	Numerical	30/08/2021	
+465	CO_358:0001248		CO_358:0000015	CO_358:0000388	CO_358:0000378	Quality	Measurement	Numerical	30/08/2021	
+466	CO_358:0001249		CO_358:0000025	CO_358:0000567	CO_358:0000568	Agronomic	Measurement	Numerical	30/08/2021	
+467	CO_358:0001250		CO_358:0000643	CO_358:0000644	CO_358:0000645	Physiological	Measurement	Numerical	30/08/2021	
+468	CO_358:0001251	Standard for NCGC	CO_358:0000032	CO_358:0000655	CO_358:0000656	Agronomic	Measurement	Numerical	30/08/2021	
+469	CO_358:0001252	Standard for NCVT	CO_358:0000010	CO_358:0000195	CO_358:0000813	Quality	Measurement	Numerical	30/08/2021	
+470	CO_358:0001253	Standard for NCVT	CO_358:0000811	CO_358:0000812	CO_358:0000813	Quality	Measurement	Numerical	30/08/2021	
+471	CO_358:0001254	Standard for NCVT, RBTN	CO_358:0000817	CO_358:0000818	CO_358:0000819	Quality	Measurement	Numerical	30/08/2021	
+472	CO_358:0001255		CO_358:0000225	CO_358:0000915	CO_358:0000998	Morphological	Estimation	Nominal	30/08/2021	
+473	CO_358:0001256		CO_358:0000251	CO_358:0000974	CO_358:0000999	Morphological	Estimation	Nominal	30/08/2021	
+474	CO_358:0001257		CO_358:0000259	CO_358:0000935	CO_358:0001000	Morphological	Estimation	Nominal	30/08/2021	
+475	CO_358:0001258		CO_358:0000289	CO_358:0000869	CO_358:0001001	Morphological	Estimation	Nominal	30/08/2021	
+476	CO_358:0001259		CO_358:0000711	CO_358:0000983	CO_358:0001002	Morphological	Measurement	Ordinal	30/08/2021	
+477	CO_358:0001260		CO_358:0000029	CO_358:0000928	CO_358:0001003	Morphological	Estimation	Ordinal	30/08/2021	
+478	CO_358:0001261		CO_358:0000355	CO_358:0000870	CO_358:0001004	Morphological	Estimation	Ordinal	30/08/2021	
+479	CO_358:0001262	Standard for UZ germplasm	CO_358:0000424	CO_358:0000866	CO_358:0001005	Morphological	Estimation	Nominal	30/08/2021	
+480	CO_358:0001263		CO_358:0000031	CO_358:0000862	CO_358:0001006	Phenological	Estimation	Nominal	30/08/2021	
+481	CO_358:0001264		CO_358:0000041	CO_358:0000984	CO_358:0001007	Morphological	Estimation	Text	30/08/2021	
+482	CO_358:0001265		CO_358:0000839	CO_358:0000871	CO_358:0001008	Biotic stress	Estimation	Numerical	30/08/2021	
+483	CO_358:0001266		CO_358:0000839	CO_358:0000872	CO_358:0001008	Biotic stress	Estimation	Numerical	30/08/2021	
+484	CO_358:0001267		CO_358:0000839	CO_358:0000873	CO_358:0001008	Biotic stress	Estimation	Numerical	30/08/2021	
+485	CO_358:0001268		CO_358:0000839	CO_358:0000874	CO_358:0001008	Biotic stress	Estimation	Numerical	30/08/2021	
+486	CO_358:0001269	Standard for NCGC	CO_358:0000466	CO_358:0000975	CO_358:0001009	Agronomic	Estimation	Ordinal	30/08/2021	
+487	CO_358:0001270		CO_358:0000034	CO_358:0000890	CO_358:0001010	Physiological	Estimation	Nominal	30/08/2021	
+488	CO_358:0001271		CO_358:0000021	CO_358:0000913	CO_358:0001011	Morphological	Estimation	Nominal	30/08/2021	
+489	CO_358:0001272		CO_358:0000459	CO_358:0000938	CO_358:0001012	Physiological	Estimation	Ordinal	30/08/2021	
+490	CO_358:0001273		CO_358:0000040	CO_358:0000967	CO_358:0001013	Morphological	Estimation	Nominal	30/08/2021	
+491	CO_358:0001274		CO_358:0000834	CO_358:0000908	CO_358:0001014	Biotic stress	Estimation	Numerical	30/08/2021	
+492	CO_358:0001275		CO_358:0000857	CO_358:0000926	CO_358:0001015	Biotic stress	Estimation	Numerical	30/08/2021	
+493	CO_358:0001276		CO_358:0000015	CO_358:0000281	CO_358:0001016	Quality	Estimation	Ordinal	30/08/2021	
+494	CO_358:0001277		CO_358:0000024	CO_358:0000433	CO_358:0001016	Agronomic	Estimation	Ordinal	30/08/2021	
+495	CO_358:0001278		CO_358:0000043	CO_358:0000693	CO_358:0001016	Biochemical	Estimation	Ordinal	30/08/2021	
+496	CO_358:0001279		CO_358:0000044	CO_358:0000698	CO_358:0001016	Biochemical	Estimation	Ordinal	30/08/2021	
+497	CO_358:0001280		CO_358:0000233	CO_358:0000868	CO_358:0001017	Morphological	Estimation	Nominal	30/08/2021	
+498	CO_358:0001281		CO_358:0000247	CO_358:0000969	CO_358:0001018	Morphological	Estimation	Nominal	30/08/2021	
+499	CO_358:0001282		CO_358:0000018	CO_358:0000916	CO_358:0001019	Morphological	Estimation	Nominal	30/08/2021	
+500	CO_358:0001283		CO_358:0000362	CO_358:0000930	CO_358:0001020	Morphological	Estimation	Ordinal	30/08/2021	
+501	CO_358:0001284		CO_358:0000010	CO_358:0000878	CO_358:0001021	Quality	Estimation	Ordinal	30/08/2021	
+502	CO_358:0001285		CO_358:0000835	CO_358:0000923	CO_358:0001022	Biotic stress	Estimation	Ordinal	30/08/2021	
+503	CO_358:0001286		CO_358:0000835	CO_358:0000924	CO_358:0001022	Biotic stress	Estimation	Ordinal	30/08/2021	
+504	CO_358:0001287		CO_358:0000473	CO_358:0000933	CO_358:0001023	Morphological	Estimation	Nominal	30/08/2021	
+505	CO_358:0001288		CO_358:0000331	CO_358:0000971	CO_358:0001024	Morphological	Estimation	Nominal	30/08/2021	
+506	CO_358:0001289		CO_358:0000229	CO_358:0000891	CO_358:0001025	Morphological	Estimation	Nominal	30/08/2021	
+507	CO_358:0001290		CO_358:0000263	CO_358:0000989	CO_358:0001026	Morphological	Estimation	Nominal	30/08/2021	
+508	CO_358:0001291		CO_358:0000267	CO_358:0000966	CO_358:0001027	Physiological	Estimation	Nominal	30/08/2021	
+509	CO_358:0001292		CO_358:0000436	CO_358:0000910	CO_358:0001028	Abiotic stress	Estimation	Ordinal	30/08/2021	
+510	CO_358:0001293		CO_358:0000452	CO_358:0000911	CO_358:0001028	Abiotic stress	Estimation	Ordinal	30/08/2021	
+511	CO_358:0001294		CO_358:0000370	CO_358:0000912	CO_358:0001028	Abiotic stress	Estimation	Ordinal	30/08/2021	
+512	CO_358:0001295		CO_358:0000005	CO_358:0000931	CO_358:0001029	Morphological	Estimation	Ordinal	30/08/2021	
+513	CO_358:0001296		CO_358:0000301	CO_358:0000936	CO_358:0001029	Morphological	Estimation	Ordinal	30/08/2021	
+514	CO_358:0001297		CO_358:0000335	CO_358:0000985	CO_358:0001030	Morphological	Estimation	Nominal	30/08/2021	
+515	CO_358:0001298		CO_358:0000004	CO_358:0000867	CO_358:0001031	Morphological	Estimation	Nominal	30/08/2021	
+516	CO_358:0001299		CO_358:0000035	CO_358:0000876	CO_358:0001032	Phenological	Estimation	Ordinal	30/08/2021	
+517	CO_358:0001300	Standard for CN	CO_358:0000366	CO_358:0000863	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+518	CO_358:0001301	Standard for CN	CO_358:0000398	CO_358:0000887	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+519	CO_358:0001302	Standard for CN	CO_358:0000351	CO_358:0000909	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+520	CO_358:0001303	Standard for NCGC	CO_358:0000832	CO_358:0000914	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+521	CO_358:0001304	Standard for CN	CO_358:0000420	CO_358:0000919	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+522	CO_358:0001305	Standard for CN	CO_358:0000445	CO_358:0000937	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+523	CO_358:0001306		CO_358:0000052	CO_358:0000990	CO_358:0001033	Biotic stress	Estimation	Ordinal	30/08/2021	
+524	CO_358:0001307		CO_358:0000033	CO_358:0000888	CO_358:0001034	Morphological	Estimation	Nominal	30/08/2021	
+525	CO_358:0001308		CO_358:0000035	CO_358:0000877	CO_358:0001035	Phenological	Estimation	Text	30/08/2021	
+526	CO_358:0001309		CO_358:0000011	CO_358:0000879	CO_358:0001036	Quality	Estimation	Ordinal	30/08/2021	
+527	CO_358:0001310		CO_358:0000271	CO_358:0000884	CO_358:0001037	Morphological	Estimation	Nominal	30/08/2021	
+528	CO_358:0001311		CO_358:0000020	CO_358:0000970	CO_358:0001038	Morphological	Estimation	Nominal	30/08/2021	
+529	CO_358:0001312		CO_358:0000857	CO_358:0000927	CO_358:0001039	Biotic stress	Estimation	Numerical	30/08/2021	
+530	CO_358:0001313		CO_358:0000050	CO_358:0000929	CO_358:0001040	Morphological	Estimation	Ordinal	30/08/2021	
+531	CO_358:0001314		CO_358:0000051	CO_358:0000965	CO_358:0001041	Morphological	Estimation	Ordinal	30/08/2021	
+532	CO_358:0001315		CO_358:0000852	CO_358:0000896	CO_358:0001042	Morphological	Estimation	Ordinal	30/08/2021	
+533	CO_358:0001316		CO_358:0000003	CO_358:0000968	CO_358:0001043	Morphological	Estimation	Nominal	30/08/2021	
+534	CO_358:0001317		CO_358:0000255	CO_358:0000864	CO_358:0001044	Morphological	Estimation	Nominal	30/08/2021	
+535	CO_358:0001318		CO_358:0000380	CO_358:0000889	CO_358:0001045	Morphological	Estimation	Ordinal	30/08/2021	
+536	CO_358:0001319	Standard for RBTN	CO_358:0000051	CO_358:0000988	CO_358:0001046	Morphological	Estimation	Numerical	30/08/2021	
+537	CO_358:0001320		CO_358:0000022	CO_358:0000973	CO_358:0001047	Morphological	Estimation	Nominal	30/08/2021	
+538	CO_358:0001321	Standard for NCGC	CO_358:0000853	CO_358:0000875	CO_358:0001048	Agronomic	Estimation	Ordinal	30/08/2021	
+539	CO_358:0001322		CO_358:0000023	CO_358:0000865	CO_358:0001049	Morphological	Estimation	Nominal	30/08/2021	
+540	CO_358:0001323		CO_358:0000050	CO_358:0000796	CO_358:0001050	Morphological	Estimation	Numerical	30/08/2021	
+541	CO_358:0001324	Standard for RBTN	CO_358:0000051	CO_358:0000987	CO_358:0001051	Morphological	Estimation	Numerical	30/08/2021	
+542	CO_358:0001325		CO_358:0000028	CO_358:0000885	CO_358:0001052	Morphological	Estimation	Nominal	30/08/2021	
+543	CO_358:0001326		CO_358:0000036	CO_358:0000925	CO_358:0001053	Morphological	Estimation	Nominal	30/08/2021	
+544	CO_358:0001327		CO_358:0000779	CO_358:0000780	CO_358:0001054	Agronomic	Counting	Numerical	30/08/2021	
+545	CO_358:0001328		CO_358:0000776	CO_358:0000777	CO_358:0001055	Morphological	Counting	Numerical	30/08/2021	
+546	CO_358:0001329		CO_358:0000782	CO_358:0000783	CO_358:0001055	Morphological	Counting	Numerical	30/08/2021	
+547	CO_358:0001330		CO_358:0000856	CO_358:0000485	CO_358:0001056	Agronomic	Measurement	Numerical	30/08/2021	
+548	CO_358:0001331	Standard for RBTN	CO_358:0000411	CO_358:0000412	CO_358:0001057	Agronomic	Computation	Numerical	30/08/2021	
+549	CO_358:0001332		CO_358:0000428	CO_358:0000429	CO_358:0001057	Agronomic	Measurement	Numerical	30/08/2021	
+550	CO_358:0001333	Standard for Cotton	CO_358:0000042	CO_358:0000477	CO_358:0001057	Agronomic	Measurement	Numerical	30/08/2021	
+551	CO_358:0001334		CO_358:0000531	CO_358:0000880	CO_358:0001058	Quality	Measurement	Numerical	30/08/2021	
+552	CO_358:0001335		CO_358:0000025	CO_358:0000894	CO_358:0001059	Agronomic	Measurement	Numerical	30/08/2021	
+553	CO_358:0001336		CO_358:0000025	CO_358:0000895	CO_358:0001059	Agronomic	Measurement	Numerical	30/08/2021	
+554	CO_358:0001337		CO_358:0000851	CO_358:0000905	CO_358:0001060	Morphological	Counting	Text	30/08/2021	
+555	CO_358:0001338		CO_358:0000048	CO_358:0000792	CO_358:0001061	Agronomic	Counting	Numerical	30/08/2021	
+556	CO_358:0001339		CO_358:0000048	CO_358:0000794	CO_358:0001061	Agronomic	Counting	Numerical	30/08/2021	
+557	CO_358:0001340		CO_358:0000773	CO_358:0000972	CO_358:0001062	Agronomic	Computation	Numerical	30/08/2021	
+558	CO_358:0001341		CO_358:0000048	CO_358:0000906	CO_358:0001063	Agronomic	Counting	Numerical	30/08/2021	
+559	CO_358:0001342		CO_358:0000048	CO_358:0000907	CO_358:0001063	Agronomic	Counting	Numerical	30/08/2021	
+560	CO_358:0001343	Standard for NCVT, RBTN	CO_358:0000770	CO_358:0000771	CO_358:0001064	Agronomic	Computation	Numerical	30/08/2021	
+561	CO_358:0001344		CO_358:0000825	CO_358:0000826	CO_358:0001065	Quality	Measurement	Numerical	30/08/2021	
+562	CO_358:0001345	Standard for NCVT	CO_358:0000837	CO_358:0000087	CO_358:0000054	Quality	Measurement	Numerical	30/08/2021	
