@@ -20,6 +20,15 @@ class FrameworkRegressionTests(unittest.TestCase):
             self.assertEqual(gzip.decompress(compressed), gzip.decompress(committed), code)
             self.assertEqual(info["definition_conflicts"], 0, code)
 
+    def test_id_pattern_overrides(self):
+        # Wave 2 Batch C: CO_340 8-digit block & CO_331:20000 are verbatim upstream (authoritative).
+        _, info340 = ingest_co.audit(RES / "CO_340.xlsx")
+        self.assertEqual(info340["id_pattern_anomaly_count"], 0)
+        self.assertEqual(info340["canonical7_nonconforming_count"], 95)
+        _, info331 = ingest_co.audit(RES / "CO_331.xlsx")
+        self.assertEqual(info331["id_pattern_anomaly_count"], 0)
+        self.assertEqual(info331["canonical7_nonconforming_count"], 1)
+
     def test_empty_workbook_handled(self):
         compressed, info = ingest_co.audit(RES / "CO_369.xlsx")
         self.assertTrue(info["empty_worksheet"])

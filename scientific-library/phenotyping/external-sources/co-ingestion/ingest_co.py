@@ -35,6 +35,13 @@ CORE_HEADERS = {"Variable ID", "Trait ID", "Method ID", "Scale ID",
                 "Trait name", "Trait class", "Trait description", "Method name", "Method class",
                 "Method description", "Scale name", "Scale class"}
 
+# Per-ontology identifier patterns where upstream evidence shows the publisher
+# legitimately deviates from the common 7-digit form (Wave 2 Batch C dossier).
+ID_PATTERN_OVERRIDES = {
+    "CO_340": r"^CO_340:[0-9]{7,8}$",
+    "CO_331": r"^CO_331:([0-9]{7}|20000)$",
+}
+
 # crop label (lowercase, from workbook Crop column) -> BijMantra pack (slug, path)
 PACK_FOR_CROP = {
     "rice": ("rice", "crops/rice/0.1.0"),
@@ -130,6 +137,10 @@ def audit(path: Path):
     recs = [dict(zip(header, r)) for r in rows[1:]]
     canonical = re.compile(rf"^{re.escape(code)}:[0-9]{{7}}$")
     generic = re.compile(rf"^{re.escape(code)}:[0-9]+$")
+    # Evidence-based per-ontology patterns (Wave 2 Batch C): CO_340 uses an
+    # 8-digit block from 00001000 up; CO_331 has one legacy short ID. Both are
+    # verbatim in upstream TD files -- authoritative, not malformed.
+    configured = re.compile(ID_PATTERN_OVERRIDES.get(code, rf"^{re.escape(code)}:[0-9]{{7}}$"))
     seen, anomalies = set(), Counter()
     related = {"trait": set(), "method": set(), "scale": set()}
     buckets = Counter()
@@ -140,7 +151,7 @@ def audit(path: Path):
             if vid in seen:
                 raise ValueError(f"Duplicate variable identifier: {vid}")
             seen.add(vid)
-            if not canonical.fullmatch(vid):
+            if not configured.fullmatch(vid):
                 anomalies[(vid, "generic_pattern" if generic.fullmatch(vid) else "malformed")] += 1
         for id_name, descriptors in (("Trait ID", ("Trait name", "Trait class", "Trait description")),
                                     ("Method ID", ("Method name", "Method class", "Method description", "Formula")),
@@ -171,6 +182,7 @@ def audit(path: Path):
         "status_buckets": dict(sorted(buckets.items())), "definition_conflicts": conflicts,
         "id_pattern_anomalies": [{"id": k[0], "kind": k[1], "count": v} for k, v in sorted(anomalies.items())],
         "id_pattern_anomaly_count": sum(anomalies.values()),
+        "canonical7_nonconforming_count": sum(1 for v in seen if not canonical.fullmatch(v)),
         "crops": dict(crops.most_common(6)),
         "institutions_top": [{"institution": k, "rows": v} for k, v in inst.most_common(3)],
     })
@@ -225,6 +237,7 @@ def build_manifest(path: Path, info: dict, compressed: bytes, registry_entry=Non
                   "methods": info["methods"], "scales": info["scales"],
                   "status": info["status_buckets"], "definition_conflicts": info["definition_conflicts"],
                   "id_pattern_anomaly_count": info["id_pattern_anomaly_count"],
+                  "canonical7_nonconforming_count": info.get("canonical7_nonconforming_count", 0),
                   "empty_worksheet": info["empty_worksheet"], "lossless_full_workbook": False},
         "approvals": {"scientific": False, "terminology": False, "rights": False,
                       "publication": False, "application_import": False},

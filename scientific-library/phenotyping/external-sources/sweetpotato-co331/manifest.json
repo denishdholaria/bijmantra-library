@@ -51,7 +51,8 @@
       "unspecified": 14
     },
     "definition_conflicts": 0,
-    "id_pattern_anomaly_count": 1,
+    "id_pattern_anomaly_count": 0,
+    "canonical7_nonconforming_count": 1,
     "empty_worksheet": false,
     "lossless_full_workbook": false
   },

@@ -16,6 +16,11 @@
       "phase": "B-CO369-recovery",
       "status": "committed",
       "outcome": "empty export defective (no hidden data); authentic upstream v1.2 snapshot recovered (141 vars, commit 67c476d9, Zenodo DOI); original preserved"
+    },
+    {
+      "phase": "C-identifier-anomalies",
+      "status": "committed",
+      "outcome": "CO_340 8-digit block + CO_331:20000 verified verbatim upstream = authoritative; configured patterns in framework; packages regenerated"
     }
   ]
 }
