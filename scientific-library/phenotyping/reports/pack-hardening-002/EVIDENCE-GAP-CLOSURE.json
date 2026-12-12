@@ -1,0 +1,41 @@
+{
+  "mission": "PACK-HARDEN-002",
+  "cases": 5,
+  "rows": [
+    {
+      "packet_id": "pearl-millet-co327__downy-mildew-incidence__CO_327:0000039",
+      "investigation": "CO_327 workbook variable CO_327:0000160 inspected (local CO_327.xlsx): trait 'Downy mildew infected plant number', method 'Count the number of infected plants in the plot at time of scoring downy mildew incidence', scale 'Plant' Numerical, stage Vegetative growth Stage. Pack trait is a fraction (incidence) among eligible assessed plants.",
+      "finding": "CO measurand is a COUNT, pack measurand is a proportion. Count converts to incidence only with the total eligible plant denominator, which neither the CO method text nor the pack method record supplies.",
+      "updated_research_recommendation": "related_concept (retained); readiness remains evidence_incomplete. Upgrade requires a declared denominator (total assessed plants per plot) in both protocols.",
+      "unresolved": "Denominator, scoring date/DAS, and infector/challenge conditions."
+    },
+    {
+      "packet_id": "pearl-millet-co327__infector-row-downy-mildew-response__CO_327:0000039",
+      "investigation": "Same CO variable CO_327:0000160 inspected. CO method encodes no infector-row design, inoculum pressure, or entry-vs-infector distinction; pack trait is specifically response under infector-row challenge (pack source: ICRISAT field-screening abstract only, full text restricted).",
+      "finding": "Shared trait ID does not make the challenge designs comparable.",
+      "updated_research_recommendation": "insufficient_evidence (retained); readiness remains evidence_incomplete.",
+      "unresolved": "Full infector-row screening protocol; denominator; scoring timing."
+    },
+    {
+      "packet_id": "pearl-millet-co327__grain-yield-per-area__CO_327:0000229",
+      "investigation": "CO_327 variable CO_327:0000228 inspected: trait 'Grain Yield (Qualitative)', method 'Comparative ranking by users method' ('Ranking of phenotypes based on field observations/on testing of food products'), scale Ranking:3 Ordinal (1=Highest,2=Middle,3=Lowest). Pack trait is harvested grain mass per net area at a defined moisture basis.",
+      "finding": "Measurands are categorically different: user comparative rank vs physical mass/area. No unit conversion exists between them.",
+      "updated_research_recommendation": "explicitly_incompatible (downgraded from related_concept); readiness superseded to scientifically_disputed in this mission's register. Historical Wave-3 related_concept layer preserved.",
+      "unresolved": "None for this pair \u2014 incompatibility is decisive. A mass/area pearl-millet yield variable would be a different CO variable."
+    },
+    {
+      "packet_id": "rice-co320__culm-strength__CO_320:0000084",
+      "investigation": "Both CO variables inspected in CO_320.xlsx. CO_320:0000708 (RD): gently push tillers 30 cm from ground; scale 1=Very weak..9=Very strong (ascending). CO_320:0000709 (SES): same push 'at intervals from harvest to maturity'; scale 1=Strong no bending..9=Very weak (descending \u2014 OPPOSITE direction). No mechanical load/bending-force instrument in either. Pack scale records grades 1,3,5,7,9 but states per-grade meanings 'require the source table' (direction unrecorded); pack method adds 'after heading... check standing at maturity'.",
+      "finding": "Measurand identity resolved: ordinal manual-bending resistance (not mechanical bending resistance in force units). Blocker is now precise: pack grade direction is unrecorded, and the two CO scales run in opposite directions, so the pack scale cannot be equivalent to both.",
+      "updated_research_recommendation": "insufficient_evidence (retained); readiness remains evidence_incomplete pending pack-scale direction declaration and timing reconciliation (SES 'harvest to maturity intervals' vs pack 'after heading + standing at maturity').",
+      "unresolved": "Which CO scale (RD ascending vs SES descending) the pack grades encode; tiller count/denominator."
+    },
+    {
+      "packet_id": "rice-co320__submergence-survival__CO_320:0000067",
+      "investigation": "Both CO variables inspected. Greenhouse CO_320:0000881: RELATIVE survival = % surviving divided by tolerant check (e.g. FR13A) survival, scale bands 1=100% of tolerant check..9=0-49%. Field CO_320:0000882: absolute proportion surviving after floodwater recedes, 'Record the duration of submergence', same numeric bands. Neither CO method states submergence duration or recovery period for the greenhouse screen. Pack method is greenhouse entry+check cohorts with ordinal scale whose bands are not recorded in the pack scale record.",
+      "finding": "Greenhouse relative-survival and field absolute-survival are different measurands sharing bands; pack greenhouse context points to the relative variable, but duration/recovery and band identity are unrecorded in the pack.",
+      "updated_research_recommendation": "insufficient_evidence (retained); readiness remains evidence_incomplete. Required: submergence duration, recovery days, check variety and denominator declared in pack protocol; tolerance classification must not be conflated with measured relative survival.",
+      "unresolved": "Duration, recovery period, check identity, pack scale bands."
+    }
+  ]
+}

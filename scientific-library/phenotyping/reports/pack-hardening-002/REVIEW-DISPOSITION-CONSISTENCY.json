@@ -1,0 +1,96 @@
+{
+  "mission": "PACK-HARDEN-002",
+  "ready_packets": 9,
+  "rows": [
+    {
+      "packet_id": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242",
+      "crop": "groundnut",
+      "layer_1_algorithmic_packet_verdict": "related_concept",
+      "layer_2_dossier_research_recommendation": "related_concept (confirmed: CO resistance-class labels vs ICRISAT severity % bands)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "related_concept (confirmed: CO resistance-class labels vs ICRISAT severity % bands)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000",
+      "crop": "pigeonpea",
+      "layer_1_algorithmic_packet_verdict": "related_concept",
+      "layer_2_dossier_research_recommendation": "related_concept (downgrade: CO binary DT/NDT vs pack ternary)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "related_concept (downgrade: CO binary DT/NDT vs pack ternary)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "rice-co320__bacterial-blight__CO_320:0000173",
+      "crop": "rice",
+      "layer_1_algorithmic_packet_verdict": "candidate_equivalent_pending_review",
+      "layer_2_dossier_research_recommendation": "candidate_equivalent_pending_review for greenhouse variable CO_320:0000654 only (SES bands identical); field vars excluded",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "candidate_equivalent_pending_review for greenhouse variable CO_320:0000654 only (SES bands identical); field vars excluded",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "rice-co320__drought-recovery__CO_320:0000058",
+      "crop": "rice",
+      "layer_1_algorithmic_packet_verdict": "candidate_equivalent_pending_review",
+      "layer_2_dossier_research_recommendation": "candidate_equivalent_pending_review (strengthened: SES grade table retrieved, bands identical)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "candidate_equivalent_pending_review (strengthened: SES grade table retrieved, bands identical)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "rice-co320__grain-width__CO_320:0000005",
+      "crop": "rice",
+      "layer_1_algorithmic_packet_verdict": "candidate_equivalent_pending_review",
+      "layer_2_dossier_research_recommendation": "candidate_equivalent_pending_review for numeric variable CO_320:0000743 only (variable-level); CO_320:0000744 ordinal explicitly not equivalent",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "candidate_equivalent_pending_review for numeric variable CO_320:0000743 only (variable-level); CO_320:0000744 ordinal explicitly not equivalent",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009",
+      "crop": "sorghum",
+      "layer_1_algorithmic_packet_verdict": "related_concept",
+      "layer_2_dossier_research_recommendation": "related_concept conditional (per-panicle variable only)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "related_concept conditional (per-panicle variable only)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "sorghum-co324__main-stalk-height-at-flowering__CO_324:0000974",
+      "crop": "sorghum",
+      "layer_1_algorithmic_packet_verdict": "related_concept",
+      "layer_2_dossier_research_recommendation": "related_concept (retained)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "related_concept (retained)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "sorghum-co324__panicle-compactness-and-shape-1993__CO_324:0000050",
+      "crop": "sorghum",
+      "layer_1_algorithmic_packet_verdict": "related_concept",
+      "layer_2_dossier_research_recommendation": "related_concept (downgrade from candidate_equivalent_pending_review)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "related_concept (downgrade from candidate_equivalent_pending_review)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    },
+    {
+      "packet_id": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067",
+      "crop": "sorghum",
+      "layer_1_algorithmic_packet_verdict": "candidate_equivalent_pending_review",
+      "layer_2_dossier_research_recommendation": "candidate_equivalent_pending_review (retained, conditional)",
+      "layer_3_packharden002_verification": "verified_consistent \u2014 dossier recommendation is the current reviewer-facing layer; packet algorithmic verdict preserved as historical layer and must not override a dossier downgrade/scope restriction.",
+      "current_proposed_relationship": "candidate_equivalent_pending_review (retained, conditional)",
+      "independently_approved": false,
+      "reviewer_fields_empty": true
+    }
+  ]
+}
