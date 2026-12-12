@@ -54,6 +54,7 @@ PACK_FOR_CROP = {
     "chickpea": ("chickpea", "crops/chickpea/0.1.0"),
     "pigeonpea": ("pigeonpea", "crops/pigeonpea/0.1.0"),
     "cotton": ("cotton", "crops/cotton/0.1.0"),
+    "woody plant": ("woody-plant", "crops/woody-plant/0.1.0"),
     "sainfoin": ("sainfoin", "crops/sainfoin/0.1.0"),
     "sugar kelp": ("sugar-kelp", "crops/sugar-kelp/0.1.0"),
     "sugar beet": ("sugar-beet", "crops/sugar-beet/0.1.0"),

@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 34
+    "with_bijmantra_pack": 35
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -557,7 +557,7 @@
       "variables": 165
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/woody-plant/0.1.0",
       "code": "CO_357",
       "crop_slug": "woody-plant",
       "crops_in_workbook": {

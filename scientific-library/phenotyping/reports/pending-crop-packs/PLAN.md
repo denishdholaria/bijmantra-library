@@ -69,3 +69,7 @@ primary literature (descriptor manuals, DUS guidelines, journal methods), exactl
 ## Explicitly not planned
 - Packs for foxtail/little/kodo/proso/barnyard millets and sesame already exist; their gap is CO-source absence, not pack absence.
 - No pack for CO_328 finger millet ontology (empty upstream) — finger-millet pack already exists from literature.
+
+## Completion status (Wave 3 follow-up)
+
+All 27 pending packs created as minimum-viable 16-record candidate packs (see git log: cowpea a87f2ab, lentil ab8af8b, faba-bean 3dc6182, common-bean e75ab21, barley 5dc26fa, mungbean fd58607, oat 05430e4, bambara-groundnut 7eb5a76, sweetpotato 2f84941, potato 73a06c7, yam 7aed5cc, cassava 2b764ee, banana 25a0cbe, grape 2993ee0, apple 54b75d4, strawberry 328db38, blueberry bea2919, castor 8e4eea6, brachiaria cde029c, quinoa 7579de9, sunflower f897cb0, red-clover 65e578a, coconut cd9d592, sugar-beet 99b19aa, sugar-kelp 3a2817d, sainfoin ff002ac, woody-plant final). Validator: 45 packs PASS. Remaining work is standard-pack expansion (protocols/derivations) and scientist review, not minimum-pack creation.

@@ -116,6 +116,11 @@
       "phase": "pending-packs-batch5b",
       "status": "committed",
       "outcome": "sunflower/red-clover/coconut/sugar-beet/sugar-kelp/sainfoin minimum packs; validator 44 packs; woody CO_357 remaining"
+    },
+    {
+      "phase": "pending-packs-COMPLETE",
+      "status": "committed",
+      "outcome": "all 27 pending packs created (cowpea..woody-plant); 45 packs validate; every CO ontology now pack-linked (38/38 incl hand 321/322/358)"
     }
   ],
   "outcome": {
