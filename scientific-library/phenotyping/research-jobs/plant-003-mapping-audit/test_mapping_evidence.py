@@ -32,7 +32,7 @@ class MappingEvidenceTests(unittest.TestCase):
             self.assertIs(policy[key], False)
 
     def test_deterministic_json_serialization(self):
-        self.assertEqual(self.raw, json.dumps(self.data, indent=2, ensure_ascii=False) + "\\n")
+        self.assertEqual(self.raw, json.dumps(self.data, indent=2, ensure_ascii=False) + "\n")
 
 if __name__ == "__main__":
     unittest.main()
