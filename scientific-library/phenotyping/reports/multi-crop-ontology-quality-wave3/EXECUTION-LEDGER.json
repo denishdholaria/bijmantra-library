@@ -101,6 +101,11 @@
       "phase": "pending-packs-batch3-roots",
       "status": "committed",
       "outcome": "potato/yam/cassava minimum packs; validator 30 packs; cassava harvest-index component caveat + major-drift freeze recorded"
+    },
+    {
+      "phase": "pending-packs-batch4-fruits",
+      "status": "committed",
+      "outcome": "banana/grape/apple/strawberry minimum packs; validator 34 packs"
     }
   ],
   "outcome": {

@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 20
+    "with_bijmantra_pack": 24
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -117,7 +117,7 @@
       "variables": 345
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/banana/0.1.0",
       "code": "CO_325",
       "crop_slug": "banana",
       "crops_in_workbook": {
@@ -537,7 +537,7 @@
       "variables": 328
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/grape/0.1.0",
       "code": "CO_356",
       "crop_slug": "vitis",
       "crops_in_workbook": {
@@ -718,7 +718,7 @@
       "variables": 0
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/apple/0.1.0",
       "code": "CO_370",
       "crop_slug": "apple",
       "crops_in_workbook": {
@@ -758,7 +758,7 @@
       "variables": 178
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/strawberry/0.1.0",
       "code": "CO_372",
       "crop_slug": "strawberry",
       "crops_in_workbook": {
