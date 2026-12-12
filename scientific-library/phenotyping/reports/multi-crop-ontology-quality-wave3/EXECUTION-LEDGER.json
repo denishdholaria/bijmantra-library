@@ -96,6 +96,11 @@
       "phase": "pending-packs-batch1-complete+b3-first",
       "status": "committed",
       "outcome": "bambara-groundnut + sweetpotato minimum packs; validator 27 packs; Batch1 (pulses) complete except common-bean already done -- all 6 pulse packs present"
+    },
+    {
+      "phase": "pending-packs-batch3-roots",
+      "status": "committed",
+      "outcome": "potato/yam/cassava minimum packs; validator 30 packs; cassava harvest-index component caveat + major-drift freeze recorded"
     }
   ],
   "outcome": {

@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 17
+    "with_bijmantra_pack": 20
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -182,7 +182,7 @@
       "variables": 72
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/potato/0.1.0",
       "code": "CO_330",
       "crop_slug": "potato",
       "crops_in_workbook": {
@@ -246,7 +246,7 @@
       "variables": 369
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/cassava/0.1.0",
       "code": "CO_334",
       "crop_slug": "cassava",
       "crops_in_workbook": {
@@ -414,7 +414,7 @@
       "variables": 73
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/yam/0.1.0",
       "code": "CO_343",
       "crop_slug": "yam",
       "crops_in_workbook": {
