@@ -7,6 +7,11 @@
       "phase": "A-baseline-audit",
       "status": "committed",
       "outcome": "45 packs inventoried; 432 new records audited, 0 fails, 98 flagged"
+    },
+    {
+      "phase": "B-source-verification",
+      "status": "committed",
+      "outcome": "28/28 source URLs resolve 200; grape/banana/quinoa URL defects corrected with SHA-verified replacements; strawberry UPOV retained (scanned IPGRI unused)"
     }
   ]
 }

@@ -1,0 +1,288 @@
+{
+  "mission": "PACK-HARDEN-001-batch-B",
+  "checked_at": "2026-12-12",
+  "sources_checked": 28,
+  "resolving": 28,
+  "rows": [
+    {
+      "pack": "cowpea",
+      "source_id": "c3400000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for cowpea genetic resources",
+      "url": "https://hdl.handle.net/10568/73346",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73346",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "cowpea",
+      "source_id": "c3400000-0000-4000-8000-000000000002",
+      "title": "Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability on Cowpea (draft, 2019)",
+      "url": "https://plantauthority.gov.in/sites/default/files/DraftCowpeaDUSguideline11019.pdf",
+      "http_status": "200",
+      "final_url": "https://plantauthority.gov.in/sites/default/files/DraftCowpeaDUSguideline11019.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "lentil",
+      "source_id": "c3390000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for lentil genetic resources",
+      "url": "https://hdl.handle.net/10568/73368",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73368",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "mungbean",
+      "source_id": "c3460000-0000-4000-8000-000000000001",
+      "title": "Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability on Green gram (SG/08/2007)",
+      "url": "https://plantauthority.gov.in/sites/default/files/ggreen-gram.pdf",
+      "http_status": "200",
+      "final_url": "https://plantauthority.gov.in/sites/default/files/ggreen-gram.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "faba-bean",
+      "source_id": "c3650000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for faba bean genetic resources",
+      "url": "https://hdl.handle.net/10568/73351",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73351",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "bambara-groundnut",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "title": "Descriptors for bambara groundnut (Vigna subterranea)",
+      "url": "https://hdl.handle.net/10568/72704",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/72704",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "common-bean",
+      "source_id": "c3350000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for bean genetic resources",
+      "url": "https://hdl.handle.net/10568/73356",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73356",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "barley",
+      "source_id": "c3230000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for barley genetic resources",
+      "url": "https://hdl.handle.net/10568/73338",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73338",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "oat",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Oats TG/20/11",
+      "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg020.pdf",
+      "http_status": "200",
+      "final_url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg020.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "sweetpotato",
+      "source_id": "c3310000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for sweet potato genetic resources",
+      "url": "https://hdl.handle.net/10568/73347",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73347",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "potato",
+      "source_id": "c3300000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for cultivated potato genetic resources",
+      "url": "https://hdl.handle.net/10568/73349",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73349",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "yam",
+      "source_id": "c3430000-0000-4000-8000-000000000001",
+      "title": "Descriptors for Yam (Dioscorea spp.)",
+      "url": "https://hdl.handle.net/10568/72777",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/72777",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "cassava",
+      "source_id": "c3340000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for cassava genetic resources",
+      "url": "https://hdl.handle.net/10568/73327",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73327",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "apple",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Apple TG/14/10",
+      "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg014.pdf",
+      "http_status": "200",
+      "final_url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg014.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "blueberry",
+      "source_id": "c3710000-0000-4000-8000-000000000001",
+      "title": "Blueberry Trait Dictionary (CO_371 TD, upstream tag v1.0)",
+      "url": "https://github.com/Planteome/CO_371-blueberry-traits/blob/v1.0/blueberry_TD.csv",
+      "http_status": "200",
+      "final_url": "https://github.com/Planteome/CO_371-blueberry-traits/blob/v1.0/blueberry_TD.csv",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "strawberry",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Strawberry TG/22/11",
+      "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg022.pdf",
+      "http_status": "200",
+      "final_url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg022.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "banana",
+      "source_id": "c3250000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for banana genetic resources",
+      "url": "https://hdl.handle.net/10568/73350",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73350",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "grape",
+      "source_id": "c3560000-0000-4000-8000-000000000001",
+      "title": "Descriptors for grapevine (Vitis spp.)",
+      "url": "https://hdl.handle.net/10568/72784",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/72784",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "brachiaria",
+      "source_id": "c3450000-0000-4000-8000-000000000001",
+      "title": "Brachiaria Trait Dictionary (CO_345 TD, upstream tag v1.0)",
+      "url": "https://github.com/Planteome/CO_345-brachiaria-traits/blob/v1.0/brachiaria_TD.csv",
+      "http_status": "200",
+      "final_url": "https://github.com/Planteome/CO_345-brachiaria-traits/blob/v1.0/brachiaria_TD.csv",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "sainfoin",
+      "source_id": "c3690000-0000-4000-8000-000000000001",
+      "title": "Sainfoin Trait Dictionary (CO_369 TD v1.2, recovered snapshot)",
+      "url": "https://github.com/Planteome/CO_369-sainfoin-traits/blob/v1.2/CO_369_trait_dictionary.csv",
+      "http_status": "200",
+      "final_url": "https://github.com/Planteome/CO_369-sainfoin-traits/blob/v1.2/CO_369_trait_dictionary.csv",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "castor",
+      "source_id": "c3470000-0000-4000-8000-000000000001",
+      "title": "Castor bean Trait Dictionary (CO_347 TD, upstream tag v1.0)",
+      "url": "https://github.com/Planteome/CO_347-castorbean-traits/blob/v1.0/castorbean_TD.csv",
+      "http_status": "200",
+      "final_url": "https://github.com/Planteome/CO_347-castorbean-traits/blob/v1.0/castorbean_TD.csv",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "sunflower",
+      "source_id": "c3590000-0000-4000-8000-000000000001",
+      "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Sunflower TG/81/7",
+      "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg081.pdf",
+      "http_status": "200",
+      "final_url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg081.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "sugar-beet",
+      "source_id": "c3330000-0000-4000-8000-000000000001",
+      "title": "Protocol for tests on distinctness, uniformity and stability — Sugarbeet components (CPVO-TP/Sugarbeet/1 Partial Rev.)",
+      "url": "https://cpvo.europa.eu/sites/default/files/documents/beta_vulgaris_sugarbeet_1.2_0.pdf",
+      "http_status": "200",
+      "final_url": "https://cpvo.europa.eu/sites/default/files/documents/beta_vulgaris_sugarbeet_1.2_0.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "sugar-kelp",
+      "source_id": "c3600000-0000-4000-8000-000000000001",
+      "title": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD)",
+      "url": "https://github.com/Planteome/CO_360-sugar-kelp-traits/blob/main/sugar-kelp_TD.csv",
+      "http_status": "200",
+      "final_url": "https://github.com/Planteome/CO_360-sugar-kelp-traits/blob/main/sugar-kelp_TD.csv",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "quinoa",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "title": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives",
+      "url": "https://hdl.handle.net/10568/69165",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/69165",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "red-clover",
+      "source_id": "c3740000-0000-4000-8000-000000000001",
+      "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Red Clover TG/5/8",
+      "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg005.pdf",
+      "http_status": "200",
+      "final_url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg005.pdf",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "coconut",
+      "source_id": "c3260000-0000-4000-8000-000000000001",
+      "title": "Key access and utilization descriptors for coconut genetic resources",
+      "url": "https://hdl.handle.net/10568/73212",
+      "http_status": "200",
+      "final_url": "https://cgspace.cgiar.org/handle/10568/73212",
+      "resolves": true,
+      "licence_status": "unverified"
+    },
+    {
+      "pack": "woody-plant",
+      "source_id": "c3570000-0000-4000-8000-000000000001",
+      "title": "Woody Plant Ontology workbook (CO_357, supplied export)",
+      "url": "https://cropontology.org/ontology/CO_357",
+      "http_status": "200",
+      "final_url": "https://cropontology.org/ontology/CO_357",
+      "resolves": true,
+      "licence_status": "unverified"
+    }
+  ]
+}

@@ -2,12 +2,12 @@
   "id": "c3560000-0000-4000-8000-000000000001",
   "title": "Descriptors for grapevine (Vitis spp.)",
   "publisher": "International Plant Genetic Resources Institute (IPGRI)",
-  "url": "https://cgspace.cgiar.org/items/-/grapevine-descriptors",
+  "url": "https://hdl.handle.net/10568/72784",
   "source_type": "institutional-manual",
   "accessed_date": "2026-12-12",
   "evidence_locator": "Descriptors 6.2.2, 6.2.3, 6.2.5, 6.2.4, Characterization section (printed pp.34-36). PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a (retrieved 2026-12-12).",
   "licence_status": "unverified",
   "redistribution_allowed": false,
   "release": "1997",
-  "notes": "Access depth: full_original read directly. Paraphrases only; no tables reproduced."
+  "notes": "Access depth: full_original read directly (PDF sha256 9015771b… verified identical to CGSPACE item 10568/72784 bitstream 23d2764b, Wave 4 Batch B). URL corrected from placeholder slug; original reference retained in git history. Paraphrases only; no tables reproduced."
 }
