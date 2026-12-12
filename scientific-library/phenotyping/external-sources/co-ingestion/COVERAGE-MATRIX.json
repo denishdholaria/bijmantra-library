@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 8
+    "with_bijmantra_pack": 9
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -370,7 +370,7 @@
       "variables": 68
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/cowpea/0.1.0",
       "code": "CO_340",
       "crop_slug": "cowpea",
       "crops_in_workbook": {

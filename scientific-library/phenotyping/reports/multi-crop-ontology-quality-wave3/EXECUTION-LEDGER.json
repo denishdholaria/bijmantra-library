@@ -81,6 +81,11 @@
       "phase": "followup-coverage-gaps",
       "status": "committed",
       "outcome": "CO_328 code exists but OWL empty/no repo -- not ingestible; foxtail/little/kodo/proso/barnyard/sesame have no CO code"
+    },
+    {
+      "phase": "pending-packs-batch1-cowpea",
+      "status": "committed",
+      "outcome": "16-record candidate pack crops/cowpea/0.1.0 from Bioversity key descriptors 2010 (read directly) + India DUS corroboration; validator 19 packs PASS; matrix with_bijmantra_pack 8->9"
     }
   ],
   "outcome": {
@@ -89,6 +94,7 @@
     "packets": 48,
     "candidate_equiv_pending": 5,
     "approved": 0,
-    "ready_for_reviewer": 9
+    "ready_for_reviewer": 9,
+    "cowpea_pack": "a87f2ab"
   }
 }
