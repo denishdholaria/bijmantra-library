@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "forage-dry-matter-pct-td-method",
+  "label": "Forage dry matter percentage (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Compute dry-matter % from fresh and dry subsample masses per TD dependent variables (trait Forage dry matter).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sainfoin)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_369 TD v1.2 trait Forage dry matter / variable CO_369:0000012",
+    "source_release": "v1.2"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "forage biomass"
+  },
+  "details": {
+    "procedure": "Compute DM% = dry mass / fresh mass × 100 for the sample.",
+    "sampling_unit": "forage sample",
+    "assumptions": [
+      "Derived ratio -- numerator/denominator masses must be retained."
+    ]
+  }
+}

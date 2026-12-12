@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "canopy-height-td-variable",
+  "label": "Canopy height (sainfoin, CO_369 TD v1.2) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Canopy height (sainfoin, CO_369 TD v1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sainfoin)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_369 TD v1.2 trait Canopy height / variable CO_369:0000001",
+    "source_release": "v1.2"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "canopy/whole plant"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3690001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3690001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3690001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

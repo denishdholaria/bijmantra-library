@@ -1,0 +1,13 @@
+{
+  "id": "c3690000-0000-4000-8000-000000000001",
+  "title": "Sainfoin Trait Dictionary (CO_369 TD v1.2, recovered snapshot)",
+  "publisher": "Planteome/CO_369-sainfoin-traits tag v1.2 (commit 67c476d9157a639f5d04c8033643f0b8971963e6)",
+  "url": "https://github.com/Planteome/CO_369-sainfoin-traits/blob/v1.2/CO_369_trait_dictionary.csv",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Trait/method/scale rows for Canopy height, Leaflet length, Forage dry matter, Seed yield (TD sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a (retrieved 2026-12-12).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "v1.2 (2025-05-29)",
+  "notes": "Access depth: full_original read directly. Paraphrases only; no tables reproduced."
+}

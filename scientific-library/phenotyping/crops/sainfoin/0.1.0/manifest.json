@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-sainfoin-wave3",
+  "version": "0.1.0",
+  "crop": "Sainfoin",
+  "taxon_scientific_name": "Onobrychis viciifolia Scop.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Sainfoin)",
+  "record_files": [
+    "records/01-canopy-height-td-trait.json",
+    "records/02-canopy-height-td-method.json",
+    "records/03-canopy-height-td-scale.json",
+    "records/04-canopy-height-td-variable.json",
+    "records/05-leaflet-length-td-trait.json",
+    "records/06-leaflet-length-td-method.json",
+    "records/07-leaflet-length-td-scale.json",
+    "records/08-leaflet-length-td-variable.json",
+    "records/09-forage-dry-matter-pct-td-trait.json",
+    "records/10-forage-dry-matter-pct-td-method.json",
+    "records/11-forage-dry-matter-pct-td-scale.json",
+    "records/12-forage-dry-matter-pct-td-variable.json",
+    "records/13-seed-yield-per-area-td-trait.json",
+    "records/14-seed-yield-per-area-td-method.json",
+    "records/15-seed-yield-per-area-td-scale.json",
+    "records/16-seed-yield-per-area-td-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

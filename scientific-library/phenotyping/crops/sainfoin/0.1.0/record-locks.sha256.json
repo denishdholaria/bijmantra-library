@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-canopy-height-td-trait.json": "1aecfc26837faafd34a7154da9047b60d68f19e030b82f7725bab32d1cb855b0",
+    "records/02-canopy-height-td-method.json": "6dfb6fdeaea9d23c5ce9c376bbd5e6d9e5787e8d799eb55c073e1ffa9abbe36f",
+    "records/03-canopy-height-td-scale.json": "6a96498a27c754a6092a12cc1850083cbf3d83f05ee9153740027c145ff8c42f",
+    "records/04-canopy-height-td-variable.json": "e58b0b14dd6b7dd4e0e6dfe5d9cbb8d5b1813e4f002507d3a872d0a5afc75750",
+    "records/05-leaflet-length-td-trait.json": "972446a84339923cff9a49b7da971feb0fa8328844e8f5dc6e9d2596c44fe538",
+    "records/06-leaflet-length-td-method.json": "a7d0cf8406d3f0822967fcdba91644001dc7e59cae1a7aa72a7cfbc6d7c3d222",
+    "records/07-leaflet-length-td-scale.json": "60d250994131e9ceb708cc29253d5c0642bd504a93f1faeea552bd4ef4fd8094",
+    "records/08-leaflet-length-td-variable.json": "d72806877a4f7038cd0c8b04a3f5ba69583ef207073b87d0fc9ae0b25b1fadef",
+    "records/09-forage-dry-matter-pct-td-trait.json": "dc4e55d0e42e55331132de8862dd444da6390dc1281ce28d4108a5d8e4f97f66",
+    "records/10-forage-dry-matter-pct-td-method.json": "5571599134d3385516a7735901fcc97e70e0d77c24ed89d1a28f853a7edfe567",
+    "records/11-forage-dry-matter-pct-td-scale.json": "43b5183d0b7ea39b756ed1cc9b2c1cca451c1a07805a06052564368696b9ee78",
+    "records/12-forage-dry-matter-pct-td-variable.json": "b601f875c9a7edc5556a8198886f7e0968b8cc403f1899eed3d6a39049e46aa6",
+    "records/13-seed-yield-per-area-td-trait.json": "ea4817378131035584a8eab2d5cd04be0d95594f49a7d155d72e048758eb29a9",
+    "records/14-seed-yield-per-area-td-method.json": "d07f653e3cb906127063f28bb688ee04d1cc586c2c06e93366b9b2cbd55615cd",
+    "records/15-seed-yield-per-area-td-scale.json": "42db3f42abb27ccc3b58f51a02ae28a8e7d04b2e8bb50688f2bf09e85d25807e",
+    "records/16-seed-yield-per-area-td-variable.json": "a92f6e4a256b5bc57f29037fb4a78c2ffb0f1f6653b7748e50f6be1b40766a33"
+  }
+}

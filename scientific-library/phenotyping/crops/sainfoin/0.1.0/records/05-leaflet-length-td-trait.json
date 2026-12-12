@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "leaflet-length-td-trait",
+  "label": "Leaflet length (sainfoin, CO_369 TD v1.2)",
+  "definition": "Leaflet length from proximal to distal margin; measure 5 leaflets per compound leaf (2 from either side...) and average (trait Leaflet length, variable CO_369:0000023, mm).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sainfoin)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_369 TD v1.2 trait Leaflet length / variable CO_369:0000023",
+    "source_release": "v1.2"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
