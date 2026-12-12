@@ -1,6 +1,6 @@
 # Repository coordination — mandatory preflight
 
-This file applies to **all agents, research missions, and contributors** working in `bijmantra-library`. Read it before planning, creating, or modifying a mission. Its purpose is to prevent mission-number clashes, parallel-branch interference, and accidental promotion of scientific candidates to approved standards.
+This file applies to **all agents, research missions, and contributors** working in `bijmantra-library`. Read it before planning, creating, or modifying a mission. Its purpose is to prevent mission-number clashes, parallel-branch interference, and accidental promotion of scientific candidates to approved standards. Prioritize code correctness and clarity. Speed and efficiency are secondary priorities unless otherwise specified.
 
 ## Required preflight — before every mission
 
