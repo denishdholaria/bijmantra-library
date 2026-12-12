@@ -86,6 +86,11 @@
       "phase": "pending-packs-batch1-cowpea",
       "status": "committed",
       "outcome": "16-record candidate pack crops/cowpea/0.1.0 from Bioversity key descriptors 2010 (read directly) + India DUS corroboration; validator 19 packs PASS; matrix with_bijmantra_pack 8->9"
+    },
+    {
+      "phase": "pending-packs-batch1-rest+batch2",
+      "status": "committed",
+      "outcome": "lentil/faba/common-bean/barley/mungbean/oat minimum packs (16 rec each); validator 25 packs; matrix mappings updated"
     }
   ],
   "outcome": {

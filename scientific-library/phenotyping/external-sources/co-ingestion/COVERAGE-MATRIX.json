@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 9
+    "with_bijmantra_pack": 15
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -73,7 +73,7 @@
       "variables": 368
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/barley/0.1.0",
       "code": "CO_323",
       "crop_slug": "barley",
       "crops_in_workbook": {
@@ -266,7 +266,7 @@
       "variables": 379
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/common-bean/0.1.0",
       "code": "CO_335",
       "crop_slug": "common-bean",
       "crops_in_workbook": {
@@ -349,7 +349,7 @@
       "variables": 89
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/lentil/0.1.0",
       "code": "CO_339",
       "crop_slug": "lentil",
       "crops_in_workbook": {
@@ -455,7 +455,7 @@
       "variables": 82
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/mungbean/0.1.0",
       "code": "CO_346",
       "crop_slug": "mungbean",
       "crops_in_workbook": {
@@ -517,7 +517,7 @@
       "variables": 151
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/oat/0.1.0",
       "code": "CO_350",
       "crop_slug": "oat",
       "crops_in_workbook": {
@@ -642,7 +642,7 @@
       "variables": 81
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/faba-bean/0.1.0",
       "code": "CO_365",
       "crop_slug": "faba-bean",
       "crops_in_workbook": {
