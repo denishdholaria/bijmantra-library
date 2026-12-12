@@ -21,3 +21,7 @@ CO method CO_320:0000404: estimate % plants recovering 10 days after soaking end
 ## Decision
 - Decision: ______ (empty)
 - Reviewer: ______ (empty)
+
+## Retrieval annex (Wave 3 follow-up, primary source inspected)
+IRRI SES 5th ed. (PDF sha256 1c5889a7…82002) printed p.37, Recovery (DRR): scores taken 10 days after soaking rain/watering, prior stress degree indicated; scale (plants recovered) 1=90-100%, 3=70-89%, 5=40-69%, 7=20-39%, 9=0-19%. CO scale CO_320:0000405 categories are **identical bands and direction**, and CO method CO_320:0000404 specifies the same 10-day timing and prior-stress indication.
+**Updated research recommendation:** candidate_equivalent_pending_review (strengthened; grade-table blocker resolved). Remaining reviewer items: confirm exposed-population denominator and drought-imposition protocol comparability. Not approved.

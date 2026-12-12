@@ -56,6 +56,11 @@
       "phase": "J-final-validation-handoff",
       "status": "committed",
       "outcome": "all suites green; CI green; approved=0"
+    },
+    {
+      "phase": "followup-grade-tables",
+      "status": "committed",
+      "outcome": "SES p37 drought-recovery + p21 bacterial-blight bands identical to CO scales; ICRISAT Table4 vs CO resistance classes differ -- received annexes on 3 dossiers"
     }
   ],
   "outcome": {

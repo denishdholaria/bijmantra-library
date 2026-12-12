@@ -24,3 +24,7 @@ Pack = greenhouse ordinal SES 1-9. CO greenhouse var estimates % leaf area disea
 ## Decision
 - Decision: ______ (empty)
 - Reviewer: ______ (empty)
+
+## Retrieval annex (Wave 3 follow-up, primary source inspected)
+IRRI SES 5th ed. printed p.21: greenhouse scale (% leaf area diseased) 1=no disease, 2=<1%, 3=1-3%, 4=4-5%, 5=11-15%, 6=16-25%, 7=26-50%, 8=51-75%, 9=76-100%; field scale 1/3/5/7/9 with bands 1-5/6-12/13-25/26-50/51-100%. CO greenhouse scale CO_320:0000349 categories match the SES greenhouse table **exactly**; CO field scales match SES field bands. Pack variable is the greenhouse SES measurement.
+**Updated research recommendation:** candidate_equivalent_pending_review for greenhouse variable CO_320:0000654 only (upgraded from related/conditional); field vars CO_320:0000655-57 remain different contexts. Not approved.

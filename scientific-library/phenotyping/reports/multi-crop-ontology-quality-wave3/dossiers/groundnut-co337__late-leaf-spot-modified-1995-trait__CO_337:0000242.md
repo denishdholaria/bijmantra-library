@@ -21,3 +21,7 @@ Both 1-9 ordinal estimation on foliage. But CO categories are resistance-worded 
 ## Decision
 - Decision: ______ (empty)
 - Reviewer: ______ (empty)
+
+## Retrieval annex (Wave 3 follow-up, primary source inspected)
+ICRISAT Bulletin 47 (1995; PDF sha256 7abf0719…e8fb) Table 4 (printed p.9): modified 9-point LLS scale = symptom/defoliation descriptions with % leaf-area bands (2=1-5% ... 9=81-100%), assessed mainly on leaf-area damage incl. defoliation, at R6 and R8 (p.7). CO scale CO_337:0000241 categories are instead **resistance-class labels** (1=immune ... 9=very highly susceptible dead) with no % bands.
+**Updated research recommendation:** related_concept confirmed (unchanged) -- same 1-9 range, different category semantics. Equivalence would require a reviewed grade-mapping, which does not exist. Not approved.

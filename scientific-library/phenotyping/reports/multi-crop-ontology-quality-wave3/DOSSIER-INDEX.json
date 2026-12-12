@@ -8,7 +8,7 @@
     {
       "packet_id": "rice-co320__drought-recovery__CO_320:0000058",
       "dossier": "rice-co320__drought-recovery__CO_320:0000058.md",
-      "recommendation": "candidate_equivalent_pending_review (retained, conditional)"
+      "recommendation": "candidate_equivalent_pending_review (strengthened: SES grade table retrieved, bands identical)"
     },
     {
       "packet_id": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067",
@@ -28,12 +28,12 @@
     {
       "packet_id": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242",
       "dossier": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242.md",
-      "recommendation": "related_concept (retained)"
+      "recommendation": "related_concept (confirmed: CO resistance-class labels vs ICRISAT severity % bands)"
     },
     {
       "packet_id": "rice-co320__bacterial-blight__CO_320:0000173",
       "dossier": "rice-co320__bacterial-blight__CO_320:0000173.md",
-      "recommendation": "related_concept with context split (greenhouse CO_320:0000654 is the only plausible counterpart; field race-specific variables are different contexts)"
+      "recommendation": "candidate_equivalent_pending_review for greenhouse variable CO_320:0000654 only (SES bands identical); field vars excluded"
     },
     {
       "packet_id": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009",
