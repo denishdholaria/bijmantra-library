@@ -1,0 +1,1650 @@
+{
+  "mission": "wave3-batch-D",
+  "pairs": 48,
+  "quarantined_without_any_safeguard_signal": [
+    "groundnut-co337__plant-spread-1992-trait__CO_337:0000601",
+    "sorghum-co324__sweet-stalk-soluble-solids__CO_324:0000063",
+    "soybean-co336__stem-determination-1984-trait__CO_336:0000204"
+  ],
+  "candidate_equiv_safeguard_vetoes": [],
+  "rows": [
+    {
+      "packet_id": "brassica-co348__flowering-time-band-juncea-trait__CO_348:2000007",
+      "local_trait": {
+        "label": "Flowering time band, B. juncea (PPV&FRA char.8)",
+        "local_code": "flowering-time-band-juncea-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_348:2000007",
+        "trait_name": "Beginning of flowering time (BBCH 61)",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_348:1000008"
+        ]
+      },
+      "verdict_before_wave3": "taxonomic_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "brassica-co348__maturity-period-band-juncea-trait__CO_348:2000013",
+      "local_trait": {
+        "label": "Maturity period band, B. juncea (PPV&FRA char.21)",
+        "local_code": "maturity-period-band-juncea-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_348:2000013",
+        "trait_name": "Beginning of pod maturity time (BBCH 81)",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_348:1000014"
+        ]
+      },
+      "verdict_before_wave3": "taxonomic_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "chickpea-co338__co-variety-group-trait__CO_338:0000053",
+      "local_trait": {
+        "label": "Chickpea variety group (Crop Ontology)",
+        "local_code": "co-variety-group-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_338:0000053",
+        "trait_name": "Variety group",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_338:0000290"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "chickpea-co338__dus07-flowering-threshold-trait__CO_338:0000043",
+      "local_trait": {
+        "label": "Time to 50% flowering (2007 Indian DUS)",
+        "local_code": "dus07-flowering-threshold-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_338:0000043",
+        "trait_name": "Days to 50% flowering",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_338:0000279"
+        ]
+      },
+      "verdict_before_wave3": "scale_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "groundnut-co337__hundred-seed-mass-1992-trait__CO_337:0000010",
+      "local_trait": {
+        "label": "Mass of 100 mature groundnut seeds (trait)",
+        "local_code": "hundred-seed-mass-1992-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_337:0000010",
+        "trait_name": "Seed sound mature proportion",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_337:0000583"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Mass in grams per 100 kernels is not the percentage of sound mature seeds.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "mass_vs_proportion",
+            "veto": true,
+            "detail": "pack measurand is a mass; CO trait is a proportion/percentage"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242",
+      "local_trait": {
+        "label": "Late leaf spot modified ordinal disease severity (trait)",
+        "local_code": "late-leaf-spot-modified-1995-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_337:0000242",
+        "trait_name": "Late leaf spot severity",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_337:0000540"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "related_concept (retained)",
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "groundnut-co337__main-stem-height-1992-trait__CO_337:0000603",
+      "local_trait": {
+        "label": "Main-stem height at descriptor window (trait)",
+        "local_code": "main-stem-height-1992-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_337:0000603",
+        "trait_name": "Main stem",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_337:0000680",
+          "CO_337:0000683"
+        ]
+      },
+      "verdict_before_wave3": "scale_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "groundnut-co337__plant-spread-1992-trait__CO_337:0000601",
+      "local_trait": {
+        "label": "Groundnut lateral plant spread (trait)",
+        "local_code": "plant-spread-1992-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_337:0000601",
+        "trait_name": "Groundnut bruchid",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_337:0000633",
+          "CO_337:0000638",
+          "CO_337:0000635"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Plant lateral spread is a spatial morphology measure, not bruchid insect damage.",
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 4,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "groundnut-co337__whole-structure-peg-to-pod-2013-trait__CO_337:0000004",
+      "local_trait": {
+        "label": "At-harvest whole-structure peg to pod fraction (trait)",
+        "local_code": "whole-structure-peg-to-pod-2013-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_337:0000004",
+        "trait_name": "Harvest time",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_337:0000530",
+          "CO_337:0000647"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Peg-to-pod progression/proportion is not harvest date or harvest time.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__downy-mildew-incidence__CO_327:0000039",
+      "local_trait": {
+        "label": "Downy mildew incidence under defined challenge",
+        "local_code": "downy-mildew-incidence",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000039",
+        "trait_name": "Downy mildew infected plant number",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000160"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": [
+          "pack method procedure absent"
+        ]
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__first-stigma-emergence__CO_327:0000003",
+      "local_trait": {
+        "label": "First visible stigma emergence",
+        "local_code": "first-stigma-emergence",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000003",
+        "trait_name": "Date of emergence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000148"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "First stigma emergence marks a reproductive event, not seedling emergence.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "date_output_vs_nondate_pack",
+            "veto": true,
+            "detail": "CO scale class is Date; pack scale is not a date"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": [
+          "pack method procedure absent"
+        ]
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__grain-yield-per-area__CO_327:0000229",
+      "local_trait": {
+        "label": "Harvested grain mass per net unit area",
+        "local_code": "grain-yield-per-area",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000229",
+        "trait_name": "Grain Yield (Qualitative)",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000228"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": [
+          "CO trait description blank",
+          "pack method procedure absent"
+        ]
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__infector-row-downy-mildew-response__CO_327:0000039",
+      "local_trait": {
+        "label": "Infector-row screened downy mildew response",
+        "local_code": "infector-row-downy-mildew-response",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000039",
+        "trait_name": "Downy mildew infected plant number",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000160"
+        ]
+      },
+      "verdict_before_wave3": "insufficient_evidence",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": [
+          "pack method procedure absent"
+        ]
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__panicle-harvest-index__CO_327:0000018",
+      "local_trait": {
+        "label": "Panicle harvest index under drought",
+        "local_code": "panicle-harvest-index",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000018",
+        "trait_name": "Date of harvest",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000153"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Panicle harvest index is a biological ratio; harvest date is a calendar milestone.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "date_output_vs_nondate_pack",
+            "veto": true,
+            "detail": "CO scale class is Date; pack scale is not a date"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__seedling-vigour-18-days__CO_327:0000003",
+      "local_trait": {
+        "label": "Early seedling vigour at 18 days after emergence",
+        "local_code": "seedling-vigour-18-days",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000003",
+        "trait_name": "Date of emergence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000148"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Seedling vigour measured at a stated age is not the calendar date of seedling emergence.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "date_output_vs_nondate_pack",
+            "veto": true,
+            "detail": "CO scale class is Date; pack scale is not a date"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pearl-millet-co327__spike-density-at-maturity__CO_327:0000015",
+      "local_trait": {
+        "label": "Visual spike density at maturity",
+        "local_code": "spike-density-at-maturity",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_327:0000015",
+        "trait_name": "Date of physiological maturity",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_327:0000152"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Spike density is a morphological characteristic; physiological maturity date is a timing event.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "date_output_vs_nondate_pack",
+            "veto": true,
+            "detail": "CO scale class is Date; pack scale is not a date"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pigeonpea-co341__dus07-half-flowering-trait__CO_341:0000045",
+      "local_trait": {
+        "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+        "local_code": "dus07-half-flowering-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_341:0000045",
+        "trait_name": "Visual selection scores at flowering stage",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000246"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000",
+      "local_trait": {
+        "label": "Flowering pattern (trait)",
+        "local_code": "flowering-pattern-1993-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_341:0000000",
+        "trait_name": "Flowering pattern",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000254"
+        ]
+      },
+      "verdict_before_wave3": "candidate_equivalent_pending_review",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "related_concept (downgrade: CO binary DT/NDT vs pack ternary)",
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pigeonpea-co341__half-flowering-days-1993-trait__CO_341:0000045",
+      "local_trait": {
+        "label": "Days to 50 percent flowering (trait)",
+        "local_code": "half-flowering-days-1993-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_341:0000045",
+        "trait_name": "Visual selection scores at flowering stage",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000246"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Elapsed days to 50% flowering are not ordinal visual selection scores taken at flowering.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "pigeonpea-co341__maturity-75-days-1993-trait__CO_341:0000051",
+      "local_trait": {
+        "label": "Days to 75 percent maturity (trait)",
+        "local_code": "maturity-75-days-1993-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_341:0000051",
+        "trait_name": "Visual selection scores at maturity stage",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_341:0000244"
+        ]
+      },
+      "verdict_before_wave3": "scale_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__bacterial-blight__CO_320:0000173",
+      "local_trait": {
+        "label": "Bacterial blight leaf damage",
+        "local_code": "bacterial-blight",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000173",
+        "trait_name": "Bacterial blight damage",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_320:0000654",
+          "CO_320:0000655",
+          "CO_320:0000656"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "related_concept with context split (greenhouse CO_320:0000654 is the only plausible counterpart; field race-specific variables are different contexts)",
+      "evidence_completeness": {
+        "co_variable_count": 4,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__brown-kernel-length__CO_320:0000111",
+      "local_trait": {
+        "label": "Brown rice kernel length",
+        "local_code": "brown-kernel-length",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000111",
+        "trait_name": "Brown rice protein content",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0000669"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Brown kernel length is a physical dimension; brown-rice protein content is a biochemical fraction.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack ordinal vs CO numerical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__chalkiness__CO_320:0001125",
+      "local_trait": {
+        "label": "Milled rice chalkiness",
+        "local_code": "chalkiness",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0001125",
+        "trait_name": "Head milled rice rate",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0001512"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Chalkiness is not the head-milled-rice recovery rate; both concern grain quality but measure different characteristics.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack ordinal vs CO numerical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__culm-strength__CO_320:0000084",
+      "local_trait": {
+        "label": "Culm mechanical strength",
+        "local_code": "culm-strength",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000084",
+        "trait_name": "Culm strength",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_320:0000708",
+          "CO_320:0000709"
+        ]
+      },
+      "verdict_before_wave3": "insufficient_evidence",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__drought-injury__CO_320:0000060",
+      "local_trait": {
+        "label": "Drought injury",
+        "local_code": "drought-injury",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000060",
+        "trait_name": "Drought injury",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_320:0000712",
+          "CO_320:0000713",
+          "CO_320:0000714"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 4,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__drought-recovery__CO_320:0000058",
+      "local_trait": {
+        "label": "Recovery after drought",
+        "local_code": "drought-recovery",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000058",
+        "trait_name": "Drought recovery",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0000715"
+        ]
+      },
+      "verdict_before_wave3": "candidate_equivalent_pending_review",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "candidate_equivalent_pending_review (retained, conditional)",
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__grain-length__CO_320:0000004",
+      "local_trait": {
+        "label": "Intact paddy grain length",
+        "local_code": "grain-length",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000004",
+        "trait_name": "Grain length",
+        "variable_id_count": 4,
+        "variable_ids_sample": [
+          "CO_320:0000736",
+          "CO_320:0000737",
+          "CO_320:0000738"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 4,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__grain-weight__CO_320:0000100",
+      "local_trait": {
+        "label": "One hundred grain mass",
+        "local_code": "grain-weight",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000100",
+        "trait_name": "Grain weight",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000740",
+          "CO_320:0000741",
+          "CO_320:0000742"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 3,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__grain-width__CO_320:0000005",
+      "local_trait": {
+        "label": "Intact paddy grain width",
+        "local_code": "grain-width",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000005",
+        "trait_name": "Grain width",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000743",
+          "CO_320:0000744",
+          "CO_320:0001507"
+        ]
+      },
+      "verdict_before_wave3": "candidate_equivalent_pending_review",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "candidate_equivalent_pending_review for numeric variable CO_320:0000743 only (variable-level); CO_320:0000744 ordinal explicitly not equivalent",
+      "evidence_completeness": {
+        "co_variable_count": 3,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__grain-yield__CO_320:0000073",
+      "local_trait": {
+        "label": "Paddy grain yield",
+        "local_code": "grain-yield",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000073",
+        "trait_name": "Grain yield",
+        "variable_id_count": 6,
+        "variable_ids_sample": [
+          "CO_320:0000745",
+          "CO_320:0000746",
+          "CO_320:0001457"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 6,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__heat-injury__CO_320:0000090",
+      "local_trait": {
+        "label": "Heat-linked spikelet fertility injury",
+        "local_code": "heat-injury",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000090",
+        "trait_name": "Spikelet fertility",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000863",
+          "CO_320:0000864",
+          "CO_320:0000865"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 3,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__leaf-blast__CO_320:0000176",
+      "local_trait": {
+        "label": "Rice leaf blast injury",
+        "local_code": "leaf-blast",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000176",
+        "trait_name": "Leaf blast damage",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0001007",
+          "CO_320:0001008",
+          "CO_320:0001009"
+        ]
+      },
+      "verdict_before_wave3": "scale_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 3,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__leaf-senescence__CO_320:0000085",
+      "local_trait": {
+        "label": "Leaf senescence at harvest",
+        "local_code": "leaf-senescence",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000085",
+        "trait_name": "Leaf senescence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_320:0001014"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__spikelet-fertility__CO_320:0000090",
+      "local_trait": {
+        "label": "Spikelet fertility",
+        "local_code": "spikelet-fertility",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000090",
+        "trait_name": "Spikelet fertility",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_320:0000863",
+          "CO_320:0000864",
+          "CO_320:0000865"
+        ]
+      },
+      "verdict_before_wave3": "scale_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 3,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "rice-co320__submergence-survival__CO_320:0000067",
+      "local_trait": {
+        "label": "Submergence survival response",
+        "local_code": "submergence-survival",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_320:0000067",
+        "trait_name": "Submergence tolerance",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_320:0000881",
+          "CO_320:0000882"
+        ]
+      },
+      "verdict_before_wave3": "insufficient_evidence",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__days-to-fifty-percent-flowering__CO_324:0000027",
+      "local_trait": {
+        "label": "Days from emergence to 50% flowering",
+        "local_code": "days-to-fifty-percent-flowering",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000027",
+        "trait_name": "Flowering time",
+        "variable_id_count": 3,
+        "variable_ids_sample": [
+          "CO_324:0000635",
+          "CO_324:0000636",
+          "CO_324:0000638"
+        ]
+      },
+      "verdict_before_wave3": "scale_mismatch",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "date_output_vs_nondate_pack",
+            "veto": true,
+            "detail": "CO scale class is Date; pack scale is not a date"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 3,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__grain-mould-visual-symptoms__CO_324:0000106",
+      "local_trait": {
+        "label": "Grain mould visual symptom severity",
+        "local_code": "grain-mould-visual-symptoms",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000106",
+        "trait_name": "Grain anthracnose severity",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000572"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Grain mould symptoms and grain anthracnose severity are distinct pathological endpoints.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "different_disease",
+            "veto": true,
+            "detail": "pack disease tokens ['mould'] vs CO ['anthracnose']"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": [
+          "pack method procedure absent"
+        ]
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009",
+      "local_trait": {
+        "label": "Grains per panicle",
+        "local_code": "grain-number-per-panicle-five",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000009",
+        "trait_name": "Grain number per panicle",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_324:0000413",
+          "CO_324:0000414"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "related_concept conditional (per-panicle variable only)",
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__grain-yield-per-plant-ten-2021__CO_324:0000006",
+      "local_trait": {
+        "label": "Grain mass per plant (2021 study)",
+        "local_code": "grain-yield-per-plant-ten-2021",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000006",
+        "trait_name": "Grain dry matter basis yield",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_324:0000399",
+          "CO_324:0000400"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__hundred-seed-mass-twelve-percent__CO_324:0000405",
+      "local_trait": {
+        "label": "100-seed mass at 12% moisture",
+        "local_code": "hundred-seed-mass-twelve-percent",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000405",
+        "trait_name": "Grain moisture content",
+        "variable_id_count": 2,
+        "variable_ids_sample": [
+          "CO_324:0000408",
+          "CO_324:0000412"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Mass of 100 seeds adjusted to stated moisture is not the grain moisture percentage.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "mass_unit_vs_percent_scale",
+            "veto": true,
+            "detail": "pack unit 'g per 100 grains at 12% moisture' is a mass; CO scale is a percentage"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 2,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__main-stalk-height-at-flowering__CO_324:0000974",
+      "local_trait": {
+        "label": "Main-stalk height at 50% flowering",
+        "local_code": "main-stalk-height-at-flowering",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000974",
+        "trait_name": "Main shoot stem height based on the position of the base of the panicle",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000976"
+        ]
+      },
+      "verdict_before_wave3": "related_concept",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "related_concept (retained)",
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__panicle-compactness-and-shape-1993__CO_324:0000050",
+      "local_trait": {
+        "label": "Inflorescence compactness and shape",
+        "local_code": "panicle-compactness-and-shape-1993",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000050",
+        "trait_name": "Panicle compactness and shape",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000614"
+        ]
+      },
+      "verdict_before_wave3": "candidate_equivalent_pending_review",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "related_concept (downgrade from candidate_equivalent_pending_review)",
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067",
+      "local_trait": {
+        "label": "Shoot fly deadheart incidence at 28 days",
+        "local_code": "shootfly-deadheart-incidence-28dae",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000067",
+        "trait_name": "Sorghum shoot fly incidence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000582"
+        ]
+      },
+      "verdict_before_wave3": "candidate_equivalent_pending_review",
+      "quarantined_negative_control": false,
+      "exclusion_rationale": null,
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": "candidate_equivalent_pending_review (retained, conditional)",
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "sorghum-co324__sweet-stalk-soluble-solids__CO_324:0000063",
+      "local_trait": {
+        "label": "Sweet sorghum stalk soluble solids",
+        "local_code": "sweet-stalk-soluble-solids",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_324:0000063",
+        "trait_name": "Sorghum rust incidence",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_324:0000578"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Stalk soluble-solids concentration is not sorghum rust incidence.",
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": [
+          "pack method procedure absent"
+        ]
+      }
+    },
+    {
+      "packet_id": "soybean-co336__days-to-flowering-r1-1984-trait__CO_336:0000204",
+      "local_trait": {
+        "label": "Days to flowering at R1 (soybean, IBPGR 1984)",
+        "local_code": "days-to-flowering-r1-1984-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_336:0000204",
+        "trait_name": "Soybean anthracnose",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000321"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Days to reproductive flowering is not anthracnose disease severity.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "soybean-co336__hundred-seed-weight-1984-trait__CO_336:0000195",
+      "local_trait": {
+        "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984)",
+        "local_code": "hundred-seed-weight-1984-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_336:0000195",
+        "trait_name": "Seed moisture content",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000318"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Seed mass expressed in grams is not seed moisture content measured as a percentage.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "mass_unit_vs_percent_scale",
+            "veto": true,
+            "detail": "pack unit 'g' is a mass; CO scale is a percentage"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "soybean-co336__plant-height-at-r1-1984-trait__CO_336:0000204",
+      "local_trait": {
+        "label": "Plant height at R1 (soybean, IBPGR 1984)",
+        "local_code": "plant-height-at-r1-1984-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_336:0000204",
+        "trait_name": "Soybean anthracnose",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000321"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Plant height at a growth stage is not anthracnose severity.",
+      "safeguard": {
+        "signals": [
+          {
+            "signal": "scale_class_mismatch",
+            "veto": true,
+            "detail": "pack continuous vs CO categorical-only scales"
+          }
+        ],
+        "veto": true,
+        "priority_ceiling": "P3",
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    },
+    {
+      "packet_id": "soybean-co336__stem-determination-1984-trait__CO_336:0000204",
+      "local_trait": {
+        "label": "Stem determination (soybean, IBPGR 1984)",
+        "local_code": "stem-determination-1984-trait",
+        "version": 1
+      },
+      "source_trait": {
+        "trait_id": "CO_336:0000204",
+        "trait_name": "Soybean anthracnose",
+        "variable_id_count": 1,
+        "variable_ids_sample": [
+          "CO_336:0000321"
+        ]
+      },
+      "verdict_before_wave3": "explicitly_incompatible",
+      "quarantined_negative_control": true,
+      "exclusion_rationale": "Stem growth habit is not anthracnose disease severity.",
+      "safeguard": {
+        "signals": [],
+        "veto": false,
+        "priority_ceiling": null,
+        "note": "safeguard veto caps priority; it is not a scientific approval or rejection by a human"
+      },
+      "dossier_recommendation": null,
+      "evidence_completeness": {
+        "co_variable_count": 1,
+        "pack_chain_found": true,
+        "missing_evidence": []
+      }
+    }
+  ]
+}

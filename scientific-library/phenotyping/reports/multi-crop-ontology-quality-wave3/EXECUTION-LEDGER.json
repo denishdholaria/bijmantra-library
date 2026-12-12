@@ -22,6 +22,16 @@
       "phase": "C-P1-dossiers",
       "status": "committed",
       "note": "9 distinct dossiers total (4 P1 not in tentative five); all related/conditional, none approved"
+    },
+    {
+      "phase": "D-reviewed-evidence-matrix",
+      "status": "committed",
+      "outcome": "48 rows; 14/17 quarantined also safeguard-vetoed, 3 rationale-only flagged; 0 candidate-equiv vetoes"
+    },
+    {
+      "phase": "F-semantic-safeguards",
+      "status": "committed",
+      "outcome": "semantic_safeguards.py: disease/dimension/date/scale/entity signals + 11 regression fixtures passing"
     }
   ]
 }
