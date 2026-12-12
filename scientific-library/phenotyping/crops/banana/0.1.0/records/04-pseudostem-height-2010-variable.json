@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-banana-wave3",
+  "local_code": "pseudostem-height-2010-variable",
+  "label": "Pseudostem height (banana, key descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Pseudostem height (banana, key descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Banana)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for banana, descriptor 6.2.1, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "pseudostem"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3250001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3250001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3250001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

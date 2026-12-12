@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-banana-wave3",
+  "version": "0.1.0",
+  "crop": "Banana",
+  "taxon_scientific_name": "Musa spp.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Banana)",
+  "record_files": [
+    "records/01-pseudostem-height-2010-trait.json",
+    "records/02-pseudostem-height-2010-method.json",
+    "records/03-pseudostem-height-2010-scale.json",
+    "records/04-pseudostem-height-2010-variable.json",
+    "records/05-fruit-length-2010-trait.json",
+    "records/06-fruit-length-2010-method.json",
+    "records/07-fruit-length-2010-scale.json",
+    "records/08-fruit-length-2010-variable.json",
+    "records/09-plant-crop-cycle-2010-trait.json",
+    "records/10-plant-crop-cycle-2010-method.json",
+    "records/11-plant-crop-cycle-2010-scale.json",
+    "records/12-plant-crop-cycle-2010-variable.json",
+    "records/13-bunch-weight-2010-trait.json",
+    "records/14-bunch-weight-2010-method.json",
+    "records/15-bunch-weight-2010-scale.json",
+    "records/16-bunch-weight-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

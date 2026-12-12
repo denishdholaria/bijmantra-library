@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-banana-wave3",
+  "local_code": "bunch-weight-2010-scale",
+  "label": "Bunch weight (banana, key descriptors) — scale",
+  "definition": "Bunch weight in kg with peduncle cut above first hand at level of last scar and immediately below last hand (descriptor 7.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Banana)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for banana, descriptor 7.9, printed p.3",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "bunch"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Bunch weight in kg (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "kg"
+  }
+}

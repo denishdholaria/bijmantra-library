@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-banana-wave3",
+  "local_code": "fruit-length-2010-scale",
+  "label": "Fruit length (banana, key descriptors) — scale",
+  "definition": "Fruit length grouped ≤15 cm, 16-20, 21-25, 26-30 or ≥31 cm (descriptor 6.7.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Banana)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for banana, descriptor 6.7.3, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source groups: 1 ≤15 cm; 2 16-20 cm; 3 21-25 cm; 4 26-30 cm; 5 ≥31 cm.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

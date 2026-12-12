@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-pseudostem-height-2010-trait.json": "48b4664c8ae0a0d31c87691444f774f99f74cea954132bb4cc77f26fef3ff700",
+    "records/02-pseudostem-height-2010-method.json": "c691a1669746959a7d6854cafdb934f2b4047f965c73456f44bc29243a9e368c",
+    "records/03-pseudostem-height-2010-scale.json": "a790c407d10bc0c965668bd6388bbc0b0183c29d7f2ebf7bcfa9403752876c79",
+    "records/04-pseudostem-height-2010-variable.json": "b62cdafa551b63a7adc9545c374878ac274f33acb5b9053b9af82a03bb67fa4c",
+    "records/05-fruit-length-2010-trait.json": "3c7f2998b121fe2ac881fc5462aedeca1d819e69d9a448d14adf0d747f209980",
+    "records/06-fruit-length-2010-method.json": "f3887c52686083795eed477666bd9f06ba8a263e220e7db8883c37024b77b6d8",
+    "records/07-fruit-length-2010-scale.json": "1ec9ec9414c932b612b25e96d77bec190d2b7421a6f6be420f57dbec982bf7dd",
+    "records/08-fruit-length-2010-variable.json": "c1a4983e917c462cfd5383da2db16760778572ede6c7251caaf10f203bfbf768",
+    "records/09-plant-crop-cycle-2010-trait.json": "2ddd8da7aa779b9f67677c3ffb71368c1eeed745d7c6444acd77c86528c80266",
+    "records/10-plant-crop-cycle-2010-method.json": "c8eeacd9fc06449e6806692cdcd161fc8f9f57cdeb3dec6584de38d62d51071e",
+    "records/11-plant-crop-cycle-2010-scale.json": "8fbfbba8c991fb264edfb5fbfef3249a86e3702d14581f39642bd5ee1c02d047",
+    "records/12-plant-crop-cycle-2010-variable.json": "66f6d8b156b683a2251e6e265bcfede7470a76bc62564e360149f8f1a2cc8258",
+    "records/13-bunch-weight-2010-trait.json": "8d97f498773fd32258041170304136c37dc67d504647da5098f5b245bc1f5336",
+    "records/14-bunch-weight-2010-method.json": "d676f95312de24a6135d524c1e29b7f146f97bc1054c87f61cc1b50d564400d7",
+    "records/15-bunch-weight-2010-scale.json": "0c78db324196e7173858e5bbeb4f86d7374bc6069e6b868f80f1f8eadf171ad0",
+    "records/16-bunch-weight-2010-variable.json": "802bc3dc622505c87111e3242a4f0a3ea515af10a6b003dc5e417734cd0de29d"
+  }
+}
