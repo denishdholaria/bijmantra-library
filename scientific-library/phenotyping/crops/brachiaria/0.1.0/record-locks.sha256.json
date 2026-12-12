@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-height-td-trait.json": "4f4ebb210bb0739875d34d47178c11d817bf6f72a4677e17f09956839fea4747",
+    "records/02-plant-height-td-method.json": "c44568de7e1b4f5bc9e50905fe3022985ba2115c15349aa15d76158e0946e828",
+    "records/03-plant-height-td-scale.json": "e728ea333354e544769b0b5974cff2a8ee8b569b1a33e5b7ad8120a2e7ad8798",
+    "records/04-plant-height-td-variable.json": "84d58ee8fa55c60c8cb2394cf3a659a7527078bd85f8b4a2da9d0bc64a3db88d",
+    "records/05-leaf-length-td-trait.json": "a6abc7086800f7a5ce78e322fa348c08de7b3f8d9406a48ce3b63d392e719f9d",
+    "records/06-leaf-length-td-method.json": "857794eea85bd9190bfb874a3233357d88cbe287bc84924279fc37f6665fbcaa",
+    "records/07-leaf-length-td-scale.json": "128e7cb0330991d3103e7219f932bc1a895f9aa57ff6a8c3806a2117ec05bb0b",
+    "records/08-leaf-length-td-variable.json": "f53ad39536ac4971b97f8e8fd8b1662bd291c02579d95750e4d8ffe8c0af58ec",
+    "records/09-leaf-width-td-trait.json": "c317944f3a9540b2bc04418ec2ada3ee14475882bc6c2b47f9bb732011e230b6",
+    "records/10-leaf-width-td-method.json": "92e6727ef4f08f90e86942731ed94eef392d8f501ae6818ac609b8597852159c",
+    "records/11-leaf-width-td-scale.json": "5e1a4d03d9e7445b5458101493e93b3214d3c6e3402002ae0434f093e20e94eb",
+    "records/12-leaf-width-td-variable.json": "8df76d5915d09e37a0db101970177540669453634573e4805e2fc738165294be",
+    "records/13-ivdmd-chemical-td-trait.json": "9d4d67bf5d81628bd8d57047de01e7f9ef76fb3d34d140d7ab1f22720013b7f4",
+    "records/14-ivdmd-chemical-td-method.json": "5d7d574bf966066faa2225672c8b9805e0b20db011e0ce11f55453beb1a8414f",
+    "records/15-ivdmd-chemical-td-scale.json": "2c1342f32fc2e01722f65aa3ac91058c454c183c99853327b3d970ea7412e509",
+    "records/16-ivdmd-chemical-td-variable.json": "ceeb6c4ddb3dc80a7bc93a1e1240e90b872556f851a0b38f93394b27938bb486"
+  }
+}

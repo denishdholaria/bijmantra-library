@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-brachiaria-wave3",
+  "version": "0.1.0",
+  "crop": "Brachiaria signal grass",
+  "taxon_scientific_name": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Brachiaria signal grass)",
+  "record_files": [
+    "records/01-plant-height-td-trait.json",
+    "records/02-plant-height-td-method.json",
+    "records/03-plant-height-td-scale.json",
+    "records/04-plant-height-td-variable.json",
+    "records/05-leaf-length-td-trait.json",
+    "records/06-leaf-length-td-method.json",
+    "records/07-leaf-length-td-scale.json",
+    "records/08-leaf-length-td-variable.json",
+    "records/09-leaf-width-td-trait.json",
+    "records/10-leaf-width-td-method.json",
+    "records/11-leaf-width-td-scale.json",
+    "records/12-leaf-width-td-variable.json",
+    "records/13-ivdmd-chemical-td-trait.json",
+    "records/14-ivdmd-chemical-td-method.json",
+    "records/15-ivdmd-chemical-td-scale.json",
+    "records/16-ivdmd-chemical-td-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

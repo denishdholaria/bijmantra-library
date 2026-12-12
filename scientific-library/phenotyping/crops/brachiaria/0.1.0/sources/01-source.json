@@ -1,0 +1,13 @@
+{
+  "id": "c3450000-0000-4000-8000-000000000001",
+  "title": "Brachiaria Trait Dictionary (CO_345 TD, upstream tag v1.0)",
+  "publisher": "Planteome/CO_345-brachiaria-traits (TD file brachiaria_TD.csv, commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85)",
+  "url": "https://github.com/Planteome/CO_345-brachiaria-traits/blob/v1.0/brachiaria_TD.csv",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Trait/method/scale rows for Plant height, Leaf length, Leaf width, In vitro dry matter digestibility. File sha256 125985077f7c (retrieved 2026-12-12).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "v1.0 TD (tag commit 175a6ec8)",
+  "notes": "Access depth: full_original read directly. Paraphrases only; no tables reproduced."
+}

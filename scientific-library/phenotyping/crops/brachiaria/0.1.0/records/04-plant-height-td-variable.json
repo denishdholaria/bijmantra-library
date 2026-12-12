@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "plant-height-td-variable",
+  "label": "Plant height (brachiaria, CO_345 TD v1.0) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Plant height (brachiaria, CO_345 TD v1.0).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Brachiaria signal grass)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000037 / method CO_345:0000095 / variable CO_345:0000192",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "whole plant/canopy"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3450001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3450001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3450001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

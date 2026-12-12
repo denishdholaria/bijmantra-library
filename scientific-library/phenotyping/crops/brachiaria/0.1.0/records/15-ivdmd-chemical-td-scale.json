@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "ivdmd-chemical-td-scale",
+  "label": "In vitro dry matter digestibility, chemical analysis (brachiaria, CO_345 TD v1.0) — scale",
+  "definition": "In vitro dry matter digestibility of aboveground biomass by standard chemical analysis (trait CO_345:0000023, method CO_345:0000071).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Brachiaria signal grass)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000023 / method CO_345:0000071 / variable CO_345:0000160",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "aboveground biomass"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "IVDMD in percent (0-100).",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "unit": "%"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "leaf-width-td-method",
+  "label": "Leaf width measured (brachiaria, CO_345 TD v1.0) — method",
+  "definition": "Measure fully mature leaf width at widest part in cm (TD method CO_345:0000083).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Brachiaria signal grass)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000027 / method CO_345:0000083 / variable CO_345:0000190",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "procedure": "Measure leaf width (cm) at widest point of fully mature leaves.",
+    "sampling_unit": "fully mature leaves",
+    "assumptions": [
+      "Measured variant encoded; TD also has 1-3 estimation variant (CO_345:0000082) -- do not pool."
+    ]
+  }
+}
