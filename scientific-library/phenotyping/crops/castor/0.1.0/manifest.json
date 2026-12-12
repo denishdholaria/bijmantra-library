@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-castor-wave3",
+  "version": "0.1.0",
+  "crop": "Castor bean",
+  "taxon_scientific_name": "Ricinus communis L.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Castor bean)",
+  "record_files": [
+    "records/01-plant-height-td-trait.json",
+    "records/02-plant-height-td-method.json",
+    "records/03-plant-height-td-scale.json",
+    "records/04-plant-height-td-variable.json",
+    "records/05-days-to-first-flowering-td-trait.json",
+    "records/06-days-to-first-flowering-td-method.json",
+    "records/07-days-to-first-flowering-td-scale.json",
+    "records/08-days-to-first-flowering-td-variable.json",
+    "records/09-hundred-seed-dry-weight-td-trait.json",
+    "records/10-hundred-seed-dry-weight-td-method.json",
+    "records/11-hundred-seed-dry-weight-td-scale.json",
+    "records/12-hundred-seed-dry-weight-td-variable.json",
+    "records/13-days-to-maturity-td-trait.json",
+    "records/14-days-to-maturity-td-method.json",
+    "records/15-days-to-maturity-td-scale.json",
+    "records/16-days-to-maturity-td-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

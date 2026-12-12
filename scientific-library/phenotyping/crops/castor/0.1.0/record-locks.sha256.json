@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-height-td-trait.json": "fd9a5b90da6b112322e65c64eb7b7399160ae2dc322e9a39a0aa82efd2ff6a8d",
+    "records/02-plant-height-td-method.json": "533f38b18092b90f9d9c431812de0504d0ed93fdf1c027dbc1cda4ebd69a6d74",
+    "records/03-plant-height-td-scale.json": "f46bb8e19a322d947c27ddf9bdf924ad7fddb8e48de389e371e6a9254bb2faf8",
+    "records/04-plant-height-td-variable.json": "f8578508f63c01fffc04178fddd3fbff99cce3c1f8f8d1c613d2f114ec41ff36",
+    "records/05-days-to-first-flowering-td-trait.json": "4a55cbaf01eaed1bffc8cc39ebc59b86375442460a289402cccf4a04eeb74621",
+    "records/06-days-to-first-flowering-td-method.json": "65826b9fee353be99ed081d27235f583a2c894618c6f7e9d270839f870ce9f2e",
+    "records/07-days-to-first-flowering-td-scale.json": "bc0e76a823e203894128af581d845b1aa726407b94bb77a94ae734e9ae4174e3",
+    "records/08-days-to-first-flowering-td-variable.json": "8d9826fb306b7b9563cb07e401ca7dd6795cc228fc3bc54aa9cc9544b43fedc8",
+    "records/09-hundred-seed-dry-weight-td-trait.json": "1cdc3a55fc5000d094d84d60f38b06998d47bca416293a26e01ee8e8cb38ca6a",
+    "records/10-hundred-seed-dry-weight-td-method.json": "163609740a3bfd789e1057f94bb291e256146484caec3fac837e471b41291d29",
+    "records/11-hundred-seed-dry-weight-td-scale.json": "93a709d4f24eebf6d1a95eaf004010758d40613e86ad67d9d74c76c655b13d1f",
+    "records/12-hundred-seed-dry-weight-td-variable.json": "fa83ec0b0f7f3e21612425a292021bc366556abc21688dcda4859f375fad3d6f",
+    "records/13-days-to-maturity-td-trait.json": "1873409c12b9587a6c3704cb65cef411461e031a42598f842616e3775851fe20",
+    "records/14-days-to-maturity-td-method.json": "4a996f613c62e7ed8a12ae1044d25443b4ca37acfae874b8da0824993936af96",
+    "records/15-days-to-maturity-td-scale.json": "ad6cecdb973f739742fe0de96cfb438eeac312502280fa4bcbc9599c7a3bda65",
+    "records/16-days-to-maturity-td-variable.json": "085f7c9ed515c541092129ca43326d38e6df2bda461baabb2e381efc9e4ea2f2"
+  }
+}

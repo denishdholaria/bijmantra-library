@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-castor-wave3",
+  "local_code": "hundred-seed-dry-weight-td-method",
+  "label": "Hundred seed dry weight (castor, CO_347 TD v1.0) — method",
+  "definition": "Count and weigh seeds per sampling unit (100) as dry weight in g (TD method CO_347:0000005).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Castor bean)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000075 / method CO_347:0000005 / variable CO_347:0000076",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Weigh 100 dry seeds in g.",
+    "sampling_unit": "100 seeds",
+    "assumptions": [
+      "TD scale limits 5-150 g recorded in value domain."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-castor-wave3",
+  "local_code": "days-to-first-flowering-td-method",
+  "label": "Days to first flowering (castor, CO_347 TD v1.0) — method",
+  "definition": "Compute days from sowing or emergence (declare which) to first raceme flowering (TD method CO_347:0000228).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Castor bean)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000003 / method CO_347:0000228 / variable CO_347:0000229",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "stage": "first flowering"
+  },
+  "details": {
+    "procedure": "Count days from declared origin to first raceme at flowering.",
+    "sampling_unit": "plants",
+    "assumptions": [
+      "Dual-origin method text in TD -- origin declaration mandatory; do not pool origins."
+    ]
+  }
+}

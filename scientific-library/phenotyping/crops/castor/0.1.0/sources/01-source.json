@@ -1,0 +1,13 @@
+{
+  "id": "c3470000-0000-4000-8000-000000000001",
+  "title": "Castor bean Trait Dictionary (CO_347 TD, upstream tag v1.0)",
+  "publisher": "Planteome/CO_347-castorbean-traits (TD file castorbean_TD.csv, commit 4bd874c010922f3a47fae3d7b68377e0ab57e073)",
+  "url": "https://github.com/Planteome/CO_347-castorbean-traits/blob/v1.0/castorbean_TD.csv",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Trait/method/scale rows for Plant height, Flowering time, Hundred seed dry weight, Maturity time. File sha256 a0f9d4eb27fb (retrieved 2026-12-12).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "v1.0 TD (tag commit 4bd874c0)",
+  "notes": "Access depth: full_original read directly. Paraphrases only; no tables reproduced."
+}

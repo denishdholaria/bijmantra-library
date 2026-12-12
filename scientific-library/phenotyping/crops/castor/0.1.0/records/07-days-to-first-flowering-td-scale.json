@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-castor-wave3",
+  "local_code": "days-to-first-flowering-td-scale",
+  "label": "Days to first flowering (castor, CO_347 TD v1.0) — scale",
+  "definition": "Days required from sowing (or emergence) to first raceme at flowering (trait CO_347:0000003, method CO_347:0000228) -- TD allows either origin, must be declared.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Castor bean)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000003 / method CO_347:0000228 / variable CO_347:0000229",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "stage": "first flowering"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days to first flowering (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}
