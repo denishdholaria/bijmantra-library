@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "stem-diameter-dbh-357-method",
+  "label": "Stem diameter at 130 cm (woody plant, CO_357 workbook) — method",
+  "definition": "Measure stem diameter at 130 cm with mm calliper; if multiple trunks, measure all and record average (CO_357 method CO_357:2000019).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (woody plant CO_357)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_357 workbook trait Stem diameter / method CO_357:2000019 / variable CO_357:0000022",
+    "source_release": "CO_357 workbook"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "main stem",
+    "stage": "130 cm above ground"
+  },
+  "details": {
+    "procedure": "Calliper diameter (mm) at 130 cm; average across trunks if multi-trunk.",
+    "sampling_unit": "main stem(s)",
+    "assumptions": [
+      "130 cm height and multi-trunk averaging rule are part of measurand."
+    ]
+  }
+}

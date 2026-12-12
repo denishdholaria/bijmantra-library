@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-tree-height-357-trait.json": "b05d9a2e3453c1d4bbd8efb395d95a3394b45b94d93b43861e46b10f4ad31538",
+    "records/02-tree-height-357-method.json": "41f3e7086eaf898116fe7007d1053fc32d19ce3000c00659a3b4cea0fff6650f",
+    "records/03-tree-height-357-scale.json": "11b5fb2e4d98855f2af9c711e0640c724e7112f22d5d2ac00be05bb5beaedc5e",
+    "records/04-tree-height-357-variable.json": "4bfb354aabe28c49fb67bfbba98c2dbbca805fb72f29d24ed2157ddab12df42b",
+    "records/05-stem-diameter-dbh-357-trait.json": "d2f82ca90b572f0b53ee96df8c26eddcda405f60c28e69bb6fc5e89b4707e847",
+    "records/06-stem-diameter-dbh-357-method.json": "d8c059f8b7a39f770781570acd498c74eae3776b986577e6922a0a32de963c00",
+    "records/07-stem-diameter-dbh-357-scale.json": "6cdd8224347c0bfc1c2458b7b04c47e49feb16729862874a92cca96afa8f2c2f",
+    "records/08-stem-diameter-dbh-357-variable.json": "1bccd8ac2c4d5d291c1c1bea1831f3956539d19edf61d8539ae2134843452cad",
+    "records/09-tree-circumference-357-trait.json": "1a2e58ad10e9c4ce6540df7d155dcfcba2f4cbd70c4e34b224fd1298e9e1c861",
+    "records/10-tree-circumference-357-method.json": "d2958f108bd3ffe4390d4de80fbe0fb871be1c6fe49aca9a935402125ec443d8",
+    "records/11-tree-circumference-357-scale.json": "d5202e16f37747a28f7fcbce87adb0470da22b4dbab95a2c9ef318595ecc3a35",
+    "records/12-tree-circumference-357-variable.json": "074667ea835acc53651efd8ea99b9c9b8997a6d0eca03e8e0c79a9cdf10e4ba7",
+    "records/13-specific-leaf-area-357-trait.json": "92f1896d144a0adff51b5648b4ecf3bd8f787a9b4a56156d41987875a826ae3e",
+    "records/14-specific-leaf-area-357-method.json": "8e819929f834f70d16a94f2358052b3911506e14ae68b4d35dcda731a094068c",
+    "records/15-specific-leaf-area-357-scale.json": "26bf81ab44c881672b1ba55b92722f4362495b660829c3cb23720e3b978c6ebb",
+    "records/16-specific-leaf-area-357-variable.json": "b50bc5d7a356530bfa1e6f4165b02d6e9709c0e37b14af33043693281e5225d2"
+  }
+}

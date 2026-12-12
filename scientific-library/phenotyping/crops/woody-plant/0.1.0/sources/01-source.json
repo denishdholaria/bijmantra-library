@@ -1,0 +1,13 @@
+{
+  "id": "c3570000-0000-4000-8000-000000000001",
+  "title": "Woody Plant Ontology workbook (CO_357, supplied export)",
+  "publisher": "INRAE / GenTree project curators in workbook records (Célia Michotey, INRAE; Inès Chaves, IBET per portal)",
+  "url": "https://cropontology.org/ontology/CO_357",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Trait/method/scale rows for Tree height (CO_357:0000048), Stem diameter (CO_357:0000022), Tree circumference (CO_357:0000019), Specific leaf area (CO_357:0000080). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296; single-sheet export, INRA/GenTree standard protocols.",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)",
+  "notes": "Primary source for this pack is the supplied CO_357 workbook itself (no separate descriptor booklet located); paraphrases only."
+}

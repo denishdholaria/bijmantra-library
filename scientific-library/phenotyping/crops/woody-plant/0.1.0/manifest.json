@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-woodyplant-wave3",
+  "version": "0.1.0",
+  "crop": "Woody plant",
+  "taxon_scientific_name": "Woody plants (multi-species generic scope of CO_357)",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (woody plant CO_357)",
+  "record_files": [
+    "records/01-tree-height-357-trait.json",
+    "records/02-tree-height-357-method.json",
+    "records/03-tree-height-357-scale.json",
+    "records/04-tree-height-357-variable.json",
+    "records/05-stem-diameter-dbh-357-trait.json",
+    "records/06-stem-diameter-dbh-357-method.json",
+    "records/07-stem-diameter-dbh-357-scale.json",
+    "records/08-stem-diameter-dbh-357-variable.json",
+    "records/09-tree-circumference-357-trait.json",
+    "records/10-tree-circumference-357-method.json",
+    "records/11-tree-circumference-357-scale.json",
+    "records/12-tree-circumference-357-variable.json",
+    "records/13-specific-leaf-area-357-trait.json",
+    "records/14-specific-leaf-area-357-method.json",
+    "records/15-specific-leaf-area-357-scale.json",
+    "records/16-specific-leaf-area-357-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

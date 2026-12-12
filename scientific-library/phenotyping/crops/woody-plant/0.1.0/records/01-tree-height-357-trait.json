@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "tree-height-357-trait",
+  "label": "Tree height (woody plant, CO_357 workbook)",
+  "definition": "Total height of the tree from ground to tallest part of crown (CO_357 trait Tree height, variable CO_357:0000048).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (woody plant CO_357)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_357 workbook trait Tree height / method CO_357:2000027 / variable CO_357:0000048",
+    "source_release": "CO_357 workbook"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "whole tree"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

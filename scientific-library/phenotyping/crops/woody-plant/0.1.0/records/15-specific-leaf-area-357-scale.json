@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "specific-leaf-area-357-scale",
+  "label": "Specific leaf area (woody plant, CO_357 workbook) — scale",
+  "definition": "Leaf area per unit leaf dry mass, from image-analysis leaf area divided by dried mass (CO_357 variable CO_357:0000080, cm2/g).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (woody plant CO_357)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_357 workbook trait Specific leaf area / method CO_357:2000035 / variable CO_357:0000080",
+    "source_release": "CO_357 workbook"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Specific leaf area in cm2/g (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "cm2/g"
+  }
+}
