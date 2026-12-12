@@ -1,0 +1,40 @@
+{
+  "snapshot": "upstream-master@e489b43179364a6467359aa2f72a0b2b39340533",
+  "state": "source_candidate_unapproved",
+  "relationship_to_workbook": "additive newer upstream snapshot; historical 2025-04-10 workbook package unchanged",
+  "source": {
+    "ontology_id": "CO_335",
+    "repo": "https://github.com/Planteome/CO_335-common-bean-traits",
+    "release_tag": "master@e489b43179364a6467359aa2f72a0b2b39340533",
+    "commit_sha1": "e489b43179364a6467359aa2f72a0b2b39340533",
+    "td_sha256": "17db4fc46adf7e2e936ccb0bfb28deb5dd9b14e5ae9c9884a4cfecb2917e2181",
+    "td_bytes": 115288,
+    "td_committed_in_repo": false,
+    "tag_equals_head_td_verified": true,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal, Mission 048)",
+      "exact_snapshot_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "decompressed_sha256": "411d71b62a5732c532d5c9c67e3c297511bc1b95470e3f946afbc543a34b3dc7",
+    "compressed_sha256": "3e5597ca331caa229f4e8428048c8e3e19a6906941b94d30b0a8fc755ace64f3",
+    "variables": 167,
+    "traits": 151,
+    "methods": 166,
+    "scales": 97,
+    "status_buckets": {
+      "unspecified": 167
+    },
+    "definition_conflicts": 0,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

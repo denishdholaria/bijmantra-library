@@ -1,0 +1,40 @@
+{
+  "snapshot": "upstream-master@3678b895cf9777276a02a4da4dc63280c8a90448",
+  "state": "source_candidate_unapproved",
+  "relationship_to_workbook": "additive newer upstream snapshot; historical 2025-04-10 workbook package unchanged",
+  "source": {
+    "ontology_id": "CO_334",
+    "repo": "https://github.com/Planteome/CO_334-cassava-traits",
+    "release_tag": "master@3678b895cf9777276a02a4da4dc63280c8a90448",
+    "commit_sha1": "3678b895cf9777276a02a4da4dc63280c8a90448",
+    "td_sha256": "bcebf27018e4c92909d117fd1d28245baeec787553921a28631dbf134e9716ce",
+    "td_bytes": 362640,
+    "td_committed_in_repo": false,
+    "tag_equals_head_td_verified": true,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal, Mission 048)",
+      "exact_snapshot_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "decompressed_sha256": "1a14108f10947e003e17bdaf0336223f697a5f87b49bcec68b885d9e10d31252",
+    "compressed_sha256": "9e5f046fafc7685fbad36d20560698a797bfba67273a9531a8ec5533260a4b5c",
+    "variables": 584,
+    "traits": 359,
+    "methods": 418,
+    "scales": 352,
+    "status_buckets": {
+      "other_unreviewed": 584
+    },
+    "definition_conflicts": 69,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
