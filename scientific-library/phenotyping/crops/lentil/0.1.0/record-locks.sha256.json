@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-50pct-flowering-2010-trait.json": "22ab63e41acda3fa49b75ea01c5173dd4e9437235e874196548128ba59e505cb",
+    "records/02-days-to-50pct-flowering-2010-method.json": "c1fd8c4cdb57fb62956b49bd63a846b9b80ea5975c77fecfb594c762f2964fd3",
+    "records/03-days-to-50pct-flowering-2010-scale.json": "8f61fc05e0edba2b4f564ecec27f2811ad18b9498748f5d839c14780b096ef70",
+    "records/04-days-to-50pct-flowering-2010-variable.json": "9b86855e1e7f66e52d855297c64e9d9722bfd39fdc8961c88ef5a0c195b62dc6",
+    "records/05-days-to-physiological-maturity-2010-trait.json": "58f02e3abda0a0a3356ac0b852d1b48febc894a5ff9f05a9c6e1dc1b9400d21e",
+    "records/06-days-to-physiological-maturity-2010-method.json": "d41a013ce54249f941ecc91fd4bd2bdb9df618945c65cae3a7ad6d3eaa512d76",
+    "records/07-days-to-physiological-maturity-2010-scale.json": "0f5dbe32a171721eaac82f44db93f130dc08c67bd5ce03ca7c4e3b809980fd09",
+    "records/08-days-to-physiological-maturity-2010-variable.json": "3b757dcb2b0b6a3841812839e4bb2eea5e7e1a0a6d06fcc05f9a8496e4bee782",
+    "records/09-plant-height-2010-trait.json": "38d34f7758b88c03d98cfb73755ee29ae72874bf24c907f5f50d6ec2b4d3736b",
+    "records/10-plant-height-2010-method.json": "9b73be19ecd34b9d51d1304c96323791e7fe7037598d649ae1812688fc2bb65d",
+    "records/11-plant-height-2010-scale.json": "8b2f0e20a2c4c959a85c519e5bc5f3b015800c060ef79b38715b9310c049f759",
+    "records/12-plant-height-2010-variable.json": "247657a9fdf0f47429a196e4e173e082d886edb7b389eff579eae6503fd98397",
+    "records/13-hundred-seed-weight-2010-trait.json": "ad6d4249905272b13d3d6023f5c93e8b60e6eb0c28a7224c962a07a61804f208",
+    "records/14-hundred-seed-weight-2010-method.json": "5868c081d33a008fe678dba36640d7f5dbdcf54df8550ac394869f23133e8b0c",
+    "records/15-hundred-seed-weight-2010-scale.json": "1b49c48fbe63dcdfa28fd4d5c974d81a6ebea0bceca981fb5f139beb7f07fef2",
+    "records/16-hundred-seed-weight-2010-variable.json": "93b186bab146f2509f050c649f36a07a3b5b73ace97e8eed4ab3fdcaa2044189"
+  }
+}

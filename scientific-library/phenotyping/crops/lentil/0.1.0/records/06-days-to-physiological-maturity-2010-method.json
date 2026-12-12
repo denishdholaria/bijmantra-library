@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "days-to-physiological-maturity-2010-method",
+  "label": "Days to physiological maturity (lentil, key descriptors 2010) — method",
+  "definition": "Count days from sowing until 90% of pods are golden brown, applying the same dryland origin clause as descriptor 4.2.1 (key descriptor 4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (lentil CO_339)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.2.2, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "physiological maturity"
+  },
+  "details": {
+    "procedure": "Count days from documented origin until 90% of pods are golden brown.",
+    "sampling_unit": "plot pods (90% threshold)",
+    "assumptions": [
+      "90% golden-brown pods is the source criterion; do not substitute harvest or full-senescence dates."
+    ]
+  }
+}

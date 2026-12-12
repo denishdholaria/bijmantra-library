@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "days-to-50pct-flowering-2010-trait",
+  "label": "Days to 50% flowering (lentil, key descriptors 2010)",
+  "definition": "Number of days from sowing until 50% of plants are in flower; in dryland areas counted from first rainfall or irrigation sufficient for germination when sowing into dry soil.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (lentil CO_339)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.2.1, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

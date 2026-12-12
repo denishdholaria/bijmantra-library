@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "days-to-physiological-maturity-2010-scale",
+  "label": "Days to physiological maturity (lentil, key descriptors 2010) — scale",
+  "definition": "Number of days from sowing until 90% of pods are golden brown (key descriptor 4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (lentil CO_339)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.2.2, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "physiological maturity"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days from documented origin to 90% golden-brown pods (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}

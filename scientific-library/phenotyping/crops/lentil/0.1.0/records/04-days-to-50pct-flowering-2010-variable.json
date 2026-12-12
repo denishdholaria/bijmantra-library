@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "days-to-50pct-flowering-2010-variable",
+  "label": "Days to 50% flowering (lentil, key descriptors 2010) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Days to 50% flowering (lentil, key descriptors 2010).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (lentil CO_339)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.2.1, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3390001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3390001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3390001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-lentil-wave3",
+  "version": "0.1.0",
+  "crop": "Lentil",
+  "taxon_scientific_name": "Lens culinaris Medik.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs Batch 1 (lentil CO_339)",
+  "record_files": [
+    "records/01-days-to-50pct-flowering-2010-trait.json",
+    "records/02-days-to-50pct-flowering-2010-method.json",
+    "records/03-days-to-50pct-flowering-2010-scale.json",
+    "records/04-days-to-50pct-flowering-2010-variable.json",
+    "records/05-days-to-physiological-maturity-2010-trait.json",
+    "records/06-days-to-physiological-maturity-2010-method.json",
+    "records/07-days-to-physiological-maturity-2010-scale.json",
+    "records/08-days-to-physiological-maturity-2010-variable.json",
+    "records/09-plant-height-2010-trait.json",
+    "records/10-plant-height-2010-method.json",
+    "records/11-plant-height-2010-scale.json",
+    "records/12-plant-height-2010-variable.json",
+    "records/13-hundred-seed-weight-2010-trait.json",
+    "records/14-hundred-seed-weight-2010-method.json",
+    "records/15-hundred-seed-weight-2010-scale.json",
+    "records/16-hundred-seed-weight-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}
