@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "plant-natural-height-no-vernalization-upov5-trait",
+  "label": "Plant natural height without vernalization (red clover, UPOV TG/5)",
+  "definition": "Plant natural height without vernalization, very short to very tall, at stage 29 (UPOV characteristic 5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Red clover)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/5/8 char.5, printed p.9",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "anatomy": "whole plant",
+    "stage": "29 (without vernalization)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

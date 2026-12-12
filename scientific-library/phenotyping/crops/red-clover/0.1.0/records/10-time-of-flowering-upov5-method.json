@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "time-of-flowering-upov5-method",
+  "label": "Time of flowering (red clover, UPOV TG/5) — method",
+  "definition": "Assess flowering time at 3 showing inflorescences per plant into source states (UPOV characteristic 15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Red clover)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/5/8 char.15 + Ad.15, printed pp.11-13",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "flowering"
+  },
+  "details": {
+    "procedure": "Record timing state when 3 inflorescences/plant show colour.",
+    "sampling_unit": "plants/inflorescences",
+    "assumptions": [
+      "Definition threshold is 3 inflorescences per plant as stated in Ad. 15."
+    ]
+  }
+}

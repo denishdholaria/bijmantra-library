@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "time-of-flowering-upov5-scale",
+  "label": "Time of flowering (red clover, UPOV TG/5) — scale",
+  "definition": "Time of flowering reached when 3 inflorescences per plant are showing colour, in source timing states (UPOV characteristic 15, Ad. 15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Red clover)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/5/8 char.15 + Ad.15, printed pp.11-13",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "flowering"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states 1 very early … 5 medium … 9 very late.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

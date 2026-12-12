@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-natural-height-no-vernalization-upov5-trait.json": "a2180f561748bfd209453ab5e7e19e1daee1b2cf647b650b36c127e4722e8d97",
+    "records/02-plant-natural-height-no-vernalization-upov5-method.json": "95da530bdb8e7e869c7f76d360087dc5b6c2fdf720e4311efdee2dfe9342706a",
+    "records/03-plant-natural-height-no-vernalization-upov5-scale.json": "fbd72109d181d356860ca94b098d2bd32781c7181aa09a031d6999897883d2f5",
+    "records/04-plant-natural-height-no-vernalization-upov5-variable.json": "f6fc54b6104e07571cb4139e8ad169b76f66f88f44c2e31a2512fd5a937bd88f",
+    "records/05-cotyledon-length-upov5-trait.json": "c98d51c21a604e321d3b8139a0456e7aea381d0e158d52473ca68f745d66c0b1",
+    "records/06-cotyledon-length-upov5-method.json": "d9ecf679bd235beaeb144e3cf02b32b52fc6a900525f68d1c32386fd578e0b87",
+    "records/07-cotyledon-length-upov5-scale.json": "c24a55be07024736362fe42cb163ea32a9969de6e268939b89899fa0df3d1adc",
+    "records/08-cotyledon-length-upov5-variable.json": "2ebfd3c7471430958acae1cfc8de78e1e63bb3348dfe15edb4c9a4129bbf1649",
+    "records/09-time-of-flowering-upov5-trait.json": "39b8118eea4473ae2f23799577dfe0b0fabdbedd8af53535a256532dc30b3c37",
+    "records/10-time-of-flowering-upov5-method.json": "31e54608a5300684b446bfd0694e68b3bdf5ff4171bdd830a1c3870a70b6dffb",
+    "records/11-time-of-flowering-upov5-scale.json": "1d8403b99fc15915f459f54d92802fd93c1cd7642eeb72c43654c33a3a2f6226",
+    "records/12-time-of-flowering-upov5-variable.json": "16dc5b15050af9dc72e8821213eb9461cf18f390840ec110bd03f5d65cde6ea2",
+    "records/13-stem-length-upov5-trait.json": "90abb51f49031dd03fe1aa49d7e88f19d9409ee1fb1aa9252e63cca4e3736c51",
+    "records/14-stem-length-upov5-method.json": "69836c7582fa09cc08919404506951fa3c17f8536f0cdece0edebeb2e4a37b6e",
+    "records/15-stem-length-upov5-scale.json": "e7f3191732a213a41d271d18aba50ff52fb3715c7620a294411626c74ad7d20e",
+    "records/16-stem-length-upov5-variable.json": "62609782cb0828cbc291c7ce7f01fbc32968334b86dc3d92daa71053b18d41ea"
+  }
+}

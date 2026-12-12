@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "cotyledon-length-upov5-scale",
+  "label": "Cotyledon length (red clover, UPOV TG/5) — scale",
+  "definition": "Cotyledon length grouped short to long at stage 11 (UPOV characteristic 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Red clover)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/5/8 char.2, printed p.9",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "anatomy": "cotyledon",
+    "stage": "11"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 short; 2 short to medium; 3 medium; 4 medium to long; 5 long.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

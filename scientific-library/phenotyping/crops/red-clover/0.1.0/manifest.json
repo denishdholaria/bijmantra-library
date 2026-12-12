@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-redclover-wave3",
+  "version": "0.1.0",
+  "crop": "Red clover",
+  "taxon_scientific_name": "Trifolium pratense L.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Red clover)",
+  "record_files": [
+    "records/01-plant-natural-height-no-vernalization-upov5-trait.json",
+    "records/02-plant-natural-height-no-vernalization-upov5-method.json",
+    "records/03-plant-natural-height-no-vernalization-upov5-scale.json",
+    "records/04-plant-natural-height-no-vernalization-upov5-variable.json",
+    "records/05-cotyledon-length-upov5-trait.json",
+    "records/06-cotyledon-length-upov5-method.json",
+    "records/07-cotyledon-length-upov5-scale.json",
+    "records/08-cotyledon-length-upov5-variable.json",
+    "records/09-time-of-flowering-upov5-trait.json",
+    "records/10-time-of-flowering-upov5-method.json",
+    "records/11-time-of-flowering-upov5-scale.json",
+    "records/12-time-of-flowering-upov5-variable.json",
+    "records/13-stem-length-upov5-trait.json",
+    "records/14-stem-length-upov5-method.json",
+    "records/15-stem-length-upov5-scale.json",
+    "records/16-stem-length-upov5-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

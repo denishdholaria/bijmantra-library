@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "cotyledon-length-upov5-method",
+  "label": "Cotyledon length (red clover, UPOV TG/5) — method",
+  "definition": "Assess cotyledon length into source states at stage 11 (UPOV characteristic 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Red clover)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/5/8 char.2, printed p.9",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "anatomy": "cotyledon",
+    "stage": "11"
+  },
+  "details": {
+    "procedure": "Assess cotyledon length (short→long) at stage 11.",
+    "sampling_unit": "cotyledons",
+    "assumptions": [
+      "Grouped states per source."
+    ]
+  }
+}
