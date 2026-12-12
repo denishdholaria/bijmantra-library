@@ -66,6 +66,11 @@
       "phase": "followup-drift-snapshots",
       "status": "committed",
       "outcome": "tag-pinned additive TD snapshots CO_321(825v)/CO_327(52v)/CO_337(168v); historical packages unchanged; wheat TD has 8 internal definition conflicts recorded"
+    },
+    {
+      "phase": "followup-rights-evidence",
+      "status": "committed",
+      "outcome": "RIGHTS-EVIDENCE.md: portal CC BY + OWL license URIs + Zenodo record verified; SES no statement found; ICRISAT all-rights-reserved; steward questions listed, no ruling"
     }
   ],
   "outcome": {
