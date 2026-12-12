@@ -1,0 +1,13 @@
+{
+  "id": "c3340000-0000-4000-8000-000000000002",
+  "title": "Selected morphological and agronomic descriptors for the characterization of cassava",
+  "publisher": "International Institute of Tropical Agriculture (IITA)",
+  "url": "https://hdl.handle.net/10568/88053",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Descriptor 48 (printed p.10) and Annex III Harvest index (printed p.13): HI defined as proportion of fresh root weight in biomass; at harvest uproot 4-6 plants/clone, separately weigh roots and aboveground biomass (stems, branches, leaves), HI = roots/(roots+aboveground). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (retrieved 2026-12-12). Adapted from EMBRAPA-CNPMF Doc. 78 (1998).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "2010 (IITA)",
+  "notes": "Access depth: full_original read directly (Annex III). Paraphrases only; no tables reproduced. Added by PACK-HARDEN-002 Batch G/M to resolve key-booklet component (4)."
+}

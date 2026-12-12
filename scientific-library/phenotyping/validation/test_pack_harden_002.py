@@ -184,6 +184,47 @@ class SnapshotTests(unittest.TestCase):
             self.assertTrue((PHENO / "external-sources" / rel / "variables.tsv.gz").is_file())
 
 
+class BatchMTests(unittest.TestCase):
+    def test_barley_source_corrected(self):
+        src = load(PHENO / "crops/barley/0.1.0/sources/01-source.json")
+        self.assertEqual(src["url"], "https://hdl.handle.net/10568/73325")
+
+    def test_cassava_hi_derivation_semantics(self):
+        import ast
+        man = load(PHENO / "crops/cassava/0.1.0/manifest.json")
+        all_recs = [json.loads((PHENO / "crops/cassava/0.1.0" / rel).read_text(encoding="utf-8")) for rel in man["record_files"]]
+        recs = {r["local_code"]: r for r in all_recs}
+        der = recs["harvest-index-2010-derivation"]
+        self.assertEqual(der["details"]["zero_policy"], "not-computable")
+        self.assertEqual(der["details"]["missing_policy"], "not-computable")
+        self.assertEqual(der["details"]["output_variable_ref"]["version"], 2)
+        tree = ast.parse(der["details"]["formula"], mode="eval")
+        def ev(env):
+            return eval(compile(tree, "<formula>", "eval"), {"__builtins__": {}}, env)  # noqa: S307 - test-local AST from repo record
+        self.assertAlmostEqual(ev({"root_wt": 6.0, "above_wt": 4.0}), 0.6)
+        with self.assertRaises(ZeroDivisionError):
+            ev({"root_wt": 0.0, "above_wt": 0.0})
+        # v2 chain predecessors resolve to v1 with same identity
+        for code in ("harvest-index-2010-trait", "harvest-index-2010-method",
+                     "harvest-index-2010-scale", "harvest-index-2010-variable"):
+            v2 = [r for r in all_recs if r["local_code"] == code and r["version"] == 2]
+            self.assertEqual(len(v2), 1, code)
+            self.assertEqual(v2[0]["predecessor"]["version"], 1, code)
+        # v1 HI records still present and unchanged in identity
+        v1 = [r for r in all_recs if r["local_code"] == "harvest-index-2010-method" and r["version"] == 1]
+        self.assertEqual(len(v1), 1)
+
+    def test_sainfoin_v2_methods(self):
+        man = load(PHENO / "crops/sainfoin/0.1.0/manifest.json")
+        codes = set()
+        for rel in man["record_files"]:
+            r = load(PHENO / "crops/sainfoin/0.1.0" / rel)
+            if r["version"] == 2:
+                codes.add(r["local_code"])
+                self.assertIn("predecessor", r)
+        self.assertEqual(codes, {"canopy-height-td-method", "leaflet-length-td-method"})
+
+
 def io_open():
     return open(R2 / "SCIENTIST-REVIEW-QUEUE.csv", encoding="utf-8", newline="")
 

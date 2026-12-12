@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000012",
+  "version": 2,
+  "kind": "variable",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "harvest-index-2010-variable",
+  "label": "Harvest index (cassava, key descriptors) \u2014 variable",
+  "definition": "Cassava harvest index variable (v2): per-plant fresh-weight ratio defined in harvest-index-2010-trait v2, measured by harvest-index-2010-method v2, computed by harvest-index-2010-derivation.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001",
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-HARDEN-002 Batch M (cassava HI v2)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section printed formula: Fresh storage root weight (5)/total plant weight (4 + 5); component (4) undefined there. Component semantics resolved by Fukuda et al. (2010, IITA) descriptor 48 p.10 + Annex III p.13: (5)=fresh storage roots, (4)=fresh aboveground biomass (stems, branches, leaves); PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 key descriptors (formula) + Fukuda et al. 2010 Annex III (components)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "whole plant/storage root"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3340001-0000-4000-8000-000000000009",
+      "version": 2
+    },
+    "method_ref": {
+      "id": "c3340001-0000-4000-8000-000000000010",
+      "version": 2
+    },
+    "scale_ref": {
+      "id": "c3340001-0000-4000-8000-000000000011",
+      "version": 2
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  },
+  "predecessor": {
+    "id": "c3340001-0000-4000-8000-000000000012",
+    "version": 1
+  }
+}

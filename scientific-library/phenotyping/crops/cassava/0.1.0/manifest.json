@@ -23,10 +23,20 @@
     "records/13-hcn-class-2010-trait.json",
     "records/14-hcn-class-2010-method.json",
     "records/15-hcn-class-2010-scale.json",
-    "records/16-hcn-class-2010-variable.json"
+    "records/16-hcn-class-2010-variable.json",
+    "records/09-harvest-index-2010-trait-v2.json",
+    "records/10-harvest-index-2010-method-v2.json",
+    "records/11-harvest-index-2010-scale-v2.json",
+    "records/12-harvest-index-2010-variable-v2.json",
+    "records/17-aboveground-fresh-biomass-per-plant-trait.json",
+    "records/18-aboveground-fresh-biomass-per-plant-method.json",
+    "records/19-aboveground-fresh-biomass-per-plant-scale.json",
+    "records/20-aboveground-fresh-biomass-per-plant-variable.json",
+    "records/21-harvest-index-2010-derivation.json"
   ],
   "source_files": [
-    "sources/01-source.json"
+    "sources/01-source.json",
+    "sources/02-source.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

@@ -16,6 +16,15 @@
     "records/13-hcn-class-2010-trait.json": "7382af8f452a2a7eb58dfa008b50041cffe17ea9b996723a2b9faf5471736fc7",
     "records/14-hcn-class-2010-method.json": "364b4cb4244e3e783e90b2c29e3f3c2bd1bdef6ed8f69bba26760b6a0fad7604",
     "records/15-hcn-class-2010-scale.json": "d6c6fc0931ba9d8130f1ea4f3e7b837daac33329916459683b2cec8994c51dfe",
-    "records/16-hcn-class-2010-variable.json": "7301179f77321d5bbfe3a28f1c2fbff11eaa890df796b12e0dd92a9c34916c5c"
+    "records/16-hcn-class-2010-variable.json": "7301179f77321d5bbfe3a28f1c2fbff11eaa890df796b12e0dd92a9c34916c5c",
+    "records/09-harvest-index-2010-trait-v2.json": "6dc9e981726adcd786915df0af9753b9d1dff9f6d317693d137944b13e4917c9",
+    "records/10-harvest-index-2010-method-v2.json": "0c9be577a0ce81345ef156f29e205e8f28f6843c5fda1aedc8afe6ddcd679c22",
+    "records/11-harvest-index-2010-scale-v2.json": "1ad6cc4ce1c1a1e9eedc8bfe3c9569573245deca78dc2008178490c0c111ac17",
+    "records/12-harvest-index-2010-variable-v2.json": "2f514bec28cc87eb38efc0e465fb87ad2748fdb7a8a963be8fecf3edb0380fbb",
+    "records/17-aboveground-fresh-biomass-per-plant-trait.json": "0f5c3070a28f924f4db907c6a030e8d08bce1f4e25aac3bc76b0a3db1e014015",
+    "records/18-aboveground-fresh-biomass-per-plant-method.json": "25da8236faef618fb9cccaef3b4bfd0b3cc1296e8b54809de8445ba5c74db9b8",
+    "records/19-aboveground-fresh-biomass-per-plant-scale.json": "1914ddd3daae1d9259a2d609306b3c8e47029e14b84d175781d5b087e96d1c5b",
+    "records/20-aboveground-fresh-biomass-per-plant-variable.json": "cb5a85d1c10b9e9189f40be44718dcee6dc319b8a39f63e3547bf8e5c152eef3",
+    "records/21-harvest-index-2010-derivation.json": "d027dd6b17a9d2d4bb8c1855d69962b88fd849ccdef6308c2c84a3f8f4cd497f"
   }
 }

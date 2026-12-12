@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "aboveground-fresh-biomass-per-plant-method",
+  "label": "Aboveground fresh biomass per plant (cassava) \u2014 method",
+  "definition": "At harvest, separately weigh the fresh aboveground biomass (stems, branches, leaves) of each sampled plant in kg.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-HARDEN-002 Batch M (cassava HI v2)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section printed formula: Fresh storage root weight (5)/total plant weight (4 + 5); component (4) undefined there. Component semantics resolved by Fukuda et al. (2010, IITA) descriptor 48 p.10 + Annex III p.13: (5)=fresh storage roots, (4)=fresh aboveground biomass (stems, branches, leaves); PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 key descriptors (formula) + Fukuda et al. 2010 Annex III (components)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "aboveground biomass"
+  },
+  "details": {
+    "procedure": "Uproot sampled plant at harvest; separate stems, branches and leaves from storage roots; weigh fresh aboveground biomass per plant (kg).",
+    "sampling_unit": "plant (4-6 plants/clone per Fukuda descriptor 48)",
+    "instruments": [
+      "weighing scale (kg) \u2014 apparatus per study; not prescribed by source"
+    ],
+    "assumptions": [
+      "Fresh weight only; do not substitute dry weight.",
+      "Roots and aboveground parts must be weighed separately (Fukuda Annex III step 2)."
+    ]
+  }
+}

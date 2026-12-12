@@ -16,6 +16,8 @@
     "records/13-seed-yield-per-area-td-trait.json": "ea4817378131035584a8eab2d5cd04be0d95594f49a7d155d72e048758eb29a9",
     "records/14-seed-yield-per-area-td-method.json": "d07f653e3cb906127063f28bb688ee04d1cc586c2c06e93366b9b2cbd55615cd",
     "records/15-seed-yield-per-area-td-scale.json": "42db3f42abb27ccc3b58f51a02ae28a8e7d04b2e8bb50688f2bf09e85d25807e",
-    "records/16-seed-yield-per-area-td-variable.json": "a92f6e4a256b5bc57f29037fb4a78c2ffb0f1f6653b7748e50f6be1b40766a33"
+    "records/16-seed-yield-per-area-td-variable.json": "a92f6e4a256b5bc57f29037fb4a78c2ffb0f1f6653b7748e50f6be1b40766a33",
+    "records/02-canopy-height-td-method-v2.json": "bd9f74246d5d8cd18912ca2178b706b7f476337d90ffa133eea02af15331e3af",
+    "records/06-leaflet-length-td-method-v2.json": "108b97e42c6b7d569ae927d9f72b9a83c9409d1031a60e2586dda68b0b959f07"
   }
 }

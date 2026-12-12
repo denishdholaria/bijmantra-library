@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000006",
+  "version": 2,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "leaflet-length-td-method",
+  "label": "Leaflet length (sainfoin, CO_369 TD v1.2) \u2014 method",
+  "definition": "Average leaflet length (mm) over 5 leaflets per compound leaf (2 from either side plus terminal leaflet), measured with a metric ruler/tape from proximal base to distal margin along the central axis; compound-leaf selection per declared sampling protocol.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-HARDEN-002 Batch M (TD protocol enrichment)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_369 TD v1.2 variable CO_369:0000023, method CO_369:0002022 (metric ruler/tape; 5 leaflets per compound leaf; proximal-to-distal along central axis; average). Image variant CO_369:0000024 separate.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "procedure": "Select a compound leaf per sampling protocol; measure 5 leaflets (2 either side + terminal) from proximal base to distal margin along central axis with metric ruler/tape; record the average length (mm).",
+    "sampling_unit": "leaflets",
+    "assumptions": [
+      "Which leaf/position was sampled must be recorded per study.",
+      "Image-prediction variant (CO_369:0000024) is a different method \u2014 do not pool ruler and image values unlabelled."
+    ],
+    "instruments": [
+      "metric ruler or tape measure"
+    ]
+  },
+  "predecessor": {
+    "id": "c3690001-0000-4000-8000-000000000006",
+    "version": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000017",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "aboveground-fresh-biomass-per-plant-trait",
+  "label": "Aboveground fresh biomass per plant (cassava, Fukuda 2010 Annex III)",
+  "definition": "Fresh weight of aboveground biomass per plant at harvest: stems, branches and leaves (component 4 of the key-booklet harvest-index denominator, semantics per Fukuda et al. 2010 Annex III).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-HARDEN-002 Batch M (cassava HI v2)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section printed formula: Fresh storage root weight (5)/total plant weight (4 + 5); component (4) undefined there. Component semantics resolved by Fukuda et al. (2010, IITA) descriptor 48 p.10 + Annex III p.13: (5)=fresh storage roots, (4)=fresh aboveground biomass (stems, branches, leaves); PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 key descriptors (formula) + Fukuda et al. 2010 Annex III (components)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

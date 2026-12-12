@@ -23,7 +23,9 @@
     "records/13-seed-yield-per-area-td-trait.json",
     "records/14-seed-yield-per-area-td-method.json",
     "records/15-seed-yield-per-area-td-scale.json",
-    "records/16-seed-yield-per-area-td-variable.json"
+    "records/16-seed-yield-per-area-td-variable.json",
+    "records/02-canopy-height-td-method-v2.json",
+    "records/06-leaflet-length-td-method-v2.json"
   ],
   "source_files": [
     "sources/01-source.json"

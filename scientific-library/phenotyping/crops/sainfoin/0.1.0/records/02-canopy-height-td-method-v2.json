@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000002",
+  "version": 2,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "canopy-height-td-method",
+  "label": "Canopy height (sainfoin, CO_369 TD v1.2) \u2014 method",
+  "definition": "Measure canopy height (cm) with a metric ruler/tape: origin at the soil surface at the plant base, vertical distance to the growing apex (or average apex height where apices lie below the tallest points in non-erect habit); repeat as necessary and average for the plot/group; record single-plant vs plot-average basis.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-HARDEN-002 Batch M (TD protocol enrichment)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_369 TD v1.2 variable CO_369:0000001, method CO_369:0002050 (metric ruler/tape; soil-surface origin; apex endpoint; repeat and average). TD sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "canopy/whole plant"
+  },
+  "details": {
+    "procedure": "Place ruler/tape origin at soil surface at plant base; record vertical distance to growing apex (average apex height if apices lower than tallest points); repeat for as many plants as necessary and average for plot/group; record basis (single plant / plot average).",
+    "sampling_unit": "plants/plot",
+    "assumptions": [
+      "Sampling count and plot-vs-single-plant basis must be recorded (TD: 'repeat for as many plants as necessary').",
+      "Image-based variants, if any, are separate variables \u2014 do not pool."
+    ],
+    "instruments": [
+      "metric ruler/tape measure"
+    ]
+  },
+  "predecessor": {
+    "id": "c3690001-0000-4000-8000-000000000002",
+    "version": 1
+  }
+}
