@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-yam-wave3",
+  "local_code": "stem-length-20dae-1997-trait",
+  "label": "Stem length at 20 days after emergence (yam, IPGRI descriptors)",
+  "definition": "Stem length assessed at 20 days after emergence, mean of 10 plants (descriptor 7.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Yam)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.2, Characterization p.22",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "anatomy": "stem",
+    "stage": "20 days after emergence"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

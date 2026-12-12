@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-yam-wave3",
+  "version": "0.1.0",
+  "crop": "Yam",
+  "taxon_scientific_name": "Dioscorea spp.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Yam)",
+  "record_files": [
+    "records/01-days-to-emergence-1997-trait.json",
+    "records/02-days-to-emergence-1997-method.json",
+    "records/03-days-to-emergence-1997-scale.json",
+    "records/04-days-to-emergence-1997-variable.json",
+    "records/05-stem-length-20dae-1997-trait.json",
+    "records/06-stem-length-20dae-1997-method.json",
+    "records/07-stem-length-20dae-1997-scale.json",
+    "records/08-stem-length-20dae-1997-variable.json",
+    "records/09-internode-number-1997-trait.json",
+    "records/10-internode-number-1997-method.json",
+    "records/11-internode-number-1997-scale.json",
+    "records/12-internode-number-1997-variable.json",
+    "records/13-plant-type-1997-trait.json",
+    "records/14-plant-type-1997-method.json",
+    "records/15-plant-type-1997-scale.json",
+    "records/16-plant-type-1997-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "internode-number-1997-method",
+  "label": "Internode number (yam, IPGRI descriptors) — method",
+  "definition": "Count internodes at 20 days after emergence (descriptor 7.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Yam)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.3, Characterization p.22",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "anatomy": "stem",
+    "stage": "20 days after emergence"
+  },
+  "details": {
+    "procedure": "Count internodes at 20 days after emergence.",
+    "sampling_unit": "plants at 20 DAE",
+    "assumptions": [
+      "Count definition per study (which stems)."
+    ]
+  }
+}

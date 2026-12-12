@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-emergence-1997-trait.json": "4cb09ac4cce2d132188f1337c2a8cb99a53d5cd5beb571e67aee255e9d04dd2b",
+    "records/02-days-to-emergence-1997-method.json": "abe58f1182e8fd4dc0afcbb52da02de09b6543a1ab63f0008ef28e2dc34fc917",
+    "records/03-days-to-emergence-1997-scale.json": "09273a24967e17fe065d69f234d3830d19daa7170ab8f4fffabf449d4b2da6bb",
+    "records/04-days-to-emergence-1997-variable.json": "16aade84dfafe0600d440f63983474342c561e0846150b68182e04fde3971627",
+    "records/05-stem-length-20dae-1997-trait.json": "ef675827e5519d353a2e9e1f8f0ebff8a1ca48927039a686d7514335cb24d344",
+    "records/06-stem-length-20dae-1997-method.json": "d344ca37550571d98158e37dcf956a82a1d49cac7b1dc249b55bd1edd4556522",
+    "records/07-stem-length-20dae-1997-scale.json": "16bc98ffadc89280b9e2c409e6158287881b8d6d8f1bf1f348f958ac37c5b28f",
+    "records/08-stem-length-20dae-1997-variable.json": "b1103d15189fbe391a45f75038892b744f66f5b115ed06fce3ec13dbd66c9714",
+    "records/09-internode-number-1997-trait.json": "04cb049d15269a930262ce0d3f8c614b96050135ad52f3343802ca17c77f31d9",
+    "records/10-internode-number-1997-method.json": "5be2f0c75bddbfc09adfb5d76ae4f679f4e1485f900bcbfff6b1b89e9e3dcebe",
+    "records/11-internode-number-1997-scale.json": "c2036fcc222bcf2eaf3ea79582ebbd00158d6ef310405567fa44b321944255c5",
+    "records/12-internode-number-1997-variable.json": "ffd2ac185769af820571207be7adf5662acf579d67360854fb364c8e0c2454ee",
+    "records/13-plant-type-1997-trait.json": "7a6ca7255e44ec2b6acb45f8c04611a2e649cb972cf12496fdba2b72cd7a923d",
+    "records/14-plant-type-1997-method.json": "96d12ea4cb320a0a1f035bce7aead036493f0253b82b33b2e7676f798e7a984b",
+    "records/15-plant-type-1997-scale.json": "843f55a4c2b40724fef21ded11c9499a2a1d4528d339d100d3034405e8ace254",
+    "records/16-plant-type-1997-variable.json": "e514b2a900e089495ba8e307e5ab474732751487b60883a2ff8d8d65669bf037"
+  }
+}

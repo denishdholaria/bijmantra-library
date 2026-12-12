@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "plant-type-1997-method",
+  "label": "Plant type (yam, IPGRI descriptors) — method",
+  "definition": "Classify mature-stem plant type as dwarf, shrub-like or climbing (descriptor 7.1.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Yam)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.12, Characterization p.23",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Classify plant type on mature stems before senescence.",
+    "sampling_unit": "whole plant",
+    "assumptions": [
+      "Source classes 1 dwarf; 2 shrub-like; 3 climbing."
+    ]
+  }
+}

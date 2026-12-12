@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000016",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-yam-wave3",
+  "local_code": "plant-type-1997-variable",
+  "label": "Plant type (yam, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Plant type (yam, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Yam)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.12, Characterization p.23",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3430001-0000-4000-8000-000000000013",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3430001-0000-4000-8000-000000000014",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3430001-0000-4000-8000-000000000015",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
