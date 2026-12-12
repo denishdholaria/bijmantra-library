@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-grape-wave3",
+  "local_code": "bunch-size-1997-variable",
+  "label": "Bunch size without peduncle (grapevine, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Bunch size without peduncle (grapevine, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Grapevine)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Descriptors for Grapevine (IPGRI 1997), descriptor 6.2.2, Characterization p.34",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "bunch"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3560001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3560001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3560001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

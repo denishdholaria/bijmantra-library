@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "bunch-size-1997-method",
+  "label": "Bunch size without peduncle (grapevine, IPGRI descriptors) — method",
+  "definition": "Assess bunch size without peduncle into source groups 1-9 (descriptor 6.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Grapevine)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Descriptors for Grapevine (IPGRI 1997), descriptor 6.2.2, Characterization p.34",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "bunch"
+  },
+  "details": {
+    "procedure": "Assess bunch size (excl. peduncle) as very small…very large.",
+    "sampling_unit": "bunch",
+    "assumptions": [
+      "Grouped ordinal states with example varieties in source."
+    ]
+  }
+}

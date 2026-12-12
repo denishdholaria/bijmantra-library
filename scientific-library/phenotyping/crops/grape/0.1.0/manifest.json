@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-grape-wave3",
+  "version": "0.1.0",
+  "crop": "Grapevine",
+  "taxon_scientific_name": "Vitis spp.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Grapevine)",
+  "record_files": [
+    "records/01-bunch-size-1997-trait.json",
+    "records/02-bunch-size-1997-method.json",
+    "records/03-bunch-size-1997-scale.json",
+    "records/04-bunch-size-1997-variable.json",
+    "records/05-bunch-density-1997-trait.json",
+    "records/06-bunch-density-1997-method.json",
+    "records/07-bunch-density-1997-scale.json",
+    "records/08-bunch-density-1997-variable.json",
+    "records/09-berry-size-1997-trait.json",
+    "records/10-berry-size-1997-method.json",
+    "records/11-berry-size-1997-scale.json",
+    "records/12-berry-size-1997-variable.json",
+    "records/13-bunch-peduncle-length-1997-trait.json",
+    "records/14-bunch-peduncle-length-1997-method.json",
+    "records/15-bunch-peduncle-length-1997-scale.json",
+    "records/16-bunch-peduncle-length-1997-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

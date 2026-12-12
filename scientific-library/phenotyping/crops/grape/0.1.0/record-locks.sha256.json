@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-bunch-size-1997-trait.json": "da370bdc14e6db199f2d04049200d383ab1c8211b82282b89dff2a366f6db754",
+    "records/02-bunch-size-1997-method.json": "dd6fc89ade4989d5a59c13cd8b97169d0b0b1c045bac19924cfabf804300a6cc",
+    "records/03-bunch-size-1997-scale.json": "e4d27cc00ab8c1cbf7794ae321d176a2cf8e5c80265aa688e0d5e78b1ccb2fbd",
+    "records/04-bunch-size-1997-variable.json": "a2c377c40b21a2df591f361e00b518b45e69181682062e6383365d6ef2f71e2a",
+    "records/05-bunch-density-1997-trait.json": "dfac3480f3f912d638b1cb961906663c942c6cc2c35de3e46d057371ad8f8aab",
+    "records/06-bunch-density-1997-method.json": "14486a8111ecaf2539e3be9840843f41b4344585bafe0062690a43642a98c297",
+    "records/07-bunch-density-1997-scale.json": "58060b24c62877c145b8f569b635287bc3782f5b7931e1b1c749f5591189929b",
+    "records/08-bunch-density-1997-variable.json": "f97eedcf5bccb763dbfc4ab4d4d0096f6748c658e8369e5e380dda50fb311d9e",
+    "records/09-berry-size-1997-trait.json": "8915fed0326d5afcde9ae575dbe19d1f4c3f0b42063e124f0b22fcdd08256f57",
+    "records/10-berry-size-1997-method.json": "f003376d145d19c90312826412716c3426bb9ba3e1036e2ae559236950691dcf",
+    "records/11-berry-size-1997-scale.json": "5c7570e0dafb94742c699a06378fbe6d202f0df4cdcf4f3f60ec47f721fd814b",
+    "records/12-berry-size-1997-variable.json": "0e56f5293ac077cba82a142a31939236ee0874f05aea1b38600912f3e673be02",
+    "records/13-bunch-peduncle-length-1997-trait.json": "5abcc710891f5a09680f923a33b7149ae654b0bcee50756234a8f1f150a573d7",
+    "records/14-bunch-peduncle-length-1997-method.json": "bb984d74bcdd757e7a81800afe064aa16317f8a2822c411ea6979d773d1444f6",
+    "records/15-bunch-peduncle-length-1997-scale.json": "836e50bbf280ae58d01e6544587b7db5f3761cc2388dca09ebf7bb759fce6d05",
+    "records/16-bunch-peduncle-length-1997-variable.json": "c460afe44fec1038f030154e42915c395f3dee2f937593df73dfb09f00bf4e80"
+  }
+}
