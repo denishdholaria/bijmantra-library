@@ -65,5 +65,9 @@
     "rights": false,
     "publication": false,
     "application_import": false
+  },
+  "additive_snapshot": {
+    "dir": "snapshot-v1.0",
+    "note": "upstream TD snapshot (Wave3 follow-up); historical workbook package unchanged -- see subdir manifest"
   }
 }

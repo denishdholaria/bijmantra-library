@@ -1,0 +1,41 @@
+{
+  "snapshot": "upstream-v2023-08-16",
+  "state": "source_candidate_unapproved",
+  "relationship_to_workbook": "additive newer upstream snapshot; historical 2025-04-10 workbook package unchanged",
+  "source": {
+    "ontology_id": "CO_321",
+    "repo": "https://github.com/Planteome/CO_321-wheat-traits",
+    "release_tag": "v2023-08-16",
+    "commit_sha1": "14709e61447b9a22c0c70c485ca4134cc314a0fe",
+    "td_sha256": "dfb7a63310cc24e87e4db48d46b9bd58fe4a704ae6de683d917b4eee1d118b07",
+    "td_bytes": 676729,
+    "td_committed_in_repo": false,
+    "tag_equals_head_td_verified": true,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal, Mission 048)",
+      "exact_snapshot_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "decompressed_sha256": "1164438622beb9657ded699733404c7615d48bd52082aaf54ca7ddaf9ebd9fa9",
+    "compressed_sha256": "a90f5e4154097538ea66f169b497caed107bdf277f30b3e02fe9760bacb0a9f2",
+    "variables": 825,
+    "traits": 476,
+    "methods": 571,
+    "scales": 196,
+    "status_buckets": {
+      "obsolete": 53,
+      "unspecified": 772
+    },
+    "definition_conflicts": 8,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

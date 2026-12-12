@@ -29,7 +29,10 @@
     "traits": 354,
     "methods": 365,
     "scales": 139,
-    "status": {"obsolete": 54, "unspecified": 465},
+    "status": {
+      "obsolete": 54,
+      "unspecified": 465
+    },
     "definition_conflicts": 0,
     "lossless_full_workbook": false
   },
@@ -39,5 +42,9 @@
     "rights": false,
     "publication": false,
     "application_import": false
+  },
+  "additive_snapshot": {
+    "dir": "snapshot-v2023-08-16",
+    "note": "upstream TD snapshot (Wave3 follow-up); historical workbook package unchanged -- see subdir manifest"
   }
 }

@@ -1,0 +1,41 @@
+{
+  "snapshot": "upstream-groundnut",
+  "state": "source_candidate_unapproved",
+  "relationship_to_workbook": "additive newer upstream snapshot; historical 2025-04-10 workbook package unchanged",
+  "source": {
+    "ontology_id": "CO_337",
+    "repo": "https://github.com/Planteome/CO_337-groundnut-traits",
+    "release_tag": "groundnut",
+    "commit_sha1": "ca1cc6fcfbeed2b284eadf186a6de5473c0ec917",
+    "td_sha256": "d41061b9a9d241ae88074bff051350f926c218ca79db6fac012b670a3da68ad2",
+    "td_bytes": 92164,
+    "td_committed_in_repo": false,
+    "tag_equals_head_td_verified": true,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal, Mission 048)",
+      "exact_snapshot_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "decompressed_sha256": "f55769b99fe15156dcc7a1847c1777c6d48f06ff72c2b5750ed972c35fbbb8cc",
+    "compressed_sha256": "6b5b6250e559509990bffb2e36b08738210313b6a9c13042a28b52d47273fc56",
+    "variables": 168,
+    "traits": 111,
+    "methods": 158,
+    "scales": 86,
+    "status_buckets": {
+      "obsolete": 4,
+      "unspecified": 164
+    },
+    "definition_conflicts": 0,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}

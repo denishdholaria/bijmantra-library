@@ -1,0 +1,42 @@
+{
+  "snapshot": "upstream-v1.0",
+  "state": "source_candidate_unapproved",
+  "relationship_to_workbook": "additive newer upstream snapshot; historical 2025-04-10 workbook package unchanged",
+  "source": {
+    "ontology_id": "CO_327",
+    "repo": "https://github.com/Planteome/CO_327-pearl-millet-traits",
+    "release_tag": "v1.0",
+    "commit_sha1": "fd70fcb3c0fb90d843a9fc2c103b7b3e65cee396",
+    "td_sha256": "0512609ee53c5788932b2baf1286501213cb1bd8f9e2ff613b3bffffee17ddd9",
+    "td_bytes": 31667,
+    "td_committed_in_repo": false,
+    "tag_equals_head_td_verified": true,
+    "rights": {
+      "upstream_project_claim": "CC BY 4.0 (portal, Mission 048)",
+      "exact_snapshot_reviewed": false
+    }
+  },
+  "index": {
+    "path": "variables.tsv.gz",
+    "decompressed_sha256": "b662a51670fc1649dc20b8841c1009d2ce08f0932aef019e09fa0f783ddc6299",
+    "compressed_sha256": "e7f4d0166b34b07524e5d06eea0c3427ee974dd20200502d71a82fded8065916",
+    "variables": 52,
+    "traits": 50,
+    "methods": 49,
+    "scales": 49,
+    "status_buckets": {
+      "obsolete": 9,
+      "other_unreviewed": 31,
+      "unspecified": 12
+    },
+    "definition_conflicts": 0,
+    "lossless_full_workbook": false
+  },
+  "approvals": {
+    "scientific": false,
+    "terminology": false,
+    "rights": false,
+    "publication": false,
+    "application_import": false
+  }
+}
