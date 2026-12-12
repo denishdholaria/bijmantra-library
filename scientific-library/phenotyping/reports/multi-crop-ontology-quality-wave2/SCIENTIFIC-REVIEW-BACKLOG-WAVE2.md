@@ -1,6 +1,8 @@
 # Scientific review backlog — post-Wave-2 (ordered)
 
-1. **P1 queue (9 candidates)** in `RANKED-REVIEW-QUEUE.json` — start with exact-name multi-token pairs
+> **Post-Wave-2 correction:** 17 demonstrably mismatched source/pack measurands have been quarantined by a reproducible negative-control register. The current ranked queue has **8 P1** candidates, rather than the original 9. See [semantic negative controls](SEMANTIC-NEGATIVE-CONTROLS.md). These are automated safety triage labels, not independent scientific approval.
+
+1. **P1 queue (8 candidates, corrected)** in `RANKED-REVIEW-QUEUE.json` — start with exact-name multi-token pairs
    (groundnut late-leaf-spot, sorghum panicle compactness, rice bacterial blight). Confirm organ/method/scale/stage per candidate.
 2. **CO_369 curator confirmation** for recovered v1.2 snapshot + rights steward decision (all snapshots).
 3. **CO_374 curator identification** (workbook provenance blank; portal/AgroPortal identity only).

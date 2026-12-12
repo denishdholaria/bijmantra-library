@@ -2,11 +2,12 @@
   "mission": "wave2-batch-J",
   "candidates_ranked": 48,
   "candidate_set_preserved": true,
-  "algorithm": "verdict_bonus + IDF-weighted lexical overlap + entity-token bonus; tiers P1>=8 P2>=4 else P3",
+  "algorithm": "verdict_bonus + IDF-weighted lexical overlap + entity-token bonus; incompatibility/taxon hard veto to P3; thresholds P1>=8 P2>=4 else P3",
   "limitations": [
     "lexical features cannot establish semantic equivalence",
     "generic tokens (date/emergence/yield) are IDF-down-weighted but not eliminated",
-    "verdict_proposal inherits Batch F/G heuristic limits"
+    "verdict_proposal inherits Batch F/G heuristic limits",
+    "Explicit negative controls reject demonstrated mismatched measurands, not an independent scientific approval."
   ],
   "queue": [
     {
@@ -26,7 +27,8 @@
           "spot"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -37,7 +39,7 @@
       "priority_tier": "P1",
       "score": 12.503,
       "features": {
-        "verdict_bonus": 3.0,
+        "verdict_bonus": 3,
         "lexical_idf_overlap": 9.003,
         "matched_tokens": [
           "compactness",
@@ -47,7 +49,8 @@
         "scale_compatible": true,
         "entity_tokens": [
           "panicle"
-        ]
+        ],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -66,27 +69,8 @@
           "damage"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "groundnut-co337",
-      "pack_trait": "hundred-seed-mass-1992-trait",
-      "co_trait": "CO_337:0000010 Seed sound mature proportion",
-      "verdict_proposal": "candidate_equivalent_pending_review",
-      "priority_tier": "P1",
-      "score": 9.552,
-      "features": {
-        "verdict_bonus": 3.0,
-        "lexical_idf_overlap": 6.052,
-        "matched_tokens": [
-          "mature",
-          "seed"
-        ],
-        "scale_compatible": true,
-        "entity_tokens": [
-          "seed"
-        ]
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -97,7 +81,7 @@
       "priority_tier": "P1",
       "score": 9.552,
       "features": {
-        "verdict_bonus": 3.0,
+        "verdict_bonus": 3,
         "lexical_idf_overlap": 6.052,
         "matched_tokens": [
           "drought",
@@ -106,7 +90,8 @@
         "scale_compatible": true,
         "entity_tokens": [
           "drought"
-        ]
+        ],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -117,14 +102,15 @@
       "priority_tier": "P1",
       "score": 8.666,
       "features": {
-        "verdict_bonus": 3.0,
+        "verdict_bonus": 3,
         "lexical_idf_overlap": 5.666,
         "matched_tokens": [
           "incidence",
           "shoot"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -143,7 +129,8 @@
           "panicle"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -154,14 +141,15 @@
       "priority_tier": "P1",
       "score": 8.28,
       "features": {
-        "verdict_bonus": 3.0,
+        "verdict_bonus": 3,
         "lexical_idf_overlap": 5.28,
         "matched_tokens": [
           "flowering",
           "pattern"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -181,7 +169,8 @@
         "scale_compatible": true,
         "entity_tokens": [
           "main"
-        ]
+        ],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -192,14 +181,15 @@
       "priority_tier": "P2",
       "score": 7.977,
       "features": {
-        "verdict_bonus": 3.0,
+        "verdict_bonus": 3,
         "lexical_idf_overlap": 4.977,
         "matched_tokens": [
           "grain",
           "width"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -217,7 +207,8 @@
           "variety"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -237,7 +228,8 @@
         "scale_compatible": true,
         "entity_tokens": [
           "leaf"
-        ]
+        ],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -255,7 +247,8 @@
           "injury"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -273,7 +266,8 @@
           "mildew"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -291,45 +285,8 @@
           "spikelet"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "soybean-co336",
-      "pack_trait": "hundred-seed-weight-1984-trait",
-      "co_trait": "CO_336:0000195 Seed moisture content",
-      "verdict_proposal": "related_concept",
-      "priority_tier": "P2",
-      "score": 7.166,
-      "features": {
-        "verdict_bonus": 1.5,
-        "lexical_idf_overlap": 5.666,
-        "matched_tokens": [
-          "moisture",
-          "seed"
-        ],
-        "scale_compatible": true,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "sorghum-co324",
-      "pack_trait": "grain-mould-visual-symptoms",
-      "co_trait": "CO_324:0000106 Grain anthracnose severity",
-      "verdict_proposal": "related_concept",
-      "priority_tier": "P2",
-      "score": 6.591,
-      "features": {
-        "verdict_bonus": 1.5,
-        "lexical_idf_overlap": 4.591,
-        "matched_tokens": [
-          "grain",
-          "severity"
-        ],
-        "scale_compatible": true,
-        "entity_tokens": [
-          "grain"
-        ]
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -347,7 +304,8 @@
           "length"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -365,7 +323,8 @@
           "weight"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -376,14 +335,15 @@
       "priority_tier": "P2",
       "score": 6.438,
       "features": {
-        "verdict_bonus": 0.0,
+        "verdict_bonus": 0,
         "lexical_idf_overlap": 6.438,
         "matched_tokens": [
           "culm",
           "strength"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -403,7 +363,8 @@
         "scale_compatible": true,
         "entity_tokens": [
           "grain"
-        ]
+        ],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -421,7 +382,8 @@
           "yield"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -439,7 +401,8 @@
           "yield"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -450,14 +413,15 @@
       "priority_tier": "P2",
       "score": 5.666,
       "features": {
-        "verdict_bonus": 0.0,
+        "verdict_bonus": 0,
         "lexical_idf_overlap": 5.666,
         "matched_tokens": [
           "downy",
           "mildew"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -468,7 +432,7 @@
       "priority_tier": "P2",
       "score": 5.284,
       "features": {
-        "verdict_bonus": -1.0,
+        "verdict_bonus": -1,
         "lexical_idf_overlap": 5.784,
         "matched_tokens": [
           "blast",
@@ -478,26 +442,8 @@
         "entity_tokens": [
           "blast",
           "leaf"
-        ]
-      }
-    },
-    {
-      "crop_package": "groundnut-co337",
-      "pack_trait": "plant-spread-1992-trait",
-      "co_trait": "CO_337:0000601 Groundnut bruchid",
-      "verdict_proposal": "related_concept",
-      "priority_tier": "P2",
-      "score": 5.219,
-      "features": {
-        "verdict_bonus": 1.5,
-        "lexical_idf_overlap": 3.219,
-        "matched_tokens": [
-          "groundnut"
         ],
-        "scale_compatible": true,
-        "entity_tokens": [
-          "plant"
-        ]
+        "hard_scientific_veto": false
       }
     },
     {
@@ -508,7 +454,7 @@
       "priority_tier": "P2",
       "score": 5.166,
       "features": {
-        "verdict_bonus": -1.0,
+        "verdict_bonus": -1,
         "lexical_idf_overlap": 5.666,
         "matched_tokens": [
           "main",
@@ -518,43 +464,8 @@
         "entity_tokens": [
           "main",
           "stem"
-        ]
-      }
-    },
-    {
-      "crop_package": "rice-co320",
-      "pack_trait": "brown-kernel-length",
-      "co_trait": "CO_320:0000111 Brown rice protein content",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P2",
-      "score": 5.052,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 6.052,
-        "matched_tokens": [
-          "brown",
-          "rice"
         ],
-        "scale_compatible": false,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "rice-co320",
-      "pack_trait": "chalkiness",
-      "co_trait": "CO_320:0001125 Head milled rice rate",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P2",
-      "score": 5.052,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 6.052,
-        "matched_tokens": [
-          "milled",
-          "rice"
-        ],
-        "scale_compatible": false,
-        "entity_tokens": []
+        "hard_scientific_veto": false
       }
     },
     {
@@ -565,48 +476,15 @@
       "priority_tier": "P2",
       "score": 4.666,
       "features": {
-        "verdict_bonus": -1.0,
+        "verdict_bonus": -1,
         "lexical_idf_overlap": 5.666,
         "matched_tokens": [
           "fertility",
           "spikelet"
         ],
         "scale_compatible": false,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "sorghum-co324",
-      "pack_trait": "hundred-seed-mass-twelve-percent",
-      "co_trait": "CO_324:0000405 Grain moisture content",
-      "verdict_proposal": "related_concept",
-      "priority_tier": "P2",
-      "score": 4.333,
-      "features": {
-        "verdict_bonus": 1.5,
-        "lexical_idf_overlap": 2.833,
-        "matched_tokens": [
-          "moisture"
-        ],
-        "scale_compatible": true,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "sorghum-co324",
-      "pack_trait": "sweet-stalk-soluble-solids",
-      "co_trait": "CO_324:0000063 Sorghum rust incidence",
-      "verdict_proposal": "related_concept",
-      "priority_tier": "P2",
-      "score": 4.333,
-      "features": {
-        "verdict_bonus": 1.5,
-        "lexical_idf_overlap": 2.833,
-        "matched_tokens": [
-          "sorghum"
-        ],
-        "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -623,7 +501,29 @@
           "flowering"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
+      }
+    },
+    {
+      "crop_package": "groundnut-co337",
+      "pack_trait": "hundred-seed-mass-1992-trait",
+      "co_trait": "CO_337:0000010 Seed sound mature proportion",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": 3.552,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 6.052,
+        "matched_tokens": [
+          "mature",
+          "seed"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [
+          "seed"
+        ],
+        "hard_scientific_veto": true
       }
     },
     {
@@ -634,47 +534,71 @@
       "priority_tier": "P3",
       "score": 3.219,
       "features": {
-        "verdict_bonus": 0.0,
+        "verdict_bonus": 0,
         "lexical_idf_overlap": 3.219,
         "matched_tokens": [
           "submergence"
         ],
         "scale_compatible": true,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
-      "crop_package": "pearl-millet-co327",
-      "pack_trait": "first-stigma-emergence",
-      "co_trait": "CO_327:0000003 Date of emergence",
-      "verdict_proposal": "insufficient_evidence",
+      "crop_package": "rice-co320",
+      "pack_trait": "brown-kernel-length",
+      "co_trait": "CO_320:0000111 Brown rice protein content",
+      "verdict_proposal": "explicitly_incompatible",
       "priority_tier": "P3",
-      "score": 2.833,
+      "score": 3.052,
       "features": {
-        "verdict_bonus": 0.0,
-        "lexical_idf_overlap": 2.833,
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 6.052,
         "matched_tokens": [
-          "emergence"
+          "brown",
+          "rice"
         ],
-        "scale_compatible": true,
-        "entity_tokens": []
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "rice-co320",
+      "pack_trait": "chalkiness",
+      "co_trait": "CO_320:0001125 Head milled rice rate",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": 3.052,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 6.052,
+        "matched_tokens": [
+          "milled",
+          "rice"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
       }
     },
     {
       "crop_package": "soybean-co336",
-      "pack_trait": "stem-determination-1984-trait",
-      "co_trait": "CO_336:0000204 Soybean anthracnose",
-      "verdict_proposal": "insufficient_evidence",
+      "pack_trait": "hundred-seed-weight-1984-trait",
+      "co_trait": "CO_336:0000195 Seed moisture content",
+      "verdict_proposal": "explicitly_incompatible",
       "priority_tier": "P3",
-      "score": 2.565,
+      "score": 2.666,
       "features": {
-        "verdict_bonus": 0.0,
-        "lexical_idf_overlap": 2.565,
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 5.666,
         "matched_tokens": [
-          "soybean"
+          "moisture",
+          "seed"
         ],
-        "scale_compatible": true,
-        "entity_tokens": []
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
       }
     },
     {
@@ -685,84 +609,36 @@
       "priority_tier": "P3",
       "score": 2.422,
       "features": {
-        "verdict_bonus": -2.0,
+        "verdict_bonus": -2,
         "lexical_idf_overlap": 4.422,
         "matched_tokens": [
           "flowering",
           "time"
         ],
         "scale_compatible": false,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": true
       }
     },
     {
-      "crop_package": "pearl-millet-co327",
-      "pack_trait": "panicle-harvest-index",
-      "co_trait": "CO_327:0000018 Date of harvest",
-      "verdict_proposal": "scale_mismatch",
+      "crop_package": "sorghum-co324",
+      "pack_trait": "grain-mould-visual-symptoms",
+      "co_trait": "CO_324:0000106 Grain anthracnose severity",
+      "verdict_proposal": "explicitly_incompatible",
       "priority_tier": "P3",
-      "score": 2.333,
+      "score": 2.091,
       "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.833,
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 4.591,
         "matched_tokens": [
-          "harvest"
+          "grain",
+          "severity"
         ],
         "scale_compatible": false,
         "entity_tokens": [
-          "plant"
-        ]
-      }
-    },
-    {
-      "crop_package": "groundnut-co337",
-      "pack_trait": "whole-structure-peg-to-pod-2013-trait",
-      "co_trait": "CO_337:0000004 Harvest time",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P3",
-      "score": 1.833,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.833,
-        "matched_tokens": [
-          "harvest"
+          "grain"
         ],
-        "scale_compatible": false,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "pearl-millet-co327",
-      "pack_trait": "seedling-vigour-18-days",
-      "co_trait": "CO_327:0000003 Date of emergence",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P3",
-      "score": 1.833,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.833,
-        "matched_tokens": [
-          "emergence"
-        ],
-        "scale_compatible": false,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "pearl-millet-co327",
-      "pack_trait": "spike-density-at-maturity",
-      "co_trait": "CO_327:0000015 Date of physiological maturity",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P3",
-      "score": 1.565,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.565,
-        "matched_tokens": [
-          "maturity"
-        ],
-        "scale_compatible": false,
-        "entity_tokens": []
+        "hard_scientific_veto": true
       }
     },
     {
@@ -773,47 +649,14 @@
       "priority_tier": "P3",
       "score": 1.565,
       "features": {
-        "verdict_bonus": -1.0,
+        "verdict_bonus": -1,
         "lexical_idf_overlap": 2.565,
         "matched_tokens": [
           "maturity"
         ],
         "scale_compatible": false,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "soybean-co336",
-      "pack_trait": "days-to-flowering-r1-1984-trait",
-      "co_trait": "CO_336:0000204 Soybean anthracnose",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P3",
-      "score": 1.565,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.565,
-        "matched_tokens": [
-          "soybean"
-        ],
-        "scale_compatible": false,
-        "entity_tokens": []
-      }
-    },
-    {
-      "crop_package": "soybean-co336",
-      "pack_trait": "plant-height-at-r1-1984-trait",
-      "co_trait": "CO_336:0000204 Soybean anthracnose",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P3",
-      "score": 1.565,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.565,
-        "matched_tokens": [
-          "soybean"
-        ],
-        "scale_compatible": false,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
       }
     },
     {
@@ -824,7 +667,7 @@
       "priority_tier": "P3",
       "score": 1.561,
       "features": {
-        "verdict_bonus": -1.0,
+        "verdict_bonus": -1,
         "lexical_idf_overlap": 2.061,
         "matched_tokens": [
           "flowering"
@@ -832,24 +675,8 @@
         "scale_compatible": false,
         "entity_tokens": [
           "plant"
-        ]
-      }
-    },
-    {
-      "crop_package": "pigeonpea-co341",
-      "pack_trait": "half-flowering-days-1993-trait",
-      "co_trait": "CO_341:0000045 Visual selection scores at flowering stage",
-      "verdict_proposal": "scale_mismatch",
-      "priority_tier": "P3",
-      "score": 1.061,
-      "features": {
-        "verdict_bonus": -1.0,
-        "lexical_idf_overlap": 2.061,
-        "matched_tokens": [
-          "flowering"
         ],
-        "scale_compatible": false,
-        "entity_tokens": []
+        "hard_scientific_veto": false
       }
     },
     {
@@ -860,13 +687,34 @@
       "priority_tier": "P3",
       "score": 1.061,
       "features": {
-        "verdict_bonus": -1.0,
+        "verdict_bonus": -1,
         "lexical_idf_overlap": 2.061,
         "matched_tokens": [
           "flowering"
         ],
         "scale_compatible": false,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": false
+      }
+    },
+    {
+      "crop_package": "groundnut-co337",
+      "pack_trait": "plant-spread-1992-trait",
+      "co_trait": "CO_337:0000601 Groundnut bruchid",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": 0.719,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 3.219,
+        "matched_tokens": [
+          "groundnut"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [
+          "plant"
+        ],
+        "hard_scientific_veto": true
       }
     },
     {
@@ -877,14 +725,216 @@
       "priority_tier": "P3",
       "score": 0.565,
       "features": {
-        "verdict_bonus": -2.0,
+        "verdict_bonus": -2,
         "lexical_idf_overlap": 2.565,
         "matched_tokens": [
           "maturity"
         ],
         "scale_compatible": false,
-        "entity_tokens": []
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "pearl-millet-co327",
+      "pack_trait": "panicle-harvest-index",
+      "co_trait": "CO_327:0000018 Date of harvest",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": 0.333,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.833,
+        "matched_tokens": [
+          "harvest"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [
+          "plant"
+        ],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "groundnut-co337",
+      "pack_trait": "whole-structure-peg-to-pod-2013-trait",
+      "co_trait": "CO_337:0000004 Harvest time",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.167,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.833,
+        "matched_tokens": [
+          "harvest"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "pearl-millet-co327",
+      "pack_trait": "first-stigma-emergence",
+      "co_trait": "CO_327:0000003 Date of emergence",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.167,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.833,
+        "matched_tokens": [
+          "emergence"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "pearl-millet-co327",
+      "pack_trait": "seedling-vigour-18-days",
+      "co_trait": "CO_327:0000003 Date of emergence",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.167,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.833,
+        "matched_tokens": [
+          "emergence"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "sorghum-co324",
+      "pack_trait": "hundred-seed-mass-twelve-percent",
+      "co_trait": "CO_324:0000405 Grain moisture content",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.167,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.833,
+        "matched_tokens": [
+          "moisture"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "sorghum-co324",
+      "pack_trait": "sweet-stalk-soluble-solids",
+      "co_trait": "CO_324:0000063 Sorghum rust incidence",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.167,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.833,
+        "matched_tokens": [
+          "sorghum"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "pearl-millet-co327",
+      "pack_trait": "spike-density-at-maturity",
+      "co_trait": "CO_327:0000015 Date of physiological maturity",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.435,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.565,
+        "matched_tokens": [
+          "maturity"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "soybean-co336",
+      "pack_trait": "days-to-flowering-r1-1984-trait",
+      "co_trait": "CO_336:0000204 Soybean anthracnose",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.435,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.565,
+        "matched_tokens": [
+          "soybean"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "soybean-co336",
+      "pack_trait": "plant-height-at-r1-1984-trait",
+      "co_trait": "CO_336:0000204 Soybean anthracnose",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.435,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.565,
+        "matched_tokens": [
+          "soybean"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "soybean-co336",
+      "pack_trait": "stem-determination-1984-trait",
+      "co_trait": "CO_336:0000204 Soybean anthracnose",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.435,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.565,
+        "matched_tokens": [
+          "soybean"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
+      }
+    },
+    {
+      "crop_package": "pigeonpea-co341",
+      "pack_trait": "half-flowering-days-1993-trait",
+      "co_trait": "CO_341:0000045 Visual selection scores at flowering stage",
+      "verdict_proposal": "explicitly_incompatible",
+      "priority_tier": "P3",
+      "score": -0.939,
+      "features": {
+        "verdict_bonus": -3,
+        "lexical_idf_overlap": 2.061,
+        "matched_tokens": [
+          "flowering"
+        ],
+        "scale_compatible": false,
+        "entity_tokens": [],
+        "hard_scientific_veto": true
       }
     }
-  ]
+  ],
+  "negative_controls": 17
 }

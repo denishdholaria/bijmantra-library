@@ -35,6 +35,20 @@ class RankingQualityTests(unittest.TestCase):
         # generic-token weak matches (pearl millet emergence) must not top the queue
         self.assertNotEqual(top["crop_package"], "pearl-millet-co327")
 
+    def test_incompatible_candidates_cannot_rise_to_priority_one(self):
+        from scientific_exclusions import EXCLUDED_PAIRS
+        observed = set()
+        for r in self.queue["queue"]:
+            key = (r["crop_package"], r["pack_trait"], r["co_trait"].split()[0])
+            if key in EXCLUDED_PAIRS:
+                self.assertEqual(r["verdict_proposal"], "explicitly_incompatible", key)
+                self.assertTrue(r["features"]["hard_scientific_veto"], key)
+                self.assertEqual(r["priority_tier"], "P3", key)
+                observed.add(key)
+            if r["verdict_proposal"] == "taxonomic_mismatch":
+                self.assertEqual(r["priority_tier"], "P3", key)
+        self.assertEqual(observed, set(EXCLUDED_PAIRS))
+
     def test_quality_scores_evidence_only(self):
         rows = self.quality["rows_lowest_first"]
         self.assertEqual(len(rows), 38)
