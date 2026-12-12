@@ -56,7 +56,7 @@ def main():
         features = {"verdict_bonus": VERDICT_BONUS.get(verdict, 0.0),
                     "lexical_idf_overlap": round(idf_score, 3),
                     "matched_tokens": sorted(overlap),
-                    "scale_compatible": verdict not in ("scale_mismatch", "measurement_context_mismatch", "taxonomic_mismatch"),
+                    "scale_compatible": verdict not in ("scale_mismatch", "measurement_context_mismatch", "taxonomic_mismatch", "explicitly_incompatible"),
                     "entity_tokens": sorted(toks((dr.get("co_evidence") or {}).get("entity", "")) &
                                             toks((dr.get("pack_evidence") or {}).get("trait_definition", "")))}
         score = features["verdict_bonus"] + features["lexical_idf_overlap"] + (0.5 if features["entity_tokens"] else 0.0)
