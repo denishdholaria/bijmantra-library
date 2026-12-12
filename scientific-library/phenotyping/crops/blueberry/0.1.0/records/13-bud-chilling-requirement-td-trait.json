@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "bud-chilling-requirement-td-trait",
+  "label": "Bud chilling requirement to 50% budbreak (blueberry, CO_371 TD v1.0)",
+  "definition": "Chill units required for 50% budbreak, determined by collecting shoots every 200 chill units and rating budbreak after 3 weeks at 24C (trait CO_371:0000180, method CO_371:0000500).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Blueberry)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000180 / method CO_371:0000500 / variable CO_371:0000002",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "flower buds"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "plant-height-td-method",
+  "label": "Plant height in January (blueberry, CO_371 TD v1.0) — method",
+  "definition": "Measure plant height in cm in January (TD method CO_371:0000449).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Blueberry)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000311 / method CO_371:0000449 / variable CO_371:0000146",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Measure plant height (cm) in January.",
+    "sampling_unit": "plants (count per study)",
+    "assumptions": [
+      "January timing is part of TD method -- season-specific."
+    ]
+  }
+}

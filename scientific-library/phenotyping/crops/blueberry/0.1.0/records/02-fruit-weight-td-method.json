@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "fruit-weight-td-method",
+  "label": "Fruit weight, average of 30 fruits (blueberry, CO_371 TD v1.0) — method",
+  "definition": "Weigh a 30-fruit sample and express average single-fruit weight in grams (TD method CO_371:0000509).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Blueberry)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000285 / method CO_371:0000509 / variable CO_371:0000118",
+    "source_release": "v1.0"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "procedure": "Sample 30 fruits; average weight per fruit in g.",
+    "sampling_unit": "30 fruits",
+    "assumptions": [
+      "TD method states 30-fruit sample; a 20-fruit diameter variant exists in TD -- do not pool sample sizes unlabelled."
+    ]
+  }
+}

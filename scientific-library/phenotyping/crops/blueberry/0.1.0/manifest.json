@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-blueberry-wave3",
+  "version": "0.1.0",
+  "crop": "Blueberry",
+  "taxon_scientific_name": "Vaccinium spp. (section Cyanococcus)",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Blueberry)",
+  "record_files": [
+    "records/01-fruit-weight-td-trait.json",
+    "records/02-fruit-weight-td-method.json",
+    "records/03-fruit-weight-td-scale.json",
+    "records/04-fruit-weight-td-variable.json",
+    "records/05-fruit-diameter-td-trait.json",
+    "records/06-fruit-diameter-td-method.json",
+    "records/07-fruit-diameter-td-scale.json",
+    "records/08-fruit-diameter-td-variable.json",
+    "records/09-plant-height-td-trait.json",
+    "records/10-plant-height-td-method.json",
+    "records/11-plant-height-td-scale.json",
+    "records/12-plant-height-td-variable.json",
+    "records/13-bud-chilling-requirement-td-trait.json",
+    "records/14-bud-chilling-requirement-td-method.json",
+    "records/15-bud-chilling-requirement-td-scale.json",
+    "records/16-bud-chilling-requirement-td-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c3710000-0000-4000-8000-000000000001",
+  "title": "Blueberry Trait Dictionary (CO_371 TD, upstream tag v1.0)",
+  "publisher": "Planteome/CO_371-blueberry-traits (TD file blueberry_TD.csv, commit 3541a8d724ff6dbbfc3ccf36bfcba6237774bf0f)",
+  "url": "https://github.com/Planteome/CO_371-blueberry-traits/blob/v1.0/blueberry_TD.csv",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Trait/method/scale rows for Fruit weight, Fruit diameter, Plant height, Bud chilling requirement in blueberry_TD.csv at tag v1.0 (commit 3541a8d724ff6dbbfc3ccf36bfcba6237774bf0f). File sha256 d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d (retrieved 2026-12-12) -- full hash recorded in pack generation notes; see snapshot manifest in external-sources if present.",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "v1.0 TD (tag commit 3541a8d7)",
+  "notes": "Access depth: full_original read directly. Paraphrases only; no tables reproduced."
+}

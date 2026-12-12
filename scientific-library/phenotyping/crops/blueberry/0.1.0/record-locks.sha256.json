@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-fruit-weight-td-trait.json": "9ed6c245760370cb38ced3c564ce60c83c113fd94de5cfddb2ecaceb1a857c1b",
+    "records/02-fruit-weight-td-method.json": "1742bfadae74048fe5f23b7a298b401ea3c297ec55876c0bd65057a2e27f29ef",
+    "records/03-fruit-weight-td-scale.json": "324224f0b690eef6b729985119206d8f5035de828d10aeaef3460e1710d04c6f",
+    "records/04-fruit-weight-td-variable.json": "fb41535af0864dc92fa75bce40aec23e12b13cf42e2c6f35dc23929699a55d03",
+    "records/05-fruit-diameter-td-trait.json": "6513941a1988c792529c3ca097198fbaaacef985f12ef114d481a471e3b81055",
+    "records/06-fruit-diameter-td-method.json": "5b741f6c4338de978b3e1013c55a96781717a65ac3dfcd0977ffc7b243619772",
+    "records/07-fruit-diameter-td-scale.json": "2203062bcef8f7c272da6ed056db47eeeb4a966993814689c9b1e1e21db4c506",
+    "records/08-fruit-diameter-td-variable.json": "d1cd3d1f3690d8a84274afd05b36b4ece3afb83cd7286a5c074822da6c6c4d84",
+    "records/09-plant-height-td-trait.json": "54310266428a5fa6426bc7352d4903fcc003db97047d1841b6871c46f5596e2c",
+    "records/10-plant-height-td-method.json": "42bf2cf4116cf488ba4f29b6dd6d52f426e790d4aaeff31568e61a9502382680",
+    "records/11-plant-height-td-scale.json": "97cc9ad2458aad167b94a446fb2365dc78f4e18208d4c37314b003087e1e34c7",
+    "records/12-plant-height-td-variable.json": "f9d9a05584da602a7db3ee9cc8c0f5f3c2f45f5d55a5b29d501d3956376777dd",
+    "records/13-bud-chilling-requirement-td-trait.json": "696076333acebce0443d71fbfae086c1103b509d4e5fabd6c2e5d97c238c1bbf",
+    "records/14-bud-chilling-requirement-td-method.json": "2f16ba82f49e3bbd4b5486bf16cc9a073d1d92d45331cccf6b6110d89f3bc217",
+    "records/15-bud-chilling-requirement-td-scale.json": "6359d6a1ab99f0f5be4f87c9ffaaa80c7e2be0e3f0cda398aedc4fb13c7bbbf3",
+    "records/16-bud-chilling-requirement-td-variable.json": "7ad210a64bfff7234aa8184c264b2d4c08103f54a8039db00bbee45735310849"
+  }
+}
