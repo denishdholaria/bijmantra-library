@@ -1,0 +1,2706 @@
+{
+  "mission": "PACK-HARDEN-002",
+  "flagged_records_investigated": 98,
+  "disposition_counts": {
+    "legitimate_source_omission_study_specific_parameter": 70,
+    "false_positive_legitimate_instrument_free_observation": 25,
+    "genuine_scientific_omission_source_prescribes": 3
+  },
+  "rows": [
+    {
+      "pack": "cowpea",
+      "record_id": "c3400001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "days-to-50pct-flowering-2010-method",
+      "label": "Days to 50% flowering (cowpea, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3400000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key access and utilization descriptors for cowpea (2010), descriptor 4.2.1, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "cowpea",
+      "record_id": "c3400001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "growth-habit-2010-method",
+      "label": "Growth habit (cowpea, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3400000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key access and utilization descriptors for cowpea (2010), descriptor 4.1.1, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "lentil",
+      "record_id": "c3390001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "days-to-50pct-flowering-2010-method",
+      "label": "Days to 50% flowering (lentil, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3390000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.2.1, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "lentil",
+      "record_id": "c3390001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "days-to-physiological-maturity-2010-method",
+      "label": "Days to physiological maturity (lentil, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3390000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.2.2, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "lentil",
+      "record_id": "c3390001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "hundred-seed-weight-2010-method",
+      "label": "100-seed weight (lentil, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3390000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for lentil (2010), descriptor 4.3.2, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "mungbean",
+      "record_id": "c3460001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "time-of-flowering-dus2007-method",
+      "label": "Time of flowering (mungbean, India DUS 2007) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3460000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 2, printed p.4",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "mungbean",
+      "record_id": "c3460001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "plant-growth-habit-dus2007-method",
+      "label": "Plant growth habit (mungbean, India DUS 2007) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3460000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 3, printed p.4",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "mungbean",
+      "record_id": "c3460001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "pod-length-dus2007-method",
+      "label": "Pod length, mature pod (mungbean, India DUS 2007) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3460000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 20, printed p.6",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "faba-bean",
+      "record_id": "c3650001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "growth-habit-2010-method",
+      "label": "Growth habit (faba bean, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3650000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.1.1, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "faba-bean",
+      "record_id": "c3650001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "plant-height-2010-method",
+      "label": "Plant height at near maturity (faba bean, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3650000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.1.6, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "faba-bean",
+      "record_id": "c3650001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "days-to-flowering-2010-method",
+      "label": "Days to flowering (faba bean, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3650000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.2.1, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "faba-bean",
+      "record_id": "c3650001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "pod-length-2010-method",
+      "label": "Pod length (faba bean, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3650000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.2.10, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Descriptor 4.2.10 prescribes only 'Mean of five dry pods' \u2014 pack captures count and dry state; instrument/timing not prescribed near the measurand.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "bambara-groundnut",
+      "record_id": "c3660001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "days-sowing-to-50pct-flowering-2000-method",
+      "label": "Days from sowing to 50% flowering (bambara groundnut, IPGRI 2000) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3660000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI/IITA/BAMNET (2000), descriptor 7.2.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "bambara-groundnut",
+      "record_id": "c3660001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "plant-height-2000-method",
+      "label": "Plant height (bambara groundnut, IPGRI 2000) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3660000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI/IITA/BAMNET (2000), descriptor 8.1.8, Evaluation section",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "bambara-groundnut",
+      "record_id": "c3660001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "hundred-seed-weight-2000-method",
+      "label": "100-seed weight (bambara groundnut, IPGRI 2000) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3660000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI/IITA/BAMNET (2000), descriptor 8.2.7, Evaluation section",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "common-bean",
+      "record_id": "c3350001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "plant-growth-habit-2009-method",
+      "label": "Plant growth habit (common bean, key descriptors 2009) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3350000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for bean (2009), descriptor 4.1.2, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "common-bean",
+      "record_id": "c3350001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "days-sowing-to-50pct-flowering-2009-method",
+      "label": "Days from sowing to 50% flowering (common bean, key descriptors 2009) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3350000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for bean (2009), descriptor 4.2.2, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "common-bean",
+      "record_id": "c3350001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "days-emergence-to-90pct-pod-maturity-2009-method",
+      "label": "Days to 90% pod maturity (common bean, key descriptors 2009) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3350000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for bean (2009), descriptor 6.1.7, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "common-bean",
+      "record_id": "c3350001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "hundred-seed-weight-2009-method",
+      "label": "100-seed weight (common bean, key descriptors 2009) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3350000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for bean (2009), descriptor 6.3.3, printed p.3",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "barley",
+      "record_id": "c3230001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "growth-class-2009-method",
+      "label": "Growth class / seasonality (barley, key descriptors) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3230000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for barley, descriptor 7.1.1, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "barley",
+      "record_id": "c3230001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "row-number-2009-method",
+      "label": "Row number / lateral florets (barley, key descriptors) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3230000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for barley, descriptor 7.2.3, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "barley",
+      "record_id": "c3230001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "kernel-covering-2009-method",
+      "label": "Kernel covering (barley, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3230000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for barley, descriptor 7.3.1, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "oat",
+      "record_id": "c3500001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "time-of-panicle-emergence-upov20-method",
+      "label": "Time of panicle emergence (oat, UPOV TG/20/11) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3500000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/20/11 char.6 + Ad.6, printed pp.10/17",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "oat",
+      "record_id": "c3500001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "panicle-length-upov20-method",
+      "label": "Panicle length (oat, UPOV TG/20/11) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3500000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/20/11 char.14, printed p.12-13",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "oat",
+      "record_id": "c3500001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "grain-husk-upov20-method",
+      "label": "Grain husk / covering (oat, UPOV TG/20/11) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3500000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/20/11 char.15, printed p.13",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "sweetpotato",
+      "record_id": "c3310001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "ground-cover-2010-method",
+      "label": "Ground cover (sweetpotato, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3310000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.3, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sweetpotato",
+      "record_id": "c3310001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "vine-internode-length-2010-method",
+      "label": "Vine internode length (sweetpotato, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3310000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.4.1, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sweetpotato",
+      "record_id": "c3310001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "storage-root-shape-2010-method",
+      "label": "Storage root shape (sweetpotato, key descriptors 2010) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3310000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.2.1, printed p.6",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "potato",
+      "record_id": "c3300001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "tuber-outline-shape-2010-method",
+      "label": "Tuber outline / shape (cultivated potato, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3300000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.8, printed p.3",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "potato",
+      "record_id": "c3300001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "depth-of-tuber-eyes-2010-method",
+      "label": "Depth of tuber eyes (cultivated potato, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3300000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.10, printed p.4",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "potato",
+      "record_id": "c3300001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "predominant-tuber-flesh-colour-2010-method",
+      "label": "Predominant tuber flesh colour (cultivated potato, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3300000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.5, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "potato",
+      "record_id": "c3300001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "stem-pigmentation-2010-method",
+      "label": "Stem pigmentation (cultivated potato, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3300000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.3.4, printed p.4",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "yam",
+      "record_id": "c3430001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "days-to-emergence-1997-method",
+      "label": "Days to emergence (yam, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3430000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.1, Characterization p.22",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "yam",
+      "record_id": "c3430001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "stem-length-20dae-1997-method",
+      "label": "Stem length at 20 days after emergence (yam, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3430000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.2, Characterization p.22",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "yam",
+      "record_id": "c3430001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "internode-number-1997-method",
+      "label": "Internode number (yam, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3430000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.3, Characterization p.22",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "yam",
+      "record_id": "c3430001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "plant-type-1997-method",
+      "label": "Plant type (yam, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3430000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for Yam, descriptor 7.1.12, Characterization p.23",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "cassava",
+      "record_id": "c3340001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "storage-root-dry-matter-pct-2010-method",
+      "label": "Storage root dry matter percentage (cassava, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3340000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cassava, Evaluation section (storage root dry matter %), booklet p.4",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) sample_size,timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size, timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "cassava",
+      "record_id": "c3340001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "fresh-storage-root-weight-per-plant-2010-method",
+      "label": "Total fresh weight of storage roots per plant (cassava, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3340000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cassava, Evaluation section (total fresh weight per plant, recorded on 10 plants)",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "cassava",
+      "record_id": "c3340001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "hcn-class-2010-method",
+      "label": "Hydrocyanic acid content class (cassava, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3340000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for cassava, Evaluation section (HCN classes)",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) sample_size,timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size, timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "apple",
+      "record_id": "c3700001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "tree-vigor-upov14-method",
+      "label": "Tree vigor (apple, UPOV TG/14) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3700000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/14/10 char.1, printed p.9",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "apple",
+      "record_id": "c3700001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "fruit-weight-upov14-method",
+      "label": "Fruit weight (apple, UPOV TG/14) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3700000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/14/10 char.22, printed p.14",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "apple",
+      "record_id": "c3700001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "fruit-height-upov14-method",
+      "label": "Fruit height (apple, UPOV TG/14) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3700000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/14/10 char.23, printed p.15",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "apple",
+      "record_id": "c3700001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "fruit-diameter-upov14-method",
+      "label": "Fruit diameter (apple, UPOV TG/14) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3700000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/14/10 char.24, printed p.15",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "blueberry",
+      "record_id": "c3710001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "fruit-weight-td-method",
+      "label": "Fruit weight, average of 30 fruits (blueberry, CO_371 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3710000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000285 / method CO_371:0000509 / variable CO_371:0000118",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "blueberry",
+      "record_id": "c3710001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "fruit-diameter-td-method",
+      "label": "Fruit diameter, average of 30 fruits (blueberry, CO_371 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3710000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000220 / method CO_371:0000512 / variable CO_371:0000046",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "blueberry",
+      "record_id": "c3710001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "plant-height-td-method",
+      "label": "Plant height in January (blueberry, CO_371 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3710000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000311 / method CO_371:0000449 / variable CO_371:0000146",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "TD method (CO_371 PLHGT) prescribes cm measurement in January; pack captures both. No apparatus named in TD.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "blueberry",
+      "record_id": "c3710001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "bud-chilling-requirement-td-method",
+      "label": "Bud chilling requirement to 50% budbreak (blueberry, CO_371 TD v1.0) \u2014 method",
+      "original_flag": [
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3710000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_371 TD v1.0 trait CO_371:0000180 / method CO_371:0000500 / variable CO_371:0000002",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Pack procedure captures the full TD serial protocol (every 200 CU, 3 weeks at 24C, 1-7 rating, 50% budbreak interpolation).",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "strawberry",
+      "record_id": "c3720001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "plant-growth-habit-upov22-method",
+      "label": "Plant growth habit (strawberry, UPOV TG/22) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3720000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/22/11 char.1, printed p.10",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "strawberry",
+      "record_id": "c3720001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "plant-vigor-upov22-method",
+      "label": "Plant vigor (strawberry, UPOV TG/22) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3720000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/22/11 char.3, printed p.10",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "strawberry",
+      "record_id": "c3720001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "fruit-length-width-ratio-upov22-method",
+      "label": "Fruit length in relation to width (strawberry, UPOV TG/22) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3720000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/22/11 char.26, printed p.14",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "strawberry",
+      "record_id": "c3720001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "fruit-size-upov22-method",
+      "label": "Fruit size (strawberry, UPOV TG/22) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3720000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/22/11 char.27, printed p.14",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "banana",
+      "record_id": "c3250001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "pseudostem-height-2010-method",
+      "label": "Pseudostem height (banana, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3250000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for banana, descriptor 6.2.1, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "banana",
+      "record_id": "c3250001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "fruit-length-2010-method",
+      "label": "Fruit length (banana, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3250000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for banana, descriptor 6.7.3, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "banana",
+      "record_id": "c3250001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "plant-crop-cycle-2010-method",
+      "label": "Plant crop cycle duration (banana, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3250000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for banana, descriptor 7.4, printed p.3",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "banana",
+      "record_id": "c3250001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "bunch-weight-2010-method",
+      "label": "Bunch weight (banana, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3250000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for banana, descriptor 7.9, printed p.3",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "grape",
+      "record_id": "c3560001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "bunch-size-1997-method",
+      "label": "Bunch size without peduncle (grapevine, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3560000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Descriptors for Grapevine (IPGRI 1997), descriptor 6.2.2, Characterization p.34",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "grape",
+      "record_id": "c3560001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "bunch-density-1997-method",
+      "label": "Bunch density (grapevine, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3560000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Descriptors for Grapevine (IPGRI 1997), descriptor 6.2.3, Characterization p.35",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "grape",
+      "record_id": "c3560001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "berry-size-1997-method",
+      "label": "Berry size (grapevine, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3560000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Descriptors for Grapevine (IPGRI 1997), descriptor 6.2.5, Characterization p.35",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "grape",
+      "record_id": "c3560001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "bunch-peduncle-length-1997-method",
+      "label": "Bunch peduncle length (grapevine, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3560000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Descriptors for Grapevine (IPGRI 1997), descriptor 6.2.4, Characterization p.35",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "brachiaria",
+      "record_id": "c3450001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "plant-height-td-method",
+      "label": "Plant height (brachiaria, CO_345 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3450000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000037 / method CO_345:0000095 / variable CO_345:0000192",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method CO_345:0000192 is 'Measure plant height and record it' \u2014 no instrument, count or timing prescribed; pack adds endpoint (inflorescences excluded).",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "brachiaria",
+      "record_id": "c3450001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "leaf-length-td-method",
+      "label": "Leaf length (brachiaria, CO_345 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3450000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000026 / method CO_345:0000081 / variable CO_345:0000189",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method prescribes no instrument/count/timing; pack endpoints (ligule to tip, fully mature leaves) are the reproducible core.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "brachiaria",
+      "record_id": "c3450001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "leaf-width-td-method",
+      "label": "Leaf width measured (brachiaria, CO_345 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3450000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000027 / method CO_345:0000083 / variable CO_345:0000190",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method CO_345:0000190 is 'Measure leaf width and record it' \u2014 instrument/count/timing legitimately per-study.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "brachiaria",
+      "record_id": "c3450001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "ivdmd-chemical-td-method",
+      "label": "In vitro dry matter digestibility, chemical analysis (brachiaria, CO_345 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3450000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_345 TD v1.0 trait CO_345:0000023 / method CO_345:0000071 / variable CO_345:0000160",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Source window (near measurand) prescribes/names apparatus or handling that the brief pack procedure omits.",
+      "disposition_category": "genuine_scientific_omission_source_prescribes",
+      "remediation_decision": "v2_candidate_recommended \u2014 source prescribes apparatus/handling omitted by brief procedure (see Batch M decision)",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "partially_documented"
+    },
+    {
+      "pack": "sainfoin",
+      "record_id": "c3690001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "canopy-height-td-method",
+      "label": "Canopy height (sainfoin, CO_369 TD v1.2) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3690000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_369 TD v1.2 trait Canopy height / variable CO_369:0000001",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "TD CO_369:0000001 method prescribes metric ruler/tape, soil-surface origin, apex endpoint and repeat-and-average steps; pack procedure only says 'per TD protocol steps'. v2 candidate created in Batch M.",
+      "disposition_category": "genuine_scientific_omission_source_prescribes",
+      "remediation_decision": "v2_candidate_created_batch_M",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "partially_documented"
+    },
+    {
+      "pack": "sainfoin",
+      "record_id": "c3690001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "leaflet-length-td-method",
+      "label": "Leaflet length (sainfoin, CO_369 TD v1.2) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3690000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_369 TD v1.2 trait Leaflet length / variable CO_369:0000023",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Source window (near measurand) prescribes/names apparatus or handling that the brief pack procedure omits.",
+      "disposition_category": "genuine_scientific_omission_source_prescribes",
+      "remediation_decision": "v2_candidate_recommended \u2014 source prescribes apparatus/handling omitted by brief procedure (see Batch M decision)",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "partially_documented"
+    },
+    {
+      "pack": "sainfoin",
+      "record_id": "c3690001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "forage-dry-matter-pct-td-method",
+      "label": "Forage dry matter percentage (sainfoin, CO_369 TD v1.2) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3690000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_369 TD v1.2 trait Forage dry matter / variable CO_369:0000012",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "TD CO_369:0000012 method is the computation dry/fresh x100 with dependent fresh/dry masses; pack captures formula and requires retaining numerator/denominator masses.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sainfoin",
+      "record_id": "c3690001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "seed-yield-per-area-td-method",
+      "label": "Seed yield per area (sainfoin, CO_369 TD v1.2) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3690000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_369 TD v1.2 trait Seed yield / variable CO_369:0000089",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) sample_size are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "castor",
+      "record_id": "c3470001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "plant-height-td-method",
+      "label": "Plant height (castor, CO_347 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3470000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000165 / method CO_347:0000166 / variable CO_347:0000167",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage,instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "castor",
+      "record_id": "c3470001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "days-to-first-flowering-td-method",
+      "label": "Days to first flowering (castor, CO_347 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3470000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000003 / method CO_347:0000228 / variable CO_347:0000229",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "castor",
+      "record_id": "c3470001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "hundred-seed-dry-weight-td-method",
+      "label": "Hundred seed dry weight (castor, CO_347 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3470000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000075 / method CO_347:0000005 / variable CO_347:0000076",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "castor",
+      "record_id": "c3470001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "days-to-maturity-td-method",
+      "label": "Days to maturity (castor, CO_347 TD v1.0) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3470000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_347 TD v1.0 trait CO_347:0000004 / method CO_347:0000232 / variable CO_347:0000233",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sunflower",
+      "record_id": "c3590001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "time-of-beginning-flowering-upov81-method",
+      "label": "Time of beginning of flowering (sunflower, UPOV TG/81) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3590000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/81/7 char.11 + Ad.11, printed pp.12/23",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sunflower",
+      "record_id": "c3590001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "plant-natural-height-hybrid-upov81-method",
+      "label": "Plant natural height, hybrids/open-pollinated (sunflower, UPOV TG/81) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3590000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/81/7 char.28, printed p.16",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sunflower",
+      "record_id": "c3590001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "head-diameter-upov81-method",
+      "label": "Head diameter (sunflower, UPOV TG/81) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3590000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/81/7 char.34, printed p.17",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sunflower",
+      "record_id": "c3590001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "seed-thickness-relative-width-upov81-method",
+      "label": "Seed thickness relative to width (sunflower, UPOV TG/81) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3590000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/81/7 char.38, printed p.18",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "sugar-beet",
+      "record_id": "c3330001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "plant-height-cpvo-method",
+      "label": "Plant height (sugar beet, CPVO protocol) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3330000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CPVO Sugarbeet protocol char.8, printed p.7",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sugar-beet",
+      "record_id": "c3330001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "leaf-blade-length-cpvo-method",
+      "label": "Leaf blade length (sugar beet, CPVO protocol) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3330000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CPVO Sugarbeet protocol char.9 + Ad.9, candidate printed pp.7/11",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sugar-beet",
+      "record_id": "c3330001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "root-position-in-soil-cpvo-method",
+      "label": "Root position in soil (sugar beet, CPVO protocol) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3330000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CPVO Sugarbeet protocol char.14 + Ad.14, candidate printed pp.8/11",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sugar-beet",
+      "record_id": "c3330001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "root-length-cpvo-method",
+      "label": "Root length (sugar beet, CPVO protocol) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3330000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CPVO Sugarbeet protocol char.15 + Ad.15, candidate printed pp.8/12",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "sugar-kelp",
+      "record_id": "c3600001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "blade-length-td-method",
+      "label": "Blade length, measured (sugar kelp, CO_360 TD) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3600000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_360 TD trait Blade length / variable CO_360:0000240 (measured, non-obsolete)",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method CO_360:0000240 is 'Direct length measurement of randomly sampled blades' (no count/timing/instrument). '10 blades at 3/6 months' belongs to OBSOLETE variants BL_3M/BL_6M, explicitly not the encoded measurand \u2014 window leak rejected.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size, timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "sugar-kelp",
+      "record_id": "c3600001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "blade-width-widest-td-method",
+      "label": "Blade width at widest point (sugar kelp, CO_360 TD) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3600000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_360 TD trait Blade width / variable CO_360:0000245",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method CO_360:0000245 prescribes direct width at widest point only; count/timing variants are obsolete or separate variables.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "sugar-kelp",
+      "record_id": "c3600001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "blade-thickness-td-method",
+      "label": "Blade thickness (sugar kelp, CO_360 TD) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ],
+      "original_source_ids": [
+        "c3600000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_360 TD trait Blade thickness / variable CO_360:0000248",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method CO_360:0000248 prescribes direct thickness only; instrument/pressure effects are per-study declarations (already assumed in pack).",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size, timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "sugar-kelp",
+      "record_id": "c3600001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "blade-count-per-plot-td-method",
+      "label": "Blade count per plot (sugar kelp, CO_360 TD) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_sample_size_in_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3600000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_360 TD trait Blade count / variable CO_360:0000292",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Encoded TD method CO_360:0000292 is entire-plot direct count; timing is per-study. 1cm-subsample variant is a different variable.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: sample_size, timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "quinoa",
+      "record_id": "c3670001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "grain-width-2010-method",
+      "label": "Grain width (quinoa, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3670000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.9.4, Characterization",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage,instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage, instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "quinoa",
+      "record_id": "c3670001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "thousand-grain-weight-2010-method",
+      "label": "1000-grain weight (quinoa, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3670000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.9.6, Characterization",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "quinoa",
+      "record_id": "c3670001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "seed-yield-per-plant-2010-method",
+      "label": "Seed yield per plant (quinoa, IPGRI descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3670000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.9.8, Characterization",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Descriptor 7.9.8 prescribes only 'Average of at least 10 plants' \u2014 pack captures it; weighing apparatus is not prescribed by the source.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 source legitimately silent; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "red-clover",
+      "record_id": "c3740001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "plant-natural-height-no-vernalization-upov5-method",
+      "label": "Plant natural height without vernalization (red clover, UPOV TG/5) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3740000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/5/8 char.5, printed p.9",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "red-clover",
+      "record_id": "c3740001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "cotyledon-length-upov5-method",
+      "label": "Cotyledon length (red clover, UPOV TG/5) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3740000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/5/8 char.2, printed p.9",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "red-clover",
+      "record_id": "c3740001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "time-of-flowering-upov5-method",
+      "label": "Time of flowering (red clover, UPOV TG/5) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3740000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/5/8 char.15 + Ad.15, printed pp.11-13",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "red-clover",
+      "record_id": "c3740001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "stem-length-upov5-method",
+      "label": "Stem length (red clover, UPOV TG/5) \u2014 method",
+      "original_flag": [
+        "brief_procedure",
+        "no_instrument_named"
+      ],
+      "original_source_ids": [
+        "c3740000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "UPOV TG/5/8 char.16, printed p.11",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; visual/ordinal or day-count observation legitimately needs no instrument.",
+      "disposition_category": "false_positive_legitimate_instrument_free_observation",
+      "remediation_decision": "none_required \u2014 flag explained; no record change",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "coconut",
+      "record_id": "c3260001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "stem-girth-20cm-2009-method",
+      "label": "Stem girth at 20 cm above soil level (coconut, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3260000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for coconut, descriptor 4.5.1, printed p.1",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) instrument are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: instrument",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "coconut",
+      "record_id": "c3260001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "stem-height-2009-method",
+      "label": "Stem height to oldest green leaf (coconut, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3260000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for coconut, descriptor 4.5.4, printed p.2",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": false,
+        "sample_quantity": true,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "coconut",
+      "record_id": "c3260001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "fruit-weight-2009-method",
+      "label": "Whole fruit weight (coconut, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3260000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for coconut, descriptor 4.10.1, printed p.3",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "coconut",
+      "record_id": "c3260001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "nut-weight-2009-method",
+      "label": "Nut weight, fruit without husk (coconut, key descriptors) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3260000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "Key descriptors for coconut, descriptor 4.10.2, printed p.3",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "woody-plant",
+      "record_id": "c3570001-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "tree-height-357-method",
+      "label": "Tree height (woody plant, CO_357 workbook) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3570000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_357 workbook trait Tree height / method CO_357:2000027 / variable CO_357:0000048",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": false
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    },
+    {
+      "pack": "woody-plant",
+      "record_id": "c3570001-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "stem-diameter-dbh-357-method",
+      "label": "Stem diameter at 130 cm (woody plant, CO_357 workbook) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3570000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_357 workbook trait Stem diameter / method CO_357:2000019 / variable CO_357:0000022",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "woody-plant",
+      "record_id": "c3570001-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "tree-circumference-357-method",
+      "label": "Tree circumference at 130 cm (woody plant, CO_357 workbook) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3570000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_357 workbook trait Tree circumference / method CO_357:2000017 / variable CO_357:0000019",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Measurand, sampling unit and scale are source-supported; procedure adequate as written.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending.",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_from_verified_source_instructions"
+    },
+    {
+      "pack": "woody-plant",
+      "record_id": "c3570001-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "specific-leaf-area-357-method",
+      "label": "Specific leaf area (woody plant, CO_357 workbook) \u2014 method",
+      "original_flag": [
+        "brief_procedure"
+      ],
+      "original_source_ids": [
+        "c3570000-0000-4000-8000-000000000001"
+      ],
+      "evidence_locator": "CO_357 workbook trait Specific leaf area / method CO_357:2000035 / variable CO_357:0000080",
+      "investigation_performed": "Retrieved primary source (SHA-256 checked vs locator), located cited descriptor/characteristic section, compared source window signals (instrument/sample/timing) with pack procedure and linked scale; recomputed Wave-4 protocol assessment.",
+      "scientific_finding": "Core measurand/scale/sampling-unit source-supported; missing element(s) timing_or_growth_stage are not prescribed near the measurand in the cited source section (legitimate source omission / DUS-UPOV general test design) and must be supplied as declared study parameters.",
+      "disposition_category": "legitimate_source_omission_study_specific_parameter",
+      "remediation_decision": "retain_as_study_parameter \u2014 record already declares per-study declaration; no invented values",
+      "implemented_correction": "see EXECUTION-LEDGER Batch M",
+      "remaining_uncertainty": "Independent scientist review pending; study must supply: timing_or_growth_stage",
+      "independent_review_required": true,
+      "source_window_signals": {
+        "instrument": true,
+        "sample_quantity": false,
+        "timing": true
+      },
+      "new_reproducibility_classification": "reproducible_when_explicitly_identified_study_parameters_are_supplied"
+    }
+  ]
+}
