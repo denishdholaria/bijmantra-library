@@ -1,0 +1,49 @@
+{
+  "dossiers": [
+    {
+      "packet_id": "sorghum-co324__panicle-compactness-and-shape-1993__CO_324:0000050",
+      "dossier": "sorghum-co324__panicle-compactness-and-shape-1993__CO_324:0000050.md",
+      "recommendation": "related_concept (downgrade from candidate_equivalent_pending_review)"
+    },
+    {
+      "packet_id": "rice-co320__drought-recovery__CO_320:0000058",
+      "dossier": "rice-co320__drought-recovery__CO_320:0000058.md",
+      "recommendation": "candidate_equivalent_pending_review (retained, conditional)"
+    },
+    {
+      "packet_id": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067",
+      "dossier": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067.md",
+      "recommendation": "candidate_equivalent_pending_review (retained, conditional)"
+    },
+    {
+      "packet_id": "pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000",
+      "dossier": "pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000.md",
+      "recommendation": "related_concept (downgrade: CO binary DT/NDT vs pack ternary)"
+    },
+    {
+      "packet_id": "rice-co320__grain-width__CO_320:0000005",
+      "dossier": "rice-co320__grain-width__CO_320:0000005.md",
+      "recommendation": "candidate_equivalent_pending_review for numeric variable CO_320:0000743 only (variable-level); CO_320:0000744 ordinal explicitly not equivalent"
+    },
+    {
+      "packet_id": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242",
+      "dossier": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242.md",
+      "recommendation": "related_concept (retained)"
+    },
+    {
+      "packet_id": "rice-co320__bacterial-blight__CO_320:0000173",
+      "dossier": "rice-co320__bacterial-blight__CO_320:0000173.md",
+      "recommendation": "related_concept with context split (greenhouse CO_320:0000654 is the only plausible counterpart; field race-specific variables are different contexts)"
+    },
+    {
+      "packet_id": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009",
+      "dossier": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009.md",
+      "recommendation": "related_concept conditional (per-panicle variable only)"
+    },
+    {
+      "packet_id": "sorghum-co324__main-stalk-height-at-flowering__CO_324:0000974",
+      "dossier": "sorghum-co324__main-stalk-height-at-flowering__CO_324:0000974.md",
+      "recommendation": "related_concept (retained)"
+    }
+  ]
+}

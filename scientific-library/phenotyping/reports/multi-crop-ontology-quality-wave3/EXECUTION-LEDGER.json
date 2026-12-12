@@ -12,6 +12,16 @@
         "packets/ (48 json+md)",
         "decision_packet.py"
       ]
+    },
+    {
+      "phase": "B-five-tentative-dossiers",
+      "status": "committed",
+      "note": "panicle-compactness + flowering-pattern downgraded on evidence; drought-recovery/shootfly retained conditional; grain-width variable-level only"
+    },
+    {
+      "phase": "C-P1-dossiers",
+      "status": "committed",
+      "note": "9 distinct dossiers total (4 P1 not in tentative five); all related/conditional, none approved"
     }
   ]
 }
