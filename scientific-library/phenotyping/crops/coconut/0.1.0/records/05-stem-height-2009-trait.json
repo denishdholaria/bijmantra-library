@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "stem-height-2009-trait",
+  "label": "Stem height to oldest green leaf (coconut, key descriptors)",
+  "definition": "Stem height in cm measured from ground to oldest green leaf (descriptor 4.5.4 with date/height sub-descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Coconut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.5.4, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "stem"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "stem-girth-20cm-2009-scale",
+  "label": "Stem girth at 20 cm above soil level (coconut, key descriptors) — scale",
+  "definition": "Stem girth at 20 cm above soil level, measured at six and ten years after planting (descriptor 4.5.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Coconut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.5.1, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "stem",
+    "stage": "6 and 10 years after planting"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Stem girth in cm at 20 cm above soil (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}

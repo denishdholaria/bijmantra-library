@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "fruit-weight-2009-scale",
+  "label": "Whole fruit weight (coconut, key descriptors) — scale",
+  "definition": "Whole fruit weight in g (descriptor 4.10.1, fruit component analysis).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Coconut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.10.1, printed p.3",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Whole fruit weight in g (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "g"
+  }
+}

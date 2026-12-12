@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-stem-girth-20cm-2009-trait.json": "e6ba9794c31fd048a73a99aaee19698b5640ea6c8f0869b2a34106639ed17524",
+    "records/02-stem-girth-20cm-2009-method.json": "248a4e2b259235ac5764a2166b5618700b95b51f505ce9f181c063f46b22d3de",
+    "records/03-stem-girth-20cm-2009-scale.json": "f111f6f517ecde0866e0d480cbfc05b542242cf63fe290de8dfc9e87e7ca50f4",
+    "records/04-stem-girth-20cm-2009-variable.json": "dd702397910a8ffe35da74d3bd60f77907423bf387c3b769149de8556a2cb3cc",
+    "records/05-stem-height-2009-trait.json": "6599b820336031a44ebb589999422aecb05dd343baf3288316c933be2875b54a",
+    "records/06-stem-height-2009-method.json": "d4e100799b4f641eb249dc767fc0a1f2845674b616c9f592daab729d1fced866",
+    "records/07-stem-height-2009-scale.json": "32b81d710f97f34e73e664bc02cf36dc21c82320201379b9f6dfe9166996a069",
+    "records/08-stem-height-2009-variable.json": "e8519f4c7ac11757f604480a4fa0a3a6629e90fd0d013c3d640bc8b26a9ef32a",
+    "records/09-fruit-weight-2009-trait.json": "84703d999dadcbb21fcf159c8d0d4ad75f7bb6580a002b263013b804e4fdf5ba",
+    "records/10-fruit-weight-2009-method.json": "c24b56e5ba8c360343785715a3e57a0b6d06707e350b20a0b8ad4edaec535d59",
+    "records/11-fruit-weight-2009-scale.json": "fc716daaf7a3cc7ffdf99e6d4decef929bee358d1a6f099c5bbc4da15a77ea24",
+    "records/12-fruit-weight-2009-variable.json": "611567c851ccd148cc628866193dcbc1e607fdd1533f948efb7f54a3805ccae8",
+    "records/13-nut-weight-2009-trait.json": "569ad41713bf47a6d34e2d194d0d6f786f31a760adacba0fd04546b04c737296",
+    "records/14-nut-weight-2009-method.json": "ddc620554b01b20093ba70baf00ad496401f0d1fc3317c2823adf81799523906",
+    "records/15-nut-weight-2009-scale.json": "a2818e1ab1aad640aeb7f224a83e5e8dc7aa6f9f67c61d2e2f54da05229ed440",
+    "records/16-nut-weight-2009-variable.json": "085a09570f43b29fa01f009509584128e1cb9c66d6aed73d380fb4a708631d97"
+  }
+}

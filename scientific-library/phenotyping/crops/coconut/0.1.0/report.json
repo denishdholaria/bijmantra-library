@@ -1,0 +1,24 @@
+{
+  "mission_id": "bm-coconut-wave3",
+  "crop": "Coconut",
+  "status": "candidate",
+  "sources_checked": 1,
+  "records_candidate": 16,
+  "coverage_domains": [
+    "morphology",
+    "quality"
+  ],
+  "unresolved": [
+    "Perennial crop: stem measurements are age-conditioned (6/10 years) -- palm age must be recorded.",
+    "Fruit component weights are distinct measurands (whole fruit vs nut)."
+  ],
+  "licence_blocks": [
+    "Original sources not cleared for redistribution; licence_status=unverified, redistribution_allowed=false. Paraphrases only."
+  ],
+  "method_conflicts": [],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval."
+  }
+}
