@@ -12,6 +12,28 @@
       "phase": "B-source-verification",
       "status": "committed",
       "outcome": "28/28 source URLs resolve 200; grape/banana/quinoa URL defects corrected with SHA-verified replacements; strawberry UPOV retained (scanned IPGRI unused)"
+    },
+    {
+      "phase": "C-G-crop-dossiers",
+      "status": "committed",
+      "outcome": "27 dossiers generated from audit matrix + domain notes"
+    },
+    {
+      "phase": "I-crosswalk-audit",
+      "status": "committed",
+      "outcome": "27/27 crosswalks pass ID existence (trait/method/scale/variable union)"
+    },
+    {
+      "phase": "J-derived-variables",
+      "status": "committed",
+      "outcome": "cassava HI blocked (component 4 undefined in source); no derivation records created -- documented"
+    },
+    {
+      "phase": "K-cross-crop-comparability",
+      "status": "committed",
+      "artifacts": [
+        "CROSS-CROP-COMPARABILITY.md"
+      ]
     }
   ]
 }

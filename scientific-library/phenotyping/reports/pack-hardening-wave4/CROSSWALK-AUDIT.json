@@ -1,0 +1,168 @@
+{
+  "mission": "PACK-HARDEN-001-batch-I",
+  "packs_audited": 27,
+  "rows": [
+    {
+      "pack": "apple",
+      "co_ids_cited": 0,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "bambara-groundnut",
+      "co_ids_cited": 12,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "banana",
+      "co_ids_cited": 17,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "barley",
+      "co_ids_cited": 2,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "blueberry",
+      "co_ids_cited": 11,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "brachiaria",
+      "co_ids_cited": 14,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "cassava",
+      "co_ids_cited": 13,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "castor",
+      "co_ids_cited": 10,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "coconut",
+      "co_ids_cited": 16,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "common-bean",
+      "co_ids_cited": 14,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "cowpea",
+      "co_ids_cited": 8,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "faba-bean",
+      "co_ids_cited": 9,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "grape",
+      "co_ids_cited": 4,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "lentil",
+      "co_ids_cited": 8,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "mungbean",
+      "co_ids_cited": 10,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "oat",
+      "co_ids_cited": 8,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "potato",
+      "co_ids_cited": 17,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "quinoa",
+      "co_ids_cited": 10,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "red-clover",
+      "co_ids_cited": 5,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "sainfoin",
+      "co_ids_cited": 0,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "strawberry",
+      "co_ids_cited": 8,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "sugar-beet",
+      "co_ids_cited": 4,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "sugar-kelp",
+      "co_ids_cited": 15,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "sunflower",
+      "co_ids_cited": 11,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "sweetpotato",
+      "co_ids_cited": 10,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "woody-plant",
+      "co_ids_cited": 8,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    },
+    {
+      "pack": "yam",
+      "co_ids_cited": 12,
+      "co_ids_missing_from_index": [],
+      "audit_result": "pass"
+    }
+  ]
+}
