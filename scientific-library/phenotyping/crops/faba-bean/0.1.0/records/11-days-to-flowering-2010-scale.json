@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-faba-wave3",
+  "local_code": "days-to-flowering-2010-scale",
+  "label": "Days to flowering (faba bean, key descriptors 2010) — scale",
+  "definition": "Number of days from sowing until 50% of plants have flowered; in dry areas counted from first rainfall/irrigation sufficient for germination (descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Faba bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.2.1, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days from documented origin to 50% flowering (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}

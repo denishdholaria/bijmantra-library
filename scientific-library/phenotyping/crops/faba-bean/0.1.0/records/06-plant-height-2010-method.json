@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "plant-height-2010-method",
+  "label": "Plant height at near maturity (faba bean, key descriptors 2010) — method",
+  "definition": "At near maturity measure ground-to-tip height on 10 plants and average (key descriptor 4.1.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Faba bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.1.6, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "whole plant",
+    "stage": "near maturity"
+  },
+  "details": {
+    "procedure": "Measure ground-to-tip height at near maturity on 10 plants; report mean.",
+    "sampling_unit": "10 plants",
+    "assumptions": [
+      "Endpoint is tip of plant at near maturity."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-faba-wave3",
+  "local_code": "pod-length-2010-scale",
+  "label": "Pod length (faba bean, key descriptors 2010) — scale",
+  "definition": "Mean length of five dry pods (descriptor 4.2.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Faba bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.2.10, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "dry pod"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean length of five dry pods in cm (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-growth-habit-2010-trait.json": "988fe88c42c3c8a9d6b17c89b09f6ae51ad3e4fa616b9f4c663c6ffff73e7920",
+    "records/02-growth-habit-2010-method.json": "4354f73e2cbe91f73aa93041bd3534fd60de94c16838f1f10898bc3c56dfb333",
+    "records/03-growth-habit-2010-scale.json": "91de9a86a2346f50d11ac51fcf34f26ade03b85e673c7ea83580fd2450102060",
+    "records/04-growth-habit-2010-variable.json": "46710bf69fe691ea20a40a4825cfefe7ff85979a0a0b55882aad65cffc3724df",
+    "records/05-plant-height-2010-trait.json": "8fe1b90d552192cf1aac35b17f63f6f2a50ac811b3ac466b42bfbf3a98b0747c",
+    "records/06-plant-height-2010-method.json": "90f20048f0f951e231949cd7312b6573d099813e8c403ba0b3395487e5d6c4d8",
+    "records/07-plant-height-2010-scale.json": "8b078c036ef5072349f925f98876feaae6b9c825641746493e60f7755c56b828",
+    "records/08-plant-height-2010-variable.json": "abb1c9bf80e9c89e1d998be47c28013246517685bab0296d431ba055d70af66e",
+    "records/09-days-to-flowering-2010-trait.json": "6ec12ebc2d799fe1625c3ace915c3e51f707103e2d2eaae7770a74ce47e957ab",
+    "records/10-days-to-flowering-2010-method.json": "d44fe1461d5872ff23db32aca84c78731d289fe3d9e2164ae8e8bb9e542a0650",
+    "records/11-days-to-flowering-2010-scale.json": "e655e04dee5948bd44bc92530d02ea4ad692716f8287a709ab854f2e8300946e",
+    "records/12-days-to-flowering-2010-variable.json": "6a186a3643e8c83185342c62adf006719fc4c8e5d57171548d1be524a03cf328",
+    "records/13-pod-length-2010-trait.json": "a94fa82f776f2482d8c72d933aa6ef4157119d403f97bcc4d00654966a481ac8",
+    "records/14-pod-length-2010-method.json": "a424e91b19d36347a6acc1b0cc03b4fe26bb5b3106134780d0211c9914274b95",
+    "records/15-pod-length-2010-scale.json": "aca8b460ce9649a6665c0d572ead6bdfa9501ab043ff09d3d9d25e905bd4eb1b",
+    "records/16-pod-length-2010-variable.json": "4d6b8afaec54ec8e513e29068bdea0ae2bf0043b57d8f3be493dedab9451aa9d"
+  }
+}

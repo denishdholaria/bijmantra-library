@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-faba-wave3",
+  "version": "0.1.0",
+  "crop": "Faba bean",
+  "taxon_scientific_name": "Vicia faba L.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Faba bean WAVE3)",
+  "record_files": [
+    "records/01-growth-habit-2010-trait.json",
+    "records/02-growth-habit-2010-method.json",
+    "records/03-growth-habit-2010-scale.json",
+    "records/04-growth-habit-2010-variable.json",
+    "records/05-plant-height-2010-trait.json",
+    "records/06-plant-height-2010-method.json",
+    "records/07-plant-height-2010-scale.json",
+    "records/08-plant-height-2010-variable.json",
+    "records/09-days-to-flowering-2010-trait.json",
+    "records/10-days-to-flowering-2010-method.json",
+    "records/11-days-to-flowering-2010-scale.json",
+    "records/12-days-to-flowering-2010-variable.json",
+    "records/13-pod-length-2010-trait.json",
+    "records/14-pod-length-2010-method.json",
+    "records/15-pod-length-2010-scale.json",
+    "records/16-pod-length-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

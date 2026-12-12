@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-faba-wave3",
+  "local_code": "growth-habit-2010-trait",
+  "label": "Growth habit (faba bean, key descriptors 2010)",
+  "definition": "Faba bean growth habit from determinate (terminal inflorescence) through semi-determinate to indeterminate (descriptor 4.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Faba bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for faba bean (2010), descriptor 4.1.1, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
