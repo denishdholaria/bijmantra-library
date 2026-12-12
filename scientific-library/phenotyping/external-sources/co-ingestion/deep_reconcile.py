@@ -21,6 +21,7 @@ EXT = PHENO / "external-sources"
 RES = PHENO.parent / "resources"
 sys.path.insert(0, str(HERE))
 import ingest_co  # noqa: E402
+from scientific_exclusions import incompatibility_reason  # noqa: E402
 
 PACKS = {"CO_320": "rice", "CO_324": "sorghum", "CO_327": "pearl-millet", "CO_336": "soybean",
          "CO_337": "groundnut", "CO_338": "chickpea", "CO_341": "pigeonpea", "CO_348": "indian-mustard"}
@@ -86,6 +87,10 @@ SCALE_COMPAT = {("integer", "numerical"), ("continuous", "numerical"), ("numeric
 
 def classify(code, cand, co_row, pack):
     reasons, missing = [], []
+    reason = incompatibility_reason(SLUGS[code], cand["pack_trait"]["local_code"],
+                                    cand["co_trait"]["trait_id"])
+    if reason is not None:
+        return "explicitly_incompatible", [reason, "Different scientific measurands; matching tokens do not justify a mapping."], []
     if code == "CO_348":
         return "taxonomic_mismatch", ["CO_348 Brassica/napus vs pack Brassica juncea (safeguard preserved)"], []
     co_scale_class = (co_row.get("Scale class") or "").strip().lower()

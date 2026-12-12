@@ -60,7 +60,10 @@ def main():
                     "entity_tokens": sorted(toks((dr.get("co_evidence") or {}).get("entity", "")) &
                                             toks((dr.get("pack_evidence") or {}).get("trait_definition", "")))}
         score = features["verdict_bonus"] + features["lexical_idf_overlap"] + (0.5 if features["entity_tokens"] else 0.0)
-        tier = "P1" if score >= 8.0 else "P2" if score >= 4.0 else "P3"
+        # A high lexical score must never override a hard semantic incompatibility.
+        hard_veto = verdict in ("explicitly_incompatible", "taxonomic_mismatch")
+        tier = ("P3" if hard_veto else "P1" if score >= 8.0 else "P2" if score >= 4.0 else "P3")
+        features["hard_scientific_veto"] = hard_veto
         rows.append({"crop_package": slug, "pack_trait": c["pack_trait"]["local_code"],
                      "co_trait": c["co_trait"]["trait_id"] + " " + c["co_trait"]["trait_name"],
                      "verdict_proposal": verdict, "priority_tier": tier,
