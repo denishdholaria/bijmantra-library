@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-strawberry-wave3",
+  "version": "0.1.0",
+  "crop": "Strawberry",
+  "taxon_scientific_name": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Strawberry)",
+  "record_files": [
+    "records/01-plant-growth-habit-upov22-trait.json",
+    "records/02-plant-growth-habit-upov22-method.json",
+    "records/03-plant-growth-habit-upov22-scale.json",
+    "records/04-plant-growth-habit-upov22-variable.json",
+    "records/05-plant-vigor-upov22-trait.json",
+    "records/06-plant-vigor-upov22-method.json",
+    "records/07-plant-vigor-upov22-scale.json",
+    "records/08-plant-vigor-upov22-variable.json",
+    "records/09-fruit-length-width-ratio-upov22-trait.json",
+    "records/10-fruit-length-width-ratio-upov22-method.json",
+    "records/11-fruit-length-width-ratio-upov22-scale.json",
+    "records/12-fruit-length-width-ratio-upov22-variable.json",
+    "records/13-fruit-size-upov22-trait.json",
+    "records/14-fruit-size-upov22-method.json",
+    "records/15-fruit-size-upov22-scale.json",
+    "records/16-fruit-size-upov22-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "plant-vigor-upov22-scale",
+  "label": "Plant vigor (strawberry, UPOV TG/22) — scale",
+  "definition": "Plant vigor from very weak through intermediate steps to very strong (UPOV characteristic 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Strawberry)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/22/11 char.3, printed p.10",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states 1 very weak … 5 medium … 9 very strong (9-step scale).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

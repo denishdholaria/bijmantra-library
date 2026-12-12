@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-growth-habit-upov22-trait.json": "d85b85cada33cd6e2473231fe59084031ddc9dba66fba6047f5f1c96edbec051",
+    "records/02-plant-growth-habit-upov22-method.json": "bf41cc778f98e180b453d1bec2d3d64925bf0633e6ea1a6dfa254a33045410ba",
+    "records/03-plant-growth-habit-upov22-scale.json": "94e1fbaf0f926fcc5465d526250602c70ad372b7eee127644519b007e164b90b",
+    "records/04-plant-growth-habit-upov22-variable.json": "07321c8ab9cb4bfe4f0f2704c3b9e94bff40db943b0a3195bee9185eb510e0b4",
+    "records/05-plant-vigor-upov22-trait.json": "c72174fa79e49a982ee815fd39af59d208d8124aa285254bacb2f08021375e82",
+    "records/06-plant-vigor-upov22-method.json": "67e8b9e60fb60edc95657d2a13f5e8c9478e8a5c36fa3239f4e8ae3ad3cbcdc3",
+    "records/07-plant-vigor-upov22-scale.json": "7cb832af61977391081c5313d5de8c28e9724af3c617f51a53ff7ff3613cb8e5",
+    "records/08-plant-vigor-upov22-variable.json": "fcf793007d60ba4a3ec8ec5dc598371bc9bad3b34c16c6a331e2fc5ef92feb8b",
+    "records/09-fruit-length-width-ratio-upov22-trait.json": "2010cfdb121d34105f025f6976325c09909b1855b3c025429341121b952f95d8",
+    "records/10-fruit-length-width-ratio-upov22-method.json": "8fbdf16fd7980bc315b0607414c60208d040d772404e69020319c7e1048f970c",
+    "records/11-fruit-length-width-ratio-upov22-scale.json": "5760093f9c075344bac9c8eca0c90ab0e7959bfe0ea3a5a3700ff87102a75de9",
+    "records/12-fruit-length-width-ratio-upov22-variable.json": "ee6ff5ebc25b807027c251e8df61e840a5dba06eb7e009248b4ad1b51b77e196",
+    "records/13-fruit-size-upov22-trait.json": "ed966b7a4aa772cf3598f4c3b56a9cd70722d9d5b756a73fb1c25d9c8b019c6c",
+    "records/14-fruit-size-upov22-method.json": "f61c7f4b566083da26ca944e1f3df72a6b64ee1ddfc93b53e944e671f971db09",
+    "records/15-fruit-size-upov22-scale.json": "fe55fa074635e8970723e72b38692613f1450aa853c175f0927aa94008b3d064",
+    "records/16-fruit-size-upov22-variable.json": "5130bca5e8485ae74511a6222b280ac8e8562125a045f0b2548733822928c495"
+  }
+}

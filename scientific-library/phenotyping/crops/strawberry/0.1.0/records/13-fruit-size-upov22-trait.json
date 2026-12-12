@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-size-upov22-trait",
+  "label": "Fruit size (strawberry, UPOV TG/22)",
+  "definition": "Fruit size from very small through intermediate steps to very large (UPOV characteristic 27, MG/VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Strawberry)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/22/11 char.27, printed p.14",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

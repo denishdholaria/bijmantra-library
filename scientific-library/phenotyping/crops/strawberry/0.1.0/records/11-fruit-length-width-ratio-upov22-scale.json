@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-length-width-ratio-upov22-scale",
+  "label": "Fruit length in relation to width (strawberry, UPOV TG/22) — scale",
+  "definition": "Fruit length relative to width grouped very short to very long (UPOV characteristic 26).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Strawberry)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/22/11 char.26, printed p.14",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very short; 2 short; 3 medium; 4 long; 5 very long (length in relation to width).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}
