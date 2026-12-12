@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-apple-wave3",
+  "version": "0.1.0",
+  "crop": "Apple",
+  "taxon_scientific_name": "Malus domestica (Suckow) Borkh.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Apple)",
+  "record_files": [
+    "records/01-tree-vigor-upov14-trait.json",
+    "records/02-tree-vigor-upov14-method.json",
+    "records/03-tree-vigor-upov14-scale.json",
+    "records/04-tree-vigor-upov14-variable.json",
+    "records/05-fruit-weight-upov14-trait.json",
+    "records/06-fruit-weight-upov14-method.json",
+    "records/07-fruit-weight-upov14-scale.json",
+    "records/08-fruit-weight-upov14-variable.json",
+    "records/09-fruit-height-upov14-trait.json",
+    "records/10-fruit-height-upov14-method.json",
+    "records/11-fruit-height-upov14-scale.json",
+    "records/12-fruit-height-upov14-variable.json",
+    "records/13-fruit-diameter-upov14-trait.json",
+    "records/14-fruit-diameter-upov14-method.json",
+    "records/15-fruit-diameter-upov14-scale.json",
+    "records/16-fruit-diameter-upov14-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

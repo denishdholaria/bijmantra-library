@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-apple-wave3",
+  "local_code": "tree-vigor-upov14-scale",
+  "label": "Tree vigor (apple, UPOV TG/14) — scale",
+  "definition": "Tree vigor in source states from very weak to very strong (UPOV characteristic 1, MG/VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Apple)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/14/10 char.1, printed p.9",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "tree"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very weak; 2 very weak to weak; 3 weak; 4 weak to medium; 5 medium; 6 medium to strong; 7 strong; 8 strong to very strong; 9 very strong.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

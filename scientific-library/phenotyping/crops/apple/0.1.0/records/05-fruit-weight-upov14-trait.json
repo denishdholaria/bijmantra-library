@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-weight-upov14-trait",
+  "label": "Fruit weight (apple, UPOV TG/14)",
+  "definition": "Fruit weight in source states from very low to very high at stage 89 (UPOV characteristic 22, MG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Apple)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/14/10 char.22, printed p.14",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "fruit",
+    "stage": "89"
+  },
+  "details": {
+    "trait_domains": [
+      "quality",
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

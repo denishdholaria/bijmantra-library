@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000016",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-diameter-upov14-variable",
+  "label": "Fruit diameter (apple, UPOV TG/14) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Fruit diameter (apple, UPOV TG/14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Apple)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/14/10 char.24, printed p.15",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "fruit",
+    "stage": "89"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3700001-0000-4000-8000-000000000013",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3700001-0000-4000-8000-000000000014",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3700001-0000-4000-8000-000000000015",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

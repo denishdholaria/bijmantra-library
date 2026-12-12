@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-height-upov14-method",
+  "label": "Fruit height (apple, UPOV TG/14) — method",
+  "definition": "Assess fruit height at stage 89 into source states (UPOV characteristic 23).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Apple)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/14/10 char.23, printed p.15",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "fruit",
+    "stage": "89"
+  },
+  "details": {
+    "procedure": "Assess fruit height (very short→very tall) at stage 89.",
+    "sampling_unit": "fruit",
+    "assumptions": [
+      "Grouped ordinal states per source."
+    ]
+  }
+}

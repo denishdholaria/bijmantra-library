@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-tree-vigor-upov14-trait.json": "d2e6a07799cf8970431b74421fc41c435f3ac29cabbb617402fd8622ae283e5e",
+    "records/02-tree-vigor-upov14-method.json": "f7a9acd2c7b7d87a05da1c1b29f946c00d0f0d338c4543a65cb98b0858d9ea3f",
+    "records/03-tree-vigor-upov14-scale.json": "81eb78de1d74fdbe8f46c58040192233b36a1ae575514b6248e8b3c968351786",
+    "records/04-tree-vigor-upov14-variable.json": "d8aa0085173aa4d1ed318da4e6ed6e8143809398cf5c9be747317253125461f7",
+    "records/05-fruit-weight-upov14-trait.json": "8abf5ca8a166b126d33136458a1d55de928fb9b125951ed42c2cbe54785b5ffb",
+    "records/06-fruit-weight-upov14-method.json": "cea10695dd6ec645fc28f6d6ee5f97a9c5993d3cae9459a0f33e1593dbac1bb5",
+    "records/07-fruit-weight-upov14-scale.json": "0907d11dc5878d8ff894a9f0219cc52ec50c1ed1bbedb9b7b1d961c511d5216d",
+    "records/08-fruit-weight-upov14-variable.json": "2b89a076b7fa4d05a5ad80fc8299fb1db20f688bcc047981880bf65d9e1a4ffa",
+    "records/09-fruit-height-upov14-trait.json": "4dba9e7ba876c3a2cf6fc3bbc3f2372c5b389f529d58373a20588c5db1a92762",
+    "records/10-fruit-height-upov14-method.json": "02a8d93ce768837e47847d070df377071ae25c3836dc6fb4385652f804e11b29",
+    "records/11-fruit-height-upov14-scale.json": "e2f6a68ab5c9b9a8a14b745db8e2b37ded94de60a6d0627557bc4cbd2a9b2292",
+    "records/12-fruit-height-upov14-variable.json": "18ef3a50153014063f0b281837bf8e71f25df80f909743de61df697fa23799c7",
+    "records/13-fruit-diameter-upov14-trait.json": "f9fdeba5aa916ae8ca87dc4bdd97d7b067f51d6ee3329b0861d33a359ce392c9",
+    "records/14-fruit-diameter-upov14-method.json": "25fdd0cfce9da57d24a922e61f2169d5112234a43b76199f56001aa533399b29",
+    "records/15-fruit-diameter-upov14-scale.json": "32fab156bd3b522882065b79b82661fb5c6d8a08504ca6bf09ca91740474e444",
+    "records/16-fruit-diameter-upov14-variable.json": "7261ad652b097767916dfab222d7844c1f27dd1e4186ca0d1b0142f23e3410ea"
+  }
+}

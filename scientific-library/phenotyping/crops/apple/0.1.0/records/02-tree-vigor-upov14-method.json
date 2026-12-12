@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "tree-vigor-upov14-method",
+  "label": "Tree vigor (apple, UPOV TG/14) — method",
+  "definition": "Assess tree vigor at stages 00 or 39 into source states 1-9 (UPOV characteristic 1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Apple)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/14/10 char.1, printed p.9",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "tree"
+  },
+  "details": {
+    "procedure": "Assess tree vigor (very weak→very strong) at stated stages.",
+    "sampling_unit": "tree",
+    "assumptions": [
+      "Ordinal grouped states per source (MG/VG)."
+    ]
+  }
+}
