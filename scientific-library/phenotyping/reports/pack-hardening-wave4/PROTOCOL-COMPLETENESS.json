@@ -1,0 +1,1302 @@
+{
+  "mission": "PACK-HARDEN-001-batch-H",
+  "methods_assessed": 108,
+  "rows": [
+    {
+      "pack": "apple",
+      "local_code": "tree-vigor-upov14-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 59,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "apple",
+      "local_code": "fruit-weight-upov14-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 57,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "apple",
+      "local_code": "fruit-height-upov14-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 55,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "apple",
+      "local_code": "fruit-diameter-upov14-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 58,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "growth-habit-2000-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 104,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "days-sowing-to-50pct-flowering-2000-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 64,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "plant-height-2000-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 70,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "hundred-seed-weight-2000-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 73,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "banana",
+      "local_code": "pseudostem-height-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 54,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "banana",
+      "local_code": "fruit-length-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 45,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "banana",
+      "local_code": "plant-crop-cycle-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 53,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "banana",
+      "local_code": "bunch-weight-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 55,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "barley",
+      "local_code": "growth-class-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 86,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "barley",
+      "local_code": "plant-height-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 87,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "barley",
+      "local_code": "row-number-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 90,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "barley",
+      "local_code": "kernel-covering-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 72,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "fruit-weight-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 48,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "fruit-diameter-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 62,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "plant-height-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 37,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "bud-chilling-requirement-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 95,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "plant-height-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 64,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "leaf-length-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 62,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "leaf-width-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 63,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "ivdmd-chemical-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 52,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cassava",
+      "local_code": "storage-root-dry-matter-pct-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 66,
+        "timing_mentioned": false,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cassava",
+      "local_code": "fresh-storage-root-weight-per-plant-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 62,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cassava",
+      "local_code": "harvest-index-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 110,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cassava",
+      "local_code": "hcn-class-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 77,
+        "timing_mentioned": false,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "castor",
+      "local_code": "plant-height-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 40,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "castor",
+      "local_code": "days-to-first-flowering-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 61,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "castor",
+      "local_code": "hundred-seed-dry-weight-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 25,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "castor",
+      "local_code": "days-to-maturity-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 59,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "coconut",
+      "local_code": "stem-girth-20cm-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 58,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "coconut",
+      "local_code": "stem-height-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 58,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "coconut",
+      "local_code": "fruit-weight-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 22,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "coconut",
+      "local_code": "nut-weight-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 27,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "plant-growth-habit-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 62,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "days-sowing-to-50pct-flowering-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 60,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "days-emergence-to-90pct-pod-maturity-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 55,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "hundred-seed-weight-2009-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 73,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cowpea",
+      "local_code": "days-to-50pct-flowering-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 114,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cowpea",
+      "local_code": "growth-habit-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 117,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cowpea",
+      "local_code": "pod-length-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 95,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "cowpea",
+      "local_code": "hundred-seed-weight-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 87,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "growth-habit-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 65,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "plant-height-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 72,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "days-to-flowering-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 68,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "pod-length-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 42,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "grape",
+      "local_code": "bunch-size-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 60,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "grape",
+      "local_code": "bunch-density-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 43,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "grape",
+      "local_code": "berry-size-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 40,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "grape",
+      "local_code": "bunch-peduncle-length-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 72,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "lentil",
+      "local_code": "days-to-50pct-flowering-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 148,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "lentil",
+      "local_code": "days-to-physiological-maturity-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 69,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "lentil",
+      "local_code": "plant-height-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 95,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "lentil",
+      "local_code": "hundred-seed-weight-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 71,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "time-of-flowering-dus2007-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 98,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "plant-growth-habit-dus2007-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 47,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "plant-height-dus2007-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 89,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "pod-length-dus2007-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 78,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "oat",
+      "local_code": "time-of-panicle-emergence-upov20-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 67,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "oat",
+      "local_code": "plant-length-upov20-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 85,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "oat",
+      "local_code": "panicle-length-upov20-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 59,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "oat",
+      "local_code": "grain-husk-upov20-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 41,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "potato",
+      "local_code": "tuber-outline-shape-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 60,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "potato",
+      "local_code": "depth-of-tuber-eyes-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 74,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "potato",
+      "local_code": "predominant-tuber-flesh-colour-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 61,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "potato",
+      "local_code": "stem-pigmentation-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 53,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "plant-height-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 90,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "grain-width-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 49,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "thousand-grain-weight-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 43,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "seed-yield-per-plant-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 46,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "plant-natural-height-no-vernalization-upov5-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 67,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "cotyledon-length-upov5-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 49,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "time-of-flowering-upov5-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 60,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "stem-length-upov5-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 58,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "canopy-height-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 63,
+        "timing_mentioned": true,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "leaflet-length-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 62,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "forage-dry-matter-pct-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 57,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "seed-yield-per-area-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 48,
+        "timing_mentioned": true,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "plant-growth-habit-upov22-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 47,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "plant-vigor-upov22-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 35,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "fruit-length-width-ratio-upov22-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 50,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "fruit-size-upov22-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 40,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "plant-height-cpvo-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 43,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "leaf-blade-length-cpvo-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 57,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "root-position-in-soil-cpvo-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 47,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "root-length-cpvo-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 67,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-length-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 53,
+        "timing_mentioned": false,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-width-widest-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 46,
+        "timing_mentioned": true,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-thickness-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 61,
+        "timing_mentioned": false,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-count-per-plot-td-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 39,
+        "timing_mentioned": false,
+        "sample_size_mentioned": false,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "time-of-beginning-flowering-upov81-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 40,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "plant-natural-height-hybrid-upov81-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 74,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "head-diameter-upov81-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 61,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "seed-thickness-relative-width-upov81-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 53,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "plant-growth-habit-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 94,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "ground-cover-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 53,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "vine-internode-length-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 71,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "storage-root-shape-2010-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 80,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "tree-height-357-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 64,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "stem-diameter-dbh-357-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 71,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "tree-circumference-357-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 36,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "specific-leaf-area-357-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 50,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "yam",
+      "local_code": "days-to-emergence-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 42,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "yam",
+      "local_code": "stem-length-20dae-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 73,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": true,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "yam",
+      "local_code": "internode-number-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 44,
+        "timing_mentioned": true,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    },
+    {
+      "pack": "yam",
+      "local_code": "plant-type-1997-method",
+      "protocol": {
+        "sampling_unit_stated": true,
+        "procedure_length": 54,
+        "timing_mentioned": false,
+        "sample_size_mentioned": true,
+        "instrument_mentioned": false,
+        "assumptions_declared": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,949 @@
+{
+  "mission": "PACK-HARDEN-001-batch-H",
+  "flagged_records": 98,
+  "summary": {
+    "brief_procedure": 90,
+    "no_instrument": 49,
+    "no_sample_size": 8,
+    "issues": 0
+  },
+  "cross_pack_scale_notes": [
+    "Plant-height endpoints differ by crop (lentil tip-of-foliage, barley spike excl. awns, oat incl. awns, cassava canopy top) -- never pool.",
+    "Days-to-flowering origins differ (sowing vs emergence vs dryland rain clause) across lentil/faba/common-bean/mungbean -- declare origin.",
+    "100-seed weight moisture bases: cowpea 12%, common bean 12-14%, cassava 12% (other packs), lentil unstated -- bases are part of measurand.",
+    "Ordinal grouped states (UPOV/DUS packs) vs continuous measurements (key-descriptor packs) must not be converted."
+  ],
+  "rows": [
+    {
+      "pack": "apple",
+      "local_code": "tree-vigor-upov14-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "apple",
+      "local_code": "fruit-weight-upov14-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "apple",
+      "local_code": "fruit-height-upov14-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "apple",
+      "local_code": "fruit-diameter-upov14-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "days-sowing-to-50pct-flowering-2000-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "plant-height-2000-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "bambara-groundnut",
+      "local_code": "hundred-seed-weight-2000-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "banana",
+      "local_code": "pseudostem-height-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "banana",
+      "local_code": "fruit-length-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "banana",
+      "local_code": "plant-crop-cycle-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "banana",
+      "local_code": "bunch-weight-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "barley",
+      "local_code": "growth-class-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "barley",
+      "local_code": "row-number-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "barley",
+      "local_code": "kernel-covering-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "fruit-weight-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "fruit-diameter-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "plant-height-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "blueberry",
+      "local_code": "bud-chilling-requirement-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "plant-height-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "leaf-length-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "leaf-width-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "brachiaria",
+      "local_code": "ivdmd-chemical-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "cassava",
+      "local_code": "storage-root-dry-matter-pct-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "cassava",
+      "local_code": "fresh-storage-root-weight-per-plant-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "cassava",
+      "local_code": "hcn-class-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "castor",
+      "local_code": "plant-height-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "castor",
+      "local_code": "days-to-first-flowering-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "castor",
+      "local_code": "hundred-seed-dry-weight-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "castor",
+      "local_code": "days-to-maturity-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "coconut",
+      "local_code": "stem-girth-20cm-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "coconut",
+      "local_code": "stem-height-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "coconut",
+      "local_code": "fruit-weight-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "coconut",
+      "local_code": "nut-weight-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "plant-growth-habit-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "days-sowing-to-50pct-flowering-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "days-emergence-to-90pct-pod-maturity-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "common-bean",
+      "local_code": "hundred-seed-weight-2009-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "cowpea",
+      "local_code": "days-to-50pct-flowering-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "cowpea",
+      "local_code": "growth-habit-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "growth-habit-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "plant-height-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "days-to-flowering-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "faba-bean",
+      "local_code": "pod-length-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "grape",
+      "local_code": "bunch-size-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "grape",
+      "local_code": "bunch-density-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "grape",
+      "local_code": "berry-size-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "grape",
+      "local_code": "bunch-peduncle-length-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "lentil",
+      "local_code": "days-to-50pct-flowering-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "lentil",
+      "local_code": "days-to-physiological-maturity-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "lentil",
+      "local_code": "hundred-seed-weight-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "time-of-flowering-dus2007-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "plant-growth-habit-dus2007-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "mungbean",
+      "local_code": "pod-length-dus2007-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "oat",
+      "local_code": "time-of-panicle-emergence-upov20-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "oat",
+      "local_code": "panicle-length-upov20-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "oat",
+      "local_code": "grain-husk-upov20-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "potato",
+      "local_code": "tuber-outline-shape-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "potato",
+      "local_code": "depth-of-tuber-eyes-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "potato",
+      "local_code": "predominant-tuber-flesh-colour-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "potato",
+      "local_code": "stem-pigmentation-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "grain-width-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "thousand-grain-weight-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "quinoa",
+      "local_code": "seed-yield-per-plant-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "plant-natural-height-no-vernalization-upov5-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "cotyledon-length-upov5-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "time-of-flowering-upov5-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "red-clover",
+      "local_code": "stem-length-upov5-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "canopy-height-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "leaflet-length-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "forage-dry-matter-pct-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sainfoin",
+      "local_code": "seed-yield-per-area-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "plant-growth-habit-upov22-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "plant-vigor-upov22-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "fruit-length-width-ratio-upov22-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "strawberry",
+      "local_code": "fruit-size-upov22-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "plant-height-cpvo-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "leaf-blade-length-cpvo-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "root-position-in-soil-cpvo-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-beet",
+      "local_code": "root-length-cpvo-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-length-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-width-widest-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-thickness-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure"
+      ]
+    },
+    {
+      "pack": "sugar-kelp",
+      "local_code": "blade-count-per-plot-td-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_sample_size_in_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "time-of-beginning-flowering-upov81-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "plant-natural-height-hybrid-upov81-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "head-diameter-upov81-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sunflower",
+      "local_code": "seed-thickness-relative-width-upov81-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "ground-cover-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "vine-internode-length-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "sweetpotato",
+      "local_code": "storage-root-shape-2010-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "tree-height-357-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "stem-diameter-dbh-357-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "tree-circumference-357-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "woody-plant",
+      "local_code": "specific-leaf-area-357-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "yam",
+      "local_code": "days-to-emergence-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "yam",
+      "local_code": "stem-length-20dae-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure"
+      ]
+    },
+    {
+      "pack": "yam",
+      "local_code": "internode-number-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    },
+    {
+      "pack": "yam",
+      "local_code": "plant-type-1997-method",
+      "kind": "method",
+      "issues": [],
+      "flags": [
+        "brief_procedure",
+        "no_instrument_named"
+      ]
+    }
+  ]
+}

@@ -34,6 +34,26 @@
       "artifacts": [
         "CROSS-CROP-COMPARABILITY.md"
       ]
+    },
+    {
+      "phase": "H-scale-protocol-registers",
+      "status": "committed"
+    },
+    {
+      "phase": "L-enrichment-assessment",
+      "status": "committed",
+      "outcome": "no records added: cassava HI blocked (component 4 undefined); other enrichments lack source support -- documented"
+    },
+    {
+      "phase": "M-N-tests-consolidation-handoff",
+      "status": "committed"
     }
-  ]
+  ],
+  "outcome": {
+    "packs_audited_new": 27,
+    "records_audited": 432,
+    "audit_fails": 0,
+    "crosswalk_pass": 27,
+    "approvals": 0
+  }
 }
