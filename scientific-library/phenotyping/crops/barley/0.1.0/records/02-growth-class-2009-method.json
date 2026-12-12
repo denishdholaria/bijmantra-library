@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "growth-class-2009-method",
+  "label": "Growth class / seasonality (barley, key descriptors) — method",
+  "definition": "Classify seasonal growth class as winter, facultative or spring (key descriptor 7.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Barley WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for barley, descriptor 7.1.1, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Classify growth class from vernalization/seasonality response as in source categories.",
+    "sampling_unit": "whole crop (variety level)",
+    "assumptions": [
+      "Class is a varietal seasonality attribute, not a within-season observation."
+    ]
+  }
+}

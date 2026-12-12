@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-barley-wave3",
+  "version": "0.1.0",
+  "crop": "Barley",
+  "taxon_scientific_name": "Hordeum vulgare L.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Barley WAVE3)",
+  "record_files": [
+    "records/01-growth-class-2009-trait.json",
+    "records/02-growth-class-2009-method.json",
+    "records/03-growth-class-2009-scale.json",
+    "records/04-growth-class-2009-variable.json",
+    "records/05-plant-height-2009-trait.json",
+    "records/06-plant-height-2009-method.json",
+    "records/07-plant-height-2009-scale.json",
+    "records/08-plant-height-2009-variable.json",
+    "records/09-row-number-2009-trait.json",
+    "records/10-row-number-2009-method.json",
+    "records/11-row-number-2009-scale.json",
+    "records/12-row-number-2009-variable.json",
+    "records/13-kernel-covering-2009-trait.json",
+    "records/14-kernel-covering-2009-method.json",
+    "records/15-kernel-covering-2009-scale.json",
+    "records/16-kernel-covering-2009-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-barley-wave3",
+  "local_code": "row-number-2009-scale",
+  "label": "Row number / lateral florets (barley, key descriptors) — scale",
+  "definition": "Barley row type from lateral floret fertility/development: two-rowed classes and six-rowed classes (descriptor 7.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Barley WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for barley, descriptor 7.2.3, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "spike"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source categories 1 two-rowed large/small sterile lateral florets; 2 two-rowed deficient; 3 irregular variable lateral floret development; 4 six-rowed awnless/awnleted lateral florets; 5 six-rowed long awns; 99 other.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        99
+      ]
+    }
+  }
+}

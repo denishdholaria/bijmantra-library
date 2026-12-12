@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "row-number-2009-method",
+  "label": "Row number / lateral florets (barley, key descriptors) — method",
+  "definition": "Classify row type from lateral floret development and awn expression into source categories (key descriptor 7.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Barley WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for barley, descriptor 7.2.3, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "spike"
+  },
+  "details": {
+    "procedure": "Classify spike row type/lateral floret development into source categories 1-5 or 99 other.",
+    "sampling_unit": "spike",
+    "assumptions": [
+      "99=other is source escape code; record notes."
+    ]
+  }
+}

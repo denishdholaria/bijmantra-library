@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-barley-wave3",
+  "local_code": "kernel-covering-2009-trait",
+  "label": "Kernel covering (barley, key descriptors)",
+  "definition": "Whether lemma and palea adhere to the caryopsis: naked, semi-covered or covered grain (descriptor 7.3.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Barley WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for barley, descriptor 7.3.1, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "grain"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "plant-height-2009-method",
+  "label": "Plant height at maturity (barley, key descriptors) — method",
+  "definition": "At maturity measure ground-to-top-of-spike height excluding awns (key descriptor 7.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Barley WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for barley, descriptor 7.1.3, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "spike/plant",
+    "stage": "maturity"
+  },
+  "details": {
+    "procedure": "Measure ground to top of spike (excluding awns) at maturity; record endpoint per study.",
+    "sampling_unit": "plants at maturity (number per study)",
+    "assumptions": [
+      "Awns excluded from endpoint as stated."
+    ]
+  }
+}

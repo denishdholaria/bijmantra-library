@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-growth-class-2009-trait.json": "080779b64d9b0acce800d39553b7fdfc8d934f2f7ea8c434cb2bf9322cffd040",
+    "records/02-growth-class-2009-method.json": "0320ce87f762e1effd2e2936136959c336247b1ad8a2a0dc33226fc9d925754b",
+    "records/03-growth-class-2009-scale.json": "57dfc213c5eb5d4e1ab3bcaa5dbf3b13de06558c48066242802ec1dafcf19490",
+    "records/04-growth-class-2009-variable.json": "67e1fa079806e22180e3030c78cff155b93e4a9c01c77fa61cc575d653df9434",
+    "records/05-plant-height-2009-trait.json": "647332172fe5de2db2894fc40f43c239c3633cc6340e40670fce474442b175ef",
+    "records/06-plant-height-2009-method.json": "8e2f6bba88f1bc80ca0ed24dfb0194e0b2425396180bfe9474eb5e536e8c7270",
+    "records/07-plant-height-2009-scale.json": "8183f87a0358031c6c3c8d4243b865e99bfd968bd0d8f8f8db73b70c49d3fec1",
+    "records/08-plant-height-2009-variable.json": "2360bc898a5ed7f69db3568875e0a0566a2e955baef17d7bb288832920153b1c",
+    "records/09-row-number-2009-trait.json": "8c009f7727815fb623625ba9dba370e843b9783399bc01f0fce2feab1980715f",
+    "records/10-row-number-2009-method.json": "8c46a6ce20f8ffe73c17d4e1cf98e8c6af6aca728b9dc064cfea71e98eab843b",
+    "records/11-row-number-2009-scale.json": "8cba46cf0b56575762bfc900c28ed9c3d7fd1b30347df67361eda1c6b0fbde11",
+    "records/12-row-number-2009-variable.json": "9f7245308e0e9be62f9b18eecf94a3f61afbf37e0bcd247ecabb896525da9c27",
+    "records/13-kernel-covering-2009-trait.json": "0e9aa2b2fb0696a618c943b3931593173011bc49cfa705f25a25554f33d6f301",
+    "records/14-kernel-covering-2009-method.json": "043880ee8c9c2c13f9d86a4d760c388c6b0be5d2409dce27135fec0defac5ffa",
+    "records/15-kernel-covering-2009-scale.json": "d60b9395c44bfa23c9b1663cd70a58120d4bf09a96b509c973c715f1ba915a3d",
+    "records/16-kernel-covering-2009-variable.json": "cc69db629a0e9cf2e35550b026d8eb46c825944861c03cd3d8e6d75fc747e9a7"
+  }
+}
