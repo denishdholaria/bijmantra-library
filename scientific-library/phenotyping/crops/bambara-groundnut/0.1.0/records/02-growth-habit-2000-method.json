@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "growth-habit-2000-method",
+  "label": "Growth habit via petiole/internode ratio (bambara groundnut, IPGRI 2000) — method",
+  "definition": "At 10 weeks after planting compute 4th petiole/4th internode ratio and assign bunch (P/I>9), semibunch (7-9) or spreading (<7) class (descriptor 7.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Bambara groundnut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI/IITA/BAMNET Descriptors for bambara groundnut (2000), descriptor 7.1.1, Characterization section",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant",
+    "stage": "10 weeks after planting"
+  },
+  "details": {
+    "procedure": "At 10 weeks after planting, measure 4th petiole and 4th internode lengths, form P/I ratio, assign class.",
+    "sampling_unit": "plants assessed at 10 weeks after planting",
+    "assumptions": [
+      "Derived ratio class -- not a direct visual habit score; underlying petiole/internode lengths should be retained."
+    ]
+  }
+}

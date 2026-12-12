@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-growth-habit-2000-trait.json": "e96f73ce640b120b3131c3106cedacb803726d064f94531ae806e1634857b3ce",
+    "records/02-growth-habit-2000-method.json": "e219e0dc9cc493c6f4c7f3e60231d68e3594cc493343bbb9891eb20acc2b8f21",
+    "records/03-growth-habit-2000-scale.json": "d6156dea1de9f786bee12d7ec673e826a7345112ed9cfe941ac152aedf5f796b",
+    "records/04-growth-habit-2000-variable.json": "a26bb831a90731bf8df433364fc9989b8a4956847d0ce2f3a8a28a6a9997846d",
+    "records/05-days-sowing-to-50pct-flowering-2000-trait.json": "5c1cc033cdb9a1e96f261a23474925d84dc70516d65e7b61d4891e19c09c58ff",
+    "records/06-days-sowing-to-50pct-flowering-2000-method.json": "2379e82b1a6eda399f8f3a521be28bf9510ddea4f199d64fba58d175998f3549",
+    "records/07-days-sowing-to-50pct-flowering-2000-scale.json": "e7a528ee848116e55621c140c0d8ebe7bcd09a9deeecd872531d859d74a969bb",
+    "records/08-days-sowing-to-50pct-flowering-2000-variable.json": "3326ae1e850efaf6dc68870be05e03feb6d84cb38e4ebf03b9710db56a36f1dc",
+    "records/09-plant-height-2000-trait.json": "ea3b403a2b310993c72f37af8fef132cdb4dd74168c0d225f96b214ef9fad3a7",
+    "records/10-plant-height-2000-method.json": "3aa3f6d4243a466f6eb831b3a3b63bddaa9f0951eb281363a42b49e9d3179ab7",
+    "records/11-plant-height-2000-scale.json": "7b7359df681f2bc279ed7c83efb8800a01c145a731172221b765392177e33477",
+    "records/12-plant-height-2000-variable.json": "c01b270837e49e31bcfcc270d99cbaea8274275811556d6a76f74d5870f386e8",
+    "records/13-hundred-seed-weight-2000-trait.json": "60381f907b56bef5a24cd57ff27891ad28fbef80f1df281c2c580de881155673",
+    "records/14-hundred-seed-weight-2000-method.json": "c6c10adc3a18becd9b8374a0e36c741d6b9d18f46474099a7da708292ecc6c9b",
+    "records/15-hundred-seed-weight-2000-scale.json": "6a29fabbced3b21463e85a2616529d47725968885cf14a33a06409acc0dbcd14",
+    "records/16-hundred-seed-weight-2000-variable.json": "ca7cd482654af6e4a1eef9f876364f8dbb081d3b45bebf27f1b4d3f17ef3a182"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "growth-habit-2000-variable",
+  "label": "Growth habit via petiole/internode ratio (bambara groundnut, IPGRI 2000) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Growth habit via petiole/internode ratio (bambara groundnut, IPGRI 2000).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Bambara groundnut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI/IITA/BAMNET Descriptors for bambara groundnut (2000), descriptor 7.1.1, Characterization section",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant",
+    "stage": "10 weeks after planting"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3660001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3660001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3660001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

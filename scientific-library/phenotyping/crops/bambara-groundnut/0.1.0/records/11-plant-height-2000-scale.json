@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "plant-height-2000-scale",
+  "label": "Plant height (bambara groundnut, IPGRI 2000) — scale",
+  "definition": "Plant height from ground level at base to tip of highest point including terminal leaflet, recorded 10 weeks after planting as average of five plants (descriptor 8.1.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Bambara groundnut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI/IITA/BAMNET (2000), descriptor 8.1.8, Evaluation section",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant",
+    "stage": "10 weeks after planting"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean height in cm (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}

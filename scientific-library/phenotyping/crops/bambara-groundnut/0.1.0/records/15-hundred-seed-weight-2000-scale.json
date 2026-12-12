@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "hundred-seed-weight-2000-scale",
+  "label": "100-seed weight (bambara groundnut, IPGRI 2000) — scale",
+  "definition": "100-seed weight recorded within two months after harvest at 12% moisture content (descriptor 8.2.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Bambara groundnut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI/IITA/BAMNET (2000), descriptor 8.2.7, Evaluation section",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Grams per 100 seeds at 12% moisture (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "g"
+  }
+}

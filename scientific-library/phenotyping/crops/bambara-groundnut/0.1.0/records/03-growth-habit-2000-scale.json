@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "growth-habit-2000-scale",
+  "label": "Growth habit via petiole/internode ratio (bambara groundnut, IPGRI 2000) — scale",
+  "definition": "Growth habit classed bunch/semibunch/spreading from the 4th petiole to 4th internode length ratio (P/I) recorded 10 weeks after planting (descriptor 7.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Bambara groundnut)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI/IITA/BAMNET Descriptors for bambara groundnut (2000), descriptor 7.1.1, Characterization section",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant",
+    "stage": "10 weeks after planting"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source classes: 1 bunch type (P/I>9); 2 semibunch type (P/I 7-9); 3 spreading type, open (P/I<7).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}
