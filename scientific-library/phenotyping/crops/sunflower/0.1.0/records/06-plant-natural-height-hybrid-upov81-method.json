@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "plant-natural-height-hybrid-upov81-method",
+  "label": "Plant natural height, hybrids/open-pollinated (sunflower, UPOV TG/81) — method",
+  "definition": "Assess natural height for hybrid/open-pollinated varieties into source states at stages 69-73 (UPOV characteristic 28).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sunflower)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/81/7 char.28, printed p.16",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "anatomy": "whole plant",
+    "stage": "69-73"
+  },
+  "details": {
+    "procedure": "Assess natural height (very short→very tall) for hybrid/OP varieties only.",
+    "sampling_unit": "plants",
+    "assumptions": [
+      "Char.28 applies only to hybrids/OP varieties; inbred lines use char.27 -- do not pool."
+    ]
+  }
+}

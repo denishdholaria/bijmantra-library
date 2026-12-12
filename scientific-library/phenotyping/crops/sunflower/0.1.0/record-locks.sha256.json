@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-time-of-beginning-flowering-upov81-trait.json": "27abb40ea72c7567ab5f37e787ce4253912375182120d381bf978679a623ad5a",
+    "records/02-time-of-beginning-flowering-upov81-method.json": "460d100d4978908fda44be5c50e064968d186fbe3ee92fe79988aa8d9bd68a92",
+    "records/03-time-of-beginning-flowering-upov81-scale.json": "9159e662d6d87d7b8629b799d6c5885100c465e9588d00a6db34ba1fa4fc2d54",
+    "records/04-time-of-beginning-flowering-upov81-variable.json": "6f3b5740925a28d51ddabd712dda9d299ee4a6d31d597a99ed11d8522d71eb9d",
+    "records/05-plant-natural-height-hybrid-upov81-trait.json": "865a2f601434c472e0ac687942733ae5d8927b6f08cee15aeb1a6aca3e9b5982",
+    "records/06-plant-natural-height-hybrid-upov81-method.json": "a61fed3228cd5532a18fd432a35a8aa625d26cd2ebc06a87690781ea17780ad1",
+    "records/07-plant-natural-height-hybrid-upov81-scale.json": "9ebeb9c8012b63fbba7cf6c4b8ddb8dae6e69dbfabfadc6fe1a13d5b812412c8",
+    "records/08-plant-natural-height-hybrid-upov81-variable.json": "3ddbb9f75ab21657360f5864ba4817ae0421ab73f3009b8678d99d38395b19cc",
+    "records/09-head-diameter-upov81-trait.json": "f4e10dd5764d4636aed1159631d67887c22dd2b6b01f8d0fe2c089d00b332330",
+    "records/10-head-diameter-upov81-method.json": "a557c591c53450fe0941fc48cd3682f887758676236505d6b43a33b705760947",
+    "records/11-head-diameter-upov81-scale.json": "365300ded57037a90dd45ab2cb29b0a16d094538edcbe18560a16d2e7375bd89",
+    "records/12-head-diameter-upov81-variable.json": "c39ecff4a206761803754a04c3ccf4227f78b221969fd3d9af4aa8a4010faf41",
+    "records/13-seed-thickness-relative-width-upov81-trait.json": "f8e1225ea134b0b8b35526d95b68cb3e803ebb1ee5d1f61009666f50e90598aa",
+    "records/14-seed-thickness-relative-width-upov81-method.json": "5c8acedc4b6e47482b9a7e2e3fb9d6c45dd3407ccc1d0e963a86ba3827df4f0a",
+    "records/15-seed-thickness-relative-width-upov81-scale.json": "447854b7185a47477e27308d9fd70bc0f40b385e8d54928f5d0ee016b0b84d28",
+    "records/16-seed-thickness-relative-width-upov81-variable.json": "e05d34ac450b9a04137c0a66a5178284423c5c45cdbda8ac740af067f59b3427"
+  }
+}

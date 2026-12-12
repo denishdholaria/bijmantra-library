@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "time-of-beginning-flowering-upov81-scale",
+  "label": "Time of beginning of flowering (sunflower, UPOV TG/81) — scale",
+  "definition": "Time of beginning of flowering reached when 50% of plants have at least one extended ray floret, in source timing states (UPOV characteristic 11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sunflower)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/81/7 char.11 + Ad.11, printed pp.12/23",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "beginning of flowering"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV QN timing states very early to very late (notes 1-9 scale in source table).",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

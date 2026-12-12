@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "time-of-beginning-flowering-upov81-variable",
+  "label": "Time of beginning of flowering (sunflower, UPOV TG/81) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Time of beginning of flowering (sunflower, UPOV TG/81).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sunflower)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/81/7 char.11 + Ad.11, printed pp.12/23",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "beginning of flowering"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3590001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3590001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3590001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

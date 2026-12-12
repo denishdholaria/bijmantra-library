@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "seed-thickness-relative-width-upov81-scale",
+  "label": "Seed thickness relative to width (sunflower, UPOV TG/81) — scale",
+  "definition": "Seed thickness relative to width grouped very thin to very thick (UPOV characteristic 38).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sunflower)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/81/7 char.38, printed p.18",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very thin; 2 thin; 3 medium; 4 thick; 5 very thick (relative to width).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

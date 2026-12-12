@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000012",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "head-diameter-upov81-variable",
+  "label": "Head diameter (sunflower, UPOV TG/81) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Head diameter (sunflower, UPOV TG/81).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sunflower)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/81/7 char.34, printed p.17",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "anatomy": "head (capitulum)",
+    "stage": "80-89"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3590001-0000-4000-8000-000000000009",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3590001-0000-4000-8000-000000000010",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3590001-0000-4000-8000-000000000011",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "plant-natural-height-hybrid-upov81-trait",
+  "label": "Plant natural height, hybrids/open-pollinated (sunflower, UPOV TG/81)",
+  "definition": "Plant natural height for hybrids and open-pollinated varieties in source states very short to very tall at stages 69-73 (UPOV characteristic 28). Distinct from inbred-line characteristic 27.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sunflower)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/81/7 char.28, printed p.16",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "anatomy": "whole plant",
+    "stage": "69-73"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
