@@ -274,7 +274,10 @@ def main():
             if r["kind"] == "variable":
                 var_by_method[(r["details"]["method_ref"]["id"], r["details"]["method_ref"]["version"])] = r
         for r in recs:
-            if r["version"] != 1:
+            # Ledger scope is exactly the 432 Wave-4-audited v1 records; records
+            # added by this mission (Batch M v2/new) are excluded so the register
+            # stays comparable and the historical baseline is not rewritten.
+            if (pack, r["id"], r["version"]) not in w4_ids:
                 continue
             prov = r.get("provenance") or {}
             loc = prov.get("evidence_locator", "")
@@ -286,6 +289,8 @@ def main():
             # edition: recorded SHA in locator vs fetched SHA (per source)
             sha_note, edition_ok = [], None
             for idx, s in enumerate(srcs):
+                if s["id"] not in sids:
+                    continue
                 f = fetch_list[idx] if idx < len(fetch_list) else {}
                 rec_sha = f.get("recorded_sha256")
                 if rec_sha:
@@ -526,7 +531,7 @@ def main():
             "semantic_note": "Identifier presence is NOT scientific equivalence validation.",
         }
         if pack == "apple":
-            row.update({"identifiers_valid": 0, "trait_ownership_validated": False,
+            row.update({"identifiers_valid": 0, "no_supported_candidates_found": True, "trait_ownership_validated": False,
                         "variable_level_method_scale_checked": True,
                         "scientific_compatibility_evaluated": True,
                         "scientific_incompatibility_recorded": True,
@@ -778,7 +783,8 @@ See git log for per-batch commits on main. Starting commit 28ec3a3cc9de29f67d146
 - 98/98 flags individually dispositioned; 108/108 methods classified across 25 reproducibility dimensions.
 - Nine scientist packets re-verified with layered consistency (algorithmic vs dossier vs 002); reviewer fields empty; zero approvals.
 - Cassava harvest index: component (4) recovered from Fukuda et al. 2010 Annex III (aboveground biomass = stems+branches+leaves, fresh basis) — v2 chain + derivation implemented; v1 untouched.
-- Five gaps: 3 remain evidence-incomplete with precise blockers, 1 closed as explicitly incompatible (pearl-millet qualitative yield rank), culm/submergence identities resolved with direction/duration blockers named.
+- Five gaps: 4 remain evidence-incomplete with precise blockers (pearl-millet downy-mildew count-vs-incidence denominator; infector-row protocol; rice culm-strength grade direction; rice submergence duration/recovery/check), 1 closed as explicitly incompatible (pearl-millet qualitative yield rank vs measured mass/area).
+- Counts: claims 398 supported / 34 partially_supported (cassava HI v1 chain included); methods 48 reproducible-from-source / 56 reproducible-with-study-parameters / 4 partially documented; flags 25 false-positive instrument-free / 70 legitimate source omission (study-specific) / 3 genuine omission (2 resolved by sainfoin v2 methods, 1 brachiaria IVDMD fraction recommended-not-created).
 - Crosswalks: apple no-candidate outcome stands with corrected rationale (size-class counts incompatible); sainfoin candidates recovered from TD v1.2 (4 variables).
 
 ## Remaining blockers / next priorities

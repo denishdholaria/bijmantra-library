@@ -120,7 +120,7 @@ class CrosswalkTests(unittest.TestCase):
         by_pack = {r["pack"]: r for r in cw["rows"]}
         apple = by_pack["apple"]
         self.assertTrue(apple["no_supported_candidates_found"])
-        self.assertEqual(apple["identifiers_checked"], 0)
+        self.assertEqual(apple["identifiers_valid"], 0)
         self.assertTrue(apple["scientific_incompatibility_recorded"])
         self.assertTrue(apple["independent_review_pending"])
         sain = by_pack["sainfoin"]

@@ -332,12 +332,14 @@
     },
     {
       "pack": "apple",
-      "co_ids_cited_in_crosswalk_doc": [],
+      "co_ids_cited_in_crosswalk_doc": [
+        "CO_370:0000899"
+      ],
       "document_present": true,
       "source_present": true,
-      "identifiers_checked": 0,
+      "identifiers_checked": 1,
       "identifiers_valid": 0,
-      "candidate_relationships_present": false,
+      "candidate_relationships_present": true,
       "no_supported_candidates_found": true,
       "trait_ownership_validated": false,
       "variable_level_method_scale_checked": true,

@@ -1,0 +1,22 @@
+{
+  "mission": "PACK-HARDEN-002",
+  "branch": "main (direct commits, no PRs)",
+  "starting_commit": "28ec3a3cc9de29f67d14667a96ed5d2211b902bc",
+  "batches": {
+    "A": "preflight + baseline (BASELINE-AUDIT.md)",
+    "B": "claim-evidence model replacing locator-length heuristic (CLAIM-EVIDENCE-LEDGER.json)",
+    "C": "28-source primary verification (SOURCE-VERIFICATION-REPORT.md, SOURCE-FETCH-002.json)",
+    "D": "98 flag investigations (FLAG-RESOLUTION-REGISTER.json)",
+    "E": "108 method reproducibility assessment (PROTOCOL-REPRODUCIBILITY.json)",
+    "F": "nine scientist dossiers + consistency + queue (dossiers/, SCIENTIST-REVIEW-*)",
+    "G": "cassava harvest-index investigation (CASSAVA-HARVEST-INDEX-INVESTIGATION.md)",
+    "H": "five evidence-gap investigations (EVIDENCE-GAP-CLOSURE.json)",
+    "J": "crosswalk semantic readiness (CROSSWALK-SEMANTIC-READINESS.json)",
+    "K": "hardening tests (validation/test_pack_harden_002.py)",
+    "L": "snapshot decisions (SNAPSHOT-DECISION-REGISTER.md)",
+    "M": "barley source correction; cassava HI v2 chain + derivation (see git log)",
+    "N": "validation report + handoff (VALIDATION-REPORT.md, HANDOFF.md)"
+  },
+  "protected": "PLANT-003 PR #63 paths untouched; Wave-4 outputs untouched; CO_348 cross-taxon safeguard preserved (exact_mapping_eligible=false unchanged)",
+  "approvals_granted": 0
+}

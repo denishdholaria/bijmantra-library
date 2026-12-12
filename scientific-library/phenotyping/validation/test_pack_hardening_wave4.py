@@ -51,8 +51,14 @@ class PackHardeningTests(unittest.TestCase):
         self.assertEqual(sv["resolving"], 28)
 
     def test_cassava_hi_not_implemented(self):
+        # PACK-HARDEN-001 invariant, SUPERSEDED by PACK-HARDEN-002 Batch G/M:
+        # component (4) was recovered from Fukuda et al. 2010 Annex III, so a
+        # candidate derivation now exists alongside the untouched v1 records.
+        # See reports/pack-hardening-002/CASSAVA-HARVEST-INDEX-INVESTIGATION.md
+        # and test_pack_harden_002.BatchMTests.
         man = load(PHENO / "crops/cassava/0.1.0/manifest.json")
-        self.assertFalse(any("derivation" in r for r in man["record_files"]))
+        self.assertTrue(any("derivation" in r for r in man["record_files"]))
+        self.assertIn("records/09-harvest-index-2010-trait.json", man["record_files"])
 
     def test_dossiers_exist(self):
         for pack in NEW27:
