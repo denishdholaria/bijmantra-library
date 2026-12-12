@@ -1,0 +1,51 @@
+{
+  "schema": "bijmantra.plant003.mapping_evidence.v1",
+  "mission": "PLANT-003",
+  "status": "research_only_not_approved",
+  "observed_utc_date": "2026-12-12",
+  "source": {
+    "repository": "Planteome/trait-mappings",
+    "release_tag": "v1-14-26",
+    "commit_sha1": "7de27e22a59f855d37c8e03eed4e08b5f12d346d",
+    "artifact": "groundnut-trait-ontology_withcropname.obo",
+    "git_blob_sha1": "ada3b354d522569164061ef743a6e355bccc9e66",
+    "size_bytes": 25614,
+    "raw_url": "https://raw.githubusercontent.com/Planteome/trait-mappings/7de27e22a59f855d37c8e03eed4e08b5f12d346d/groundnut-trait-ontology_withcropname.obo"
+  },
+  "sample": [
+    {
+      "source_id": "CO_337:0000002",
+      "target_id": "TO:0002616",
+      "source_relation": "is_a",
+      "source_label": "groundnut flowering time trait",
+      "target_comment": "flowering time trait",
+      "scientific_equivalence": "unknown",
+      "reason": "is_a is hierarchical; measurement start, event threshold, unit and stage not established"
+    },
+    {
+      "source_id": "CO_337:0000005",
+      "target_id": "TO:0000871",
+      "source_relation": "is_a",
+      "source_label": "groundnut pod yield (qualitative) trait",
+      "target_comment": "fruit yield trait",
+      "scientific_equivalence": "unknown",
+      "reason": "qualitative name and weight-per-area definition require method, scale, denominator and unit review"
+    },
+    {
+      "source_id": "CO_337:0000009",
+      "target_id": "TO:0000905",
+      "source_relation": "is_a",
+      "source_label": "groundnut shelling ratio trait",
+      "target_comment": "seed yield trait",
+      "scientific_equivalence": "non_equivalent",
+      "reason": "seed-to-pod weight ratio is not identical to seed yield; parent relationship is not exact equivalence"
+    }
+  ],
+  "policy": {
+    "exact_equivalences_approved": 0,
+    "source_rights_reviewed": false,
+    "scientific_reviewed": false,
+    "imported_ontology_content": false,
+    "production_authority": false
+  }
+}
