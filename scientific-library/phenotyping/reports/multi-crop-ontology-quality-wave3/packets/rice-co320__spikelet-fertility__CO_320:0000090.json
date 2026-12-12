@@ -1,0 +1,143 @@
+{
+  "packet_id": "rice-co320__spikelet-fertility__CO_320:0000090",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Spikelet fertility",
+      "local_code": "spikelet-fertility",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000090",
+      "trait_name": "Spikelet fertility",
+      "variable_id_count": 3,
+      "variable_ids_sample": [
+        "CO_320:0000863",
+        "CO_320:0000864",
+        "CO_320:0000865"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000863",
+        "Variable name": "SpkFer_Est_1to5",
+        "Method ID": "CO_320:0000302",
+        "Method name": "Spikelet fertility score",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000303",
+        "Scale name": "spikelet fertility scale RD",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000864",
+        "Variable name": "SpkFer_EstSES_1to9",
+        "Method ID": "CO_320:0000481",
+        "Method name": "Spikelet fertility estimation SES",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000482",
+        "Scale name": "spikelet fertility scale SES",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000865",
+        "Variable name": "SpkFer_Est_1to9",
+        "Method ID": "CO_320:0000302",
+        "Method name": "Spikelet fertility score",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000482",
+        "Scale name": "spikelet fertility scale SES",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000048",
+        "version": 1,
+        "local_code": "spikelet-fertility",
+        "label": "Spikelet fertility",
+        "definition": "Proportion of counted spikelets that form filled grains.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "8-9"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000051",
+        "version": 1,
+        "label": "Rice spikelet fertility observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000049",
+        "version": 1,
+        "label": "Rice spikelet fertility measurement",
+        "procedure": "Count filled grains and all spikelets on a panicle, and convert to filled fraction as percent.",
+        "sampling_unit": "Sampled panicles, sample size unspecified"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000050",
+        "version": 1,
+        "label": "SES candidate scale for spikelet fertility",
+        "scale_type": "continuous",
+        "unit": "%",
+        "value_domain": {
+          "description": "Direct observed % values; numeric measurement not a conversion from an ordinal score.",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "scale_mismatch",
+    "reasons": [
+      "pack scale continuous vs CO scale class ordinal"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "fertility",
+      "spikelet"
+    ]
+  },
+  "proposed_disposition": "scale_mismatch",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

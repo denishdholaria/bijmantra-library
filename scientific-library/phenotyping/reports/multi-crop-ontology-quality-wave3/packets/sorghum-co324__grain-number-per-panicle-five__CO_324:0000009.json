@@ -1,0 +1,127 @@
+{
+  "packet_id": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Grains per panicle",
+      "local_code": "grain-number-per-panicle-five",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000009",
+      "trait_name": "Grain number per panicle",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_324:0000413",
+        "CO_324:0000414"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000413",
+        "Variable name": "GNo_C_grnm2",
+        "Method ID": "CO_324:0000312",
+        "Method name": "Grain number - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000313",
+        "Scale name": "grain/m2",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_324:0000414",
+        "Variable name": "GNoPcle_C_grnpcle",
+        "Method ID": "CO_324:0000071",
+        "Method name": "Grain number per panicle - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000072",
+        "Scale name": "grain/panicle",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity",
+        "Context of use": "Trials and nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000021",
+        "version": 1,
+        "local_code": "grain-number-per-panicle-five",
+        "label": "Grains per panicle",
+        "definition": "Average grain number on sampled sorghum panicles.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "grain-bearing panicle"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "90090001-0000-4000-8000-000000000024",
+        "version": 1,
+        "label": "Grains per panicle observed variable"
+      },
+      "method": {
+        "id": "90090001-0000-4000-8000-000000000022",
+        "version": 1,
+        "label": "Grains per panicle method",
+        "procedure": "Count grains for each of five panicles within the plot and average as indicated by descriptor 4.3.4. Document exact inclusion of unfilled kernels and panicle selection before study use.",
+        "sampling_unit": "five sampled panicles per plot"
+      },
+      "scale": {
+        "id": "90090001-0000-4000-8000-000000000023",
+        "version": 1,
+        "label": "Grains per panicle scale",
+        "scale_type": "continuous",
+        "unit": "grains per panicle (mean)",
+        "value_domain": {
+          "description": "Arithmetic mean of grain counts across five panicles; individual observations are nonnegative integers.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.00, tokens ['grain', 'panicle'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "grain",
+      "panicle"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

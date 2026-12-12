@@ -1,0 +1,127 @@
+{
+  "packet_id": "sorghum-co324__hundred-seed-mass-twelve-percent__CO_324:0000405",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "100-seed mass at 12% moisture",
+      "local_code": "hundred-seed-mass-twelve-percent",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000405",
+      "trait_name": "Grain moisture content",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_324:0000408",
+        "CO_324:0000412"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000408",
+        "Variable name": "GMoi_C_pct",
+        "Method ID": "CO_324:0000406",
+        "Method name": "Grain moisture content - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000198",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_324:0000412",
+        "Variable name": "GMoi_M_pct",
+        "Method ID": "CO_324:0000410",
+        "Method name": "Grain moisture content - Measurement",
+        "Method class": "Measurement",
+        "Scale ID": "CO_324:0000198",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000017",
+        "version": 1,
+        "local_code": "hundred-seed-mass-twelve-percent",
+        "label": "100-seed mass at 12% moisture",
+        "definition": "Mass of one hundred sorghum grains standardized to the stated 12 percent moisture basis.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "grain"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "90090001-0000-4000-8000-000000000020",
+        "version": 1,
+        "label": "100-seed mass at 12% moisture observed variable"
+      },
+      "method": {
+        "id": "90090001-0000-4000-8000-000000000018",
+        "version": 1,
+        "label": "100-seed mass at 12% moisture method",
+        "procedure": "Use the 1993 descriptor 4.3.3 for 100-seed weight in grams at 12% grain moisture content; moisture correction and seed selection operations are not specified in that item.",
+        "sampling_unit": "100 grains"
+      },
+      "scale": {
+        "id": "90090001-0000-4000-8000-000000000019",
+        "version": 1,
+        "label": "100-seed mass at 12% moisture scale",
+        "scale_type": "continuous",
+        "unit": "g per 100 grains at 12% moisture",
+        "value_domain": {
+          "description": "Grams for a 100-grain sample at the source's stated moisture basis.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Mass of 100 seeds adjusted to stated moisture is not the grain moisture percentage."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Mass of 100 seeds adjusted to stated moisture is not the grain moisture percentage.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "moisture"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

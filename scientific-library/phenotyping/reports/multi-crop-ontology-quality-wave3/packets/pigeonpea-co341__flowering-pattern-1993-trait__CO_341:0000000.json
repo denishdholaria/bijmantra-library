@@ -1,0 +1,118 @@
+{
+  "packet_id": "pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Flowering pattern (trait)",
+      "local_code": "flowering-pattern-1993-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_341",
+    "source_trait": {
+      "trait_id": "CO_341:0000000",
+      "trait_name": "Flowering pattern",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_341:0000254"
+      ]
+    },
+    "workbook_sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+    "workbook_path": "scientific-library/resources/CO_341.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_341:0000254",
+        "Variable name": "FP_VisClsn_1to2",
+        "Method ID": "CO_341:0000001",
+        "Method name": "Flowering pattern - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_341:0000002",
+        "Scale name": "Visual observation Flowering pattern scale",
+        "Scale class": "Nominal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Flowering",
+        "Context of use": "Characterization of a genotype"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "67070000-0000-4000-8000-000000000005",
+        "version": 1,
+        "local_code": "flowering-pattern-1993-trait",
+        "label": "Flowering pattern (trait)",
+        "definition": "Pattern of reproductive continuation along pigeonpea axes: determinate, semi-determinate or indeterminate.",
+        "scope": {
+          "taxon": "Cajanus cajan (L.) Millsp.",
+          "stage": "flowering"
+        },
+        "source_ids": [
+          "67070000-0000-4000-8000-000000000902"
+        ]
+      },
+      "variable": {
+        "id": "67070000-0000-4000-8000-000000000008",
+        "version": 1,
+        "label": "Flowering pattern (variable)"
+      },
+      "method": {
+        "id": "67070000-0000-4000-8000-000000000006",
+        "version": 1,
+        "label": "Flowering pattern (method)",
+        "procedure": "Observe flowering pattern in an actively flowering plant and assign the original categorical state; repeat plants and stage window must be supplied by the study.",
+        "sampling_unit": "flowering plant; source does not specify number of plants"
+      },
+      "scale": {
+        "id": "67070000-0000-4000-8000-000000000007",
+        "version": 1,
+        "label": "Flowering pattern (scale)",
+        "scale_type": "nominal",
+        "unit": null,
+        "value_domain": {
+          "description": "1993: 1 determinate; 2 semi-determinate; 3 indeterminate. Categorical codes must never be averaged as continuous measures.",
+          "allowed_values": [
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "candidate_equivalent_pending_review",
+    "reasons": [
+      "definition token Jaccard 0.18",
+      "entity/token overlap ['pattern']",
+      "scale classes compatible"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "flowering",
+      "pattern"
+    ]
+  },
+  "proposed_disposition": "candidate_equivalent_pending_review",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

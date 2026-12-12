@@ -1,0 +1,113 @@
+{
+  "packet_id": "groundnut-co337__hundred-seed-mass-1992-trait__CO_337:0000010",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Mass of 100 mature groundnut seeds (trait)",
+      "local_code": "hundred-seed-mass-1992-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_337",
+    "source_trait": {
+      "trait_id": "CO_337:0000010",
+      "trait_name": "Seed sound mature proportion",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_337:0000583"
+      ]
+    },
+    "workbook_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+    "workbook_path": "scientific-library/resources/CO_337.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_337:0000583",
+        "Variable name": "SM_Calc_pct",
+        "Method ID": "CO_337:0000166",
+        "Method name": "Seed sound mature proportion - Method",
+        "Method class": "Computation",
+        "Scale ID": "CO_337:0000079",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "After shelling",
+        "Context of use": "Evaluation in Trials"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "83000000-0000-4000-8000-000000000013",
+        "version": 1,
+        "local_code": "hundred-seed-mass-1992-trait",
+        "label": "Mass of 100 mature groundnut seeds (trait)",
+        "definition": "Mass of one hundred mature, wrinkle-free kernels from a selected groundnut seed lot.",
+        "scope": {
+          "taxon": "Arachis hypogaea L.",
+          "anatomy": "mature seed"
+        },
+        "source_ids": [
+          "82000000-0000-4000-8000-000000000002"
+        ]
+      },
+      "variable": {
+        "id": "83000000-0000-4000-8000-000000000016",
+        "version": 1,
+        "label": "Mass of 100 mature groundnut seeds (variable)"
+      },
+      "method": {
+        "id": "83000000-0000-4000-8000-000000000014",
+        "version": 1,
+        "label": "Mass of 100 mature groundnut seeds (method)",
+        "procedure": "Randomly obtain 100 mature unwrinkled kernels from a stated sample and weigh their mass in grams, per descriptor transcription; document conditioning because original moisture convention was not verified.",
+        "sampling_unit": "100 random mature unwrinkled seeds, seed lot and moisture condition required"
+      },
+      "scale": {
+        "id": "83000000-0000-4000-8000-000000000015",
+        "version": 1,
+        "label": "Mass of 100 mature groundnut seeds (scale)",
+        "scale_type": "continuous",
+        "unit": "grams per 100 kernels",
+        "value_domain": {
+          "description": "Source-specific nonnegative physical/result magnitude expressed in grams per 100 kernels",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Mass in grams per 100 kernels is not the percentage of sound mature seeds."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Mass in grams per 100 kernels is not the percentage of sound mature seeds.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "mature",
+      "seed"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

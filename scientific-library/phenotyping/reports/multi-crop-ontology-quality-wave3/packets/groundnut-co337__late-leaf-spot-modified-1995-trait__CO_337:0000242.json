@@ -1,0 +1,124 @@
+{
+  "packet_id": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Late leaf spot modified ordinal disease severity (trait)",
+      "local_code": "late-leaf-spot-modified-1995-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_337",
+    "source_trait": {
+      "trait_id": "CO_337:0000242",
+      "trait_name": "Late leaf spot severity",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_337:0000540"
+      ]
+    },
+    "workbook_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+    "workbook_path": "scientific-library/resources/CO_337.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_337:0000540",
+        "Variable name": "LLS_E_1to9",
+        "Method ID": "CO_337:0000243",
+        "Method name": "Late leaf spot severity - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_337:0000241",
+        "Scale name": "1-9 Disease score",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing stage",
+        "Context of use": "Evaluation in Trials"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "83000000-0000-4000-8000-000000000017",
+        "version": 1,
+        "local_code": "late-leaf-spot-modified-1995-trait",
+        "label": "Late leaf spot modified ordinal disease severity (trait)",
+        "definition": "Leaf spot symptom and defoliation severity on groundnut, classified using ICRISAT Bulletin 47's modified source-specific nine-category scale.",
+        "scope": {
+          "taxon": "Arachis hypogaea L.",
+          "anatomy": "leaf foliage"
+        },
+        "source_ids": [
+          "82000000-0000-4000-8000-000000000003"
+        ]
+      },
+      "variable": {
+        "id": "83000000-0000-4000-8000-000000000020",
+        "version": 1,
+        "label": "Late leaf spot modified ordinal disease severity (variable)"
+      },
+      "method": {
+        "id": "83000000-0000-4000-8000-000000000018",
+        "version": 1,
+        "label": "Late leaf spot modified ordinal disease severity (method)",
+        "procedure": "At stated groundnut reproductive stage and disease conditions, assess host foliage and defoliation under susceptible/check plant pressure and assign the modified 1-9 categorical class defined by the 1995 ICRISAT bulletin, printed p.9 Table 4, preserving observer and assessment date.",
+        "sampling_unit": "study-defined affected foliage/plant or plot; R6 and R8 source assessment context"
+      },
+      "scale": {
+        "id": "83000000-0000-4000-8000-000000000019",
+        "version": 1,
+        "label": "Late leaf spot modified ordinal disease severity (scale)",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Source-modified nine-category ordinal disease scale; numbers are ranked classes not percentages",
+          "allowed_values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.14, tokens ['leaf', 'severity', 'spot'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "late",
+      "leaf",
+      "severity",
+      "spot"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

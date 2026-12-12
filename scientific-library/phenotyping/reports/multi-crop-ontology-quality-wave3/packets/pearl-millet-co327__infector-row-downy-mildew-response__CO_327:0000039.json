@@ -1,0 +1,92 @@
+{
+  "packet_id": "pearl-millet-co327__infector-row-downy-mildew-response__CO_327:0000039",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Infector-row screened downy mildew response",
+      "local_code": "infector-row-downy-mildew-response",
+      "version": 1
+    },
+    "source_ontology": "CO_327",
+    "source_trait": {
+      "trait_id": "CO_327:0000039",
+      "trait_name": "Downy mildew infected plant number",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_327:0000160"
+      ]
+    },
+    "workbook_sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+    "workbook_path": "scientific-library/resources/CO_327.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_327:0000160",
+        "Variable name": "DMP_Count_Plnt",
+        "Method ID": "CO_327:0000040",
+        "Method name": "Downy mildew infected plant number - Method",
+        "Method class": "Counting",
+        "Scale ID": "CO_327:0000041",
+        "Scale name": "Plant",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Vegetative growth Stage",
+        "Context of use": "Trials and nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90100001-0000-4000-8000-000000000049",
+        "version": 1,
+        "local_code": "infector-row-downy-mildew-response",
+        "label": "Infector-row screened downy mildew response",
+        "definition": "Response of pearl millet entries grown alongside disease infector rows under the original field challenge.",
+        "scope": {
+          "taxon": "Cenchrus americanus (L.) Morrone",
+          "stage": "study specific",
+          "anatomy": "crop"
+        },
+        "source_ids": [
+          "90100000-0000-4000-8000-000000000007"
+        ]
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "insufficient_evidence",
+    "reasons": [
+      "low definition overlap (Jaccard 0.00)"
+    ],
+    "missing_evidence": [
+      "pack method procedure absent"
+    ],
+    "matched_tokens_original": [
+      "downy",
+      "mildew"
+    ]
+  },
+  "proposed_disposition": "insufficient_evidence",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

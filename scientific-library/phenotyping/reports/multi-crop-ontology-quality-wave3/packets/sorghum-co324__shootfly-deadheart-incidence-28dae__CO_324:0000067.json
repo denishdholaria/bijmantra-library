@@ -1,0 +1,117 @@
+{
+  "packet_id": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Shoot fly deadheart incidence at 28 days",
+      "local_code": "shootfly-deadheart-incidence-28dae",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000067",
+      "trait_name": "Sorghum shoot fly incidence",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_324:0000582"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000582",
+        "Variable name": "SSFlyInc_C_pct",
+        "Method ID": "CO_324:0000372",
+        "Method name": "Sorghum shoot fly incidence - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000198",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "3-4 weeks after planting",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000029",
+        "version": 1,
+        "local_code": "shootfly-deadheart-incidence-28dae",
+        "label": "Shoot fly deadheart incidence at 28 days",
+        "definition": "Share of emerged crop plants exhibiting a shoot-fly deadheart symptom at 28 days after crop emergence.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "central shoot",
+          "stage": "28 days after crop emergence",
+          "environment": "insect-exposed field"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000002"
+        ]
+      },
+      "variable": {
+        "id": "90090001-0000-4000-8000-000000000032",
+        "version": 1,
+        "label": "Shoot fly deadheart incidence at 28 days observed variable"
+      },
+      "method": {
+        "id": "90090001-0000-4000-8000-000000000030",
+        "version": 1,
+        "label": "Shoot fly deadheart incidence at 28 days method",
+        "procedure": "At 28 days after crop emergence count total plants and plants showing shoot-fly deadhearts separately in each experimental unit, then derive the percentage. Record natural versus enhanced pest pressure and check entries; avoid assigning intrinsic resistance without pest exposure.",
+        "sampling_unit": "plot plants (total plants denominator)"
+      },
+      "scale": {
+        "id": "90090001-0000-4000-8000-000000000031",
+        "version": 1,
+        "label": "Shoot fly deadheart incidence at 28 days scale",
+        "scale_type": "continuous",
+        "unit": "% of plants with deadhearts",
+        "value_domain": {
+          "description": "Proportion of plants showing a shoot-fly deadheart out of all counted plants, expressed from 0 to 100 percent.",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "candidate_equivalent_pending_review",
+    "reasons": [
+      "definition token Jaccard 0.15",
+      "entity/token overlap ['shoot']",
+      "scale classes compatible"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "incidence",
+      "shoot"
+    ]
+  },
+  "proposed_disposition": "candidate_equivalent_pending_review",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

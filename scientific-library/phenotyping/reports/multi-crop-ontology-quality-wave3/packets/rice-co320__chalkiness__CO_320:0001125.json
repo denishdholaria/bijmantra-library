@@ -1,0 +1,118 @@
+{
+  "packet_id": "rice-co320__chalkiness__CO_320:0001125",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Milled rice chalkiness",
+      "local_code": "chalkiness",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0001125",
+      "trait_name": "Head milled rice rate",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_320:0001512"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0001512",
+        "Variable name": "HMRR_CM_pct",
+        "Method ID": "CO_320:0001246",
+        "Method name": "Calculation - Head milled rice rate",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0001379",
+        "Scale name": "percent",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Yield potenial"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000068",
+        "version": 1,
+        "local_code": "chalkiness",
+        "label": "Milled rice chalkiness",
+        "definition": "Extent of chalky opaque white regions in milled rice endosperm.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "9"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000071",
+        "version": 1,
+        "label": "Rice milled chalkiness observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000069",
+        "version": 1,
+        "label": "Rice milled chalkiness measurement",
+        "procedure": "Classify white-belly, white-centre and white-back area of a representative milled rice sample.",
+        "sampling_unit": "Representative milled rice sample, count unspecified"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000070",
+        "version": 1,
+        "label": "SES candidate scale for milled chalkiness",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Published ordinal grade set 0,1,5,9; exact per-grade meanings require the source table.",
+          "allowed_values": [
+            0,
+            1,
+            5,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Chalkiness is not the head-milled-rice recovery rate; both concern grain quality but measure different characteristics."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Chalkiness is not the head-milled-rice recovery rate; both concern grain quality but measure different characteristics.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "milled",
+      "rice"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

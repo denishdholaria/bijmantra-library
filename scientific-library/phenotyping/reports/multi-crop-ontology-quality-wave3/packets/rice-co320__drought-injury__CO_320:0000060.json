@@ -1,0 +1,163 @@
+{
+  "packet_id": "rice-co320__drought-injury__CO_320:0000060",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Drought injury",
+      "local_code": "drought-injury",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000060",
+      "trait_name": "Drought injury",
+      "variable_id_count": 4,
+      "variable_ids_sample": [
+        "CO_320:0000712",
+        "CO_320:0000713",
+        "CO_320:0000714"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000712",
+        "Variable name": "DhtInj_EstDry_0to9",
+        "Method ID": "CO_320:0000560",
+        "Method name": "Drought estimation leaf drying",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000965",
+        "Scale name": "drought scale leaf drying",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000713",
+        "Variable name": "DhtInj_EstRoll_0to9",
+        "Method ID": "CO_320:0000402",
+        "Method name": "Drought estimation leaf rolling",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000403",
+        "Scale name": "drought scale leaf rolling",
+        "Scale class": "Nominal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000714",
+        "Variable name": "DhtInj_EstSpkFert_0to9",
+        "Method ID": "CO_320:0000561",
+        "Method name": "Drought estimation spikelet sterility",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000966",
+        "Scale name": "drought scale spikelet sterility",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0001501",
+        "Variable name": "DrG_Est_sc1to5",
+        "Method ID": "CO_320:0001235",
+        "Method name": "Estimation - overall drought symptoms",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0001368",
+        "Scale name": "drought grade 1-5",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Drought tolerance"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000029",
+        "version": 1,
+        "local_code": "drought-injury",
+        "label": "Drought injury",
+        "definition": "Growth injury under water deficit, including visual leaf rolling and leaf drying.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "vegetative"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000032",
+        "version": 1,
+        "label": "Rice drought rolling observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000030",
+        "version": 1,
+        "label": "Rice drought rolling measurement",
+        "procedure": "Classify vegetative-stage leaf rolling under drought, recording stage, length of deficit and injury progression.",
+        "sampling_unit": "Plant or plot, declared leaves sampled"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000031",
+        "version": 1,
+        "label": "SES candidate scale for drought rolling",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Published ordinal grade set 0,1,3,5,7,9; exact per-grade meanings require the source table.",
+          "allowed_values": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.10, tokens ['injury'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "drought",
+      "injury"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

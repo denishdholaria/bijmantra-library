@@ -1,0 +1,92 @@
+{
+  "packet_id": "sorghum-co324__grain-mould-visual-symptoms__CO_324:0000106",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Grain mould visual symptom severity",
+      "local_code": "grain-mould-visual-symptoms",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000106",
+      "trait_name": "Grain anthracnose severity",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_324:0000572"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000572",
+        "Variable name": "GAnthrSev_E_1to5",
+        "Method ID": "CO_324:0000107",
+        "Method name": "Grain anthracnose severity - Estimation",
+        "Method class": "Estimation",
+        "Scale ID": "CO_324:0000108",
+        "Scale name": "GAnthrSev Score (1-5)",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity",
+        "Context of use": "Trials and nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000044",
+        "version": 1,
+        "local_code": "grain-mould-visual-symptoms",
+        "label": "Grain mould visual symptom severity",
+        "definition": "Visible grain mould symptoms under a stated infestation and sample-handling procedure; distinct from fungal colonization and mycotoxin assay.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "grain"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000006"
+        ]
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Grain mould symptoms and grain anthracnose severity are distinct pathological endpoints."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Grain mould symptoms and grain anthracnose severity are distinct pathological endpoints.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [
+      "pack method procedure absent"
+    ],
+    "matched_tokens_original": [
+      "grain",
+      "severity"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

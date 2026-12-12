@@ -1,0 +1,148 @@
+{
+  "packet_id": "rice-co320__heat-injury__CO_320:0000090",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Heat-linked spikelet fertility injury",
+      "local_code": "heat-injury",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000090",
+      "trait_name": "Spikelet fertility",
+      "variable_id_count": 3,
+      "variable_ids_sample": [
+        "CO_320:0000863",
+        "CO_320:0000864",
+        "CO_320:0000865"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000863",
+        "Variable name": "SpkFer_Est_1to5",
+        "Method ID": "CO_320:0000302",
+        "Method name": "Spikelet fertility score",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000303",
+        "Scale name": "spikelet fertility scale RD",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000864",
+        "Variable name": "SpkFer_EstSES_1to9",
+        "Method ID": "CO_320:0000481",
+        "Method name": "Spikelet fertility estimation SES",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000482",
+        "Scale name": "spikelet fertility scale SES",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000865",
+        "Variable name": "SpkFer_Est_1to9",
+        "Method ID": "CO_320:0000302",
+        "Method name": "Spikelet fertility score",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000482",
+        "Scale name": "spikelet fertility scale SES",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000088",
+        "version": 1,
+        "local_code": "heat-injury",
+        "label": "Heat-linked spikelet fertility injury",
+        "definition": "Reproductive response under a documented heat exposure as expressed by fertile spikelets.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "7-9"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000091",
+        "version": 1,
+        "label": "Rice heat fertility observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000089",
+        "version": 1,
+        "label": "Rice heat fertility measurement",
+        "procedure": "Classify spikelet fertility using heat-tolerance response bands at growth stages 7-9.",
+        "sampling_unit": "Panicles; heat regimen and sample count must be specified"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000090",
+        "version": 1,
+        "label": "SES candidate scale for heat fertility",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table.",
+          "allowed_values": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.06, tokens [])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "fertility",
+      "spikelet"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "packet_id": "sorghum-co324__sweet-stalk-soluble-solids__CO_324:0000063",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Sweet sorghum stalk soluble solids",
+      "local_code": "sweet-stalk-soluble-solids",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000063",
+      "trait_name": "Sorghum rust incidence",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_324:0000578"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000578",
+        "Variable name": "RustInc_C_pct",
+        "Method ID": "CO_324:0000368",
+        "Method name": "Rust incidence - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000198",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Seedling to Maturity",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000042",
+        "version": 1,
+        "local_code": "sweet-stalk-soluble-solids",
+        "label": "Sweet sorghum stalk soluble solids",
+        "definition": "Concentration of dissolved solids in extracted sweet sorghum juice, not automatically sucrose, fermentable sugar or ethanol productivity.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "stalk juice"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000012"
+        ]
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Stalk soluble-solids concentration is not sorghum rust incidence."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Stalk soluble-solids concentration is not sorghum rust incidence.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [
+      "pack method procedure absent"
+    ],
+    "matched_tokens_original": [
+      "sorghum"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

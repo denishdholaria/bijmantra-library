@@ -1,0 +1,117 @@
+{
+  "packet_id": "pigeonpea-co341__dus07-half-flowering-trait__CO_341:0000045",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+      "local_code": "dus07-half-flowering-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_341",
+    "source_trait": {
+      "trait_id": "CO_341:0000045",
+      "trait_name": "Visual selection scores at flowering stage",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_341:0000246"
+      ]
+    },
+    "workbook_sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+    "workbook_path": "scientific-library/resources/CO_341.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_341:0000246",
+        "Variable name": "VSF_Scr_1to5",
+        "Method ID": "CO_341:0000046",
+        "Method name": "Visual selection scores at flowering stage - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_341:0000047",
+        "Scale name": "Visual scores in 1-5 scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Flowering",
+        "Context of use": "Evaluation of genotypes in trials and breeding nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "67070000-0000-4000-8000-000000000029",
+        "version": 1,
+        "local_code": "dus07-half-flowering-trait",
+        "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+        "definition": "Historical Indian variety-testing time-to-flowering class, threshold when at least half of plants each have one or more open flowers.",
+        "scope": {
+          "taxon": "Cajanus cajan (L.) Millsp.",
+          "stage": "half of plants with an open flower"
+        },
+        "source_ids": [
+          "67070000-0000-4000-8000-000000000903"
+        ]
+      },
+      "variable": {
+        "id": "67070000-0000-4000-8000-000000000032",
+        "version": 1,
+        "label": "Historical Indian 2007 DUS 50 percent flowering class (variable)"
+      },
+      "method": {
+        "id": "67070000-0000-4000-8000-000000000030",
+        "version": 1,
+        "label": "Historical Indian 2007 DUS 50 percent flowering class (method)",
+        "procedure": "Visually assess flowering of the test plant population according to the 2007 group-characteristic rule; assign historic ordinal category; current 2026 guideline may differ and is not represented here.",
+        "sampling_unit": "group of test plants, historic DUS; source row does not establish a complete monitoring cadence"
+      },
+      "scale": {
+        "id": "67070000-0000-4000-8000-000000000031",
+        "version": 1,
+        "label": "Historical Indian 2007 DUS 50 percent flowering class (scale)",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Historical 2007 categories: 1 very early (<60 days); 3 early (61-90); 5 medium (91-130); 7 late (131-160); 9 very late (>160). Check exact endpoint for 60-day boundary; do not interpolate or use as current legal standard.",
+          "allowed_values": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.05, tokens ['flowering'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "flowering"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "packet_id": "rice-co320__grain-yield__CO_320:0000073",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Paddy grain yield",
+      "local_code": "grain-yield",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000073",
+      "trait_name": "Grain yield",
+      "variable_id_count": 6,
+      "variable_ids_sample": [
+        "CO_320:0000745",
+        "CO_320:0000746",
+        "CO_320:0001457"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000745",
+        "Variable name": "GrYld_Comp_kgha",
+        "Method ID": "CO_320:0000469",
+        "Method name": "Yield measurement",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0000470",
+        "Scale name": "kg per ha",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000746",
+        "Variable name": "GrYld_wgh_gplot",
+        "Method ID": "CO_320:0000570",
+        "Method name": "AYLD_CONT method",
+        "Method class": "Measurement",
+        "Scale ID": "CO_320:0000975",
+        "Scale name": "g per plot",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0001457",
+        "Variable name": "GY_CM_kgha",
+        "Method ID": "CO_320:0001192",
+        "Method name": "Calculation -grain yield correction to 14% moisture content",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0001324",
+        "Scale name": "kilogram per hectare",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Yield potential, Lodging resistance, Drought resistance"
+      },
+      {
+        "Variable ID": "CO_320:0001458",
+        "Variable name": "GY_CM_gm2",
+        "Method ID": "CO_320:0001193",
+        "Method name": "Calculation - Grain yield from components of yield",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0001325",
+        "Scale name": "grams per square meter",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Yield potential, Lodging resistance"
+      },
+      {
+        "Variable ID": "CO_320:0001547",
+        "Variable name": "GY_CM_kgplot",
+        "Method ID": "CO_320:0001280",
+        "Method name": "Calculation - Grain yield per plot",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0001414",
+        "Scale name": "gram",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Heat tolerance"
+      },
+      {
+        "Variable ID": "CO_320:0001548",
+        "Variable name": "GY_CMD_gm2",
+        "Method ID": "CO_320:0001281",
+        "Method name": "Calculation - Grain yield from plant density",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0001415",
+        "Scale name": "grams per square meter",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Heat tolerance"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000006",
+        "version": 1,
+        "local_code": "grain-yield",
+        "label": "Paddy grain yield",
+        "definition": "Harvested rough-rice grain mass expressed per hectare at fourteen percent moisture.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "9"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000009",
+        "version": 1,
+        "label": "Rice paddy yield observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000007",
+        "version": 1,
+        "label": "Rice paddy yield measurement",
+        "procedure": "Harvest at least 5 square metres per plot, omitting two border rows; report rough rice in kilograms per hectare at 14% moisture.",
+        "sampling_unit": "Net harvest area >=5 square metres per plot"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000008",
+        "version": 1,
+        "label": "SES candidate scale for paddy yield",
+        "scale_type": "continuous",
+        "unit": "kg/ha",
+        "value_domain": {
+          "description": "Direct observed kg/ha values; numeric measurement not a conversion from an ordinal score.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.07, tokens ['grain'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "grain",
+      "yield"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

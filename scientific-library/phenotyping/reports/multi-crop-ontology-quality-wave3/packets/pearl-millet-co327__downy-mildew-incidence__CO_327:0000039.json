@@ -1,0 +1,92 @@
+{
+  "packet_id": "pearl-millet-co327__downy-mildew-incidence__CO_327:0000039",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Downy mildew incidence under defined challenge",
+      "local_code": "downy-mildew-incidence",
+      "version": 1
+    },
+    "source_ontology": "CO_327",
+    "source_trait": {
+      "trait_id": "CO_327:0000039",
+      "trait_name": "Downy mildew infected plant number",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_327:0000160"
+      ]
+    },
+    "workbook_sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+    "workbook_path": "scientific-library/resources/CO_327.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_327:0000160",
+        "Variable name": "DMP_Count_Plnt",
+        "Method ID": "CO_327:0000040",
+        "Method name": "Downy mildew infected plant number - Method",
+        "Method class": "Counting",
+        "Scale ID": "CO_327:0000041",
+        "Scale name": "Plant",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Vegetative growth Stage",
+        "Context of use": "Trials and nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90100001-0000-4000-8000-000000000048",
+        "version": 1,
+        "local_code": "downy-mildew-incidence",
+        "label": "Downy mildew incidence under defined challenge",
+        "definition": "Fraction of plants with diagnostically established Sclerospora graminicola infection among eligible assessed plants under a defined challenge.",
+        "scope": {
+          "taxon": "Cenchrus americanus (L.) Morrone",
+          "stage": "study specific",
+          "anatomy": "crop"
+        },
+        "source_ids": [
+          "90100000-0000-4000-8000-000000000008"
+        ]
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.06, tokens [])"
+    ],
+    "missing_evidence": [
+      "pack method procedure absent"
+    ],
+    "matched_tokens_original": [
+      "downy",
+      "mildew"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "packet_id": "chickpea-co338__co-variety-group-trait__CO_338:0000053",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Chickpea variety group (Crop Ontology)",
+      "local_code": "co-variety-group-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_338",
+    "source_trait": {
+      "trait_id": "CO_338:0000053",
+      "trait_name": "Variety group",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_338:0000290"
+      ]
+    },
+    "workbook_sha256": "84d2d889fe749de42675dc915f0d605e31422f813f92a019cd9cd34604afd522",
+    "workbook_path": "scientific-library/resources/CO_338.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_338:0000290",
+        "Variable name": "VGRP_Est_1to3",
+        "Method ID": "CO_338:0000129",
+        "Method name": "Variety group - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_338:0000130",
+        "Scale name": "variety group scale",
+        "Scale class": "Nominal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": "Characterization of a genotype"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "66060000-0000-4000-8000-000000000001",
+        "version": 1,
+        "local_code": "co-variety-group-trait",
+        "label": "Chickpea variety group (Crop Ontology)",
+        "definition": "Publisher-defined chickpea morphological type, distinguishing desi, kabuli and intermediate categories; not automatically equivalent to Indian seed type grades.",
+        "scope": {
+          "taxon": "Cicer arietinum L.",
+          "anatomy": "whole plant and seed phenotype"
+        },
+        "source_ids": [
+          "66060000-0000-4000-8000-000000000804"
+        ]
+      },
+      "variable": {
+        "id": "66060000-0000-4000-8000-000000000004",
+        "version": 1,
+        "label": "Variety group visual classification variable"
+      },
+      "method": {
+        "id": "66060000-0000-4000-8000-000000000002",
+        "version": 1,
+        "label": "Variety group visual estimation (Crop Ontology)",
+        "procedure": "Perform visual assessment to classify the chickpea variety group; numbers of plants, stage and adjudication are not specified on the source method page.",
+        "sampling_unit": "genotype characterization"
+      },
+      "scale": {
+        "id": "66060000-0000-4000-8000-000000000003",
+        "version": 1,
+        "label": "Chickpea desi/kabuli/intermediate nominal scale",
+        "scale_type": "nominal",
+        "unit": null,
+        "value_domain": {
+          "description": "1 = desi; 2 = kabuli; 3 = intermediate (Crop Ontology 0000130 only).",
+          "allowed_values": [
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.33, tokens [])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "group",
+      "variety"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

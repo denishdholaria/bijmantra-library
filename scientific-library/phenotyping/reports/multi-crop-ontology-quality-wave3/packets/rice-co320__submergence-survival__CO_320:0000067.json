@@ -1,0 +1,132 @@
+{
+  "packet_id": "rice-co320__submergence-survival__CO_320:0000067",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Submergence survival response",
+      "local_code": "submergence-survival",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000067",
+      "trait_name": "Submergence tolerance",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_320:0000881",
+        "CO_320:0000882"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000881",
+        "Variable name": "SubTol_GHEst_1to9",
+        "Method ID": "CO_320:0000807",
+        "Method name": "Submergence relative survival assessment",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000619",
+        "Scale name": "submergence relative survival scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000882",
+        "Variable name": "SubTol_FldEst_1to9",
+        "Method ID": "CO_320:0000408",
+        "Method name": "Submergence survival assessment",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000409",
+        "Scale name": "submergence survival scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000039",
+        "version": 1,
+        "local_code": "submergence-survival",
+        "label": "Submergence survival response",
+        "definition": "Survival of rice entries after recorded flooding conditions.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "2"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000042",
+        "version": 1,
+        "label": "Rice submerge greenhouse observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000040",
+        "version": 1,
+        "label": "Rice submerge greenhouse measurement",
+        "procedure": "Compute survival percentage of entry relative to resistant check such as FR13A, then categorize.",
+        "sampling_unit": "Greenhouse entry and check plant cohorts"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000041",
+        "version": 1,
+        "label": "SES candidate scale for submerge greenhouse",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table.",
+          "allowed_values": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "insufficient_evidence",
+    "reasons": [
+      "low definition overlap (Jaccard 0.00)"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "submergence"
+    ]
+  },
+  "proposed_disposition": "insufficient_evidence",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

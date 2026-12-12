@@ -1,0 +1,111 @@
+{
+  "packet_id": "soybean-co336__plant-height-at-r1-1984-trait__CO_336:0000204",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Plant height at R1 (soybean, IBPGR 1984)",
+      "local_code": "plant-height-at-r1-1984-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_336",
+    "source_trait": {
+      "trait_id": "CO_336:0000204",
+      "trait_name": "Soybean anthracnose",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_336:0000321"
+      ]
+    },
+    "workbook_sha256": "5a5ec1237bf24e4c319217667427ed9897e2361fecc33a573c782f73e30717c7",
+    "workbook_path": "scientific-library/resources/CO_336.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_336:0000321",
+        "Variable name": "ANTHR_Est_1to5",
+        "Method ID": "CO_336:0000205",
+        "Method name": "Anthracnose assessment",
+        "Method class": "Estimation",
+        "Scale ID": "CO_336:0000206",
+        "Scale name": "1-5 infection score",
+        "Scale class": "Nominal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "V1-R8",
+        "Context of use": "Always"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "f0290001-0000-4000-8000-000000000005",
+        "version": 1,
+        "local_code": "plant-height-at-r1-1984-trait",
+        "label": "Plant height at R1 (soybean, IBPGR 1984)",
+        "definition": "Actual measurement in cm as mean of 20 randomly selected plants, at R1. Distinct from height at R8 (descriptor 6.1.9, not encoded).",
+        "scope": {
+          "taxon": "Glycine max (L.) Merr."
+        },
+        "source_ids": [
+          "f0290000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "f0290001-0000-4000-8000-000000000008",
+        "version": 1,
+        "label": "Plant height at R1 (soybean, IBPGR 1984) — variable"
+      },
+      "method": {
+        "id": "f0290001-0000-4000-8000-000000000006",
+        "version": 1,
+        "label": "Plant height at R1 (soybean, IBPGR 1984) — method",
+        "procedure": "Measure in cm, mean of 20 randomly selected plants at R1 (descriptor 6.1.6, printed p.32).",
+        "sampling_unit": "as stated in source; see definition"
+      },
+      "scale": {
+        "id": "f0290001-0000-4000-8000-000000000007",
+        "version": 1,
+        "label": "Plant height at R1 (soybean, IBPGR 1984) — scale",
+        "scale_type": "continuous",
+        "unit": "cm",
+        "value_domain": {
+          "description": "Actual measurement in cm as mean of 20 randomly selected plants, at R1. Distinct from height at R8 (descriptor 6.1.9, not encoded).",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Plant height at a growth stage is not anthracnose severity."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Plant height at a growth stage is not anthracnose severity.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "soybean"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

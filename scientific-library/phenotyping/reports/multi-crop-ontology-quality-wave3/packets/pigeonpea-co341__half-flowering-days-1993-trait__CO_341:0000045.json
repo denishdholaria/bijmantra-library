@@ -1,0 +1,112 @@
+{
+  "packet_id": "pigeonpea-co341__half-flowering-days-1993-trait__CO_341:0000045",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Days to 50 percent flowering (trait)",
+      "local_code": "half-flowering-days-1993-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_341",
+    "source_trait": {
+      "trait_id": "CO_341:0000045",
+      "trait_name": "Visual selection scores at flowering stage",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_341:0000246"
+      ]
+    },
+    "workbook_sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+    "workbook_path": "scientific-library/resources/CO_341.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_341:0000246",
+        "Variable name": "VSF_Scr_1to5",
+        "Method ID": "CO_341:0000046",
+        "Method name": "Visual selection scores at flowering stage - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_341:0000047",
+        "Scale name": "Visual scores in 1-5 scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Flowering",
+        "Context of use": "Evaluation of genotypes in trials and breeding nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "67070000-0000-4000-8000-000000000009",
+        "version": 1,
+        "local_code": "half-flowering-days-1993-trait",
+        "label": "Days to 50 percent flowering (trait)",
+        "definition": "Elapsed days to the event at which 50 percent of plants in the assessed population have flowered.",
+        "scope": {
+          "taxon": "Cajanus cajan (L.) Millsp.",
+          "stage": "50 percent of plants flowering"
+        },
+        "source_ids": [
+          "67070000-0000-4000-8000-000000000902"
+        ]
+      },
+      "variable": {
+        "id": "67070000-0000-4000-8000-000000000012",
+        "version": 1,
+        "label": "Days to 50 percent flowering (variable)"
+      },
+      "method": {
+        "id": "67070000-0000-4000-8000-000000000010",
+        "version": 1,
+        "label": "Days to 50 percent flowering (method)",
+        "procedure": "Record elapsed days from the source-allowed sowing or first irrigation/rainfall reference event until 50 percent of plants flower; document which reference event was used, eligible plant denominator and observation cadence.",
+        "sampling_unit": "plant population / row or plot; source does not define observation frequency"
+      },
+      "scale": {
+        "id": "67070000-0000-4000-8000-000000000011",
+        "version": 1,
+        "label": "Days to 50 percent flowering (scale)",
+        "scale_type": "continuous",
+        "unit": "days",
+        "value_domain": {
+          "description": "Elapsed days; reference event MUST be specified (sowing versus first irrigation or rainfall). Not a universal days-after-sowing variable.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Elapsed days to 50% flowering are not ordinal visual selection scores taken at flowering."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Elapsed days to 50% flowering are not ordinal visual selection scores taken at flowering.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "flowering"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

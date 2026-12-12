@@ -1,0 +1,121 @@
+{
+  "packet_id": "brassica-co348__maturity-period-band-juncea-trait__CO_348:2000013",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Maturity period band, B. juncea (PPV&FRA char.21)",
+      "local_code": "maturity-period-band-juncea-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_348",
+    "source_trait": {
+      "trait_id": "CO_348:2000013",
+      "trait_name": "Beginning of pod maturity time (BBCH 81)",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_348:1000014"
+      ]
+    },
+    "workbook_sha256": "31a5ed486492a1999a85e2b645f6060f923bcf079dd8ce8fb7d21e49b7d0002d",
+    "workbook_path": "scientific-library/resources/CO_348.xlsx",
+    "upstream_drift_severity": "unassessed",
+    "taxon_note": "cross-taxon: CO_348 Brassica/napus vs pack Brassica juncea",
+    "exact_mapping_eligible": false
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_348:1000014",
+        "Variable name": "stageG5_cnt_dayj",
+        "Method ID": "CO_348:3000014",
+        "Method name": "Beginning of pod maturity (BBCH 81) date – Estimation",
+        "Method class": "Estimation",
+        "Scale ID": "CO_348:4000006",
+        "Scale name": "day-of-year",
+        "Scale class": "Time",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "BBCH 81",
+        "Context of use": "Trial evaluation,  association studies"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "f0310001-0000-4000-8000-000000000013",
+        "version": 1,
+        "local_code": "maturity-period-band-juncea-trait",
+        "label": "Maturity period band, B. juncea (PPV&FRA char.21)",
+        "definition": "Maturity period B. juncea: 3 Early (<110 days), 5 Medium (111-<130), 7 Late (131-<150), 9 Very late (>150); MG at stage 90.",
+        "scope": {
+          "taxon": "Brassica juncea (L.) Czern. & Coss."
+        },
+        "source_ids": [
+          "f0310000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "f0310001-0000-4000-8000-000000000016",
+        "version": 1,
+        "label": "Maturity period band, B. juncea (PPV&FRA char.21) — variable"
+      },
+      "method": {
+        "id": "f0310001-0000-4000-8000-000000000014",
+        "version": 1,
+        "label": "Maturity period band, B. juncea (PPV&FRA char.21) — method",
+        "procedure": "Group observation (MG) per char.21 B. juncea column at stage 90.",
+        "sampling_unit": "as stated in source; see definition"
+      },
+      "scale": {
+        "id": "f0310001-0000-4000-8000-000000000015",
+        "version": 1,
+        "label": "Maturity period band, B. juncea (PPV&FRA char.21) — scale",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Maturity period B. juncea: 3 Early (<110 days), 5 Medium (111-<130), 7 Late (131-<150), 9 Very late (>150); MG at stage 90.",
+          "allowed_values": [
+            3,
+            5,
+            7,
+            9
+          ],
+          "value_meanings": [
+            "3 = Early (<110 days)",
+            "5 = Medium (111-<130 days)",
+            "7 = Late (131-<150 days)",
+            "9 = Very late (>150 days)"
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "taxonomic_mismatch",
+    "reasons": [
+      "CO_348 Brassica/napus vs pack Brassica juncea (safeguard preserved)"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "maturity"
+    ]
+  },
+  "proposed_disposition": "taxonomic_mismatch",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

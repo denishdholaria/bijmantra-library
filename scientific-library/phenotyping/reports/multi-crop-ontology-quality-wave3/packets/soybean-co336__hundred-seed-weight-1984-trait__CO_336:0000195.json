@@ -1,0 +1,112 @@
+{
+  "packet_id": "soybean-co336__hundred-seed-weight-1984-trait__CO_336:0000195",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984)",
+      "local_code": "hundred-seed-weight-1984-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_336",
+    "source_trait": {
+      "trait_id": "CO_336:0000195",
+      "trait_name": "Seed moisture content",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_336:0000318"
+      ]
+    },
+    "workbook_sha256": "5a5ec1237bf24e4c319217667427ed9897e2361fecc33a573c782f73e30717c7",
+    "workbook_path": "scientific-library/resources/CO_336.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_336:0000318",
+        "Variable name": "SdMoistCt_Comp_pct",
+        "Method ID": "CO_336:0000196",
+        "Method name": "Moisture content measurement",
+        "Method class": "Computation",
+        "Scale ID": "CO_336:0000197",
+        "Scale name": "Percentage",
+        "Scale class": "Numerical",
+        "Lower limit": "0.0",
+        "Upper limit": "100.0",
+        "Growth stage": "R8",
+        "Context of use": "Always"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "f0290001-0000-4000-8000-000000000013",
+        "version": 1,
+        "local_code": "hundred-seed-weight-1984-trait",
+        "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984)",
+        "definition": "Absolute values in g normally measured at 13-15% moisture content.",
+        "scope": {
+          "taxon": "Glycine max (L.) Merr."
+        },
+        "source_ids": [
+          "f0290000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "f0290001-0000-4000-8000-000000000016",
+        "version": 1,
+        "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) — variable"
+      },
+      "method": {
+        "id": "f0290001-0000-4000-8000-000000000014",
+        "version": 1,
+        "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) — method",
+        "procedure": "Weigh 100 seeds in g at 13-15% moisture (descriptor 4.3.6, printed p.30); moisture basis is part of construct.",
+        "sampling_unit": "as stated in source; see definition"
+      },
+      "scale": {
+        "id": "f0290001-0000-4000-8000-000000000015",
+        "version": 1,
+        "label": "100-seed weight at 13-15% moisture (soybean, IBPGR 1984) — scale",
+        "scale_type": "continuous",
+        "unit": "g",
+        "value_domain": {
+          "description": "Absolute values in g normally measured at 13-15% moisture content.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Seed mass expressed in grams is not seed moisture content measured as a percentage."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Seed mass expressed in grams is not seed moisture content measured as a percentage.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "moisture",
+      "seed"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

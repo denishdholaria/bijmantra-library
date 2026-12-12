@@ -1,0 +1,133 @@
+{
+  "packet_id": "rice-co320__culm-strength__CO_320:0000084",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Culm mechanical strength",
+      "local_code": "culm-strength",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000084",
+      "trait_name": "Culm strength",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_320:0000708",
+        "CO_320:0000709"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000708",
+        "Variable name": "CulmStr_EstRD_1to9",
+        "Method ID": "CO_320:0000280",
+        "Method name": "Culm strength estimation - RD",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:0000281",
+        "Scale name": "Culm strength scale RD",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000709",
+        "Variable name": "CulmStr_EstSES_1to9",
+        "Method ID": "CO_320:0000320",
+        "Method name": "Culm strength estimation - SES",
+        "Method class": "Estimation",
+        "Scale ID": "CO_320:00000321",
+        "Scale name": "Culm strength scale SES",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000078",
+        "version": 1,
+        "local_code": "culm-strength",
+        "label": "Culm mechanical strength",
+        "definition": "Ability of tillers to withstand gently applied manual bending.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "6-9"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000081",
+        "version": 1,
+        "label": "Rice culm strength observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000079",
+        "version": 1,
+        "label": "Rice culm strength measurement",
+        "procedure": "Gently push tillers at 30 centimetres above ground after heading, then check standing at maturity.",
+        "sampling_unit": "Tiller or plant, sample count unspecified"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000080",
+        "version": 1,
+        "label": "SES candidate scale for culm strength",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Published ordinal grade set 1,3,5,7,9; exact per-grade meanings require the source table.",
+          "allowed_values": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "insufficient_evidence",
+    "reasons": [
+      "low definition overlap (Jaccard 0.00)"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "culm",
+      "strength"
+    ]
+  },
+  "proposed_disposition": "insufficient_evidence",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

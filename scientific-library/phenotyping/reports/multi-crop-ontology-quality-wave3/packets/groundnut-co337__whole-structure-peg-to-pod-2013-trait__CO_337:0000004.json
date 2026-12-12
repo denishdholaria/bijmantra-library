@@ -1,0 +1,128 @@
+{
+  "packet_id": "groundnut-co337__whole-structure-peg-to-pod-2013-trait__CO_337:0000004",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "At-harvest whole-structure peg to pod fraction (trait)",
+      "local_code": "whole-structure-peg-to-pod-2013-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_337",
+    "source_trait": {
+      "trait_id": "CO_337:0000004",
+      "trait_name": "Harvest time",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_337:0000530",
+        "CO_337:0000647"
+      ]
+    },
+    "workbook_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+    "workbook_path": "scientific-library/resources/CO_337.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_337:0000530",
+        "Variable name": "Harv_DT_day",
+        "Method ID": "CO_337:0000074",
+        "Method name": "Days to harvest - Method",
+        "Method class": "Counting",
+        "Scale ID": "CO_337:0000071",
+        "Scale name": "day",
+        "Scale class": "Duration",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity",
+        "Context of use": "Evaluation in Trials"
+      },
+      {
+        "Variable ID": "CO_337:0000647",
+        "Variable name": "Harv_E_1to5",
+        "Method ID": "CO_337:0000645",
+        "Method name": "Maturity class - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_337:0000646",
+        "Scale name": "1-6 maturity categories",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Harvest",
+        "Context of use": "Evaluation in Trials"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "83000000-0000-4000-8000-000000000025",
+        "version": 1,
+        "local_code": "whole-structure-peg-to-pod-2013-trait",
+        "label": "At-harvest whole-structure peg to pod fraction (trait)",
+        "definition": "Proportion of total counted hanging pegs plus developed pods that are developed immature or mature pods, in the original groundnut field study.",
+        "scope": {
+          "taxon": "Arachis hypogaea L.",
+          "anatomy": "gynophore peg and developing pod"
+        },
+        "source_ids": [
+          "82000000-0000-4000-8000-000000000006"
+        ]
+      },
+      "variable": {
+        "id": "83000000-0000-4000-8000-000000000028",
+        "version": 1,
+        "label": "At-harvest whole-structure peg to pod fraction (variable)"
+      },
+      "method": {
+        "id": "83000000-0000-4000-8000-000000000026",
+        "version": 1,
+        "label": "At-harvest whole-structure peg to pod fraction (method)",
+        "procedure": "At harvest on the study-defined excavated plants, count hanging pegs, immature pods and mature pods. Use published ratio (immature pods + mature pods) / (hanging pegs + immature pods + mature pods) multiplied by 100; retain exact denominator and soil recovery quality.",
+        "sampling_unit": "harvest sampled groundnut plants and all recoverable hanging pegs and pods"
+      },
+      "scale": {
+        "id": "83000000-0000-4000-8000-000000000027",
+        "version": 1,
+        "label": "At-harvest whole-structure peg to pod fraction (scale)",
+        "scale_type": "continuous",
+        "unit": "percent",
+        "value_domain": {
+          "description": "Source-specific nonnegative physical/result magnitude expressed in percent",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Peg-to-pod progression/proportion is not harvest date or harvest time."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Peg-to-pod progression/proportion is not harvest date or harvest time.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "harvest"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

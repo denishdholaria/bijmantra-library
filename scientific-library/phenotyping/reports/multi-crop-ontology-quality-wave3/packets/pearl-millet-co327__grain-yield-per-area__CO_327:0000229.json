@@ -1,0 +1,93 @@
+{
+  "packet_id": "pearl-millet-co327__grain-yield-per-area__CO_327:0000229",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Harvested grain mass per net unit area",
+      "local_code": "grain-yield-per-area",
+      "version": 1
+    },
+    "source_ontology": "CO_327",
+    "source_trait": {
+      "trait_id": "CO_327:0000229",
+      "trait_name": "Grain Yield (Qualitative)",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_327:0000228"
+      ]
+    },
+    "workbook_sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+    "workbook_path": "scientific-library/resources/CO_327.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_327:0000228",
+        "Variable name": "GrYldQual_CompRank_Rk3",
+        "Method ID": "CO_327:0000201",
+        "Method name": "Comparative ranking by users method",
+        "Method class": "Comparative ranking",
+        "Scale ID": "CO_327:0000202",
+        "Scale name": "Ranking: 3",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": "Technology comparison studies by users"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90100001-0000-4000-8000-000000000051",
+        "version": 1,
+        "local_code": "grain-yield-per-area",
+        "label": "Harvested grain mass per net unit area",
+        "definition": "Grain mass standardized to a defined moisture basis per measured net harvest area, a physical output not a visual yield-potential code.",
+        "scope": {
+          "taxon": "Cenchrus americanus (L.) Morrone",
+          "stage": "study specific",
+          "anatomy": "crop"
+        },
+        "source_ids": [
+          "90100000-0000-4000-8000-000000000006"
+        ]
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.00, tokens ['grain', 'yield'])"
+    ],
+    "missing_evidence": [
+      "CO trait description blank",
+      "pack method procedure absent"
+    ],
+    "matched_tokens_original": [
+      "grain",
+      "yield"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

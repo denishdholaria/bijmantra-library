@@ -1,0 +1,127 @@
+{
+  "packet_id": "groundnut-co337__main-stem-height-1992-trait__CO_337:0000603",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Main-stem height at descriptor window (trait)",
+      "local_code": "main-stem-height-1992-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_337",
+    "source_trait": {
+      "trait_id": "CO_337:0000603",
+      "trait_name": "Main stem",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_337:0000680",
+        "CO_337:0000683"
+      ]
+    },
+    "workbook_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+    "workbook_path": "scientific-library/resources/CO_337.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_337:0000680",
+        "Variable name": "MS_E60_1to5",
+        "Method ID": "CO_337:0000678",
+        "Method name": "Main stem prominence 60-90 days - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_337:0000679",
+        "Scale name": "1-4 main stem prominence at 90 days- scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing stage",
+        "Context of use": "Evaluation in Trials"
+      },
+      {
+        "Variable ID": "CO_337:0000683",
+        "Variable name": "MS_Eh-1to4",
+        "Method ID": "CO_337:0000681",
+        "Method name": "Main stem prominence at harvest - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_337:0000682",
+        "Scale name": "1-4 prominence at harves - scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing stage",
+        "Context of use": "Evaluation in Trials"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "83000000-0000-4000-8000-000000000001",
+        "version": 1,
+        "local_code": "main-stem-height-1992-trait",
+        "label": "Main-stem height at descriptor window (trait)",
+        "definition": "Length of the groundnut main stem from the cotyledonary axil to the terminal bud, under the historical descriptor window.",
+        "scope": {
+          "taxon": "Arachis hypogaea L.",
+          "anatomy": "plant or mature pod"
+        },
+        "source_ids": [
+          "82000000-0000-4000-8000-000000000002"
+        ]
+      },
+      "variable": {
+        "id": "83000000-0000-4000-8000-000000000004",
+        "version": 1,
+        "label": "Main-stem height at descriptor window (variable)"
+      },
+      "method": {
+        "id": "83000000-0000-4000-8000-000000000002",
+        "version": 1,
+        "label": "Main-stem height at descriptor window (method)",
+        "procedure": "In the cited groundnut descriptor transcription, measure the cotyledonary axil-to-terminal-bud distance on ten selected plants at 60-85 days after emergence; record individual centimetre lengths and reported mean.",
+        "sampling_unit": "ten sampled plants per source descriptor; plot/selection rules to be specified"
+      },
+      "scale": {
+        "id": "83000000-0000-4000-8000-000000000003",
+        "version": 1,
+        "label": "Main-stem height at descriptor window (scale)",
+        "scale_type": "continuous",
+        "unit": "centimetres",
+        "value_domain": {
+          "description": "Source-specific nonnegative physical/result magnitude expressed in centimetres",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "scale_mismatch",
+    "reasons": [
+      "pack scale continuous vs CO scale class ordinal"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "main",
+      "stem"
+    ]
+  },
+  "proposed_disposition": "scale_mismatch",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

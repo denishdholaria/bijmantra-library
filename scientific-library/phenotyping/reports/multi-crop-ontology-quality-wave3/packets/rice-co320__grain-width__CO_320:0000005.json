@@ -1,0 +1,144 @@
+{
+  "packet_id": "rice-co320__grain-width__CO_320:0000005",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Intact paddy grain width",
+      "local_code": "grain-width",
+      "version": 1
+    },
+    "source_ontology": "CO_320",
+    "source_trait": {
+      "trait_id": "CO_320:0000005",
+      "trait_name": "Grain width",
+      "variable_id_count": 3,
+      "variable_ids_sample": [
+        "CO_320:0000743",
+        "CO_320:0000744",
+        "CO_320:0001507"
+      ]
+    },
+    "workbook_sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa",
+    "workbook_path": "scientific-library/resources/CO_320.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_320:0000743",
+        "Variable name": "GrWdt_Av_mm",
+        "Method ID": "CO_320:0000306",
+        "Method name": "Average grain width",
+        "Method class": "Computation",
+        "Scale ID": "CO_320:0000307",
+        "Scale name": "mm",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0000744",
+        "Variable name": "GrWdt_Meas_1to7",
+        "Method ID": "CO_320:0000467",
+        "Method name": "Grain width UPOV estimation",
+        "Method class": "Measurement",
+        "Scale ID": "CO_320:0000468",
+        "Scale name": "grain width UPOV scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_320:0001507",
+        "Variable name": "GrWh_MM_mm",
+        "Method ID": "CO_320:0001241",
+        "Method name": "NRGQASC - Grain width",
+        "Method class": "Measurement",
+        "Scale ID": "CO_320:0001374",
+        "Scale name": "millimeter",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity [PO:0007038]",
+        "Context of use": "Yield potenial"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "33000000-0000-4000-8000-000000000058",
+        "version": 1,
+        "local_code": "grain-width",
+        "label": "Intact paddy grain width",
+        "definition": "Width across the fertile lemma and palea at the widest point.",
+        "scope": {
+          "taxon": "Oryza sativa L.",
+          "stage": "9"
+        },
+        "source_ids": [
+          "33000000-0000-4000-8000-000000000701"
+        ]
+      },
+      "variable": {
+        "id": "33000000-0000-4000-8000-000000000061",
+        "version": 1,
+        "label": "Rice paddy grain width observation"
+      },
+      "method": {
+        "id": "33000000-0000-4000-8000-000000000059",
+        "version": 1,
+        "label": "Rice paddy grain width measurement",
+        "procedure": "Measure ten intact paddy grains across fertile lemma and palea at the widest point.",
+        "sampling_unit": "Ten intact paddy grains"
+      },
+      "scale": {
+        "id": "33000000-0000-4000-8000-000000000060",
+        "version": 1,
+        "label": "SES candidate scale for paddy grain width",
+        "scale_type": "continuous",
+        "unit": "mm",
+        "value_domain": {
+          "description": "Direct observed mm values; numeric measurement not a conversion from an ordinal score.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "candidate_equivalent_pending_review",
+    "reasons": [
+      "definition token Jaccard 0.54",
+      "entity/token overlap ['width']",
+      "scale classes compatible"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "grain",
+      "width"
+    ]
+  },
+  "proposed_disposition": "candidate_equivalent_pending_review",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

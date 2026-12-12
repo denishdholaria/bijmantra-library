@@ -1,0 +1,113 @@
+{
+  "packet_id": "sorghum-co324__main-stalk-height-at-flowering__CO_324:0000974",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Main-stalk height at 50% flowering",
+      "local_code": "main-stalk-height-at-flowering",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000974",
+      "trait_name": "Main shoot stem height based on the position of the base of the panicle",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_324:0000976"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000976",
+        "Variable name": "MnShoPcleBaseHt_LngM_cm",
+        "Method ID": "CO_324:0000975",
+        "Method name": "Main shoot stem panicle base height - Measurement",
+        "Method class": "Measurement",
+        "Scale ID": "CO_324:0000090",
+        "Scale name": "cm",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "variable",
+        "Context of use": "Trials, nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000005",
+        "version": 1,
+        "local_code": "main-stalk-height-at-flowering",
+        "label": "Main-stalk height at 50% flowering",
+        "definition": "Vertical main-stalk stature measured at the population 50% flowering milestone.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "main stalk",
+          "stage": "50% flowering"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "90090001-0000-4000-8000-000000000008",
+        "version": 1,
+        "label": "Main-stalk height at 50% flowering observed variable"
+      },
+      "method": {
+        "id": "90090001-0000-4000-8000-000000000006",
+        "version": 1,
+        "label": "Main-stalk height at 50% flowering method",
+        "procedure": "Measure main-stalk height in centimetres at 50% flowering on 10 randomly selected plants; report their arithmetic mean, following descriptor 4.1.1 and the original figure.",
+        "sampling_unit": "10 randomly selected main stalks per plot or accession evaluation"
+      },
+      "scale": {
+        "id": "90090001-0000-4000-8000-000000000007",
+        "version": 1,
+        "label": "Main-stalk height at 50% flowering scale",
+        "scale_type": "continuous",
+        "unit": "cm",
+        "value_domain": {
+          "description": "Centimetres of main-stalk height at the explicitly specified flowering stage.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.07, tokens ['main'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "height",
+      "main"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

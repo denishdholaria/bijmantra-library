@@ -1,0 +1,119 @@
+{
+  "packet_id": "brassica-co348__flowering-time-band-juncea-trait__CO_348:2000007",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Flowering time band, B. juncea (PPV&FRA char.8)",
+      "local_code": "flowering-time-band-juncea-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_348",
+    "source_trait": {
+      "trait_id": "CO_348:2000007",
+      "trait_name": "Beginning of flowering time (BBCH 61)",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_348:1000008"
+      ]
+    },
+    "workbook_sha256": "31a5ed486492a1999a85e2b645f6060f923bcf079dd8ce8fb7d21e49b7d0002d",
+    "workbook_path": "scientific-library/resources/CO_348.xlsx",
+    "upstream_drift_severity": "unassessed",
+    "taxon_note": "cross-taxon: CO_348 Brassica/napus vs pack Brassica juncea",
+    "exact_mapping_eligible": false
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_348:1000008",
+        "Variable name": "stageF2_cnt_dayj",
+        "Method ID": "CO_348:3000008",
+        "Method name": "Beginning of flowering (BBCH 61) date - Estimation",
+        "Method class": "Estimation",
+        "Scale ID": "CO_348:4000006",
+        "Scale name": "day-of-year",
+        "Scale class": "Time",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "BBCH 61",
+        "Context of use": "Trial evaluation,  association studies"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "f0310001-0000-4000-8000-000000000001",
+        "version": 1,
+        "local_code": "flowering-time-band-juncea-trait",
+        "label": "Flowering time band, B. juncea (PPV&FRA char.8)",
+        "definition": "Time of flowering: 50% of plants with at least one open flower — B. juncea bands: 3 Early (<40 days), 5 Medium (41-<50 days), 7 Late (>50 days); MG at stage 60-62.",
+        "scope": {
+          "taxon": "Brassica juncea (L.) Czern. & Coss."
+        },
+        "source_ids": [
+          "f0310000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "f0310001-0000-4000-8000-000000000004",
+        "version": 1,
+        "label": "Flowering time band, B. juncea (PPV&FRA char.8) — variable"
+      },
+      "method": {
+        "id": "f0310001-0000-4000-8000-000000000002",
+        "version": 1,
+        "label": "Flowering time band, B. juncea (PPV&FRA char.8) — method",
+        "procedure": "Assess per PPV&FRA char.8 B. juncea column: measurement by single observation of group (MG), stages 60-62. Band assigned from days as tabled.",
+        "sampling_unit": "as stated in source; see definition"
+      },
+      "scale": {
+        "id": "f0310001-0000-4000-8000-000000000003",
+        "version": 1,
+        "label": "Flowering time band, B. juncea (PPV&FRA char.8) — scale",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "Time of flowering: 50% of plants with at least one open flower — B. juncea bands: 3 Early (<40 days), 5 Medium (41-<50 days), 7 Late (>50 days); MG at stage 60-62.",
+          "allowed_values": [
+            3,
+            5,
+            7
+          ],
+          "value_meanings": [
+            "3 = Early (<40 days)",
+            "5 = Medium (41-<50 days)",
+            "7 = Late (>50 days)"
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "taxonomic_mismatch",
+    "reasons": [
+      "CO_348 Brassica/napus vs pack Brassica juncea (safeguard preserved)"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "flowering"
+    ]
+  },
+  "proposed_disposition": "taxonomic_mismatch",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

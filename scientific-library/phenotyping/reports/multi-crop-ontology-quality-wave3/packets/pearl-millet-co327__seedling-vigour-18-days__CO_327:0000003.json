@@ -1,0 +1,117 @@
+{
+  "packet_id": "pearl-millet-co327__seedling-vigour-18-days__CO_327:0000003",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Early seedling vigour at 18 days after emergence",
+      "local_code": "seedling-vigour-18-days",
+      "version": 1
+    },
+    "source_ontology": "CO_327",
+    "source_trait": {
+      "trait_id": "CO_327:0000003",
+      "trait_name": "Date of emergence",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_327:0000148"
+      ]
+    },
+    "workbook_sha256": "eee97d864e361b52d8a64f608aeda509a683c8fcccebc2bac5cc17992b8d967e",
+    "workbook_path": "scientific-library/resources/CO_327.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_327:0000148",
+        "Variable name": "DEm_Est_JDay",
+        "Method ID": "CO_327:0000004",
+        "Method name": "Date of emergence - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_327:0000005",
+        "Scale name": "Julian Days",
+        "Scale class": "Date",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Seedling stage",
+        "Context of use": "Trials and nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90100001-0000-4000-8000-000000000009",
+        "version": 1,
+        "local_code": "seedling-vigour-18-days",
+        "label": "Early seedling vigour at 18 days after emergence",
+        "definition": "Early vigour of pearl millet seedlings assessed 18 days after field emergence and after thinning, according to the original ordinal descriptor.",
+        "scope": {
+          "taxon": "Cenchrus americanus (L.) Morrone",
+          "stage": "18 days after emergence",
+          "anatomy": "seedling canopy"
+        },
+        "source_ids": [
+          "90100000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "90100001-0000-4000-8000-000000000012",
+        "version": 1,
+        "label": "Early seedling vigour at 18 days after emergence observation variable"
+      },
+      "method": {
+        "id": "90100001-0000-4000-8000-000000000010",
+        "version": 1,
+        "label": "Early seedling vigour at 18 days after emergence method",
+        "procedure": "Score early vigour visually 18 days after field emergence and after thinning, using the three historical descriptor categories, not a biomass measurement.",
+        "sampling_unit": "plot visual assessment"
+      },
+      "scale": {
+        "id": "90100001-0000-4000-8000-000000000011",
+        "version": 1,
+        "label": "Early seedling vigour at 18 days after emergence scale",
+        "scale_type": "ordinal",
+        "unit": "categorical code",
+        "value_domain": {
+          "description": "Historical 1993 vigour codes 3, 5, 7",
+          "allowed_values": [
+            3,
+            5,
+            7
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Seedling vigour measured at a stated age is not the calendar date of seedling emergence."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Seedling vigour measured at a stated age is not the calendar date of seedling emergence.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "emergence"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

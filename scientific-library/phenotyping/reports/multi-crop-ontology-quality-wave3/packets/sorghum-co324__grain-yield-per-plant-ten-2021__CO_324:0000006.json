@@ -1,0 +1,128 @@
+{
+  "packet_id": "sorghum-co324__grain-yield-per-plant-ten-2021__CO_324:0000006",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Grain mass per plant (2021 study)",
+      "local_code": "grain-yield-per-plant-ten-2021",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000006",
+      "trait_name": "Grain dry matter basis yield",
+      "variable_id_count": 2,
+      "variable_ids_sample": [
+        "CO_324:0000399",
+        "CO_324:0000400"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000399",
+        "Variable name": "GDMYld_C_gPlot",
+        "Method ID": "CO_324:0000398",
+        "Method name": "Grain dry matter basis yield (g/plot) - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000078",
+        "Scale name": "g/plot",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      },
+      {
+        "Variable ID": "CO_324:0000400",
+        "Variable name": "GDMYld_C_kgha",
+        "Method ID": "CO_324:0000230",
+        "Method name": "Grain dry matter basis yield (kg/ha) - Computation",
+        "Method class": "Computation",
+        "Scale ID": "CO_324:0000231",
+        "Scale name": "kg/ha",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000033",
+        "version": 1,
+        "local_code": "grain-yield-per-plant-ten-2021",
+        "label": "Grain mass per plant (2021 study)",
+        "definition": "Mean threshable grain mass per sampled sorghum plant in the cited multi-site grain-mould study.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "grain",
+          "stage": "harvest"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000006"
+        ]
+      },
+      "variable": {
+        "id": "90090001-0000-4000-8000-000000000036",
+        "version": 1,
+        "label": "Grain mass per plant (2021 study) observed variable"
+      },
+      "method": {
+        "id": "90090001-0000-4000-8000-000000000034",
+        "version": 1,
+        "label": "Grain mass per plant (2021 study) method",
+        "procedure": "Harvest grain from ten individual plants, excluding the first and last plant in each row as borders; weigh each plant yield and take the mean in grams according to the 2021 Methods.",
+        "sampling_unit": "10 interior plants per experimental plot"
+      },
+      "scale": {
+        "id": "90090001-0000-4000-8000-000000000035",
+        "version": 1,
+        "label": "Grain mass per plant (2021 study) scale",
+        "scale_type": "continuous",
+        "unit": "g per plant",
+        "value_domain": {
+          "description": "Mean grain mass in grams per sampled interior plant; moisture reference not given in method.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "related_concept",
+    "reasons": [
+      "partial overlap (Jaccard 0.05, tokens ['grain'])"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "grain",
+      "yield"
+    ]
+  },
+  "proposed_disposition": "related_concept",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

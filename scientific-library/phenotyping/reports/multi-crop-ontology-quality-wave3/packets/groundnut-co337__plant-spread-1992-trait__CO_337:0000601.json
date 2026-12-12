@@ -1,0 +1,156 @@
+{
+  "packet_id": "groundnut-co337__plant-spread-1992-trait__CO_337:0000601",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Groundnut lateral plant spread (trait)",
+      "local_code": "plant-spread-1992-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_337",
+    "source_trait": {
+      "trait_id": "CO_337:0000601",
+      "trait_name": "Groundnut bruchid",
+      "variable_id_count": 4,
+      "variable_ids_sample": [
+        "CO_337:0000633",
+        "CO_337:0000638",
+        "CO_337:0000635"
+      ]
+    },
+    "workbook_sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a",
+    "workbook_path": "scientific-library/resources/CO_337.xlsx",
+    "upstream_drift_severity": "major",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_337:0000633",
+        "Variable name": "B_PlLoss_pct",
+        "Method ID": "CO_337:0000632",
+        "Method name": "Percent pod weight loss - Method",
+        "Method class": "Measurement",
+        "Scale ID": "CO_337:0000079",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing",
+        "Context of use": "Evaluation in Trials"
+      },
+      {
+        "Variable ID": "CO_337:0000638",
+        "Variable name": "GB_adt_cnt",
+        "Method ID": "CO_337:0000636",
+        "Method name": "Total number of holes on pods - Method",
+        "Method class": "Counting",
+        "Scale ID": "CO_337:0000637",
+        "Scale name": "hole",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing",
+        "Context of use": "Evaluation in Trials"
+      },
+      {
+        "Variable ID": "CO_337:0000635",
+        "Variable name": "GB_adt_day",
+        "Method ID": "CO_337:0000634",
+        "Method name": "Total development period - Method",
+        "Method class": "Computation",
+        "Scale ID": "CO_337:0000071",
+        "Scale name": "day",
+        "Scale class": "Duration",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing",
+        "Context of use": "Evaluation in Trials"
+      },
+      {
+        "Variable ID": "CO_337:0000631",
+        "Variable name": "GB_adt_pct",
+        "Method ID": "CO_337:0000630",
+        "Method name": "Percent adult emergence - Method",
+        "Method class": "Measurement",
+        "Scale ID": "CO_337:0000079",
+        "Scale name": "%",
+        "Scale class": "Numerical",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Growing",
+        "Context of use": "Evaluation in Trials"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "83000000-0000-4000-8000-000000000005",
+        "version": 1,
+        "local_code": "plant-spread-1992-trait",
+        "label": "Groundnut lateral plant spread (trait)",
+        "definition": "The maximum horizontal extent of the groundnut plant between its outermost branch tips.",
+        "scope": {
+          "taxon": "Arachis hypogaea L.",
+          "anatomy": "plant or mature pod"
+        },
+        "source_ids": [
+          "82000000-0000-4000-8000-000000000002"
+        ]
+      },
+      "variable": {
+        "id": "83000000-0000-4000-8000-000000000008",
+        "version": 1,
+        "label": "Groundnut lateral plant spread (variable)"
+      },
+      "method": {
+        "id": "83000000-0000-4000-8000-000000000006",
+        "version": 1,
+        "label": "Groundnut lateral plant spread (method)",
+        "procedure": "Measure the widest outer branch-tip to outer branch-tip span on ten plants at 45-60 days after emergence, as described in the historical groundnut descriptor transcription; document individual observations and summary.",
+        "sampling_unit": "ten sampled plants; sample selection and replicate allocation unverified"
+      },
+      "scale": {
+        "id": "83000000-0000-4000-8000-000000000007",
+        "version": 1,
+        "label": "Groundnut lateral plant spread (scale)",
+        "scale_type": "continuous",
+        "unit": "centimetres",
+        "value_domain": {
+          "description": "Source-specific nonnegative physical/result magnitude expressed in centimetres",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": true,
+      "rationale": "Plant lateral spread is a spatial morphology measure, not bruchid insect damage."
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "explicitly_incompatible",
+    "reasons": [
+      "Plant lateral spread is a spatial morphology measure, not bruchid insect damage.",
+      "Different scientific measurands; matching tokens do not justify a mapping."
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "groundnut"
+    ]
+  },
+  "proposed_disposition": "explicitly_incompatible",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

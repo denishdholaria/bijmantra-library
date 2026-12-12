@@ -1,0 +1,17 @@
+{
+  "mission": "wave3-multi-crop-ontology-quality",
+  "namespace": "WAVE3",
+  "started_base": "60201b8ae62003965304fd2036a4826e943c13fb",
+  "direct_branch": "main",
+  "batches": [
+    {
+      "phase": "A-baseline+packet-generator",
+      "status": "committed",
+      "artifacts": [
+        "WAVE3-BASELINE.json",
+        "packets/ (48 json+md)",
+        "decision_packet.py"
+      ]
+    }
+  ]
+}

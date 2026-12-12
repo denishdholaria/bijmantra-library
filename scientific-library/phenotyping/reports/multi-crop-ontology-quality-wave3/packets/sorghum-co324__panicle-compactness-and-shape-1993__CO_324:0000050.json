@@ -1,0 +1,129 @@
+{
+  "packet_id": "sorghum-co324__panicle-compactness-and-shape-1993__CO_324:0000050",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Inflorescence compactness and shape",
+      "local_code": "panicle-compactness-and-shape-1993",
+      "version": 1
+    },
+    "source_ontology": "CO_324",
+    "source_trait": {
+      "trait_id": "CO_324:0000050",
+      "trait_name": "Panicle compactness and shape",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_324:0000614"
+      ]
+    },
+    "workbook_sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022",
+    "workbook_path": "scientific-library/resources/CO_324.xlsx",
+    "upstream_drift_severity": "moderate",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_324:0000614",
+        "Variable name": "PcleCptSh_E_1to9",
+        "Method ID": "CO_324:0000358",
+        "Method name": "Panicle compactness and shape - Estimation",
+        "Method class": "Estimation",
+        "Scale ID": "CO_324:0000359",
+        "Scale name": "PcleCpt Score (1-13)",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity",
+        "Context of use": ""
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "90090001-0000-4000-8000-000000000009",
+        "version": 1,
+        "local_code": "panicle-compactness-and-shape-1993",
+        "label": "Inflorescence compactness and shape",
+        "definition": "Combined panicle form, branch posture and compactness categories in the 1993 sorghum descriptor.",
+        "scope": {
+          "taxon": "Sorghum bicolor (L.) Moench",
+          "anatomy": "panicle"
+        },
+        "source_ids": [
+          "90090000-0000-4000-8000-000000000001"
+        ]
+      },
+      "variable": {
+        "id": "90090001-0000-4000-8000-000000000012",
+        "version": 1,
+        "label": "Inflorescence compactness and shape observed variable"
+      },
+      "method": {
+        "id": "90090001-0000-4000-8000-000000000010",
+        "version": 1,
+        "label": "Inflorescence compactness and shape method",
+        "procedure": "Compare the panicle to the labelled illustrations and category descriptions under 1993 descriptor 4.2.2. Distinguish laxity, branch orientation, elliptic/oval shape and broom forms; do not use arithmetic between class numbers.",
+        "sampling_unit": "panicle"
+      },
+      "scale": {
+        "id": "90090001-0000-4000-8000-000000000011",
+        "version": 1,
+        "label": "Inflorescence compactness and shape scale",
+        "scale_type": "nominal",
+        "unit": null,
+        "value_domain": {
+          "description": "1993 descriptor 4.2.2 class codes 1–13 including an 'other' code; these combine more than one morphology axis and are not a uniform numerical gradient.",
+          "allowed_values": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "candidate_equivalent_pending_review",
+    "reasons": [
+      "definition token Jaccard 0.18",
+      "entity/token overlap ['compactness', 'panicle']",
+      "scale classes compatible"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "compactness",
+      "panicle",
+      "shape"
+    ]
+  },
+  "proposed_disposition": "candidate_equivalent_pending_review",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

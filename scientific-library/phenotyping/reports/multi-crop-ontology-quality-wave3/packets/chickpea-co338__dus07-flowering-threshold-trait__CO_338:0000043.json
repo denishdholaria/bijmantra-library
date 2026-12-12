@@ -1,0 +1,117 @@
+{
+  "packet_id": "chickpea-co338__dus07-flowering-threshold-trait__CO_338:0000043",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Time to 50% flowering (2007 Indian DUS)",
+      "local_code": "dus07-flowering-threshold-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_338",
+    "source_trait": {
+      "trait_id": "CO_338:0000043",
+      "trait_name": "Days to 50% flowering",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_338:0000279"
+      ]
+    },
+    "workbook_sha256": "84d2d889fe749de42675dc915f0d605e31422f813f92a019cd9cd34604afd522",
+    "workbook_path": "scientific-library/resources/CO_338.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_338:0000279",
+        "Variable name": "DFTFL_Count_day",
+        "Method ID": "CO_338:0000113",
+        "Method name": "Days to 50% flowering - Method",
+        "Method class": "Counting",
+        "Scale ID": "CO_338:0000114",
+        "Scale name": "day",
+        "Scale class": "Duration",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "",
+        "Context of use": "All types of evaluation"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "66060000-0000-4000-8000-000000000005",
+        "version": 1,
+        "local_code": "dus07-flowering-threshold-trait",
+        "label": "Time to 50% flowering (2007 Indian DUS)",
+        "definition": "Historic Indian DUS trait measures when at least half the plants have at least one open flower; this is a plant threshold rather than fraction of flowers.",
+        "scope": {
+          "taxon": "Cicer arietinum L.",
+          "anatomy": "flowers",
+          "stage": "first flowering"
+        },
+        "source_ids": [
+          "66060000-0000-4000-8000-000000000802"
+        ]
+      },
+      "variable": {
+        "id": "66060000-0000-4000-8000-000000000008",
+        "version": 1,
+        "label": "Historical DUS 50%-flowering class variable"
+      },
+      "method": {
+        "id": "66060000-0000-4000-8000-000000000006",
+        "version": 1,
+        "label": "Plot/group flowering threshold visual assessment",
+        "procedure": "Assess the plot/group for the date on which half the plants have at least one open flower; apply source categories only after confirming the study's time-zero convention.",
+        "sampling_unit": "plant population in plot; visual group assessment"
+      },
+      "scale": {
+        "id": "66060000-0000-4000-8000-000000000007",
+        "version": 1,
+        "label": "Indian 2007 flowering-time classes",
+        "scale_type": "ordinal",
+        "unit": null,
+        "value_domain": {
+          "description": "1 extra early (<40 d); 3 early (40–60 d); 5 medium (61–80 d); 7 late (>80 d). Day-zero basis not established in printed characteristic table.",
+          "allowed_values": [
+            1,
+            3,
+            5,
+            7
+          ]
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "scale_mismatch",
+    "reasons": [
+      "pack scale ordinal vs CO scale class duration"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "flowering"
+    ]
+  },
+  "proposed_disposition": "scale_mismatch",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}

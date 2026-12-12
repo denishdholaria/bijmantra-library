@@ -1,0 +1,111 @@
+{
+  "packet_id": "pigeonpea-co341__maturity-75-days-1993-trait__CO_341:0000051",
+  "status": "candidate_research_packet_unapproved",
+  "identification": {
+    "local_trait": {
+      "label": "Days to 75 percent maturity (trait)",
+      "local_code": "maturity-75-days-1993-trait",
+      "version": 1
+    },
+    "source_ontology": "CO_341",
+    "source_trait": {
+      "trait_id": "CO_341:0000051",
+      "trait_name": "Visual selection scores at maturity stage",
+      "variable_id_count": 1,
+      "variable_ids_sample": [
+        "CO_341:0000244"
+      ]
+    },
+    "workbook_sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e",
+    "workbook_path": "scientific-library/resources/CO_341.xlsx",
+    "upstream_drift_severity": "none",
+    "taxon_note": null,
+    "exact_mapping_eligible": null
+  },
+  "scientific_evidence": {
+    "co_variables": [
+      {
+        "Variable ID": "CO_341:0000244",
+        "Variable name": "VSM_Scr_1to5",
+        "Method ID": "CO_341:0000052",
+        "Method name": "Visual selection scores at maturity stage - Method",
+        "Method class": "Estimation",
+        "Scale ID": "CO_341:0000047",
+        "Scale name": "Visual scores in 1-5 scale",
+        "Scale class": "Ordinal",
+        "Lower limit": "",
+        "Upper limit": "",
+        "Growth stage": "Maturity",
+        "Context of use": "Evaluation of genotypes in trials and breeding nurseries"
+      }
+    ],
+    "pack_chain": {
+      "found": true,
+      "trait": {
+        "id": "67070000-0000-4000-8000-000000000013",
+        "version": 1,
+        "local_code": "maturity-75-days-1993-trait",
+        "label": "Days to 75 percent maturity (trait)",
+        "definition": "Elapsed days until 75 percent maturity under the source's phenological convention; maturity definition needs source-linked study interpretation.",
+        "scope": {
+          "taxon": "Cajanus cajan (L.) Millsp.",
+          "stage": "75 percent maturity"
+        },
+        "source_ids": [
+          "67070000-0000-4000-8000-000000000902"
+        ]
+      },
+      "variable": {
+        "id": "67070000-0000-4000-8000-000000000016",
+        "version": 1,
+        "label": "Days to 75 percent maturity (variable)"
+      },
+      "method": {
+        "id": "67070000-0000-4000-8000-000000000014",
+        "version": 1,
+        "label": "Days to 75 percent maturity (method)",
+        "procedure": "Identify the 75 percent maturity event and compute days from the explicitly recorded sowing or first irrigation/rainfall origin; record maturity criterion and observation cadence as study-specific parameters.",
+        "sampling_unit": "plant population / row or plot; underlying physiological threshold incompletely specified"
+      },
+      "scale": {
+        "id": "67070000-0000-4000-8000-000000000015",
+        "version": 1,
+        "label": "Days to 75 percent maturity (scale)",
+        "scale_type": "continuous",
+        "unit": "days",
+        "value_domain": {
+          "description": "Elapsed days to 75 percent maturity; do not assume identical end stage or time zero across studies.",
+          "minimum": 0
+        }
+      }
+    },
+    "exclusion": {
+      "quarantined": false,
+      "rationale": null
+    }
+  },
+  "comparability_assessment": {
+    "verdict_proposal": "scale_mismatch",
+    "reasons": [
+      "pack scale continuous vs CO scale class ordinal"
+    ],
+    "missing_evidence": [],
+    "matched_tokens_original": [
+      "maturity"
+    ]
+  },
+  "proposed_disposition": "scale_mismatch",
+  "reviewer_decision": {
+    "decision": null,
+    "scientific_justification": null,
+    "reviewer_identity": null,
+    "review_date": null,
+    "source_confirmation": null,
+    "allowed_values": [
+      "accept",
+      "reject",
+      "defer",
+      "request_additional_evidence"
+    ]
+  }
+}
