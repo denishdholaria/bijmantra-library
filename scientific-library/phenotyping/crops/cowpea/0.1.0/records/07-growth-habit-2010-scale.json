@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "growth-habit-2010-scale",
+  "label": "Growth habit (cowpea, key descriptors 2010) — scale",
+  "definition": "Cowpea growth habit assessed in the sixth week after sowing, from acute-erect branching angle to prostrate/climbing forms (key descriptor 4.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (cowpea CO_340)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key access and utilization descriptors for cowpea (2010), descriptor 4.1.1, printed p.1",
+    "source_release": "2010 key descriptors (IBPGR 1983 basis)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source categories 1 acute erect; 2 erect; 3 semi-erect; 4 intermediate; 5 semi-prostrate; 6 prostrate; 7 climbing. Codes are nominal habit classes, not a measured gradient.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

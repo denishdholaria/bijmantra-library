@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "growth-habit-2010-trait",
+  "label": "Growth habit (cowpea, key descriptors 2010)",
+  "definition": "Cowpea growth habit assessed in the sixth week after sowing, from acute-erect branching angle to prostrate/climbing forms (key descriptor 4.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (cowpea CO_340)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key access and utilization descriptors for cowpea (2010), descriptor 4.1.1, printed p.1",
+    "source_release": "2010 key descriptors (IBPGR 1983 basis)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

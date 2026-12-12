@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-cowpea-wave3",
+  "version": "0.1.0",
+  "crop": "Cowpea",
+  "taxon_scientific_name": "Vigna unguiculata (L.) Walp.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs Batch 1 (cowpea CO_340)",
+  "record_files": [
+    "records/01-days-to-50pct-flowering-2010-trait.json",
+    "records/02-days-to-50pct-flowering-2010-method.json",
+    "records/03-days-to-50pct-flowering-2010-scale.json",
+    "records/04-days-to-50pct-flowering-2010-variable.json",
+    "records/05-growth-habit-2010-trait.json",
+    "records/06-growth-habit-2010-method.json",
+    "records/07-growth-habit-2010-scale.json",
+    "records/08-growth-habit-2010-variable.json",
+    "records/09-pod-length-2010-trait.json",
+    "records/10-pod-length-2010-method.json",
+    "records/11-pod-length-2010-scale.json",
+    "records/12-pod-length-2010-variable.json",
+    "records/13-hundred-seed-weight-2010-trait.json",
+    "records/14-hundred-seed-weight-2010-method.json",
+    "records/15-hundred-seed-weight-2010-scale.json",
+    "records/16-hundred-seed-weight-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json",
+    "sources/02-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

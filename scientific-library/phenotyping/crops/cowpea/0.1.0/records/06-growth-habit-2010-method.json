@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "growth-habit-2010-method",
+  "label": "Growth habit (cowpea, key descriptors 2010) — method",
+  "definition": "Evaluate whole-plant branching habit in the sixth week after sowing and assign one of the seven source categories (key descriptor 4.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (cowpea CO_340)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key access and utilization descriptors for cowpea (2010), descriptor 4.1.1, printed p.1",
+    "source_release": "2010 key descriptors (IBPGR 1983 basis)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "In the sixth week after sowing, classify whole-plant growth habit into one source category (acute erect to climbing).",
+    "sampling_unit": "whole plant (assessed plants per study protocol)",
+    "assumptions": [
+      "Category boundaries (e.g. semi-prostrate stem length) are source-specific; study must state plant count assessed."
+    ]
+  }
+}

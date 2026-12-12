@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-days-to-50pct-flowering-2010-trait.json": "936e1f657100dbf4ea44097e7b43ca480f7f95a809c0d59a5267e340ee6a04fa",
+    "records/02-days-to-50pct-flowering-2010-method.json": "ce653329b562fa046655899dd4f73d8ce4f3f91ebc39df60a7312bcf6f6bef15",
+    "records/03-days-to-50pct-flowering-2010-scale.json": "b3e089ed7c24a2231f619ff2c8e9e201655136996f4076ed6899269ba19bcd87",
+    "records/04-days-to-50pct-flowering-2010-variable.json": "49b8688f2bc3a0948f4e32ad518aec6e8b5b3fab19254d2fd99c3924af732c92",
+    "records/05-growth-habit-2010-trait.json": "1c018386ae847fdd3ba662c9d4d3841062b24fd0deae814a5315815f23d5e7dc",
+    "records/06-growth-habit-2010-method.json": "88902bdc3906ed239fd568ff3bc3a836e299a184df93ebb24eab0443a2c7b006",
+    "records/07-growth-habit-2010-scale.json": "f1b749b537b719a631546b1eb232bd10486d7e1aee27aad7a5ba518799a342d9",
+    "records/08-growth-habit-2010-variable.json": "a8752b7664cea92591b1baebc1fb624d01bed31c61394c62bcf5546b4914ffe1",
+    "records/09-pod-length-2010-trait.json": "50eeb776482917a6da541c48d38f3ff17c6e2ca9bbb78b5568058874e6767532",
+    "records/10-pod-length-2010-method.json": "722fa2a60b7c9bcad2e265843836f2f508262c4a87737b2afc3f18ac02b79218",
+    "records/11-pod-length-2010-scale.json": "035c2cce88068f26fa23249b5369dab056783fa0a6e7f186e9e1be93fbc4abec",
+    "records/12-pod-length-2010-variable.json": "b3e8908ca1dc726ac2945ec13453b0fde9815d843d5f2fa1cda42637fe10f7b0",
+    "records/13-hundred-seed-weight-2010-trait.json": "d4d135105bf50b9c485f1b6b9f09a86b7ff4cdcd9803a20a4086d752d668dbc5",
+    "records/14-hundred-seed-weight-2010-method.json": "112dac6952605e7ad4dd4bdca2b03ecbecf94114c039c8ad37b3aa048cf2248b",
+    "records/15-hundred-seed-weight-2010-scale.json": "90965481095c4523668cb3c59346483f8552df1ac770ab104b7fd64e6e39471d",
+    "records/16-hundred-seed-weight-2010-variable.json": "da11bf7dcc940511620cdefbe66523bc298a7217c07a87cb10b4a11cc5abe182"
+  }
+}

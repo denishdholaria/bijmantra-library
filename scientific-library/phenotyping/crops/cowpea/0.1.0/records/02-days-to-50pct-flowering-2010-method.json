@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "days-to-50pct-flowering-2010-method",
+  "label": "Days to 50% flowering (cowpea, key descriptors 2010) — method",
+  "definition": "Count days from sowing until 50% of plants have begun to flower; record for plants with the same sowing date at the same location (key descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs Batch 1 (cowpea CO_340)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key access and utilization descriptors for cowpea (2010), descriptor 4.2.1, printed p.2",
+    "source_release": "2010 key descriptors (IBPGR 1983 basis)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "procedure": "Count days from sowing until 50% of plants have begun to flower, in a single-sowing-date planting at one location.",
+    "sampling_unit": "plot plants (50% threshold), same sowing date",
+    "assumptions": [
+      "Day origin is sowing as stated in source; observation frequency must be declared per study.",
+      "First flowering on individual plants vs 50% plot threshold are distinct levels."
+    ]
+  }
+}
