@@ -32,6 +32,38 @@
       "phase": "F-semantic-safeguards",
       "status": "committed",
       "outcome": "semantic_safeguards.py: disease/dimension/date/scale/entity signals + 11 regression fixtures passing"
+    },
+    {
+      "phase": "G-source-versions",
+      "status": "committed",
+      "artifacts": [
+        "SOURCE-VERSIONS.json (9 candidates, workbook+TD sha, HEAD commits)"
+      ]
+    },
+    {
+      "phase": "H-drift-dossiers",
+      "status": "committed",
+      "artifacts": [
+        "drift-dossiers/CO_321,327,334,335,337,372.md"
+      ]
+    },
+    {
+      "phase": "I-readiness",
+      "status": "committed",
+      "outcome": "see REVIEW-READINESS counts; approved=0 structurally"
+    },
+    {
+      "phase": "J-final-validation-handoff",
+      "status": "committed",
+      "outcome": "all suites green; CI green; approved=0"
     }
-  ]
+  ],
+  "outcome": {
+    "pairs": 48,
+    "sealed_dossiers": 9,
+    "packets": 48,
+    "candidate_equiv_pending": 5,
+    "approved": 0,
+    "ready_for_reviewer": 9
+  }
 }

@@ -1,0 +1,141 @@
+{
+  "mission": "wave3-batch-G",
+  "retrieval_date": "2026-12-11",
+  "candidates": [
+    {
+      "packet_id": "sorghum-co324__panicle-compactness-and-shape-1993__CO_324:0000050",
+      "workbook": {
+        "path": "scientific-library/resources/CO_324.xlsx",
+        "sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022"
+      },
+      "upstream_td": {
+        "file": "sorghum_TD.csv",
+        "sha256": "f412cd72ddb613ae6aab4f4a9c5b2411eb69300ab5af390d469ee2888e438b93",
+        "drift_severity": "moderate",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "2f2c4950b62dd3c67dc64807e3049442e4d71b9b"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "rice-co320__drought-recovery__CO_320:0000058",
+      "workbook": {
+        "path": "scientific-library/resources/CO_320.xlsx",
+        "sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa"
+      },
+      "upstream_td": {
+        "file": "Rice_TD.csv",
+        "sha256": "07274f616fe3b81b7d9226cbaf03f636edf39e235b9bbe999f6fbc3112ec84c4",
+        "drift_severity": "none",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "92a5dae34fc0587c720f694306067fe1d478fa60"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "sorghum-co324__shootfly-deadheart-incidence-28dae__CO_324:0000067",
+      "workbook": {
+        "path": "scientific-library/resources/CO_324.xlsx",
+        "sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022"
+      },
+      "upstream_td": {
+        "file": "sorghum_TD.csv",
+        "sha256": "f412cd72ddb613ae6aab4f4a9c5b2411eb69300ab5af390d469ee2888e438b93",
+        "drift_severity": "moderate",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "2f2c4950b62dd3c67dc64807e3049442e4d71b9b"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000",
+      "workbook": {
+        "path": "scientific-library/resources/CO_341.xlsx",
+        "sha256": "2c8080530c93933687fdfec3be17c81440c3e3213b4543405958bd7c943f780e"
+      },
+      "upstream_td": {
+        "file": "Pigeonpea_TD.csv",
+        "sha256": "a7ca4d39476cc6a56723bb9fd3da51ff1110d381965cfd0cb946bbae1e752cce",
+        "drift_severity": "none",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "2ab406566f968e939fa4a6b0d589e22e37bc8b14"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "rice-co320__grain-width__CO_320:0000005",
+      "workbook": {
+        "path": "scientific-library/resources/CO_320.xlsx",
+        "sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa"
+      },
+      "upstream_td": {
+        "file": "Rice_TD.csv",
+        "sha256": "07274f616fe3b81b7d9226cbaf03f636edf39e235b9bbe999f6fbc3112ec84c4",
+        "drift_severity": "none",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "92a5dae34fc0587c720f694306067fe1d478fa60"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242",
+      "workbook": {
+        "path": "scientific-library/resources/CO_337.xlsx",
+        "sha256": "bb979c66c33e286957179624286d360ce2dedcb94d8ca4ef21e4ee409240697a"
+      },
+      "upstream_td": {
+        "file": "Groundnut_TD.csv",
+        "sha256": "d41061b9a9d241ae88074bff051350f926c218ca79db6fac012b670a3da68ad2",
+        "drift_severity": "major",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "817aa2c909bfd28f042828633e7baacb5bccd9f5"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "rice-co320__bacterial-blight__CO_320:0000173",
+      "workbook": {
+        "path": "scientific-library/resources/CO_320.xlsx",
+        "sha256": "c2709510a651986685ee01915be8a7c50bc8e80c68bbe4fafc8c45b08a32bbaa"
+      },
+      "upstream_td": {
+        "file": "Rice_TD.csv",
+        "sha256": "07274f616fe3b81b7d9226cbaf03f636edf39e235b9bbe999f6fbc3112ec84c4",
+        "drift_severity": "none",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "92a5dae34fc0587c720f694306067fe1d478fa60"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "sorghum-co324__grain-number-per-panicle-five__CO_324:0000009",
+      "workbook": {
+        "path": "scientific-library/resources/CO_324.xlsx",
+        "sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022"
+      },
+      "upstream_td": {
+        "file": "sorghum_TD.csv",
+        "sha256": "f412cd72ddb613ae6aab4f4a9c5b2411eb69300ab5af390d469ee2888e438b93",
+        "drift_severity": "moderate",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "2f2c4950b62dd3c67dc64807e3049442e4d71b9b"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    },
+    {
+      "packet_id": "sorghum-co324__main-stalk-height-at-flowering__CO_324:0000974",
+      "workbook": {
+        "path": "scientific-library/resources/CO_324.xlsx",
+        "sha256": "3057ab9d2efa5b00457b770554baa23fbd51201ceb6863e20f4051bd6ffc4022"
+      },
+      "upstream_td": {
+        "file": "sorghum_TD.csv",
+        "sha256": "f412cd72ddb613ae6aab4f4a9c5b2411eb69300ab5af390d469ee2888e438b93",
+        "drift_severity": "moderate",
+        "retrieved": "2026-12-11 (Wave2 Batch E cache)",
+        "repo_head_commit_2026-12-11": "2f2c4950b62dd3c67dc64807e3049442e4d71b9b"
+      },
+      "evidence_classification": "workbook verified_local (Mission 048); upstream TD identity verified by ID containment, byte-identity not claimed"
+    }
+  ]
+}

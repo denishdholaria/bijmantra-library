@@ -29,6 +29,22 @@ class SafeguardTests(unittest.TestCase):
             self.assertIsNone(rd["reviewer_identity"], f.name)
             self.assertIsNone(rd["review_date"], f.name)
 
+    def test_packet_generation_deterministic(self):
+        import decision_packet as dp
+        doc = json.loads((PHENO / "external-sources/rice-co320/candidate-reconciliation.json").read_text(encoding="utf-8"))
+        cand = doc["candidates"][0]
+        drift = {}
+        a = dp.build_packet("CO_320", cand, drift)
+        b = dp.build_packet("CO_320", cand, drift)
+        self.assertEqual(a, b)
+        self.assertEqual(dp.packet_md(a), dp.packet_md(b))
+
+    def test_readiness_never_approved(self):
+        r = json.loads((W3 / "REVIEW-READINESS.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(r["rows"]), 48)
+        self.assertFalse(any(x["independently_approved"] for x in r["rows"]))
+        self.assertTrue(all(x["rights_review_required"] for x in r["rows"]))
+
     def test_dossiers_cover_nine(self):
         idx = json.loads((W3 / "DOSSIER-INDEX.json").read_text(encoding="utf-8"))
         self.assertEqual(len(idx["dossiers"]), 9)
