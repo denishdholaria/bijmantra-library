@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "plant-length-upov20-method",
+  "label": "Plant length (oat, UPOV TG/20/11) — method",
+  "definition": "Assess plant length (stem+panicle+awns) in source states at stages 80-85 (UPOV MG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Oat WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/20/11 char.13 + Ad.13, printed pp.12-13/17",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "anatomy": "whole plant",
+    "stage": "80-85"
+  },
+  "details": {
+    "procedure": "Measure plant length including panicle and awns at stages 80-85; assign source state.",
+    "sampling_unit": "plants",
+    "assumptions": [
+      "Endpoint includes awns as stated -- differs from awn-excluded height measures."
+    ]
+  }
+}

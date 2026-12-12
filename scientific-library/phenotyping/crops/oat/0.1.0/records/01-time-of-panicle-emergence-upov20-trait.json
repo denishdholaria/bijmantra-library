@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-oat-wave3",
+  "local_code": "time-of-panicle-emergence-upov20-trait",
+  "label": "Time of panicle emergence (oat, UPOV TG/20/11)",
+  "definition": "Time of panicle emergence reached when first spikelet is visible on 50% of panicles, expressed in source timing states (UPOV characteristic 6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Oat WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/20/11 char.6 + Ad.6, printed pp.10/17",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "panicle emergence"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

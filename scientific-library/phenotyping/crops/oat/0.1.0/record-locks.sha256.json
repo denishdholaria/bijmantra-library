@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-time-of-panicle-emergence-upov20-trait.json": "9233f9673459d51b8a9f15a50ccb4ab927fd17406d1731efd53b1a4f68d1c99a",
+    "records/02-time-of-panicle-emergence-upov20-method.json": "5a7675e650e464037b29d36144bc96166bbdd3aa9d5c03358eb7284534c04e94",
+    "records/03-time-of-panicle-emergence-upov20-scale.json": "176473f3db16122a23f347a5b6ae4b9ffa71a0556b7c810baa15d37a41629f91",
+    "records/04-time-of-panicle-emergence-upov20-variable.json": "0723317cb62daea49a6d7adabc482d4a505d0d03c4a4b6de7117634448fb6708",
+    "records/05-plant-length-upov20-trait.json": "f1a926f85638f67083838e1f043357e637b456b1b7fc6c5f82fbab160e45503d",
+    "records/06-plant-length-upov20-method.json": "97351c10e49fd7fac02fffa973e02ff4e4cdd90d8d7408ab89b0105ed251f340",
+    "records/07-plant-length-upov20-scale.json": "dc6859ef31d1e02fceabc3f1ae6b57dcba580b55e5b75a94daa12abd53220bac",
+    "records/08-plant-length-upov20-variable.json": "e4b2860285a2e4cff939bc535a04c08a4675da732da65c5708723c22518e11bb",
+    "records/09-panicle-length-upov20-trait.json": "c65e68be7ecc102811004e07b0936c2ccfc6e210d1f1ba89bef2fa47b095da16",
+    "records/10-panicle-length-upov20-method.json": "93ef4c9220eb1a5af99050a4beaea80885528275f17247c5ecc453fada15041c",
+    "records/11-panicle-length-upov20-scale.json": "d871143f30c25e4f53ba7ada57f472738d9e963bc2814d704453ae2154047040",
+    "records/12-panicle-length-upov20-variable.json": "56f7eecc481a0d2c1333a2f84aaff8b4d5e1965d13fa1efe6b13cab82dd4f378",
+    "records/13-grain-husk-upov20-trait.json": "d5276419b3250d93dedd95fa4a1dcc9825a823aec3136ecd5062c6faeb81bef5",
+    "records/14-grain-husk-upov20-method.json": "2711c6377b62bbed77e2f9dd57c231dd2514d4efbab09dcf325c3042f32b54d4",
+    "records/15-grain-husk-upov20-scale.json": "ce6ec2bef6c4f572088174285aa74a5d16c910b117000ad413d3a45575ef4144",
+    "records/16-grain-husk-upov20-variable.json": "209aa2041020c573f747d7b347bf999835b77909674b4ee4490cc27958f47127"
+  }
+}

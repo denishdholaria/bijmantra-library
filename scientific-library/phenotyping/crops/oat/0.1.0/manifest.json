@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-oat-wave3",
+  "version": "0.1.0",
+  "crop": "Oat",
+  "taxon_scientific_name": "Avena sativa L.; Avena nuda L.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Oat WAVE3)",
+  "record_files": [
+    "records/01-time-of-panicle-emergence-upov20-trait.json",
+    "records/02-time-of-panicle-emergence-upov20-method.json",
+    "records/03-time-of-panicle-emergence-upov20-scale.json",
+    "records/04-time-of-panicle-emergence-upov20-variable.json",
+    "records/05-plant-length-upov20-trait.json",
+    "records/06-plant-length-upov20-method.json",
+    "records/07-plant-length-upov20-scale.json",
+    "records/08-plant-length-upov20-variable.json",
+    "records/09-panicle-length-upov20-trait.json",
+    "records/10-panicle-length-upov20-method.json",
+    "records/11-panicle-length-upov20-scale.json",
+    "records/12-panicle-length-upov20-variable.json",
+    "records/13-grain-husk-upov20-trait.json",
+    "records/14-grain-husk-upov20-method.json",
+    "records/15-grain-husk-upov20-scale.json",
+    "records/16-grain-husk-upov20-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "panicle-length-upov20-method",
+  "label": "Panicle length (oat, UPOV TG/20/11) — method",
+  "definition": "Assess panicle length in source states at stages 80-85 (UPOV MS/VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Oat WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/20/11 char.14, printed p.12-13",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "anatomy": "panicle",
+    "stage": "80-85"
+  },
+  "details": {
+    "procedure": "Assess panicle length at stages 80-85; assign source state.",
+    "sampling_unit": "panicles",
+    "assumptions": [
+      "Grouped ordinal states per source."
+    ]
+  }
+}

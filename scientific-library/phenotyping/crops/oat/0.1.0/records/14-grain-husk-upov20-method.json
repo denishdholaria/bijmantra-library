@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "grain-husk-upov20-method",
+  "label": "Grain husk / covering (oat, UPOV TG/20/11) — method",
+  "definition": "Visually assess grain husk presence/absence (UPOV characteristic 15, VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Oat WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/20/11 char.15, printed p.13",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "anatomy": "grain"
+  },
+  "details": {
+    "procedure": "Classify grain husk as absent or present.",
+    "sampling_unit": "grain",
+    "assumptions": [
+      "QL qualitative characteristic; covered/naked oat types relate to species scope A. sativa/A. nuda."
+    ]
+  }
+}

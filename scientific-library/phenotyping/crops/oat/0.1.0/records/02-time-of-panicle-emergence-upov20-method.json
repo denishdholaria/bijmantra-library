@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "time-of-panicle-emergence-upov20-method",
+  "label": "Time of panicle emergence (oat, UPOV TG/20/11) — method",
+  "definition": "Assess time of panicle emergence at 50% of panicles with first spikelet visible (UPOV Ad. 6, VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Oat WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "UPOV TG/20/11 char.6 + Ad.6, printed pp.10/17",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "panicle emergence"
+  },
+  "details": {
+    "procedure": "Record timing state when first spikelet visible on 50% of panicles.",
+    "sampling_unit": "panicles (50% threshold)",
+    "assumptions": [
+      "UPOV timing states are ordinal notes; underlying days retained per study if taken."
+    ]
+  }
+}
