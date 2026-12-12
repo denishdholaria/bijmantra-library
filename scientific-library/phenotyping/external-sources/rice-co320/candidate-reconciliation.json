@@ -772,14 +772,16 @@
           "variable_label": "Rice milled chalkiness observation"
         },
         "reasons": [
-          "pack scale ordinal vs CO scale class numerical"
+          "Chalkiness is not the head-milled-rice recovery rate; both concern grain quality but measure different characteristics.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "scale_mismatch"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "milled",
@@ -843,14 +845,16 @@
           "variable_label": "Rice brown rice length observation"
         },
         "reasons": [
-          "pack scale ordinal vs CO scale class numerical"
+          "Brown kernel length is a physical dimension; brown-rice protein content is a biochemical fraction.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "scale_mismatch"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "brown",

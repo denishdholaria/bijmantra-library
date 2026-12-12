@@ -50,14 +50,16 @@
           "variable_label": "Early seedling vigour at 18 days after emergence observation variable"
         },
         "reasons": [
-          "pack scale ordinal vs CO scale class date"
+          "Seedling vigour measured at a stated age is not the calendar date of seedling emergence.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "scale_mismatch"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "emergence"
@@ -120,14 +122,16 @@
           "variable_label": "Visual spike density at maturity observation variable"
         },
         "reasons": [
-          "pack scale ordinal vs CO scale class date"
+          "Spike density is a morphological characteristic; physiological maturity date is a timing event.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "scale_mismatch"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "maturity"
@@ -187,14 +191,16 @@
           "variable_label": "Panicle harvest index under drought observation variable"
         },
         "reasons": [
-          "pack scale continuous vs CO scale class date"
+          "Panicle harvest index is a biological ratio; harvest date is a calendar milestone.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "scale_mismatch"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "harvest"
@@ -240,14 +246,16 @@
           "trait_definition": "First visible stigma emergence on an identified pearl millet panicle is a reproductive event, not a direct viability or receptivity assay."
         },
         "reasons": [
-          "low definition overlap (Jaccard 0.00)"
+          "First stigma emergence marks a reproductive event, not seedling emergence.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "insufficient_evidence"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "emergence"

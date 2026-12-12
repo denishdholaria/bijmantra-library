@@ -117,14 +117,16 @@
           "variable_label": "Days to 50 percent flowering (variable)"
         },
         "reasons": [
-          "pack scale continuous vs CO scale class ordinal"
+          "Elapsed days to 50% flowering are not ordinal visual selection scores taken at flowering.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "scale_mismatch"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "flowering"

@@ -263,14 +263,16 @@
           "variable_label": "100-seed mass at 12% moisture observed variable"
         },
         "reasons": [
-          "partial overlap (Jaccard 0.10, tokens ['grain', 'moisture'])"
+          "Mass of 100 seeds adjusted to stated moisture is not the grain moisture percentage.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "related_concept"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "moisture"
@@ -521,14 +523,16 @@
           "trait_definition": "Concentration of dissolved solids in extracted sweet sorghum juice, not automatically sucrose, fermentable sugar or ethanol productivity."
         },
         "reasons": [
-          "partial overlap (Jaccard 0.05, tokens ['sorghum'])"
+          "Stalk soluble-solids concentration is not sorghum rust incidence.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "related_concept"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "sorghum"
@@ -573,14 +577,16 @@
           "trait_definition": "Visible grain mould symptoms under a stated infestation and sample-handling procedure; distinct from fungal colonization and mycotoxin assay."
         },
         "reasons": [
-          "partial overlap (Jaccard 0.05, tokens ['grain'])"
+          "Grain mould symptoms and grain anthracnose severity are distinct pathological endpoints.",
+          "Different scientific measurands; matching tokens do not justify a mapping."
         ],
+        "review_state": "rejected_lexical_match_candidate",
         "reviewer_questions": [
           "Confirm organ/entity and growth-stage equivalence from original sources",
           "Confirm method/sampling denominator compatibility",
           "Confirm scale class and unit semantics"
         ],
-        "verdict_proposal": "related_concept"
+        "verdict_proposal": "explicitly_incompatible"
       },
       "matched_tokens": [
         "grain",
