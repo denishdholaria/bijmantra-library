@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "plant-growth-habit-2010-scale",
+  "label": "Plant type / growth habit (sweetpotato, key descriptors 2010) — scale",
+  "definition": "Sweetpotato plant type by main vine length: erect (<75 cm), semi-erect (75-150 cm), spreading (151-250 cm) or extremely spreading (>250 cm) (descriptor 4.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.2, printed p.2",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "vine/whole plant"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source classes: 3 erect (<75 cm); 5 semi-erect (75-150 cm); 7 spreading (151-250 cm); 9 extremely spreading (>250 cm).",
+      "allowed_values": [
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

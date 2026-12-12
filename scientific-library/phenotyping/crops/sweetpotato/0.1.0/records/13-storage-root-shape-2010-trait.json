@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-shape-2010-trait",
+  "label": "Storage root shape (sweetpotato, key descriptors 2010)",
+  "definition": "Storage root outline in longitudinal section, from round (L/B ~1:1) to long irregular/curved (descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.2.1, printed p.6",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "plant-growth-habit-2010-method",
+  "label": "Plant type / growth habit (sweetpotato, key descriptors 2010) — method",
+  "definition": "Classify plant type from main vine length into the four source classes (key descriptor 4.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.2, printed p.2",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "vine/whole plant"
+  },
+  "details": {
+    "procedure": "Measure/classify main vine length into erect/semi-erect/spreading/extremely spreading classes.",
+    "sampling_unit": "whole plant (main vines)",
+    "assumptions": [
+      "Classes are length-banded per source; retain measured length if taken."
+    ]
+  }
+}

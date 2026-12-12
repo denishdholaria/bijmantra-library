@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "ground-cover-2010-trait",
+  "label": "Ground cover (sweetpotato, key descriptors 2010)",
+  "definition": "Estimated percentage ground cover recorded 35-40 days after planting, grouped low (<50%), medium (50-74%), high (75-90%) or total (>90%) (descriptor 4.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.3, printed p.2",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "35-40 days after planting"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

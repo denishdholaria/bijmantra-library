@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-growth-habit-2010-trait.json": "960ed66919adc08b6cba12170e2df639009d20e023bd4814d8d778b13f114ee4",
+    "records/02-plant-growth-habit-2010-method.json": "815d9e81633bfa272da20781f48f3e6704e51f091db2b5df3d997135c17e8246",
+    "records/03-plant-growth-habit-2010-scale.json": "d52efed2892f841c431c9fa7b4810a087b97fee590f0a8cb17b224b0fcab7962",
+    "records/04-plant-growth-habit-2010-variable.json": "128ee7bbf3a90a6606c4517b99a1876aed33ef8c73b0e3e0b837baeeabd3434e",
+    "records/05-ground-cover-2010-trait.json": "67b76d26be6896559243b80cbded02747a88a1c9c9cb5cf23fb9f901a0833f06",
+    "records/06-ground-cover-2010-method.json": "fe57aade2db7c0f77c5853189869e6b5a569b3c8bf52bcc4e2089be2fdc40f36",
+    "records/07-ground-cover-2010-scale.json": "8560b6c321bbc419d38064dba7ab3a81e8182268f10575a245a98cf487a6f5f5",
+    "records/08-ground-cover-2010-variable.json": "8609dac42f0a8dd51444b7ac22fd410fd629ebc2ceac6b2e81151428af3849ee",
+    "records/09-vine-internode-length-2010-trait.json": "4bf51925cea331fd9359e89bdc61f749700ae9345fe11f9ece4107e0a1b4a988",
+    "records/10-vine-internode-length-2010-method.json": "6c3cf1e4d00365c36e8c9b20c1634a84ed16137f60cdf134ce9f5e117a14db55",
+    "records/11-vine-internode-length-2010-scale.json": "7628631b8e6e0a1709d3870226d0a94e3fa46fd620dbdc22ee70f28dfea5b1d5",
+    "records/12-vine-internode-length-2010-variable.json": "5c937bb909f111b9475ad56864cedbaf62ab685d63c25f892a31583b61ea9c66",
+    "records/13-storage-root-shape-2010-trait.json": "2b65646cb25b77645bcabcf6d3391cb1504d5600383cdb0f14bebcd36e687c81",
+    "records/14-storage-root-shape-2010-method.json": "1bb2dd64d8f28d858ac3052503c4c88b53c09f590d5b0c15e53982a253cdc23f",
+    "records/15-storage-root-shape-2010-scale.json": "25cb079b4f7875be6b3a4ce922505105cc124d16822ea2c11c44a9f8159d409f",
+    "records/16-storage-root-shape-2010-variable.json": "0712c9305a6fdaa4deec16291729cca72503ffa50bb0ba68e9cf0663b7678517"
+  }
+}

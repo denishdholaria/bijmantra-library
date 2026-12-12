@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-shape-2010-method",
+  "label": "Storage root shape (sweetpotato, key descriptors 2010) — method",
+  "definition": "Classify storage-root longitudinal outline into the nine source shape classes (key descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.2.1, printed p.6",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "Classify storage root outline in longitudinal section into source shape classes.",
+    "sampling_unit": "storage root",
+    "assumptions": [
+      "Nominal outline classes; L/B ratios are part of class definitions."
+    ]
+  }
+}

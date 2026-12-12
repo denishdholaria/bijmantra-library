@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000008",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "ground-cover-2010-variable",
+  "label": "Ground cover (sweetpotato, key descriptors 2010) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Ground cover (sweetpotato, key descriptors 2010).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.3, printed p.2",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "35-40 days after planting"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3310001-0000-4000-8000-000000000005",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3310001-0000-4000-8000-000000000006",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3310001-0000-4000-8000-000000000007",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

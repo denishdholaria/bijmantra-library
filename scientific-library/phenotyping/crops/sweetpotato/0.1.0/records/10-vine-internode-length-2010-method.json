@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "vine-internode-length-2010-method",
+  "label": "Vine internode length (sweetpotato, key descriptors 2010) — method",
+  "definition": "Measure at least three mid-vine internodes, average, and assign source length group (key descriptor 4.1.4.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sweetpotato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.4.1, printed p.2",
+    "source_release": "2000"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "vine internode"
+  },
+  "details": {
+    "procedure": "Average length of ≥3 mid-section vine internodes; assign grouped class.",
+    "sampling_unit": "≥3 mid-vine internodes",
+    "assumptions": [
+      "Grouped ordinal classes per source; retain mean cm if measured."
+    ]
+  }
+}
