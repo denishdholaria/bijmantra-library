@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-height-cpvo-trait.json": "33bbcb93ba7b12e87ed2293886decef885a2562fa814838deb88290c96a7a0b3",
+    "records/02-plant-height-cpvo-method.json": "d9ebad7acab6b9d9a7682d9cfb26b0ed1e860c4a848d8862e6cd8ed0ff5a4431",
+    "records/03-plant-height-cpvo-scale.json": "75fc1dc86f2bee3fd4962a222373e69634efca3de38c9d73bd91f385ca1e51b2",
+    "records/04-plant-height-cpvo-variable.json": "c757500cdfbd762c6c5971588db1ee9e8013aec28cad85ebe471c3c6ab9d3018",
+    "records/05-leaf-blade-length-cpvo-trait.json": "198ed5c99b4f2a6cfed5a2549588e960fa81e7ca1e8dc6075a0149c484458f43",
+    "records/06-leaf-blade-length-cpvo-method.json": "160faeebe88cc5bb373f83b4904eaea1cfa9219f8448ffaabbf29477c439a4b9",
+    "records/07-leaf-blade-length-cpvo-scale.json": "bb7b7605ce238c0cae63d1816c3fc282789b6fead360754344776de099f615db",
+    "records/08-leaf-blade-length-cpvo-variable.json": "0e85105bcd9dee6868316b72e30e25bb822680275f58e36cb79c6127aa2c5d0d",
+    "records/09-root-position-in-soil-cpvo-trait.json": "705f684d26afd2e3ba923a13809a023dcce21c462c06aae989e7a021c0995549",
+    "records/10-root-position-in-soil-cpvo-method.json": "81889725edecd9f624d50f6ca4ba7562c33d536b8d1523325158469ca6b17291",
+    "records/11-root-position-in-soil-cpvo-scale.json": "d24cde8155bb039d82b7d57970f789a0f2c61b0e2c0224d66cfd5f0c891d81fb",
+    "records/12-root-position-in-soil-cpvo-variable.json": "cc42341821b0ba5b48d3ff8484033df5d0bcfbf69bcaae80410fb0de66480b40",
+    "records/13-root-length-cpvo-trait.json": "cba444653155625b5826ef8a573a52519a05a73246515acdea56f431ea47d87d",
+    "records/14-root-length-cpvo-method.json": "bd4c7ceb2efbba2f11652fd48c7441c069f3bc7663dd43fb5f39d6f8b42d84c8",
+    "records/15-root-length-cpvo-scale.json": "d5668482da571bc88ecccb1a037f7c36406c65f4f394f98e8c393af9d7a2d5af",
+    "records/16-root-length-cpvo-variable.json": "7db6437e1391e5a1d47dd239c2aebb9a0c8eca653e99069e1be04a56d87280ac"
+  }
+}

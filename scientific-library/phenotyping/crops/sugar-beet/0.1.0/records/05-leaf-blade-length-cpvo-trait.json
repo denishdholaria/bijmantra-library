@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-blade-length-cpvo-trait",
+  "label": "Leaf blade length (sugar beet, CPVO protocol)",
+  "definition": "Leaf blade length grouped short, medium or tall/long at stages 40-45, using leaves from 2nd row from bottom (CPVO characteristic 9, Ad. 9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar beet)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CPVO Sugarbeet protocol char.9 + Ad.9, candidate printed pp.7/11",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "anatomy": "leaf blade",
+    "stage": "40-45"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

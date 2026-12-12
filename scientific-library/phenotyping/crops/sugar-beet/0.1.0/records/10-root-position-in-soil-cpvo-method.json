@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "root-position-in-soil-cpvo-method",
+  "label": "Root position in soil (sugar beet, CPVO protocol) — method",
+  "definition": "At stage 49 assess root position in soil (above-soil part measured at single-plant harvest) (CPVO characteristic 14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar beet)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CPVO Sugarbeet protocol char.14 + Ad.14, candidate printed pp.8/11",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "anatomy": "root",
+    "stage": "49"
+  },
+  "details": {
+    "procedure": "Assess/group root position in soil at stage 49.",
+    "sampling_unit": "roots (single plants)",
+    "assumptions": [
+      "Harvest-based assessment as stated."
+    ]
+  }
+}

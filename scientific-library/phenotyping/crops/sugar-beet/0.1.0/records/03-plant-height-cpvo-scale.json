@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "plant-height-cpvo-scale",
+  "label": "Plant height (sugar beet, CPVO protocol) — scale",
+  "definition": "Plant height grouped short, medium or tall at stages 40-45 (CPVO characteristic 8, MG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar beet)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CPVO Sugarbeet protocol char.8, printed p.7",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "anatomy": "whole plant",
+    "stage": "40-45"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source groups: 3 short; 5 medium; 7 tall.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

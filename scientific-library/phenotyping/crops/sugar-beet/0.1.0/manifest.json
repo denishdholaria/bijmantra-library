@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-sugarbeet-wave3",
+  "version": "0.1.0",
+  "crop": "Sugar beet",
+  "taxon_scientific_name": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Sugar beet)",
+  "record_files": [
+    "records/01-plant-height-cpvo-trait.json",
+    "records/02-plant-height-cpvo-method.json",
+    "records/03-plant-height-cpvo-scale.json",
+    "records/04-plant-height-cpvo-variable.json",
+    "records/05-leaf-blade-length-cpvo-trait.json",
+    "records/06-leaf-blade-length-cpvo-method.json",
+    "records/07-leaf-blade-length-cpvo-scale.json",
+    "records/08-leaf-blade-length-cpvo-variable.json",
+    "records/09-root-position-in-soil-cpvo-trait.json",
+    "records/10-root-position-in-soil-cpvo-method.json",
+    "records/11-root-position-in-soil-cpvo-scale.json",
+    "records/12-root-position-in-soil-cpvo-variable.json",
+    "records/13-root-length-cpvo-trait.json",
+    "records/14-root-length-cpvo-method.json",
+    "records/15-root-length-cpvo-scale.json",
+    "records/16-root-length-cpvo-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

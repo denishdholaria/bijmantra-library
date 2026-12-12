@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-blade-length-cpvo-method",
+  "label": "Leaf blade length (sugar beet, CPVO protocol) — method",
+  "definition": "Measure leaf blade length on 2nd-row-from-bottom leaves at stages 40-45 (CPVO characteristic 9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar beet)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CPVO Sugarbeet protocol char.9 + Ad.9, candidate printed pp.7/11",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "anatomy": "leaf blade",
+    "stage": "40-45"
+  },
+  "details": {
+    "procedure": "Measure leaf blade length (2nd row leaves); assign group.",
+    "sampling_unit": "leaves (2nd row from bottom)",
+    "assumptions": [
+      "Leaf position is part of protocol."
+    ]
+  }
+}

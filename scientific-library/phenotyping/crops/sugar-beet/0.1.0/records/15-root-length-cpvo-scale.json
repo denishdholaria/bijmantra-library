@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "root-length-cpvo-scale",
+  "label": "Root length (sugar beet, CPVO protocol) — scale",
+  "definition": "Root length grouped short, medium or long at stage 49, measured between root tip at 2 cm diameter and base of green petioles (CPVO characteristic 15, Ad. 15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar beet)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CPVO Sugarbeet protocol char.15 + Ad.15, candidate printed pp.8/12",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "anatomy": "root",
+    "stage": "49"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source groups: 3 short; 5 medium; 7 long.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}
