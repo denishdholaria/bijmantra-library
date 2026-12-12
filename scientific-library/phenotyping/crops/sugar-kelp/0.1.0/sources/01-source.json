@@ -1,0 +1,13 @@
+{
+  "id": "c3600000-0000-4000-8000-000000000001",
+  "title": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD)",
+  "publisher": "Planteome/CO_360-sugar-kelp-traits (TD file sugar-kelp_TD.csv)",
+  "url": "https://github.com/Planteome/CO_360-sugar-kelp-traits/blob/main/sugar-kelp_TD.csv",
+  "source_type": "institutional-manual",
+  "accessed_date": "2026-12-12",
+  "evidence_locator": "Trait/method/scale rows for Blade length (CO_360:0000240), Blade width at widest (CO_360:0000245), Blade thickness (CO_360:0000248), Blade count per plot (CO_360:0000292). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2 (retrieved 2026-12-12).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "TD HEAD retrieval 2026-12-12",
+  "notes": "Access depth: full_original read directly. Paraphrases only; no tables reproduced."
+}

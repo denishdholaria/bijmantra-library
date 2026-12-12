@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "blade-thickness-td-scale",
+  "label": "Blade thickness (sugar kelp, CO_360 TD) — scale",
+  "definition": "Blade thickness by direct measurement of randomly sampled blades (TD variable CO_360:0000248, mm Numerical).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar kelp)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_360 TD trait Blade thickness / variable CO_360:0000248",
+    "source_release": "TD HEAD"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "anatomy": "blade"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Blade thickness in mm (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}

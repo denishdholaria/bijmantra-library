@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-blade-length-td-trait.json": "fd1b91d36b0e02a85b4dd7f0ae0129d253b88aad22274a20c07c7a552b9ca607",
+    "records/02-blade-length-td-method.json": "8727e60e8d13e0d81e487faaebb48199db5332369d4c00d62bd990175b631e21",
+    "records/03-blade-length-td-scale.json": "e59775cb79bdb40515fbed12812a5ae08b29b21afabcf67783d8993136cf270e",
+    "records/04-blade-length-td-variable.json": "cac44b5c22c56d978e02df1e06fd51aec405cdd48ec8e9d0931a040205e8a4a2",
+    "records/05-blade-width-widest-td-trait.json": "45f1c05f77b0dbebf5b8140dbb4ab7638e37f63d24c316b19066e441be853d43",
+    "records/06-blade-width-widest-td-method.json": "3d5deb82cb6ae6ee6eff8361e790a0959be75100f4c879cdd5227e9d400dbd77",
+    "records/07-blade-width-widest-td-scale.json": "e768c10d1467ae6d02531c835b441759198d492f69b7e81f3c2a43d0fe444062",
+    "records/08-blade-width-widest-td-variable.json": "ac5455aeca252a6044b2ce2f069415a7db4099e12429afdb71487a4e9c86ea31",
+    "records/09-blade-thickness-td-trait.json": "b55757edea4cb94c4cbc0755ea9270303048dc7422e8bbd486818af87b5167dd",
+    "records/10-blade-thickness-td-method.json": "d10579d6c1cff71c2b8594f24d476ca708155d2b54e77ee026427e025aa6cbbe",
+    "records/11-blade-thickness-td-scale.json": "d7dca0c49eec315cde86b7ba1f54ecac38754443efe9ebd34602c58d70d8c4c7",
+    "records/12-blade-thickness-td-variable.json": "e9f6c8979e7620f2e1517aeb127163cd6ab57a3dd9c6413c81ce633e6dc20794",
+    "records/13-blade-count-per-plot-td-trait.json": "bf1824950d9508f423986fdf75839da5a24fae7d3f31c4b15fe8d21d989f7a65",
+    "records/14-blade-count-per-plot-td-method.json": "ad62c1485f83a57586264903667d5fed1e21e2cd8f09e1c1da405329d8e40dc7",
+    "records/15-blade-count-per-plot-td-scale.json": "063e2a90b432baff0798a335ec5336111a8dfc5ba46d67c2b45698a3492bba03",
+    "records/16-blade-count-per-plot-td-variable.json": "4efe84e664cd1c691c117a600bad5aeedc315c1d3a0753f997f1eceacd408bc9"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-sugarkelp-wave3",
+  "version": "0.1.0",
+  "crop": "Sugar kelp",
+  "taxon_scientific_name": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Sugar kelp)",
+  "record_files": [
+    "records/01-blade-length-td-trait.json",
+    "records/02-blade-length-td-method.json",
+    "records/03-blade-length-td-scale.json",
+    "records/04-blade-length-td-variable.json",
+    "records/05-blade-width-widest-td-trait.json",
+    "records/06-blade-width-widest-td-method.json",
+    "records/07-blade-width-widest-td-scale.json",
+    "records/08-blade-width-widest-td-variable.json",
+    "records/09-blade-thickness-td-trait.json",
+    "records/10-blade-thickness-td-method.json",
+    "records/11-blade-thickness-td-scale.json",
+    "records/12-blade-thickness-td-variable.json",
+    "records/13-blade-count-per-plot-td-trait.json",
+    "records/14-blade-count-per-plot-td-method.json",
+    "records/15-blade-count-per-plot-td-scale.json",
+    "records/16-blade-count-per-plot-td-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

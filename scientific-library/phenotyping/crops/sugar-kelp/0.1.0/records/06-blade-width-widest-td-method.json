@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "blade-width-widest-td-method",
+  "label": "Blade width at widest point (sugar kelp, CO_360 TD) — method",
+  "definition": "Directly measure blade width at widest point on randomly sampled blades (TD method).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar kelp)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_360 TD trait Blade width / variable CO_360:0000245",
+    "source_release": "TD HEAD"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "anatomy": "blade"
+  },
+  "details": {
+    "procedure": "Direct width measurement at widest point (cm).",
+    "sampling_unit": "blades (random sample)",
+    "assumptions": [
+      "Widest-point variant encoded; generic/at-10cm variants are separate variables."
+    ]
+  }
+}

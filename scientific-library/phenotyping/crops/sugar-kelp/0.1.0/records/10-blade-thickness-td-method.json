@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "blade-thickness-td-method",
+  "label": "Blade thickness (sugar kelp, CO_360 TD) — method",
+  "definition": "Directly measure blade thickness on randomly sampled blades in mm (TD method).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar kelp)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_360 TD trait Blade thickness / variable CO_360:0000248",
+    "source_release": "TD HEAD"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "anatomy": "blade"
+  },
+  "details": {
+    "procedure": "Direct thickness measurement (mm) of randomly sampled blades.",
+    "sampling_unit": "blades (random sample)",
+    "assumptions": [
+      "Instrument/pressure may affect thickness -- record per study."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "blade-count-per-plot-td-trait",
+  "label": "Blade count per plot (sugar kelp, CO_360 TD)",
+  "definition": "Direct count of blades in the entire plot (TD variable CO_360:0000292, count Numerical).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Sugar kelp)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "CO_360 TD trait Blade count / variable CO_360:0000292",
+    "source_release": "TD HEAD"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "anatomy": "blade/plot"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
