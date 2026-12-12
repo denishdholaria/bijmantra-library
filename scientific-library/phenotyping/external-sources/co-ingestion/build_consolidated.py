@@ -46,6 +46,7 @@ PACK_FOR_CODE = {  # code -> pack dir under crops/
     "CO_366": "bambara-groundnut", "CO_331": "sweetpotato",
     "CO_330": "potato", "CO_343": "yam", "CO_334": "cassava",
     "CO_325": "banana", "CO_356": "grape", "CO_370": "apple", "CO_372": "strawberry",
+    "CO_371": "blueberry", "CO_347": "castor", "CO_345": "brachiaria", "CO_367": "quinoa",
 }
 
 

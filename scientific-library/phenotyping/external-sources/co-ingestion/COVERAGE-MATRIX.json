@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 24
+    "with_bijmantra_pack": 28
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -435,7 +435,7 @@
       "variables": 238
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/brachiaria/0.1.0",
       "code": "CO_345",
       "crop_slug": "brachiaria",
       "crops_in_workbook": {
@@ -475,7 +475,7 @@
       "variables": 89
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/castor/0.1.0",
       "code": "CO_347",
       "crop_slug": "castorbean",
       "crops_in_workbook": {
@@ -682,7 +682,7 @@
       "variables": 163
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/quinoa/0.1.0",
       "code": "CO_367",
       "crop_slug": "quinoa",
       "crops_in_workbook": {
@@ -738,7 +738,7 @@
       "variables": 53
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/blueberry/0.1.0",
       "code": "CO_371",
       "crop_slug": "blueberry",
       "crops_in_workbook": {
