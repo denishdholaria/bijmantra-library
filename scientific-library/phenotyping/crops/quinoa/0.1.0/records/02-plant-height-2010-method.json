@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "plant-height-2010-method",
+  "label": "Plant height at physiological maturity (quinoa, IPGRI descriptors) — method",
+  "definition": "At physiological maturity measure root-collar-to-panicle-apex height on 10 plants and average (descriptor 7.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Quinoa)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.4, Characterization",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "whole plant",
+    "stage": "physiological maturity"
+  },
+  "details": {
+    "procedure": "Measure height (cm) root collar→panicle apex at physiological maturity, mean of 10 plants.",
+    "sampling_unit": "10 plants",
+    "assumptions": [
+      "Endpoint excludes roots below collar as stated."
+    ]
+  }
+}

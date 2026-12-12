@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-quinoa-wave3",
+  "version": "0.1.0",
+  "crop": "Quinoa",
+  "taxon_scientific_name": "Chenopodium quinoa Willd.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Quinoa)",
+  "record_files": [
+    "records/01-plant-height-2010-trait.json",
+    "records/02-plant-height-2010-method.json",
+    "records/03-plant-height-2010-scale.json",
+    "records/04-plant-height-2010-variable.json",
+    "records/05-grain-width-2010-trait.json",
+    "records/06-grain-width-2010-method.json",
+    "records/07-grain-width-2010-scale.json",
+    "records/08-grain-width-2010-variable.json",
+    "records/09-thousand-grain-weight-2010-trait.json",
+    "records/10-thousand-grain-weight-2010-method.json",
+    "records/11-thousand-grain-weight-2010-scale.json",
+    "records/12-thousand-grain-weight-2010-variable.json",
+    "records/13-seed-yield-per-plant-2010-trait.json",
+    "records/14-seed-yield-per-plant-2010-method.json",
+    "records/15-seed-yield-per-plant-2010-scale.json",
+    "records/16-seed-yield-per-plant-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

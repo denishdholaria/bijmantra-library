@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "seed-yield-per-plant-2010-scale",
+  "label": "Seed yield per plant (quinoa, IPGRI descriptors) — scale",
+  "definition": "Seed yield per plant as average of at least 10 plants (descriptor 7.9.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Quinoa)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.9.8, Characterization",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "seed/whole plant"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean seed yield in g per plant (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "g"
+  }
+}

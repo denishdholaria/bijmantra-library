@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "seed-yield-per-plant-2010-method",
+  "label": "Seed yield per plant (quinoa, IPGRI descriptors) — method",
+  "definition": "Harvest seed per plant on at least 10 plants and average (descriptor 7.9.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Quinoa)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.9.8, Characterization",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "seed/whole plant"
+  },
+  "details": {
+    "procedure": "Mean seed yield (g) per plant over ≥10 plants.",
+    "sampling_unit": "≥10 plants",
+    "assumptions": [
+      "Harvest/threshing protocol per study."
+    ]
+  }
+}

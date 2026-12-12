@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000005",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "grain-width-2010-trait",
+  "label": "Grain width (quinoa, IPGRI descriptors)",
+  "definition": "Average grain width of 20 grains excluding the perigonium (descriptor 7.9.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Quinoa)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.9.4, Characterization",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "grain"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "seed"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

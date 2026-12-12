@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-height-2010-trait.json": "c11138c6263bb3da57bca41a666e86403fe41ff18445ac5eb063cd1110222a77",
+    "records/02-plant-height-2010-method.json": "b4a7aee54a566892fcbde5622cd9388a842998ebe5fbca041bb1a295da459cc5",
+    "records/03-plant-height-2010-scale.json": "7d62db919d1a1165a2372030f6bdb6cc9592580025b6d525c9c65aa825ada673",
+    "records/04-plant-height-2010-variable.json": "9c9a39c9d04341ac32cd0e96db3dc4611b9ec22aa2c9a578e0558354d02ce3e8",
+    "records/05-grain-width-2010-trait.json": "595bf30b8a76dd83dbd07463fe4faac49143832ce98868c3a51823d8febbaa63",
+    "records/06-grain-width-2010-method.json": "b00e3d75dbd87b6c669f2e610869664a2e255d4b7f0d4ef3eb5ed101865b4038",
+    "records/07-grain-width-2010-scale.json": "6a92728cb0375bcfc2feba1062b0c528bd0179a75bd9eac379f0eec1308813fd",
+    "records/08-grain-width-2010-variable.json": "ff79f91e5be5923810e36825b32bc9bf0b9218731fdc1ebaea33257ce0a7b7df",
+    "records/09-thousand-grain-weight-2010-trait.json": "dc8af4dc4f0c3c9790dcbd79cf31c944f38c073b9257080d3b8d8cc16466c4f8",
+    "records/10-thousand-grain-weight-2010-method.json": "b4dffd64181aa9460a42fe9b73733eecd5b31da916df2dde2f599f8eb50f33e2",
+    "records/11-thousand-grain-weight-2010-scale.json": "5dff296a321c36233cac806a987a0be112775461cff2136556cb2823d45f39ab",
+    "records/12-thousand-grain-weight-2010-variable.json": "9c5e44bf733a0b119987b15ed87d2c33529f881c118da2275cc0b40bfc9dff6e",
+    "records/13-seed-yield-per-plant-2010-trait.json": "1622bf659d21a6c44a3a4ff08d436d9682e4aaa4f14b159d18505fb701113234",
+    "records/14-seed-yield-per-plant-2010-method.json": "57bef61371090223594744a8e492c8fa3745c5604ec4d6158929c8a38b413e11",
+    "records/15-seed-yield-per-plant-2010-scale.json": "65ae782966a327b8c98b7c581588442a83471fc27c53e9e733eb8f22b9a89b57",
+    "records/16-seed-yield-per-plant-2010-variable.json": "c2e54a4002aea994e6d05b2615aa8af03f9232d2c9d842299e1a2d2dd42cfd88"
+  }
+}

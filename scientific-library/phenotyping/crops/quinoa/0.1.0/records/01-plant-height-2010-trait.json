@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "plant-height-2010-trait",
+  "label": "Plant height at physiological maturity (quinoa, IPGRI descriptors)",
+  "definition": "Plant height recorded at physiological maturity from root collar to panicle apex, average of 10 plants (descriptor 7.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Quinoa)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "IPGRI Descriptors for quinoa, descriptor 7.4, Characterization",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "whole plant",
+    "stage": "physiological maturity"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
