@@ -1,0 +1,772 @@
+{
+  "mission": "PACK-HARDEN-001 (Wave 4)",
+  "packs": 45,
+  "new27_records": 432,
+  "inventory": [
+    {
+      "pack": "apple",
+      "crop": "Apple",
+      "taxon": "Malus domestica (Suckow) Borkh.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "bambara-groundnut",
+      "crop": "Bambara groundnut",
+      "taxon": "Vigna subterranea (L.) Verdc.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "banana",
+      "crop": "Banana",
+      "taxon": "Musa spp.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "barley",
+      "crop": "Barley",
+      "taxon": "Hordeum vulgare L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "barnyard-millet",
+      "crop": "Barnyard millet (Echinochloa spp.)",
+      "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "blueberry",
+      "crop": "Blueberry",
+      "taxon": "Vaccinium spp. (section Cyanococcus)",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "brachiaria",
+      "crop": "Brachiaria signal grass",
+      "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "cassava",
+      "crop": "Cassava",
+      "taxon": "Manihot esculenta Crantz",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "castor",
+      "crop": "Castor bean",
+      "taxon": "Ricinus communis L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "chickpea",
+      "crop": "Chickpea",
+      "taxon": "Cicer arietinum L.",
+      "records": 16,
+      "sources": 13,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "coconut",
+      "crop": "Coconut",
+      "taxon": "Cocos nucifera L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "common-bean",
+      "crop": "Common bean",
+      "taxon": "Phaseolus vulgaris L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "cotton",
+      "crop": "Cotton",
+      "taxon": "Gossypium hirsutum L.",
+      "records": 50,
+      "sources": 12,
+      "kinds": {
+        "trait": 19,
+        "method": 9,
+        "scale": 7,
+        "variable": 9,
+        "protocol": 6,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "cowpea",
+      "crop": "Cowpea",
+      "taxon": "Vigna unguiculata (L.) Walp.",
+      "records": 16,
+      "sources": 2,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "faba-bean",
+      "crop": "Faba bean",
+      "taxon": "Vicia faba L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "finger-millet",
+      "crop": "Finger millet",
+      "taxon": "Eleusine coracana (L.) Gaertn.",
+      "records": 71,
+      "sources": 15,
+      "kinds": {
+        "trait": 32,
+        "method": 12,
+        "scale": 12,
+        "variable": 12,
+        "protocol": 3,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "foxtail-millet",
+      "crop": "Foxtail millet",
+      "taxon": "Setaria italica (L.) P. Beauv.",
+      "records": 20,
+      "sources": 2,
+      "kinds": {
+        "trait": 5,
+        "method": 5,
+        "scale": 5,
+        "variable": 5,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "grape",
+      "crop": "Grapevine",
+      "taxon": "Vitis spp.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "groundnut",
+      "crop": "Groundnut",
+      "taxon": "Arachis hypogaea L.",
+      "records": 35,
+      "sources": 15,
+      "kinds": {
+        "trait": 8,
+        "method": 8,
+        "scale": 8,
+        "variable": 8,
+        "protocol": 3,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "indian-mustard",
+      "crop": "Indian mustard",
+      "taxon": "Brassica juncea (L.) Czern. & Coss.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "kodo-millet",
+      "crop": "Kodo millet",
+      "taxon": "Paspalum scrobiculatum L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "lentil",
+      "crop": "Lentil",
+      "taxon": "Lens culinaris Medik.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "little-millet",
+      "crop": "Little millet",
+      "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+      "records": 16,
+      "sources": 2,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "maize",
+      "crop": "Maize",
+      "taxon": "Zea mays L.",
+      "records": 72,
+      "sources": 7,
+      "kinds": {
+        "trait": 14,
+        "method": 14,
+        "scale": 14,
+        "variable": 14,
+        "protocol": 14,
+        "derivation": 2
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "mungbean",
+      "crop": "Mungbean",
+      "taxon": "Vigna radiata (L.) R. Wilczek",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "oat",
+      "crop": "Oat",
+      "taxon": "Avena sativa L.; Avena nuda L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "pearl-millet",
+      "crop": "Pearl millet",
+      "taxon": "Cenchrus americanus (L.) Morrone",
+      "records": 53,
+      "sources": 16,
+      "kinds": {
+        "trait": 19,
+        "method": 11,
+        "scale": 11,
+        "variable": 11,
+        "protocol": 1,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "pigeonpea",
+      "crop": "Pigeonpea",
+      "taxon": "Cajanus cajan (L.) Millsp.",
+      "records": 36,
+      "sources": 9,
+      "kinds": {
+        "trait": 9,
+        "method": 9,
+        "scale": 9,
+        "variable": 9,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "potato",
+      "crop": "Potato",
+      "taxon": "Solanum tuberosum L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "proso-millet",
+      "crop": "Proso millet",
+      "taxon": "Panicum miliaceum L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "quinoa",
+      "crop": "Quinoa",
+      "taxon": "Chenopodium quinoa Willd.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "red-clover",
+      "crop": "Red clover",
+      "taxon": "Trifolium pratense L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "rice",
+      "crop": "Rice",
+      "taxon": "Oryza sativa L.",
+      "records": 92,
+      "sources": 5,
+      "kinds": {
+        "trait": 16,
+        "method": 19,
+        "scale": 19,
+        "variable": 19,
+        "protocol": 19,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "sainfoin",
+      "crop": "Sainfoin",
+      "taxon": "Onobrychis viciifolia Scop.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "sesame",
+      "crop": "Sesame",
+      "taxon": "Sesamum indicum L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "sorghum",
+      "crop": "Sorghum",
+      "taxon": "Sorghum bicolor (L.) Moench",
+      "records": 48,
+      "sources": 12,
+      "kinds": {
+        "trait": 15,
+        "method": 10,
+        "scale": 10,
+        "variable": 10,
+        "protocol": 3,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "soybean",
+      "crop": "Soybean",
+      "taxon": "Glycine max (L.) Merr.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "strawberry",
+      "crop": "Strawberry",
+      "taxon": "Fragaria \u00d7 ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "sugar-beet",
+      "crop": "Sugar beet",
+      "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima D\u00f6ll",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "sugar-kelp",
+      "crop": "Sugar kelp",
+      "taxon": "Saccharina latissima (syn. Laminaria saccharina) \u2014 TD scope as labelled Sugar Kelp",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "sunflower",
+      "crop": "Sunflower",
+      "taxon": "Helianthus annuus L.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "sweetpotato",
+      "crop": "Sweetpotato",
+      "taxon": "Ipomoea batatas (L.) Lam.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "wheat",
+      "crop": "Wheat",
+      "taxon": "Triticum aestivum L.",
+      "records": 40,
+      "sources": 8,
+      "kinds": {
+        "trait": 8,
+        "method": 8,
+        "scale": 8,
+        "variable": 8,
+        "protocol": 8,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": false,
+      "status": "candidate"
+    },
+    {
+      "pack": "woody-plant",
+      "crop": "Woody plant",
+      "taxon": "Woody plants (multi-species generic scope of CO_357)",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    },
+    {
+      "pack": "yam",
+      "crop": "Yam",
+      "taxon": "Dioscorea spp.",
+      "records": 16,
+      "sources": 1,
+      "kinds": {
+        "trait": 4,
+        "method": 4,
+        "scale": 4,
+        "variable": 4,
+        "protocol": 0,
+        "derivation": 0
+      },
+      "new_wave3_minimum_pack": true,
+      "status": "candidate"
+    }
+  ]
+}

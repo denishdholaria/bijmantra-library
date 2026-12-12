@@ -1,0 +1,12 @@
+{
+  "mission": "PACK-HARDEN-001-wave4",
+  "started_base": "91589f935d81e86ee855812ea8d7bac660c87733",
+  "direct_branch": "main",
+  "batches": [
+    {
+      "phase": "A-baseline-audit",
+      "status": "committed",
+      "outcome": "45 packs inventoried; 432 new records audited, 0 fails, 98 flagged"
+    }
+  ]
+}
