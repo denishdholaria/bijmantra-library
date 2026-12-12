@@ -71,6 +71,16 @@
       "phase": "followup-rights-evidence",
       "status": "committed",
       "outcome": "RIGHTS-EVIDENCE.md: portal CC BY + OWL license URIs + Zenodo record verified; SES no statement found; ICRISAT all-rights-reserved; steward questions listed, no ruling"
+    },
+    {
+      "phase": "followup-dev-items-1-2",
+      "status": "committed",
+      "outcome": "review_board.py + refresh_check.py tooling, tests green; readiness re-synced with dossier upgrades"
+    },
+    {
+      "phase": "followup-coverage-gaps",
+      "status": "committed",
+      "outcome": "CO_328 code exists but OWL empty/no repo -- not ingestible; foxtail/little/kodo/proso/barnyard/sesame have no CO code"
     }
   ],
   "outcome": {
