@@ -111,6 +111,11 @@
       "phase": "pending-packs-batch5a",
       "status": "committed",
       "outcome": "blueberry/castor/brachiaria/quinoa minimum packs from TD/key-descriptor sources; validator 38 packs"
+    },
+    {
+      "phase": "pending-packs-batch5b",
+      "status": "committed",
+      "outcome": "sunflower/red-clover/coconut/sugar-beet/sugar-kelp/sainfoin minimum packs; validator 44 packs; woody CO_357 remaining"
     }
   ],
   "outcome": {

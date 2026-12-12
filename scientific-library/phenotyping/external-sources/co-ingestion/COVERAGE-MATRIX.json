@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 28
+    "with_bijmantra_pack": 34
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -140,7 +140,7 @@
       "variables": 390
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/coconut/0.1.0",
       "code": "CO_326",
       "crop_slug": "coconut",
       "crops_in_workbook": {
@@ -225,7 +225,7 @@
       "variables": 334
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/sugar-beet/0.1.0",
       "code": "CO_333",
       "crop_slug": "sugar-beet",
       "crops_in_workbook": {
@@ -600,7 +600,7 @@
       "variables": 561
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/sunflower/0.1.0",
       "code": "CO_359",
       "crop_slug": "sunflower",
       "crops_in_workbook": {
@@ -621,7 +621,7 @@
       "variables": 351
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/sugar-kelp/0.1.0",
       "code": "CO_360",
       "crop_slug": "sugar-kelp",
       "crops_in_workbook": {
@@ -702,7 +702,7 @@
       "variables": 41
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/sainfoin/0.1.0",
       "code": "CO_369",
       "crop_slug": "sainfoin",
       "crops_in_workbook": {},
@@ -778,7 +778,7 @@
       "variables": 132
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/red-clover/0.1.0",
       "code": "CO_374",
       "crop_slug": "red-clover",
       "crops_in_workbook": {
