@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "plant-height-dus2007-scale",
+  "label": "Plant height (mungbean, India DUS 2007) — scale",
+  "definition": "Plant height grouped short (<50 cm), medium (50-70 cm) or long (>70 cm), measured on fully developed green pods (DUS characteristic 17).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 17, printed p.5",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "anatomy": "whole plant",
+    "stage": "fully developed green pods"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source groups: 3 short (<50 cm); 5 medium (50-70 cm); 7 long (>70 cm).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-mungbean-wave3",
+  "version": "0.1.0",
+  "crop": "Mungbean",
+  "taxon_scientific_name": "Vigna radiata (L.) R. Wilczek",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+  "record_files": [
+    "records/01-time-of-flowering-dus2007-trait.json",
+    "records/02-time-of-flowering-dus2007-method.json",
+    "records/03-time-of-flowering-dus2007-scale.json",
+    "records/04-time-of-flowering-dus2007-variable.json",
+    "records/05-plant-growth-habit-dus2007-trait.json",
+    "records/06-plant-growth-habit-dus2007-method.json",
+    "records/07-plant-growth-habit-dus2007-scale.json",
+    "records/08-plant-growth-habit-dus2007-variable.json",
+    "records/09-plant-height-dus2007-trait.json",
+    "records/10-plant-height-dus2007-method.json",
+    "records/11-plant-height-dus2007-scale.json",
+    "records/12-plant-height-dus2007-variable.json",
+    "records/13-pod-length-dus2007-trait.json",
+    "records/14-pod-length-dus2007-method.json",
+    "records/15-pod-length-dus2007-scale.json",
+    "records/16-pod-length-dus2007-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

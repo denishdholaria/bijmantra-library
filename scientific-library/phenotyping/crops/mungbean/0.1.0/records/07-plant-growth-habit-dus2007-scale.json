@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "plant-growth-habit-dus2007-scale",
+  "label": "Plant growth habit (mungbean, India DUS 2007) — scale",
+  "definition": "Plant growth habit erect, semi-erect or spreading, assessed at 50% flowering (DUS characteristic 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 3, printed p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "anatomy": "whole plant",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states with notes: 3 erect; 5 semi-erect; 7 spreading.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

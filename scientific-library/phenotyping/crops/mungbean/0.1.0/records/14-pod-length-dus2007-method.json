@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "pod-length-dus2007-method",
+  "label": "Pod length, mature pod (mungbean, India DUS 2007) — method",
+  "definition": "At harvest maturity measure/group mature pod length (DUS characteristic 20, MS).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 20, printed p.6",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "anatomy": "mature pod",
+    "stage": "harvest maturity"
+  },
+  "details": {
+    "procedure": "Measure mature pod length at harvest maturity; assign short/medium/long group.",
+    "sampling_unit": "mature pods",
+    "assumptions": [
+      "Grouped states per source (notes 3/5/7); retain measured cm per study if taken."
+    ]
+  }
+}

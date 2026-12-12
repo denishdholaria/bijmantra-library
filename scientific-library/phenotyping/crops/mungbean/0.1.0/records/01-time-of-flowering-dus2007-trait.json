@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "time-of-flowering-dus2007-trait",
+  "label": "Time of flowering (mungbean, India DUS 2007)",
+  "definition": "Time of flowering grouped early (<40 days), medium (40-50 days) or late (>50 days), assessed at 50% of plants with at least one open flower (DUS characteristic 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 2, printed p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

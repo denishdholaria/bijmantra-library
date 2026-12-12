@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "plant-growth-habit-dus2007-method",
+  "label": "Plant growth habit (mungbean, India DUS 2007) — method",
+  "definition": "At 50% flowering visually classify growth habit as erect, semi-erect or spreading (DUS characteristic 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 3, printed p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "anatomy": "whole plant",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "procedure": "Visually classify habit at 50% flowering stage.",
+    "sampling_unit": "whole plant",
+    "assumptions": [
+      "DUS visual grouping; plant count per study."
+    ]
+  }
+}

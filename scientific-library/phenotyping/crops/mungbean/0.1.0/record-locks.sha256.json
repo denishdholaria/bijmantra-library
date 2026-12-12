@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-time-of-flowering-dus2007-trait.json": "a5feba4075c4f43bd460da30a1e1721ce401ef8073f1ece19b6e644fa861919c",
+    "records/02-time-of-flowering-dus2007-method.json": "e8d90ded618b2e30a7bc699781c717f20c8ff5df4e0759bab3f4d1f1631cb2e7",
+    "records/03-time-of-flowering-dus2007-scale.json": "af80b22253a969f5d64ddab4f98910f68a90b4cd301d4a0f56518e24b56ec9cd",
+    "records/04-time-of-flowering-dus2007-variable.json": "bfc5c2b3a494b470666055684019d589cab6b140ff4e9389d732be1d83aae658",
+    "records/05-plant-growth-habit-dus2007-trait.json": "0d5a3efc61ac22025a359721a5eecd8d9d851722abf3160ef9491e88768e86fa",
+    "records/06-plant-growth-habit-dus2007-method.json": "5788c1bd6e0376f2f482fd017af0c484a927e5040b7417e0726722dca4c249d3",
+    "records/07-plant-growth-habit-dus2007-scale.json": "4f45d1168edf2eae20fa4c0b3dfdce7c6f15a25cce5c0693c4a59d756d831867",
+    "records/08-plant-growth-habit-dus2007-variable.json": "98e8bb6deb7a97b18287b62c0f39d6b857d91918f424302f3509fca565eb47a5",
+    "records/09-plant-height-dus2007-trait.json": "ca240cce0810d36f8fdc7d057a629c09988209253b79e8553d87d5dea6b77f6c",
+    "records/10-plant-height-dus2007-method.json": "20f4255e3674293ba396973b7398299c838ee99e76430295707154f15e33ac8f",
+    "records/11-plant-height-dus2007-scale.json": "0926d5f1ab61ef2962573fab697198eb8da0e0c02aa35db7ab8b6adf6c756d7f",
+    "records/12-plant-height-dus2007-variable.json": "d0cdf2167c0a3aae251177a5aa69641b1fde2da67cf1e203e865e3202a1c850b",
+    "records/13-pod-length-dus2007-trait.json": "09913e42f1f361460bc00db362b01edb880d1a8b5b3b6643db5d92d6fae61962",
+    "records/14-pod-length-dus2007-method.json": "613efe714193cba1b8337dcfa11ff6be071865c1e2ccea66509f38d4fd4618f6",
+    "records/15-pod-length-dus2007-scale.json": "923ee2ce5aae21e0fdfe552c7c3ccc87fec382bc2e3dc334bd52ca70625fd1ed",
+    "records/16-pod-length-dus2007-variable.json": "ef63dd0cb5306a68234981df62ad6718c3357e0e31df06c774dd7d8b9f09a7de"
+  }
+}

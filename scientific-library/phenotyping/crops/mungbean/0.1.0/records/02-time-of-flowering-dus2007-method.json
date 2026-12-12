@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "time-of-flowering-dus2007-method",
+  "label": "Time of flowering (mungbean, India DUS 2007) — method",
+  "definition": "Assess flowering time group at the stage where 50% of plants have at least one open flower (DUS characteristic 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Mungbean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "India DUS Green gram SG/08/2007, characteristic 2, printed p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "procedure": "At 50%-flowering stage assign early/medium/late group by days (source thresholds <40, 40-50, >50).",
+    "sampling_unit": "plot plants (50% threshold)",
+    "assumptions": [
+      "Grouped ordinal states per source notes 3/5/7; underlying day counts should also be retained per study."
+    ]
+  }
+}
