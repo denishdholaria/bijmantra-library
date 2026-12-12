@@ -91,6 +91,11 @@
       "phase": "pending-packs-batch1-rest+batch2",
       "status": "committed",
       "outcome": "lentil/faba/common-bean/barley/mungbean/oat minimum packs (16 rec each); validator 25 packs; matrix mappings updated"
+    },
+    {
+      "phase": "pending-packs-batch1-complete+b3-first",
+      "status": "committed",
+      "outcome": "bambara-groundnut + sweetpotato minimum packs; validator 27 packs; Batch1 (pulses) complete except common-bean already done -- all 6 pulse packs present"
     }
   ],
   "outcome": {

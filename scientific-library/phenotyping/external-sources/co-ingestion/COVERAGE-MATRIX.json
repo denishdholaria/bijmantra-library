@@ -3,7 +3,7 @@
     "empty_defective": 1,
     "packaged": 37,
     "pending": 0,
-    "with_bijmantra_pack": 15
+    "with_bijmantra_pack": 17
   },
   "mission": "multi-crop-ontology-ingestion",
   "ontologies": 38,
@@ -202,7 +202,7 @@
       "variables": 382
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/sweetpotato/0.1.0",
       "code": "CO_331",
       "crop_slug": "sweetpotato",
       "crops_in_workbook": {
@@ -662,7 +662,7 @@
       "variables": 94
     },
     {
-      "bijmantra_pack": null,
+      "bijmantra_pack": "crops/bambara-groundnut/0.1.0",
       "code": "CO_366",
       "crop_slug": "bambara-groundnut",
       "crops_in_workbook": {
