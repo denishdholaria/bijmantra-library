@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-plant-growth-habit-2009-trait.json": "13ba9eca89aa295f6e7287fa18692658a0777d23e19368afbb90fdaedf7474ae",
+    "records/02-plant-growth-habit-2009-method.json": "d648e723b582d9873dc359cf134f25f989ba5e24f2ad2530285069d4d3761310",
+    "records/03-plant-growth-habit-2009-scale.json": "f4b69621151f4bcc606fc50eb683b6acf7e09bf2f28938a18121099e664205c3",
+    "records/04-plant-growth-habit-2009-variable.json": "6eab2e19b1cb0544c662f387069932c73af8217185371b4249b533f609c7bd46",
+    "records/05-days-sowing-to-50pct-flowering-2009-trait.json": "cdeaac1fdb89c91dd452ef5c8caf6af3adf07beac4d89d8f3f1e55c47ab58cd9",
+    "records/06-days-sowing-to-50pct-flowering-2009-method.json": "014ba521916fa6621985ef1325a4b8a865ead98cca97db3db93cbb31b76d6207",
+    "records/07-days-sowing-to-50pct-flowering-2009-scale.json": "e1318444e5000e3aad584c641102234ded9782facd259132a4896658004f9716",
+    "records/08-days-sowing-to-50pct-flowering-2009-variable.json": "c3700ae1167c2591095695a8249912c082b35d83fc253e4a54a39b355ebb8c25",
+    "records/09-days-emergence-to-90pct-pod-maturity-2009-trait.json": "97bebbd541971fa89c47ea8d759c9a35512a3eb2a40567bba104d29fd31f818e",
+    "records/10-days-emergence-to-90pct-pod-maturity-2009-method.json": "7e1d98f54ea3e08dfb8f383e477ca953dcacbee51f9ebf7428c6596564fef563",
+    "records/11-days-emergence-to-90pct-pod-maturity-2009-scale.json": "594f5f422d556b6cfb803f84bc2426017bdb421e48cd9803fd75321519b2a741",
+    "records/12-days-emergence-to-90pct-pod-maturity-2009-variable.json": "655a61b89d4bb1507915c204d3e0bad1b3c744d728ef06cc235e648bc8548be2",
+    "records/13-hundred-seed-weight-2009-trait.json": "3cdc380e1afc07e8a597afb25f12421870fe2a8113356da5790573344d1b88fe",
+    "records/14-hundred-seed-weight-2009-method.json": "47cc66a4edae95995ca3ba73aa6a97d1a23d5a281533e05a8558b0c1632dbdc1",
+    "records/15-hundred-seed-weight-2009-scale.json": "a5299bd164215f210e75e7b0f800d798d8a418d9940870350ca94513a6da2266",
+    "records/16-hundred-seed-weight-2009-variable.json": "75dbb102ad6ec9715d0096a5f120bfe55ff15e74403364155a992cb2b978c087"
+  }
+}

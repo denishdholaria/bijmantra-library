@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "plant-growth-habit-2009-trait",
+  "label": "Plant growth habit (common bean, key descriptors 2009)",
+  "definition": "Common bean growth habit classes from determinate bush to indeterminate climbing, plus mixture (descriptor 4.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Common bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.1.2, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "days-sowing-to-50pct-flowering-2009-method",
+  "label": "Days from sowing to 50% flowering (common bean, key descriptors 2009) — method",
+  "definition": "Count days from sowing until 50% of plants have set flowers (key descriptor 4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Common bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.2.2, printed p.1",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "50% flowering"
+  },
+  "details": {
+    "procedure": "Count days from sowing until 50% of plants have set flowers.",
+    "sampling_unit": "plot plants (50% threshold)",
+    "assumptions": [
+      "Set flowers criterion preserved; not first-flower date."
+    ]
+  }
+}

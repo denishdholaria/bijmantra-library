@@ -1,0 +1,23 @@
+{
+  "mission_id": "bm-commonbean-wave3",
+  "crop": "Common bean",
+  "status": "candidate",
+  "sources_checked": 1,
+  "records_candidate": 16,
+  "coverage_domains": [
+    "CO_335 major upstream drift -- workbook snapshot frozen; see crosswalk"
+  ],
+  "unresolved": [
+    "Flowering uses sowing origin while maturity uses emergence origin in the same booklet -- origins must not be pooled.",
+    "No field replication evidence."
+  ],
+  "licence_blocks": [
+    "Original sources not cleared for redistribution; licence_status=unverified, redistribution_allowed=false. Paraphrases only."
+  ],
+  "method_conflicts": [],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval."
+  }
+}

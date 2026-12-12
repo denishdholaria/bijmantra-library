@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000014",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "hundred-seed-weight-2009-method",
+  "label": "100-seed weight (common bean, key descriptors 2009) — method",
+  "definition": "Weigh 100 seeds at 12-14% moisture and record to first decimal place (key descriptor 6.3.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Common bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 6.3.3, printed p.3",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Weigh 100 seeds at stated 12-14% moisture; record grams to first decimal.",
+    "sampling_unit": "100-seed sample",
+    "assumptions": [
+      "Moisture range 12-14% as stated; record actual moisture per study."
+    ]
+  }
+}

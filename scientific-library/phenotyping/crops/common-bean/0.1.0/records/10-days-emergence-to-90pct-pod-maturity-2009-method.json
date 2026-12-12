@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000010",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "days-emergence-to-90pct-pod-maturity-2009-method",
+  "label": "Days to 90% pod maturity (common bean, key descriptors 2009) — method",
+  "definition": "Count days from emergence until 90% of pods are mature (key descriptor 6.1.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Common bean WAVE3)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 6.1.7, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "pod maturity"
+  },
+  "details": {
+    "procedure": "Count days from emergence until 90% of pods are mature.",
+    "sampling_unit": "plot pods (90% threshold)",
+    "assumptions": [
+      "Origin is emergence, not sowing -- do not pool with sowing-origin durations."
+    ]
+  }
+}
