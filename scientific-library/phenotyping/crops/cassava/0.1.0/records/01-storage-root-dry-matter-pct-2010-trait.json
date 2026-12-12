@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000001",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "storage-root-dry-matter-pct-2010-trait",
+  "label": "Storage root dry matter percentage (cassava, key descriptors)",
+  "definition": "Storage root dry matter percentage (DM %) as listed in the Evaluation section of the key descriptors.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Cassava)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava, Evaluation section (storage root dry matter %), booklet p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "trait_domains": [
+      "quality",
+      "root-crop"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

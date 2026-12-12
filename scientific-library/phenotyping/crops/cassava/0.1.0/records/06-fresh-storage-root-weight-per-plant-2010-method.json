@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000006",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "fresh-storage-root-weight-per-plant-2010-method",
+  "label": "Total fresh weight of storage roots per plant (cassava, key descriptors) — method",
+  "definition": "Harvest storage roots from 10 plants, weigh fresh per plant and summarise as stated in study protocol (key descriptor: recorded on 10 plants).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Cassava)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava, Evaluation section (total fresh weight per plant, recorded on 10 plants)",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "Record total fresh storage-root weight per plant on 10 plants.",
+    "sampling_unit": "10 plants",
+    "assumptions": [
+      "Per-plant fresh weight; drying/moisture state is fresh as stated."
+    ]
+  }
+}

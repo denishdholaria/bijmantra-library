@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-cassava-wave3",
+  "version": "0.1.0",
+  "crop": "Cassava",
+  "taxon_scientific_name": "Manihot esculenta Crantz",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Cassava)",
+  "record_files": [
+    "records/01-storage-root-dry-matter-pct-2010-trait.json",
+    "records/02-storage-root-dry-matter-pct-2010-method.json",
+    "records/03-storage-root-dry-matter-pct-2010-scale.json",
+    "records/04-storage-root-dry-matter-pct-2010-variable.json",
+    "records/05-fresh-storage-root-weight-per-plant-2010-trait.json",
+    "records/06-fresh-storage-root-weight-per-plant-2010-method.json",
+    "records/07-fresh-storage-root-weight-per-plant-2010-scale.json",
+    "records/08-fresh-storage-root-weight-per-plant-2010-variable.json",
+    "records/09-harvest-index-2010-trait.json",
+    "records/10-harvest-index-2010-method.json",
+    "records/11-harvest-index-2010-scale.json",
+    "records/12-harvest-index-2010-variable.json",
+    "records/13-hcn-class-2010-trait.json",
+    "records/14-hcn-class-2010-method.json",
+    "records/15-hcn-class-2010-scale.json",
+    "records/16-hcn-class-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

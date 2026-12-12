@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "fresh-storage-root-weight-per-plant-2010-scale",
+  "label": "Total fresh weight of storage roots per plant (cassava, key descriptors) — scale",
+  "definition": "Total fresh weight of storage roots per plant, recorded on 10 plants (Evaluation section).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Cassava)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava, Evaluation section (total fresh weight per plant, recorded on 10 plants)",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Fresh storage root weight per plant in kg (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "kg"
+  }
+}

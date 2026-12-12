@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-storage-root-dry-matter-pct-2010-trait.json": "8bc8004248d7782d78f5e4a8f33f455e26ac18e14d2447df5a4815e9fca69d92",
+    "records/02-storage-root-dry-matter-pct-2010-method.json": "ac419063e3da87f1c4a52293ff1c9265d484fef4404438d43a150c4b6ff4c12f",
+    "records/03-storage-root-dry-matter-pct-2010-scale.json": "7ee605bcad8a50379b62e28f90e189626f702c44de1f7554ecb9074396ac67af",
+    "records/04-storage-root-dry-matter-pct-2010-variable.json": "ad1e4db2e34564d3d32c467ea531ef93d889ffac75ce9ebc13c84c7a46fa681a",
+    "records/05-fresh-storage-root-weight-per-plant-2010-trait.json": "168aa79d8fbec14cdfe83a055908d4d78978332f9bf45852a932e1e286edd496",
+    "records/06-fresh-storage-root-weight-per-plant-2010-method.json": "0eec65076af5c4c39d5633cd03fe92e16b51d493ccc7cb67e799c07f7b379b0c",
+    "records/07-fresh-storage-root-weight-per-plant-2010-scale.json": "4548d5efc3de013636d7fa4511f02cf9cbdfe15cc52d13203239913b28ef00c7",
+    "records/08-fresh-storage-root-weight-per-plant-2010-variable.json": "02751a245ed46471f7df4b7899e22bd5da43c59debd94e6a53fc24f194bf33ce",
+    "records/09-harvest-index-2010-trait.json": "ee18e1fb3b7871b3fd5af753d6f3c11aad7d66bdacd36e3e661b42f5a415fd8a",
+    "records/10-harvest-index-2010-method.json": "983bb6597402aa2bd52f59a25c019a2a0363c1bd74a20192a2a29074e592702d",
+    "records/11-harvest-index-2010-scale.json": "b13b67fe617c2d05f9738af11b9e0a1c0d1cc61bdadb58138c90bca10d72f53a",
+    "records/12-harvest-index-2010-variable.json": "273f943fcafc44f6e817dee7e070d65507b7242d7d10bf613398955338360b3f",
+    "records/13-hcn-class-2010-trait.json": "7382af8f452a2a7eb58dfa008b50041cffe17ea9b996723a2b9faf5471736fc7",
+    "records/14-hcn-class-2010-method.json": "364b4cb4244e3e783e90b2c29e3f3c2bd1bdef6ed8f69bba26760b6a0fad7604",
+    "records/15-hcn-class-2010-scale.json": "d6c6fc0931ba9d8130f1ea4f3e7b837daac33329916459683b2cec8994c51dfe",
+    "records/16-hcn-class-2010-variable.json": "7301179f77321d5bbfe3a28f1c2fbff11eaa890df796b12e0dd92a9c34916c5c"
+  }
+}

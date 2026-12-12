@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000013",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "hcn-class-2010-trait",
+  "label": "Hydrocyanic acid content class (cassava, key descriptors)",
+  "definition": "Hydrocyanic acid content grouped low (sweet) class 3 or high (bitter) class 7 (Evaluation section).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Cassava)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava, Evaluation section (HCN classes)",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "trait_domains": [
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

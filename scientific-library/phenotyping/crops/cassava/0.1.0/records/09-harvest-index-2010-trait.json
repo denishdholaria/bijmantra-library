@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000009",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "harvest-index-2010-trait",
+  "label": "Harvest index (cassava, key descriptors)",
+  "definition": "Harvest index calculated as fresh storage root weight (component 5) divided by total plant weight (components 4+5) as printed in the key descriptors.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Cassava)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava, Evaluation section (harvest index formula)",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "whole plant/storage root"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

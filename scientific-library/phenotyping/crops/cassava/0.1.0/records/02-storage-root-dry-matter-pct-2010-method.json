@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000002",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "storage-root-dry-matter-pct-2010-method",
+  "label": "Storage root dry matter percentage (cassava, key descriptors) — method",
+  "definition": "Determine storage-root dry matter percentage by the study's stated dry-weight method (key descriptor list).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Cassava)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cassava, Evaluation section (storage root dry matter %), booklet p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "Measure storage root dry matter % by declared dry-weight protocol.",
+    "sampling_unit": "storage roots",
+    "assumptions": [
+      "Source lists the descriptor without sampling detail in read pages -- method must be declared per study and recorded."
+    ]
+  }
+}
