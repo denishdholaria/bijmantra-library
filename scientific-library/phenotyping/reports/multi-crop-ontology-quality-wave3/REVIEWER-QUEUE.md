@@ -5,7 +5,7 @@ Counts: {'scientifically_disputed': 25, 'evidence_complete': 9, 'ready_for_revie
 ## Ready for reviewer (packet complete, decision pending)
 - `groundnut-co337__late-leaf-spot-modified-1995-trait__CO_337:0000242` (related_concept)
 - `pigeonpea-co341__flowering-pattern-1993-trait__CO_341:0000000` (related_concept)
-- `rice-co320__bacterial-blight__CO_320:0000173` (related_concept)
+- `rice-co320__bacterial-blight__CO_320:0000173` (candidate_equivalent_pending_review)
 - `rice-co320__drought-recovery__CO_320:0000058` (candidate_equivalent_pending_review)
 - `rice-co320__grain-width__CO_320:0000005` (candidate_equivalent_pending_review)
 - `sorghum-co324__grain-number-per-panicle-five__CO_324:0000009` (related_concept)

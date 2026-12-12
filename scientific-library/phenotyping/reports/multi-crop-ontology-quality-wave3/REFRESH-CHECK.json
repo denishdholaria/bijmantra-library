@@ -1,0 +1,28 @@
+{
+  "checked_packages": 38,
+  "problems": [],
+  "offline_ok": true,
+  "online_observed": {
+    "wheat-co321": {
+      "repo": "Planteome/CO_321-wheat-traits",
+      "head_commit": "25dc50e116f52289c1a442b72e5d1900f3cabd19",
+      "head_date": "2025-01-20T21:42:13Z"
+    },
+    "pearl-millet-co327": {
+      "repo": "Planteome/CO_327-pearl-millet-traits",
+      "head_commit": "eed9cc5cda97003a562c9313487a6d4b0935b811",
+      "head_date": "2024-06-04T13:11:21Z"
+    },
+    "groundnut-co337": {
+      "repo": "Planteome/CO_337-groundnut-traits",
+      "head_commit": "817aa2c909bfd28f042828633e7baacb5bccd9f5",
+      "head_date": "2024-05-08T07:35:44Z"
+    },
+    "sainfoin-co369": {
+      "repo": "Planteome/CO_369-sainfoin-traits",
+      "head_commit": "57693f675954518d17c2cfa8545313885882e4f8",
+      "head_date": "2025-05-29T18:45:57Z"
+    }
+  },
+  "note": "offline checks are deterministic; online HEAD observation is advisory drift evidence only"
+}
