@@ -1,0 +1,21 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "records/01-tuber-outline-shape-2010-trait.json": "6544e886773c68e01b9adab7685af8fc5d4c7fc42bc80f91c0cfc48c8d19a04c",
+    "records/02-tuber-outline-shape-2010-method.json": "fe04cc9f34237f48e474d0a20e7b6faa4215a8e14bb2c8ff99819469b033d922",
+    "records/03-tuber-outline-shape-2010-scale.json": "0b14131c2ce3503da9b2240e5806ae7d37fb7bd8ad5aa47b7d61af3632dfdaf7",
+    "records/04-tuber-outline-shape-2010-variable.json": "e5a3f4b367fc2c3683ddaf9e9280317ea113749efcc6098cb637b5c8622e8f8d",
+    "records/05-depth-of-tuber-eyes-2010-trait.json": "647c7822c2421efc117caad9c3fa46b0e8701eea72418300b9512fa45ad5d1d4",
+    "records/06-depth-of-tuber-eyes-2010-method.json": "df01fcb6142fb23fca88548d87c028bf7152abdff36976876c6344e14bb11a49",
+    "records/07-depth-of-tuber-eyes-2010-scale.json": "12669fae1fd63f58e564f27bdde3daeec63079081b22d9942f61a33e62d32714",
+    "records/08-depth-of-tuber-eyes-2010-variable.json": "444994a322390bcbb84c8f0eb11feab4971bb659603271b6bee70846bd3ecc4b",
+    "records/09-predominant-tuber-flesh-colour-2010-trait.json": "3423f57779326b5e0230f8a1b145a1d5db97d7ad3d0844449b2702484c689954",
+    "records/10-predominant-tuber-flesh-colour-2010-method.json": "a9564ecd03c44a7f03de5ec72a5b1527b6a2a91c444e7b7f75fca1955ee40f9a",
+    "records/11-predominant-tuber-flesh-colour-2010-scale.json": "60fdf3dde1e45c15a60206f5fb9361a8187ada3397f2c7caf2249fffc66e0488",
+    "records/12-predominant-tuber-flesh-colour-2010-variable.json": "d037f42118aabfc9672922e0d7706df2116d69726371f02ec7705de136e81842",
+    "records/13-stem-pigmentation-2010-trait.json": "d79808e62259dd148350fdbc0eebd9850046b65547147ffce81996f2eed57140",
+    "records/14-stem-pigmentation-2010-method.json": "ea1b3395c52ddca3a80a4c11b5eacf6be243bb8b9ffd543bcdb8b8c185bcb65d",
+    "records/15-stem-pigmentation-2010-scale.json": "96bdd4dadbe1b80cebeb1dadd5f2f5acdc084115b3910bd30a70b51f8f020a2b",
+    "records/16-stem-pigmentation-2010-variable.json": "4045bd727d36ed942bbb824639e2e9c84822727f405ae134571199ee9d726846"
+  }
+}

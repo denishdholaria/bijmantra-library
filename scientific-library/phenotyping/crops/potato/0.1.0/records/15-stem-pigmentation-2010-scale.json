@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000015",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "stem-pigmentation-2010-scale",
+  "label": "Stem pigmentation (cultivated potato, key descriptors) — scale",
+  "definition": "Stem colour/pigmentation class from green through cream-with-purple to purple tones (descriptor 3.3.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Potato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.3.4, printed p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "stem"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source classes begin 1 green; 2 cream with some red-brown; 3 cream with purple (further classes in source beyond pages read in detail -- see unresolved).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

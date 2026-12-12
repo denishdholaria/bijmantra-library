@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000003",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "tuber-outline-shape-2010-scale",
+  "label": "Tuber outline / shape (cultivated potato, key descriptors) — scale",
+  "definition": "Tuber outline shape from compressed (oblate) through round/ovate/obovate/elliptic/oblong to elongate (descriptor 3.2.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Potato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.8, printed p.3",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source classes 1 compressed; 2 round; 3 ovate; 4 obovate; 5 elliptic; 6 oblong; 7 long-oblong; 8 elongate.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  }
+}

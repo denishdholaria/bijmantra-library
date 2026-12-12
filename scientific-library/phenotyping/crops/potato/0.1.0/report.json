@@ -1,0 +1,24 @@
+{
+  "mission_id": "bm-potato-wave3",
+  "crop": "Potato",
+  "status": "candidate",
+  "sources_checked": 1,
+  "records_candidate": 16,
+  "coverage_domains": [
+    "morphology",
+    "quality"
+  ],
+  "unresolved": [
+    "Stem pigmentation class list continues beyond printed p.4 -- only classes verified in read pages are encoded; remainder recorded unresolved.",
+    "No field replication evidence."
+  ],
+  "licence_blocks": [
+    "Original sources not cleared for redistribution; licence_status=unverified, redistribution_allowed=false. Paraphrases only."
+  ],
+  "method_conflicts": [],
+  "validation": {
+    "schema_passed": true,
+    "semantic_passed": true,
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval."
+  }
+}

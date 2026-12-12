@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "pack_id": "bm-potato-wave3",
+  "version": "0.1.0",
+  "crop": "Potato",
+  "taxon_scientific_name": "Solanum tuberosum L.",
+  "status": "candidate",
+  "generated_at": "2026-12-12",
+  "research_agent": "BijMantra Wave 3 pending-packs (Potato)",
+  "record_files": [
+    "records/01-tuber-outline-shape-2010-trait.json",
+    "records/02-tuber-outline-shape-2010-method.json",
+    "records/03-tuber-outline-shape-2010-scale.json",
+    "records/04-tuber-outline-shape-2010-variable.json",
+    "records/05-depth-of-tuber-eyes-2010-trait.json",
+    "records/06-depth-of-tuber-eyes-2010-method.json",
+    "records/07-depth-of-tuber-eyes-2010-scale.json",
+    "records/08-depth-of-tuber-eyes-2010-variable.json",
+    "records/09-predominant-tuber-flesh-colour-2010-trait.json",
+    "records/10-predominant-tuber-flesh-colour-2010-method.json",
+    "records/11-predominant-tuber-flesh-colour-2010-scale.json",
+    "records/12-predominant-tuber-flesh-colour-2010-variable.json",
+    "records/13-stem-pigmentation-2010-trait.json",
+    "records/14-stem-pigmentation-2010-method.json",
+    "records/15-stem-pigmentation-2010-scale.json",
+    "records/16-stem-pigmentation-2010-variable.json"
+  ],
+  "source_files": [
+    "sources/01-source.json"
+  ],
+  "dependencies": [],
+  "report_file": "report.json"
+}

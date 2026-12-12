@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000004",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-potato-wave3",
+  "local_code": "tuber-outline-shape-2010-variable",
+  "label": "Tuber outline / shape (cultivated potato, key descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Tuber outline / shape (cultivated potato, key descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Potato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.8, printed p.3",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3300001-0000-4000-8000-000000000001",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3300001-0000-4000-8000-000000000002",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3300001-0000-4000-8000-000000000003",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

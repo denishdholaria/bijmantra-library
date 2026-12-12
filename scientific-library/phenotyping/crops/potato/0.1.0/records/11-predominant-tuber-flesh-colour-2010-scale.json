@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000011",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "predominant-tuber-flesh-colour-2010-scale",
+  "label": "Predominant tuber flesh colour (cultivated potato, key descriptors) — scale",
+  "definition": "Predominant flesh colour present in most of the tuber (descriptor 3.2.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Potato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.5, printed p.2",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber flesh"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source classes: 1 white; 2 cream; 3 yellow-cream; 4 yellow; 5 red; 6 violet; 7 purple.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

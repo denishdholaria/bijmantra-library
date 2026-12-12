@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000007",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "depth-of-tuber-eyes-2010-scale",
+  "label": "Depth of tuber eyes (cultivated potato, key descriptors) — scale",
+  "definition": "Depth of tuber eyes grouped shallow, medium, deep or very deep (descriptor 3.2.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "BijMantra Wave 3 pending-packs (Potato)",
+    "accessed_date": "2026-12-12",
+    "evidence_locator": "Key descriptors for cultivated potato, descriptor 3.2.10, printed p.4",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber (eyes)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source groups: 3 shallow; 5 medium; 7 deep; 9 very deep.",
+      "allowed_values": [
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}
