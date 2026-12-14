@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "stem-thickness-upov5-scale",
+  "label": "Stem thickness (red clover, UPOV TG/5 char. 17) — scale",
+  "definition": "Stem thickness in grouped UPOV states: thin to thick (UPOV characteristic 17, QN), longest stem excluding side branches (key (a)).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 17 (QN, MS|A, key (a), stages 39-69), printed p.13; key (a) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "39-69",
+    "anatomy": "stem"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 thin; 2 thin to medium; 3 medium; 4 medium to thick; 5 thick.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

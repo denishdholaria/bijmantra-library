@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000017",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "plant-ploidy-upov5-trait",
+  "label": "Plant ploidy (red clover, UPOV TG/5 char. 1)",
+  "definition": "Plant ploidy: diploid or tetraploid (UPOV characteristic 1, QL), assessed by standard cytological methods (Ad. 1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8 Red Clover (2020-12-17), characteristic 1 (QL, MG|C, (+)) + Ad. 1 (standard cytological methods), printed p.14 (Ad. 1) / Table p.8. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "anatomy": "whole plant (ploidy)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

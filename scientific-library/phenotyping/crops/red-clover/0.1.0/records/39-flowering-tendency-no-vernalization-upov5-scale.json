@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "flowering-tendency-no-vernalization-upov5-scale",
+  "label": "Tendency to flower without vernalization (red clover, UPOV TG/5 char. 8) — scale",
+  "definition": "Tendency to flower without vernalization: very weak to very strong (UPOV characteristic 8, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 8 (QN, VG|B/VS|A, (+)), printed p.10. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "anatomy": "whole plant (flowering tendency)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 very weak; 2 very weak to weak; 3 weak; 4 weak to medium; 5 medium; 6 medium to strong; 7 strong; 8 strong to very strong; 9 very strong.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

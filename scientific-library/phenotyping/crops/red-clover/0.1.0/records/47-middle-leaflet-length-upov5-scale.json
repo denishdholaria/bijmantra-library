@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "middle-leaflet-length-upov5-scale",
+  "label": "Middle leaflet length (red clover, UPOV TG/5 char. 13) — scale",
+  "definition": "Middle leaflet length in grouped UPOV states: very short to very long (UPOV characteristic 13, QN), key (b) leaf basis.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 13 (QN, MS|A, key (b), stages 31-69), printed p.11; key (b) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "31-69",
+    "anatomy": "middle leaflet"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 very short; 2 very short to short; 3 short; 4 short to medium; 5 medium; 6 medium to long; 7 long; 8 long to very long; 9 very long.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

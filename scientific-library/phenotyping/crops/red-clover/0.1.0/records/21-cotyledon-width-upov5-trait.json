@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000021",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "cotyledon-width-upov5-trait",
+  "label": "Cotyledon width (red clover, UPOV TG/5 char. 3)",
+  "definition": "Cotyledon width in grouped UPOV states: narrow to broad (UPOV characteristic 3, QN), observed 12-14 days after sowing in greenhouse with biggest cotyledon measured if unequal (Ad. 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 3 (QN, MS|C, stages 11) + Ad. 3, printed p.8 / Ad. printed p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "11 (12-14 days after sowing, greenhouse)",
+    "anatomy": "cotyledon"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "seedling"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

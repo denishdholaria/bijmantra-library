@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000032",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "leaf-green-intensity-no-vernalization-upov5-variable",
+  "label": "Leaf green intensity without vernalization (red clover, UPOV TG/5 char. 6) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Leaf green intensity without vernalization (red clover, UPOV TG/5 char. 6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 6 (QN, VG|B, stage 29), printed p.9. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "29 (without vernalization)",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3740001-0000-4000-8000-000000000029",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3740001-0000-4000-8000-000000000030",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3740001-0000-4000-8000-000000000031",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

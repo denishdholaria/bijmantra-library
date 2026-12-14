@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000052",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "middle-leaflet-width-upov5-variable",
+  "label": "Middle leaflet width (red clover, UPOV TG/5 char. 14) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Middle leaflet width (red clover, UPOV TG/5 char. 14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 14 (QN, MS|A, key (b), stages 31-69), printed p.12; key (b) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "31-69",
+    "anatomy": "middle leaflet"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3740001-0000-4000-8000-000000000049",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3740001-0000-4000-8000-000000000050",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3740001-0000-4000-8000-000000000051",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

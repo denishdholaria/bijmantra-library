@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "petiole-hair-density-upov5-method",
+  "label": "Petiole hair density (red clover, UPOV TG/5 char. 4) — method",
+  "definition": "Assess petiole hair density at stages 13-19 into UPOV states 1-5 (TG characteristic 4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 4 (QN, VG|C, stages 13-19), printed p.8. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "13-19",
+    "anatomy": "petiole (hairs)"
+  },
+  "details": {
+    "procedure": "At stages 13-19, visually assess petiole hair density (sparse 1 to dense 5).",
+    "sampling_unit": "petioles at stages 13-19 (VG|C)",
+    "assumptions": [
+      "Grouped notes as printed."
+    ]
+  }
+}

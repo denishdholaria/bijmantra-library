@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "middle-leaflet-length-upov5-method",
+  "label": "Middle leaflet length (red clover, UPOV TG/5 char. 13) — method",
+  "definition": "Measure middle-leaflet length (MS) per key (b) at stages 31-69 into grouped states 1-9 (TG characteristic 13).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 13 (QN, MS|A, key (b), stages 31-69), printed p.11; key (b) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "31-69",
+    "anatomy": "middle leaflet"
+  },
+  "details": {
+    "procedure": "On longest stem third leaf from tip (key (b)), measure middle leaflet length at stages 31-69 and assign group (very short 1 to very long 9); record measurement alongside.",
+    "sampling_unit": "middle leaflets, longest stem 3rd leaf from tip (MS|A, key (b))",
+    "assumptions": [
+      "Grouped ordinal — retain measurements per study.",
+      "Parallel to packed cotyledon traits (seedling) — different organ/stage."
+    ]
+  }
+}

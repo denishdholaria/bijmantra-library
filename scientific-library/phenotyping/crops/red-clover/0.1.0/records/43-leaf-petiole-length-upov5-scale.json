@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "leaf-petiole-length-upov5-scale",
+  "label": "Leaf petiole length (red clover, UPOV TG/5 char. 12) — scale",
+  "definition": "Leaf petiole length in grouped UPOV states: very short to very long (UPOV characteristic 12, QN), assessed on longest stem, third leaf back from growing tip (key (b)).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 12 (QN, MS|A, key (b), stages 31-69), printed p.11; key (b) printed p.14 (8.1). PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "stage": "31-69",
+    "anatomy": "leaf petiole"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 very short; 2 short; 3 medium; 4 long; 5 very long.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

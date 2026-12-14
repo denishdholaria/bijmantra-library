@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3740001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-redclover-wave3",
+  "local_code": "plant-natural-height-aftermath-upov5-method",
+  "label": "Plant natural height in aftermath (red clover, UPOV TG/5 char. 19) — method",
+  "definition": "Assess natural height in aftermath regrowth into grouped UPOV states 1-9 (TG characteristic 19).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3740000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/5/8, characteristic 19 (QN, MG|B/VG|B, (+)), printed p.13. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+    "source_release": "TG/5/8 (2020-12-17)"
+  },
+  "scope": {
+    "taxon": "Trifolium pratense L.",
+    "anatomy": "whole plant (aftermath height)"
+  },
+  "details": {
+    "procedure": "In aftermath regrowth after cutting, assign natural-height group (very short 1 to very tall 9); record measurement/cutting basis alongside.",
+    "sampling_unit": "aftermath regrowth plants (MG|B/VG|B)",
+    "assumptions": [
+      "Aftermath (post-cut regrowth) basis is definitional — record cut date/regrowth interval per study; distinct from packed natural height without vernalization (char. 5).",
+      "Grouped ordinal — do not convert to cm without study measurement."
+    ]
+  }
+}
