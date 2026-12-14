@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "primary-branch-number-2004-method",
+  "label": "Number of primary branches (sesame, IPGRI descriptors) — method",
+  "definition": "Count primary branches per plant (descriptor 7.3.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.3.10, printed p.32. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "primary branches"
+  },
+  "details": {
+    "procedure": "Count primary branches on sampled plants per study protocol.",
+    "sampling_unit": "individual plants (count basis per study)",
+    "assumptions": [
+      "Descriptor gives no sampling protocol — plant count/stage must be declared per study; secondary branches (7.3.11) deferred separately."
+    ]
+  }
+}

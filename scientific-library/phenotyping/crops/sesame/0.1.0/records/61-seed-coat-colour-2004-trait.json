@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-coat-colour-2004-trait",
+  "label": "Seed coat colour (sesame, IPGRI descriptors)",
+  "definition": "Seed coat colour(s): white through brown/grey grades to black, or other; multi-colour accessions named separately in descending intensity (descriptor 7.7.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.7.2 (multi-colour descending-intensity rule), printed p.45. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed coat"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

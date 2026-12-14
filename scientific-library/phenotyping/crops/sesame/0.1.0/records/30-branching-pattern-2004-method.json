@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "branching-pattern-2004-method",
+  "label": "Branching pattern by position (sesame, IPGRI descriptors) — method",
+  "definition": "Classify branching pattern into source states 0-3 (descriptor 7.3.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.3.8, printed p.32. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "whole plant (branching)"
+  },
+  "details": {
+    "procedure": "Classify branching pattern as non-branching (0), basal branching (1), top branching (2) or other (3, specify in Remarks).",
+    "sampling_unit": "whole plants (basis per study)",
+    "assumptions": [
+      "Distinct from stem branching arrangement 7.3.7 (opposite/alternate/ternate/mixed) — deferred; do not merge the two branching descriptors."
+    ]
+  }
+}

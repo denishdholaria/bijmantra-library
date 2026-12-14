@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "main-stem-colour-2004-method",
+  "label": "Main stem colour (sesame, IPGRI descriptors) — method",
+  "definition": "Classify main-stem colour on mature plants (lower older stem) into states 1-4 plus 99 (descriptor 7.3.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.3.2, printed p.30. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "mature plants",
+    "anatomy": "main stem"
+  },
+  "details": {
+    "procedure": "On mature plants, determine colour on older lower stem: green (1), yellow (2), purplish green (3), purple (4); other = 99 in Remarks.",
+    "sampling_unit": "mature plants, older lower stem",
+    "assumptions": [
+      "Organ position (older lower stem) and mature stage are source-prescribed — record per study."
+    ]
+  }
+}
