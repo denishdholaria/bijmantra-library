@@ -1,0 +1,148 @@
+{
+  "mission": "PACK-EXPAND-006",
+  "start_commit": "697c2788d380d7d4f15904ed8661a716baf5bc5f",
+  "worktree_note": "Executed in isolated detached worktree at origin/main because the shared session worktree was occupied by the concurrent GSS-012 branch (research/gss-012-regulatory-currentness, PR #66); commits pushed as HEAD:main from the isolated worktree. The GSS branch/worktree was not modified.",
+  "crops": {
+    "sugar-kelp": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "yield-components"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "stipe-length-td",
+          "label": "Stipe length (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000249 SL_M_cm (trait CO_360:0000024 Stipe length; method CO_360:0000197 Stipe length - Measurement; scale CO_360:0000010 cm). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000249 SL_M_cm (identity noted; obsolete 3M/6M variants CO_360:0000027/0000031 excluded)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stipe-diameter-td",
+          "label": "Stipe diameter (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000250 SD_M_mm (trait CO_360:0000223 Stipe diameter; method CO_360:0000205 Stipe diameter - Measurement; scale CO_360:0000184 mm). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000250 SD_M_mm (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stipe-composition-td",
+          "label": "Stipe composition, hollow/solid (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000251 SCO_M_sc (trait CO_360:0000224 Stipe composition; method CO_360:0000206 Stipe composition - Measurement; scale CO_360:0000185 stipe composition). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000251 SCO_M_sc (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "sporophyte-wet-weight-td",
+          "label": "Sporophyte wet weight (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000237 SPW_WM_g (trait CO_360:0000220 Sporophyte weight; method CO_360:0000202 Wet weight of sporophyte - Measurement; scale CO_360:0000002 g). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000237 SPW_WM_g (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "stipe-weight-td",
+          "label": "Stipe weight (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000239 SW_M_g (trait CO_360:0000221 Stipe weight; method CO_360:0000204 Stipe weight - Measurement; scale CO_360:0000002 g). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000239 SW_M_g (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "plot-wet-weight-td",
+          "label": "Plot wet weight (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000274 PTW_WM_kg (trait CO_360:0000272 Plot weight; method CO_360:0000269 Wet weight of plot - Measurement; scale CO_360:0000268 kg). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000274 PTW_WM_kg (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "subplot-wet-weight-td",
+          "label": "Subplot wet weight (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000275 SPTW_WM_g (trait CO_360:0000273 Subplot weight; method CO_360:0000270 Wet weight of subplot - Measurement; scale CO_360:0000002 g). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000275 SPTW_WM_g (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "tissue-percent-dry-weight-td",
+          "label": "Tissue sample percent dry weight (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000258 TSPWD_C_% (trait CO_360:0000229 Percent dry weight of tissue sample; method CO_360:0000213 Percent dry weight of tissue sample - Computation; scale CO_360:0000186 %). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000258 TSPWD_C_% (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "moisture-content-td",
+          "label": "Moisture content (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000296 MC_M_% (trait CO_360:0000295 Moisture content; method CO_360:0000294 Moisture content - Measurement; scale CO_360:0000186 %). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000296 MC_M_% (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "growth-rate-td",
+          "label": "Growth rate (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000035 GR_Comp_cmd (trait CO_360:0000032 Growth rate; method CO_360:0000033 Growth rate - Computation; scale CO_360:0000034 cm/day). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000035 GR_Comp_cmd (identity noted)",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "maturity-percent-td",
+          "label": "Maturity percent at harvest (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000235 M_E_0to1 (trait CO_360:0000036 Maturity; method CO_360:0000198 Maturity - Estimation; scale CO_360:0000186 %). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000235 M_E_0to1 (identity noted; obsolete CO_360:0000039 excluded)",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "sori-presence-td",
+          "label": "Presence of sori (sugar kelp, CO_360 TD)",
+          "locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000253 SOP_M_pa (trait CO_360:0000226 Presence of sori; method CO_360:0000208 Presence of sori - Measurement; scale CO_360:0000038 0-1 Absence/Presence). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+          "source_id": "c3600000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_360:0000253 SOP_M_pa (identity noted)",
+          "domains": [
+            "morphology",
+            "reproductive"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Obsolete TD variables excluded by design (pack unresolved + roadmap 'current-method variants only'): FW_6M_g_OBSOLETE, DMC_6M_g_OBSOLETE, BL_3M/6M_OBSOLETE, BW_3M/6M_OBSOLETE, SL_3M/6M_OBSOLETE, M_E_0to1_OBSOLETE (nominal maturity), MGC_M_mg_OBSOLETE (duplicate Mg). Deferred current variants (one-per-concept discipline, never pooled): blade width at 10 cm (CO_360:0000242; packed trait uses widest-point CO_360:0000245), subplot blade count (CO_360:0000293; packed trait uses plot count CO_360:0000292), sporophyte dry weight (0000238), tissue wet/towel-dried/dry weights as standalone variables (0000255-0000257; inputs to packed percent-dry-weight computation), subplot dry + combined subplot weights (0000276/0000285/0000286), dry plot weight (0000291), sampled subplot count (0000287), plot length (0000279), sori area (0000254), fouling presence/area (0000259/0000260), bryozoan/herbivore/white-patch presence (0000261-0000263), bullations presence without area (0000252, deferred with sori area set). Chemistry/mineral TD block deferred en bloc (carbohydrate/fiber, protein, lipid, ash %; CHN C/H/N mg; ~25 mineral contents Li..I mg at Harvest) — lab-assay traits for a future chemistry wave with assay-protocol review, not encoded here. Fresh weight (FW) and dry matter content (DMC) exist only as obsolete 6-month variables in this TD — no current-method variable encoded; plot/subplot wet+dry weights packed here cover yield mass instead."
+    }
+  }
+}
