@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "bunches-per-palm-per-year-2009-method",
+  "label": "Number of bunches per palm per year (coconut, key descriptors) — method",
+  "definition": "Count bunches per palm per year (descriptor 4.12.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.12.4 (yield section; observation dates 4.12.1-4.12.2), printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "bunch (inflorescence/bunch yield)"
+  },
+  "details": {
+    "procedure": "Count bunches produced per palm over one year (observation window per yield-section dates 4.12.1-4.12.2).",
+    "sampling_unit": "individual palms over one year (yield observation window)",
+    "assumptions": [
+      "Year window basis follows yield-section date descriptors (4.12.1/4.12.2) — declare observation period per study; do not annualise partial windows without labelling.",
+      "Count basis (harvested vs produced bunches) per study — declare."
+    ]
+  }
+}

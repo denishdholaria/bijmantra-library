@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "fruits-harvested-per-palm-per-year-2009-trait",
+  "label": "Number of fruits harvested per palm per year (coconut, key descriptors)",
+  "definition": "Number of fruits harvested per palm per year (descriptor 4.12.5, yield section).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.12.5 (yield section), printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "fruit (harvested yield)"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

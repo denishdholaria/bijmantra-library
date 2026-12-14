@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "nut-shape-2009-scale",
+  "label": "Nut appearance and shape (coconut, key descriptors) — scale",
+  "definition": "Nut (fruit without husk) appearance/shape: pointed, ovoid, almost round or oblate (descriptor 4.9.15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.9.15, printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "nut (huskless fruit)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 pointed; 2 ovoid; 3 almost round; 4 oblate.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

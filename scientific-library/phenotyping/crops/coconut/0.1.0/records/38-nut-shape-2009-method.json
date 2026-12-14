@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "nut-shape-2009-method",
+  "label": "Nut appearance and shape (coconut, key descriptors) — method",
+  "definition": "Classify husked-nut shape into source states 1-4 (descriptor 4.9.15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.9.15, printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "nut (huskless fruit)"
+  },
+  "details": {
+    "procedure": "On nuts (fruit without husk), classify shape as pointed (1), ovoid (2), almost round (3) or oblate (4).",
+    "sampling_unit": "nuts without husk (dominant type per preamble)",
+    "assumptions": [
+      "Husk-removed basis is source-prescribed — record dehusking per study.",
+      "Distinct from whole-fruit polar shape (4.9.10, packed separately)."
+    ]
+  }
+}

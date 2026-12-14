@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "pollination-behaviour-2009-method",
+  "label": "Pollination behaviour (coconut, key descriptors) — method",
+  "definition": "Classify pollination behaviour into source states 1-3 (descriptor 1.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 1.14 (inflorescence traits section), printed p.2. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "inflorescence (pollination)"
+  },
+  "details": {
+    "procedure": "Classify pollination behaviour as predominantly self-pollinated (1), intermediate (2) or predominantly out-crossing (3) per source definitions.",
+    "sampling_unit": "palms/variety (dominant type per 30-palm preamble for qualitative descriptors)",
+    "assumptions": [
+      "Variety-level behaviour class as printed (dwarf/tall parentheticals are source glosses, not recording rules) — record basis per study.",
+      "Distinct from inflorescence counts (female flowers/spikelets, deferred)."
+    ]
+  }
+}

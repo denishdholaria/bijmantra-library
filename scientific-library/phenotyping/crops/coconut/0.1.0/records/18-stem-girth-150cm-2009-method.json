@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "stem-girth-150cm-2009-method",
+  "label": "Stem girth at 1.5 m (coconut, key descriptors) — method",
+  "definition": "Measure stem girth (cm) at 1.5 m height at 6 and 10 years after planting (descriptor 4.5.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key access and utilization descriptors for coconut (2010; IPGRI 1995 numbering), descriptor 4.5.2 with stem-morphology preamble (6/10 years) and 30-palm sampling preamble, printed p.1. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "stage": "6 and 10 years after planting",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "At 1.5 m height, measure stem girth in cm at six and ten years after planting and average over the sampled palms.",
+    "sampling_unit": "30 normal palms (key-booklet preamble; quantitative values averaged), ages 6 and 10 years",
+    "assumptions": [
+      "Age-conditioned measurement (6/10 years) is source-prescribed — palm age MUST be recorded (pack unresolved retained).",
+      "Distinct position from packed girth at 20 cm (4.5.1) — record height basis per study."
+    ]
+  }
+}

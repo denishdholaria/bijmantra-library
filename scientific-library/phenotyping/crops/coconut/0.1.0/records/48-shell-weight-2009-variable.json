@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "shell-weight-2009-variable",
+  "label": "Shell weight (coconut, key descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Shell weight (coconut, key descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.10.4, printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "stage": "FCA fruits",
+    "anatomy": "nut shell"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3260001-0000-4000-8000-000000000045",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3260001-0000-4000-8000-000000000046",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3260001-0000-4000-8000-000000000047",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

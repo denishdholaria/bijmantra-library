@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "husk-weight-2009-method",
+  "label": "Husk weight (coconut, key descriptors) — method",
+  "definition": "Weigh husk per fruit in g under fruit component analysis (descriptor 4.10.Xa; 30-palm preamble averaging).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.10.Xa (fruit component analysis), printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "stage": "FCA fruits",
+    "anatomy": "fruit husk"
+  },
+  "details": {
+    "procedure": "Under FCA, weigh husk in g per fruit and average over sampled palms/fruits per preamble.",
+    "sampling_unit": "fruits under FCA (30-palm preamble; quantitative averaged)",
+    "assumptions": [
+      "FCA component definitions are distinct measurands (pack unresolved retained): husk vs whole fruit (packed) vs nut (packed) — do not pool.",
+      "Fruits per palm in FCA sample per study must be declared."
+    ]
+  }
+}

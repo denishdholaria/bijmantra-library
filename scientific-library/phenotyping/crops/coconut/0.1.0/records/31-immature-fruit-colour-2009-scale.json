@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "immature-fruit-colour-2009-scale",
+  "label": "Immature fruit colour (coconut, key descriptors) — scale",
+  "definition": "Colour of immature fruit: yellow through red/green intermediates to red-yellow-green (brown) (descriptor 4.9.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.9.3 (fruit section), printed p.2. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "stage": "immature fruit",
+    "anatomy": "fruit (immature colour)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 yellow; 2 yellow-red (pale orange); 3 red-yellow (orange); 4 red; 5 red-green (copper); 6 green-red (bronze); 7 green; 8 green-yellow (pale-green); 9 yellow-green (greenish yellow); 10 red-yellow-green (brown).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  }
+}

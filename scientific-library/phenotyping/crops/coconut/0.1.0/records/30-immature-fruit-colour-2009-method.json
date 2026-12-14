@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "immature-fruit-colour-2009-method",
+  "label": "Immature fruit colour (coconut, key descriptors) — method",
+  "definition": "Classify immature fruit colour into source states 1-10 (descriptor 4.9.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.9.3 (fruit section), printed p.2. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "stage": "immature fruit",
+    "anatomy": "fruit (immature colour)"
+  },
+  "details": {
+    "procedure": "Classify immature fruit colour (yellow 1 to red-yellow-green/brown 10) per source states, recording dominant type over sampled palms/fruits.",
+    "sampling_unit": "immature fruits (dominant type per preamble)",
+    "assumptions": [
+      "Immaturity stage basis not further specified in key booklet — declare fruit stage/size per study.",
+      "Distinct from mature nut/fruit shape traits."
+    ]
+  }
+}

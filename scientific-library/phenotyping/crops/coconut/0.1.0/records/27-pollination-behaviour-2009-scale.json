@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "pollination-behaviour-2009-scale",
+  "label": "Pollination behaviour (coconut, key descriptors) — scale",
+  "definition": "Pollination behaviour: predominantly self-pollinated (generally dwarf), intermediate, or predominantly out-crossing (generally tall) (descriptor 1.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 1.14 (inflorescence traits section), printed p.2. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "inflorescence (pollination)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 predominantly self-pollinated (generally dwarf varieties); 2 intermediate; 3 predominantly out-crossing (generally tall varieties).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

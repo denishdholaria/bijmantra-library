@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3260001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-coconut-wave3",
+  "local_code": "fruits-harvested-per-palm-per-year-2009-method",
+  "label": "Number of fruits harvested per palm per year (coconut, key descriptors) — method",
+  "definition": "Count fruits harvested per palm per year (descriptor 4.12.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for coconut, descriptor 4.12.5 (yield section), printed p.3. File sha256 066333c7cc7653b8f381396b369fda5bf3585b0a618d93868cf369a17211be11.",
+    "source_release": "Key descriptors booklet (coconut)"
+  },
+  "scope": {
+    "taxon": "Cocos nucifera L.",
+    "anatomy": "fruit (harvested yield)"
+  },
+  "details": {
+    "procedure": "Count fruits harvested per palm over one year (declared observation window).",
+    "sampling_unit": "individual palms over one year (yield observation window)",
+    "assumptions": [
+      "Harvested (not produced) fruits as printed — declare harvest completeness/window per study.",
+      "Distinct from bunches/year (packed separately) — fruit count vs bunch count must not be pooled."
+    ]
+  }
+}
