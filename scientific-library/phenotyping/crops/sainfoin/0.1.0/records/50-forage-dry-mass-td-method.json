@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "forage-dry-mass-td-method",
+  "label": "Forage dry mass (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Harvest forage (hand or harvester) and record dry mass after drying to constant weight (CO_369:0000011, method CO_369:0002014).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000011 FoDM_FoMmsr_kg (trait CO_369:0001010; method CO_369:0002014; scale kg). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "forage (dry mass)"
+  },
+  "details": {
+    "procedure": "Harvest forage material, dry to constant weight and weigh in kg.",
+    "sampling_unit": "harvested forage material (harvest/drying basis per TD protocol)",
+    "assumptions": [
+      "Dry mass total here — distinct from packed forage dry-matter PERCENT computation (ratio variable) and from subsample masses (TD dependent variables); retain fresh/dry masses (pack unresolved).",
+      "Area/plot denominator per study must be declared (TD scale is kg as printed)."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "leaflet-width-td-method",
+  "label": "Leaflet width, ruler (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Measure average leaflet width with ruler/tape on 5 leaflets per compound leaf (2 each side + terminal) at widest point (CO_369:0000027).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000027 LfW_LfWmsr_mm (trait CO_369:0001025; method CO_369:0002025; scale mm). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "procedure": "Select compound leaf per protocol; measure width (orthogonal to main axis, widest point) of 5 leaflets with ruler and average in mm.",
+    "sampling_unit": "5 leaflets per compound leaf (2+2+terminal), ruler",
+    "assumptions": [
+      "Ruler-measured variant only — image-prediction variant CO_369:0000028 deferred; do not pool.",
+      "Matches packed leaflet-length sampling structure (same 5-leaflet rule in TD) — record compound-leaf selection per study."
+    ]
+  }
+}

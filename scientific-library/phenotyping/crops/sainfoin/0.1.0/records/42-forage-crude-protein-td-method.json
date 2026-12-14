@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "forage-crude-protein-td-method",
+  "label": "Forage crude protein content (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Determine crude protein by macro-Kjeldahl method (CO_369:0000010, method CO_369:0002004).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000010 FoCPC_CPCmsr_g/kg (trait CO_369:0001009; method CO_369:0002004; scale g/kg). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "forage"
+  },
+  "details": {
+    "procedure": "Determine forage crude protein (g/kg) by the TD macro-Kjeldahl protocol (external protocol document referenced in TD).",
+    "sampling_unit": "forage samples (assay basis per TD protocol)",
+    "assumptions": [
+      "Unit is g/kg as TD scale — do not convert to % without labelling conversion.",
+      " external protocol URL in TD row is part of TD method reference — record protocol version per study."
+    ]
+  }
+}

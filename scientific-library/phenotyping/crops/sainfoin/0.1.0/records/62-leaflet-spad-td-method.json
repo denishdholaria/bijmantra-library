@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "leaflet-spad-td-method",
+  "label": "Leaflet SPAD index (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Take SPAD readings on 5 leaflets of a compound leaf with SPAD meter and average (CO_369:0000025, method CO_369:0002024).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000025 LfSPAD_CLSPADmsr_idx (trait CO_369:0001023 Leaflet SPAD; method CO_369:0002024; scale index). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "procedure": "Select compound leaf per protocol, take SPAD readings on 5 leaflets with SPAD meter, record average index.",
+    "sampling_unit": "5 leaflets per compound leaf (SPAD meter)",
+    "assumptions": [
+      "Index units (TD scale 'index') — not extracted chlorophyll concentration; record meter per study.",
+      "5-leaflet sampling follows TD protocol text."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "compound-leaf-area-td-method",
+  "label": "Compound leaf area (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Calculate projected leaf area from seed/leaf image contours (CO_369:0000106, method CO_369:0002042 Object projected area measurement).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000106 CLA_PAmsr_mm2 (trait CO_369:0001086; method CO_369:0002042; scale mm2). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "compound leaf"
+  },
+  "details": {
+    "procedure": "Image a compound leaf, segment object contour and export projected area in mm2 per TD image protocol.",
+    "sampling_unit": "single compound leaves / sampled leaves mean (image basis)",
+    "assumptions": [
+      "Image-analysis protocol (contour area) is TD-prescribed — record imaging system per study; ruler-based area estimates would be a different method.",
+      "Projected area — not SLA (packed v1? SLA is woody trait; sainfoin compound leaf SLA CO_369:0000109 deferred)."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "forage-adf-td-method",
+  "label": "Forage ADF content (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Measure ADF with acid detergent solution per TD protocol/formula (CO_369:0000007, method CO_369:0002001).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000007 FoADFC_ADFmsr_g/kg (trait CO_369:0001006; method CO_369:0002001 + Formula; scale g/kg). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "forage"
+  },
+  "details": {
+    "procedure": "Determine ADF (g/kg) by acid detergent fiber method per TD protocol; record crucible/sample masses per TD formula where used.",
+    "sampling_unit": "forage samples (assay basis per TD protocol)",
+    "assumptions": [
+      "Unit g/kg as TD scale — do not pool with % ADF variables without conversion labelling.",
+      "TD formula in row (crucible masses/sample) — record calculation basis per study."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "compound-leaf-length-td-scale",
+  "label": "Compound leaf length (sainfoin, CO_369 TD v1.2) — scale",
+  "definition": "Total compound-leaf length in mm from petiole base to terminal leaflet tip on a laid-out mature fully-expanded leaf (CO_369:0000002).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000002 CLL_CLLmsr_mm (trait CO_369:0001002; method CO_369:0002003; scale mm). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "compound leaf"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Compound leaf length in mm (minimum 0), base of petiole to terminal tip.",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000037",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "raceme-length-td-trait",
+  "label": "Raceme length (sainfoin, CO_369 TD v1.2)",
+  "definition": "Raceme length in cm from proximal flower/flower-scar to distal end when laid out (CO_369:0000061).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000061 RaL_RaLmsr_cm (trait CO_369:0001054; method CO_369:0002053; scale cm). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "raceme"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "reproductive"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

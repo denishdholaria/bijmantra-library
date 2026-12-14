@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "compound-leaf-area-td-scale",
+  "label": "Compound leaf area (sainfoin, CO_369 TD v1.2) — scale",
+  "definition": "Total projected area of a single compound leaf (or mean of sampled leaves) in mm2 by image contour analysis (CO_369:0000106).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000106 CLA_PAmsr_mm2 (trait CO_369:0001086; method CO_369:0002042; scale mm2). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "compound leaf"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Compound leaf projected area in mm2 (minimum 0), image contour basis.",
+      "minimum": 0
+    },
+    "unit": "mm2"
+  }
+}

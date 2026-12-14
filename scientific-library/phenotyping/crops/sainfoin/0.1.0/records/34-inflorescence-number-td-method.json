@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3690001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sainfoin-wave3",
+  "local_code": "inflorescence-number-td-method",
+  "label": "Inflorescence number (sainfoin, CO_369 TD v1.2) — method",
+  "definition": "Collect inflorescences per sampling protocol and count total as integer (CO_369:0000020, method CO_369:0002018).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3690000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000020 InfN_InfNcnt_n (trait CO_369:0001019; method CO_369:0002018; scale n). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+    "source_release": "v1.2 (2025-05-29)"
+  },
+  "scope": {
+    "taxon": "Onobrychis viciifolia Scop.",
+    "anatomy": "inflorescence"
+  },
+  "details": {
+    "procedure": "Collect/sample inflorescences per protocol and record total count (integer).",
+    "sampling_unit": "inflorescences (count basis per TD protocol)",
+    "assumptions": [
+      "Denominator (per plant/plot/area) must be declared per study — TD variable is a total count; do not silently convert to density.",
+      "Growth stage F2 in TD row — record stage per study."
+    ]
+  }
+}
