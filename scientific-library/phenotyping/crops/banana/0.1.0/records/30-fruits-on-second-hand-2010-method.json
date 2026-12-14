@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "fruits-on-second-hand-2010-method",
+  "label": "Number of fruits on second hand, grouped (banana, key descriptors) — method",
+  "definition": "Count fruits on the second hand and assign the grouped source class (descriptor 6.7.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for banana (2010), descriptor 6.7.2, printed p.2. PDF sha256 5b68698213a27ea724afdef292835b452251d57013a99545e7f41dd559719a10.",
+    "source_release": "2010 key descriptors (1996-based)"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "bunch (second hand)"
+  },
+  "details": {
+    "procedure": "Count fruits on the second hand and assign grouped state (1 <=12; 2 13-16; 3 >=17); record raw count alongside where taken.",
+    "sampling_unit": "second hand of bunch (basis per study)",
+    "assumptions": [
+      "Grouped classes encoded as given — raw count is a different variable (cf. CO mid-hand count, different hand).",
+      "Second-hand identification per source descriptor — record counting rule per study."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "bunch-shape-2010-method",
+  "label": "Bunch shape (banana, key descriptors) — method",
+  "definition": "Classify bunch shape into source states 1-6 (descriptor 6.4.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for banana (2010), descriptor 6.4.7, printed p.2. PDF sha256 5b68698213a27ea724afdef292835b452251d57013a99545e7f41dd559719a10.",
+    "source_release": "2010 key descriptors (1996-based)"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "bunch"
+  },
+  "details": {
+    "procedure": "Classify bunch shape (cylindrical length >= twice diameter 1; truncated cone 2; asymmetric nearly straight axis 3; curved axis 4; spiral 5; cylindrical length < twice diameter 6) as printed.",
+    "sampling_unit": "bunches (sample count per study)",
+    "assumptions": [
+      "Length/diameter ratio threshold (twice diameter) is source-prescribed for cylindrical states — record measured ratio basis per study where taken."
+    ]
+  }
+}

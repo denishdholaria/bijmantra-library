@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-banana-wave3",
+  "local_code": "bunch-shape-2010-scale",
+  "label": "Bunch shape (banana, key descriptors) — scale",
+  "definition": "Bunch shape: cylindrical forms, truncated cone, asymmetric/curved-axis or spiral variants.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for banana (2010), descriptor 6.4.7, printed p.2. PDF sha256 5b68698213a27ea724afdef292835b452251d57013a99545e7f41dd559719a10.",
+    "source_release": "2010 key descriptors (1996-based)"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "bunch"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 cylindrical with bunch length >= twice its diameter; 2 truncated cone shape; 3 asymmetric - bunch axis nearly straight; 4 with a curve in the bunch axis; 5 spiral; 6 cylindrical with bunch length < twice its diameter.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  }
+}

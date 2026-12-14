@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "peduncle-hairiness-2010-method",
+  "label": "Peduncle hairiness (banana, key descriptors) — method",
+  "definition": "Classify peduncle hairiness into source states 1-4 (descriptor 6.4.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key access and utilization descriptors for banana (2010, based on IPGRI/CIRAD/INIBAP 1996), descriptor 6.4.5, printed p.1. PDF sha256 5b68698213a27ea724afdef292835b452251d57013a99545e7f41dd559719a10.",
+    "source_release": "2010 key descriptors (1996-based)"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "peduncle"
+  },
+  "details": {
+    "procedure": "Classify peduncle hairiness as hairless (1), slightly hairy (2), very hairy short hairs like velvet touch (3), or very hairy long hairs >2 mm (4).",
+    "sampling_unit": "peduncles (sample count per study)",
+    "assumptions": [
+      "Hair-length threshold >2 mm is source-prescribed for state 4 — record basis per study.",
+      "Genus Musa spp. scope retained (banana/plantain as in source)."
+    ]
+  }
+}

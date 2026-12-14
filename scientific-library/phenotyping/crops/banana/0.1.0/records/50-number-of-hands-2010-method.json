@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "number-of-hands-2010-method",
+  "label": "Number of hands (banana, key descriptors) — method",
+  "definition": "Count hands per bunch (descriptor 7.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for banana (2010), descriptor 7.10, printed p.3. PDF sha256 5b68698213a27ea724afdef292835b452251d57013a99545e7f41dd559719a10.",
+    "source_release": "2010 key descriptors (1996-based)"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "bunch (hands)"
+  },
+  "details": {
+    "procedure": "Count the number of hands on the bunch and record the count.",
+    "sampling_unit": "individual bunches (basis per study)",
+    "assumptions": [
+      "Source gives descriptor name/number only (no sampling/unit detail in key booklet) — bunch basis (primary/mattoon crop, plant count) must be declared per study.",
+      "Raw count here — distinct from packed bunch weight and from grouped fruits-on-second-hand (packed here separately)."
+    ]
+  }
+}
