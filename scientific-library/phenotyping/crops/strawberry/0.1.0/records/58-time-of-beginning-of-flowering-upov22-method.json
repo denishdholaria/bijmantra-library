@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "time-of-beginning-of-flowering-upov22-method",
+  "label": "Time of beginning of flowering (strawberry, UPOV TG/22 char. 42) — method",
+  "definition": "Assess time of beginning of flowering into grouped UPOV states 1-9 (TG characteristic 42, MG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/22/11, characteristic 42 (QN, MG, (+)), printed p.18; Ad. 42 in Explanations ch. 8.2. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "anatomy": "whole plant (flowering)"
+  },
+  "details": {
+    "procedure": "Record beginning-of-flowering timing state (very early 1 to very late 9) per TG examination; record actual dates alongside where taken.",
+    "sampling_unit": "whole plants/plot (MG timing basis per TG)",
+    "assumptions": [
+      "Grouped ordinal notes — do not convert to days/dates without study records.",
+      "See Ad. 42 explanation in TG ch. 8.2 for criterion as printed."
+    ]
+  }
+}

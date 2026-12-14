@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "leaf-upper-colour-upov22-method",
+  "label": "Leaf colour of upper side (strawberry, UPOV TG/22 char. 8) — method",
+  "definition": "Classify upper-side leaf colour on fully developed leaves (key (a)) into UPOV states 1-5 (TG characteristic 8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/22/11, characteristic 8 (PQ, VG, key (a)), printed p.10; key (a) in Explanations 8.1. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "shortly before fruit ripening (fully developed leaves)",
+    "anatomy": "leaf (upper side)"
+  },
+  "details": {
+    "procedure": "On fully developed leaves (key (a)), classify upper-side colour (yellow green 1 to blue green 5).",
+    "sampling_unit": "fully developed leaves, upper side (VG)",
+    "assumptions": [
+      "Colour-chart basis per study must be declared.",
+      "Distinct from anthocyanin pigmentation traits (stolon char. 6, stipule char. 18, deferred)."
+    ]
+  }
+}

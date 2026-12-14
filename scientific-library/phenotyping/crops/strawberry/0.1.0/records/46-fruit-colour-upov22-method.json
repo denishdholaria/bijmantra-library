@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-colour-upov22-method",
+  "label": "Fruit colour (strawberry, UPOV TG/22 char. 32) — method",
+  "definition": "Classify fruit colour at picking ripeness (key (d)) into UPOV states 1-10 (TG characteristic 32).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/22/11, characteristic 32 (PQ, VG, key (d)), printed p.16; key (d) in Explanations 8.1. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "picking ripeness",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "procedure": "At picking ripeness (key (d)), classify fruit colour (pinkish white 1 to blackish red 10) as printed.",
+    "sampling_unit": "fruits at picking ripeness (VG, key (d))",
+    "assumptions": [
+      "External/skin colour of fruit as printed — distinct from achene colour (char. 35) and flesh colour (char. 40), packed separately here."
+    ]
+  }
+}

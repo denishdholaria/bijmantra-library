@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-shape-upov22-scale",
+  "label": "Fruit shape (strawberry, UPOV TG/22 char. 28) — scale",
+  "definition": "Fruit shape: reniform, conic, cordate, ovate, oblong, rhombic, oblate, circular or wedged (UPOV characteristic 28, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/22/11, characteristic 28 (PQ, VG, key (d)), printed p.15; key (d) in Explanations 8.1. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "picking ripeness",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "UPOV states: 1 reniform; 2 conic; 3 cordate; 4 ovate; 5 oblong; 6 rhombic; 7 oblate; 8 circular; 9 wedged.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

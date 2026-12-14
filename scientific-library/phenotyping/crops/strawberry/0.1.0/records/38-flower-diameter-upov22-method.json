@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "flower-diameter-upov22-method",
+  "label": "Flower diameter (strawberry, UPOV TG/22 char. 19) — method",
+  "definition": "Assess flower diameter in full flower (key (b), non-terminal flowers) into grouped UPOV states 1-9 (TG characteristic 19).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/22/11, characteristic 19 (QN, MG/VG, key (b)), printed p.12; key (b) in Explanations 8.1. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "full flower",
+    "anatomy": "flower"
+  },
+  "details": {
+    "procedure": "In full flower (key (b)), assign diameter group (very small 1 to very large 9) on non-terminal flowers; record measured diameter alongside where taken.",
+    "sampling_unit": "flowers in full flower, non-terminal (MG/VG, key (b))",
+    "assumptions": [
+      "Grouped ordinal — CO cm-measurement variable (below) is a different variable; do not merge.",
+      "Key (b) flower basis as printed."
+    ]
+  }
+}
