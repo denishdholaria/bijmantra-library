@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000001",
+  "version": 2,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "storage-root-dry-matter-pct-2010-trait",
+  "label": "Storage root dry matter percentage (cassava, key descriptors)",
+  "definition": "Storage root dry matter percentage (cassava): DM% estimated from specific gravity, DM% = 158.3*SG - 142 (Fukuda et al. 2010 Annex II), resolving the generic v1 method with a sourced SG procedure. V1 records retained untouched.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001",
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section (storage root dry matter %), booklet locator as v1; method/formula resolved by Fukuda et al. (2010, IITA) Annex II printed p.12: SG from 3-5 kg air/water weighings in same basket, DM% = 158.3*SG - 142 (ref Kawano et al. 1987 as cited there). PDF sha256 f93780e1b6ec297a2b7821fd5e522170b2c993aeca80d3b962cfba4822bce759 (key descriptors, re-verified MATCH 2026-12-14) and 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (Fukuda pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+    "source_release": "2010 key descriptors (trait) + Fukuda et al. 2010 Annex II (SG method/formula)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "trait_domains": [
+      "quality",
+      "root-crop"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  },
+  "predecessor": {
+    "id": "c3340001-0000-4000-8000-000000000001",
+    "version": 1
+  }
+}

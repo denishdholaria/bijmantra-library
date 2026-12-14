@@ -3,11 +3,12 @@
   "crop": "Cassava",
   "status": "candidate",
   "sources_checked": 1,
-  "records_candidate": 25,
+  "records_candidate": 51,
   "coverage_domains": [
     "quality",
     "yield-components",
-    "root-crop"
+    "root-crop",
+    "morphology"
   ],
   "unresolved": [
     "Harvest-index component (4) resolved in PACK-HARDEN-002 v2 chain (Fukuda et al. 2010 Annex III: fresh aboveground biomass = stems+branches+leaves); v1 records retained, derivation is candidate pending independent review.",
@@ -23,6 +24,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Generated candidate pack; validate.py run on main. Structural pass only \u2014 NOT scientific approval."
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval. PACK-EXPAND-002 (2026-12-14) added 5 candidate trait concepts (leaf retention, plant height at harvest, height to first branching, specific gravity, starch) + DM% v2 SG chain + 2 SG derivations from Fukuda et al. 2010 Annex II/descriptors per Lead-verified plan; remaining Fukuda colour/shape/flowering traits deferred as documented gaps because the Fukuda PDF could not be re-fetched (CGSpace Limited Access 2026-12-14) — v1/Batch-M records unchanged. See reports/pack-expansion-002/."
   }
 }

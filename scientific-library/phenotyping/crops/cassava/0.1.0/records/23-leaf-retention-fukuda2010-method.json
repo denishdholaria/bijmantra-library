@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "leaf-retention-fukuda2010-method",
+  "label": "Leaf retention (cassava, Fukuda et al. 2010 desc. 3 + Annex I) — method",
+  "definition": "Score leaf retention (Fukuda desc. 3 + Annex I) on 8 central plants at 5-6 MAP using the 1-5 grading.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Fukuda et al. (2010, IITA) descriptor 3 + Annex I (5-6 MAP, 8 central plants, 1-5 grading), per Lead-verified PACK-EXPAND-002 plan section 2. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "5-6 months after planting",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "procedure": "At 5-6 months after planting, score leaf retention on 8 central plants using the Fukuda Annex I 1-5 grading.",
+    "sampling_unit": "8 central plants at 5-6 months after planting",
+    "assumptions": [
+      "1-5 grading, timing and 8-plant basis per Lead-verified plan (Fukuda desc. 3 + Annex I). Grade meanings are defined in source Annex I and MUST be verified from source text before use — not paraphrased here (source re-fetch failed 2026-12-14, see locator). No grade meanings are invented in this candidate.",
+      "Distinct from CO percentage-retention and 1to7/1to9 retention variables — do not merge."
+    ]
+  }
+}

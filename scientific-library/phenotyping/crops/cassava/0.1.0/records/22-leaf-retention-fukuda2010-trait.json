@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "leaf-retention-fukuda2010-trait",
+  "label": "Leaf retention (cassava, Fukuda et al. 2010 desc. 3 + Annex I)",
+  "definition": "Leaf retention scored on the Fukuda 1-5 grading at 5-6 months after planting on 8 central plants.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Fukuda et al. (2010, IITA) descriptor 3 + Annex I (5-6 MAP, 8 central plants, 1-5 grading), per Lead-verified PACK-EXPAND-002 plan section 2. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "5-6 months after planting",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

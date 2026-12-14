@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "derivation",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "storage-root-dry-matter-pct-fukuda2010-derivation",
+  "label": "Cassava dry-matter derivation (SG-derived, Fukuda Annex II)",
+  "definition": "DM% = 158.3*SG - 142, where SG is the specific gravity of a 3-5 kg storage-root sample from air/water weighings in the same basket (SG = Wa/(Wa-Ww)), per Fukuda et al. 2010 Annex II (ref Kawano et al. 1987 as cited there). Output is the DM% v2 variable; v1 DM% (generic dry-weight method) is unchanged.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000001",
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section (storage root dry matter %), booklet locator as v1; method/formula resolved by Fukuda et al. (2010, IITA) Annex II printed p.12: SG from 3-5 kg air/water weighings in same basket, DM% = 158.3*SG - 142 (ref Kawano et al. 1987 as cited there). PDF sha256 f93780e1b6ec297a2b7821fd5e522170b2c993aeca80d3b962cfba4822bce759 (key descriptors, re-verified MATCH 2026-12-14) and 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (Fukuda pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+    "source_release": "Fukuda et al. 2010 Annex II (SG method/formula) + 2010 key descriptors (DM% trait)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "output_variable_ref": {
+      "id": "c3340001-0000-4000-8000-000000000004",
+      "version": 2
+    },
+    "expression_language": "bijmantra-arithmetic-v1",
+    "formula": "158.3 * sg - 142",
+    "input_refs": [
+      {
+        "symbol": "sg",
+        "variable_ref": {
+          "id": "c3340001-0000-4000-8000-000000000037",
+          "version": 1
+        }
+      }
+    ],
+    "zero_policy": "not-computable",
+    "missing_policy": "not-computable",
+    "notes": "Positive check: SG 1.10 -> DM 32.13% (158.3*1.10-142 = 32.13). Missing SG input -> not computable, never imputed or zero-filled. The formula is linear in SG (no denominator), so zero_policy records the missing/zero-input handling: SG missing or SG <= 0 -> not computable. SG inputs low enough to yield DM% <= 0 (SG <= 142/158.3 = 0.897) are physically invalid for cassava roots — flag as invalid input, do not report negative percentages. SG fraction orientation (Wa/(Wa-Ww)) verification on printed p.12 pending reviewer (source re-fetch failed 2026-12-14; see specific-gravity method). Aggregation of per-sample DM% (mean of samples vs sample-mass-weighted) is a study-level choice that MUST be recorded."
+  }
+}

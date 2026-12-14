@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000036",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "specific-gravity-fukuda2010-scale",
+  "label": "Storage root specific gravity (cassava, Fukuda et al. 2010 Annex II) — scale",
+  "definition": "Specific gravity of a 3-5 kg storage-root sample from weighings in air (Wa) and in water (Ww) in the same basket: SG = Wa / (Wa - Ww).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Fukuda et al. (2010, IITA) Annex II, printed p.12 (3-5 kg samples weighed in air Wa and in water Ww, same basket; SG then DM%/starch formulas citing Kawano et al. 1987), per Lead-verified PACK-EXPAND-002 plan section 3. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "harvested storage roots",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Specific gravity SG = Wa/(Wa-Ww) from air (Wa) and water (Ww) weighings of a 3-5 kg sample in the same basket (dimensionless ratio, minimum 0).",
+      "minimum": 0
+    },
+    "unit": "ratio"
+  }
+}
