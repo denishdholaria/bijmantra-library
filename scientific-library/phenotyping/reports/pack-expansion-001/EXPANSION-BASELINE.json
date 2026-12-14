@@ -693,6 +693,109 @@
         }
       ],
       "dropped_or_deferred": "Seed colour/pattern subgroups 7.4.2.2 (pure+eye, 12 composite states) and 7.4.2.3 (mixed, 19 states) — deferred candidates (composite state sets need reviewer-verified encoding; pure-colour subgroup 7.4.2.1 encoded). Photoperiodic reaction type (7.1.5), banner length (7.2.3), pod length/width (8.2.1/8.2.2), yield g/m2 (8.2.8), quality %DW (8.3.x) — deferred by cap discipline. Abiotic/biotic susceptibility lists (ch.9-10, 1-9 scale with printed typo duplicating '7') — not encoded this wave; scale text as printed is internally inconsistent for grade 9 in ch.10 and needs primary-text re-inspection before any encoding."
+    },
+    "common-bean": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology",
+        "seed"
+      ],
+      "after_traits": 12,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "seed"
+      ],
+      "added": [
+        {
+          "trait": "use-category-2009",
+          "label": "Use category (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean genetic resources (2009), descriptor 4.1.X, printed p.1. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_335 workbook or snapshot-master-e489b43 index by name/entity search (2026-12-14)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "flower-standard-colour-2009",
+          "label": "Colour of flower standard (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.2.4, printed p.2. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_335:0000554` SC (trait CO_335:0000999 Flower standard color; CIAT scale) and generic CO_335:0000024 — candidates; confirm CIAT state list vs key 1-9+99",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flower-wings-colour-2009",
+          "label": "Colour of flower wings (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.2.5, printed p.2. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_335:0000551` WC (trait CO_335:0001000 Flower wings color; CIAT scale) — candidate; confirm state alignment",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pod-colour-immature-2009",
+          "label": "Pod colour, immature (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.2.6, printed p.2. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_335 workbook/snapshot index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-coat-pattern-2009",
+          "label": "Seed coat pattern (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.3.1, printed p.3. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_335 workbook/snapshot index by name/entity search (2026-12-14)",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-coat-colour-2009",
+          "label": "Seed coat colour (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.3.2, printed p.3. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_335 workbook/snapshot index by name/entity search (2026-12-14)",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-brilliance-2009",
+          "label": "Brilliance of seed (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.3.4, printed p.3. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_335:0000058` SDBR (trait CO_335:0001014 Seed brilliance; CIAT scale) — candidate; confirm state alignment (dull/medium/shiny)",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-shape-2009",
+          "label": "Seed shape (common bean, key descriptors 2009)",
+          "locator": "Key descriptors for bean (2009), descriptor 4.3.5, printed p.3. PDF sha256 b0c9461ad52558bd.",
+          "source_id": "c3350000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_335:0000557` SS (trait CO_335:0001020 Seed shape; CIAT scale) — candidate; confirm middle-of-pod basis and states",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Phaseolin type (6.3.X) — letter types (e.g. T/C/S) assigned by gel typing per Toro et al. 2007 cited in source; key booklet does not enumerate the state set and method is specialised lab electrophoresis: deferred candidate, not encoded with invented states. Drought/bruchid/anthracnose/blight/BCMV reactions listed without scales: gaps."
     }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "flower-standard-colour-2009-scale",
+  "label": "Colour of flower standard (common bean, key descriptors 2009) — scale",
+  "definition": "Colour of the flower standard (banner) in freshly opened flowers.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.2.4, printed p.2. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "freshly opened flowers",
+    "anatomy": "flower (standard)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 white; 2 green; 3 lilac; 4 white with lilac edge; 5 white with red stripes; 6 dark lilac with purple outer edge; 7 dark lilac with purplish spots; 8 carmine red; 9 purple; 99 other.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        99
+      ]
+    }
+  }
+}

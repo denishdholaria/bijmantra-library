@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000040",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "seed-coat-colour-2009-variable",
+  "label": "Seed coat colour (common bean, key descriptors 2009) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Seed coat colour (common bean, key descriptors 2009).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.3.2, printed p.3. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3350001-0000-4000-8000-000000000037",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3350001-0000-4000-8000-000000000038",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3350001-0000-4000-8000-000000000039",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

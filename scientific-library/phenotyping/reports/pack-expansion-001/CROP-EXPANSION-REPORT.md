@@ -83,3 +83,16 @@ Dropped/deferred: 100-seed weight (4.3.3) — definition text blank in key bookl
 - **Pods per plant (bambara groundnut, descriptors 2000)** — `pods-per-plant-2000` · locator: Descriptors for bambara groundnut (2000), evaluation descriptor 8.2.5 (average number of 10 plants), printed p.33. PDF sha256 711190de7ae139de. · domains: yield-components
 
 Dropped/deferred: Seed colour/pattern subgroups 7.4.2.2 (pure+eye, 12 composite states) and 7.4.2.3 (mixed, 19 states) — deferred candidates (composite state sets need reviewer-verified encoding; pure-colour subgroup 7.4.2.1 encoded). Photoperiodic reaction type (7.1.5), banner length (7.2.3), pod length/width (8.2.1/8.2.2), yield g/m2 (8.2.8), quality %DW (8.3.x) — deferred by cap discipline. Abiotic/biotic susceptibility lists (ch.9-10, 1-9 scale with printed typo duplicating '7') — not encoded this wave; scale text as printed is internally inconsistent for grade 9 in ch.10 and needs primary-text re-inspection before any encoding.
+
+## common-bean (+8 traits: 4 → 12)
+
+- **Use category (common bean, key descriptors 2009)** — `use-category-2009` · locator: Key descriptors for bean genetic resources (2009), descriptor 4.1.X, printed p.1. PDF sha256 b0c9461ad52558bd. · domains: quality
+- **Colour of flower standard (common bean, key descriptors 2009)** — `flower-standard-colour-2009` · locator: Key descriptors for bean (2009), descriptor 4.2.4, printed p.2. PDF sha256 b0c9461ad52558bd. · domains: morphology
+- **Colour of flower wings (common bean, key descriptors 2009)** — `flower-wings-colour-2009` · locator: Key descriptors for bean (2009), descriptor 4.2.5, printed p.2. PDF sha256 b0c9461ad52558bd. · domains: morphology
+- **Pod colour, immature (common bean, key descriptors 2009)** — `pod-colour-immature-2009` · locator: Key descriptors for bean (2009), descriptor 4.2.6, printed p.2. PDF sha256 b0c9461ad52558bd. · domains: morphology, quality
+- **Seed coat pattern (common bean, key descriptors 2009)** — `seed-coat-pattern-2009` · locator: Key descriptors for bean (2009), descriptor 4.3.1, printed p.3. PDF sha256 b0c9461ad52558bd. · domains: seed, quality
+- **Seed coat colour (common bean, key descriptors 2009)** — `seed-coat-colour-2009` · locator: Key descriptors for bean (2009), descriptor 4.3.2, printed p.3. PDF sha256 b0c9461ad52558bd. · domains: seed, quality
+- **Brilliance of seed (common bean, key descriptors 2009)** — `seed-brilliance-2009` · locator: Key descriptors for bean (2009), descriptor 4.3.4, printed p.3. PDF sha256 b0c9461ad52558bd. · domains: seed, quality
+- **Seed shape (common bean, key descriptors 2009)** — `seed-shape-2009` · locator: Key descriptors for bean (2009), descriptor 4.3.5, printed p.3. PDF sha256 b0c9461ad52558bd. · domains: seed, quality
+
+Dropped/deferred: Phaseolin type (6.3.X) — letter types (e.g. T/C/S) assigned by gel typing per Toro et al. 2007 cited in source; key booklet does not enumerate the state set and method is specialised lab electrophoresis: deferred candidate, not encoded with invented states. Drought/bruchid/anthracnose/blight/BCMV reactions listed without scales: gaps.

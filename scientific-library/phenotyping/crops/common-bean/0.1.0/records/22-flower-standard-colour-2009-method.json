@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "flower-standard-colour-2009-method",
+  "label": "Colour of flower standard (common bean, key descriptors 2009) — method",
+  "definition": "Classify standard (banner) colour in freshly opened flowers into source states 1-9 (plus 99) (descriptor 4.2.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.2.4, printed p.2. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "freshly opened flowers",
+    "anatomy": "flower (standard)"
+  },
+  "details": {
+    "procedure": "In freshly opened flowers, classify standard (banner) colour (white, green, lilac, white with lilac edge, white with red stripes, dark lilac with purple outer edge, dark lilac with purplish spots, carmine red, purple; other = 99).",
+    "sampling_unit": "freshly opened flowers (count per study)",
+    "assumptions": [
+      "Source warns flower colours change rapidly after opening — observe freshly opened flowers only, record timing."
+    ]
+  }
+}

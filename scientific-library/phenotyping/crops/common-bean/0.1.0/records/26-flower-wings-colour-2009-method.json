@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "flower-wings-colour-2009-method",
+  "label": "Colour of flower wings (common bean, key descriptors 2009) — method",
+  "definition": "Classify wing colour in freshly opened flowers into source states 1-8 (plus 99) (descriptor 4.2.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.2.5, printed p.2. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "freshly opened flowers",
+    "anatomy": "flower (wings)"
+  },
+  "details": {
+    "procedure": "In freshly opened flowers, classify wing colour (white, green, lilac, white with carmine stripes, strongly veined red to dark lilac, plain red to dark lilac, lilac with dark lilac veins, purple; other = 99).",
+    "sampling_unit": "freshly opened flowers (count per study)",
+    "assumptions": [
+      "Observe freshly opened flowers only (source colour-change warning applies)."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "seed-shape-2009-trait",
+  "label": "Seed shape (common bean, key descriptors 2009)",
+  "definition": "Seed shape from seeds taken from the middle of the pod: round, oval, cuboid, kidney shaped or markedly truncate.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.3.5, printed p.3. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

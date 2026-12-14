@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "seed-brilliance-2009-scale",
+  "label": "Brilliance of seed (common bean, key descriptors 2009) — scale",
+  "definition": "Seed brilliance: dull, medium or shiny (states 3, 5, 7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean (2009), descriptor 4.3.4, printed p.3. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 dull; 5 medium; 7 shiny.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

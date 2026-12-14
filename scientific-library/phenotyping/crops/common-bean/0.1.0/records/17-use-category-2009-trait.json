@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000017",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "use-category-2009-trait",
+  "label": "Use category (common bean, key descriptors 2009)",
+  "definition": "Use category of the accession: dry beans, snap beans, green shelled beans, or popping beans.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for bean genetic resources (2009), descriptor 4.1.X, printed p.1. PDF sha256 b0c9461ad52558bd.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "anatomy": "seed/pod (accession use)"
+  },
+  "details": {
+    "trait_domains": [
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
