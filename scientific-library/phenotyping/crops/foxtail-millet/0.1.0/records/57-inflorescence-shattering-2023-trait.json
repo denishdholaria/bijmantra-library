@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0220001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-foxtail-millet-m022",
+  "local_code": "inflorescence-shattering-2023-trait",
+  "label": "Shattering of inflorescence (foxtail millet, key descriptors 2023)",
+  "definition": "Shattering score from percentage of spikelets remaining on racemes at full maturity (five random plants): low/medium/high states 3/5/7 as printed (descriptor 25, Evaluation).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0220000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for foxtail millet (2023), Evaluation descriptor 25, printed p.11. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9529bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+    "source_release": "2023"
+  },
+  "scope": {
+    "taxon": "Setaria italica (L.) P. Beauv.",
+    "stage": "full maturity (Evaluation)",
+    "anatomy": "inflorescence (shattering/retention)"
+  },
+  "details": {
+    "trait_domains": [
+      "harvestability"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

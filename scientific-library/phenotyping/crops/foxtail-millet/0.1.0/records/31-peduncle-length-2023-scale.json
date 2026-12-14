@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0220001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-foxtail-millet-m022",
+  "local_code": "peduncle-length-2023-scale",
+  "label": "Peduncle length (foxtail millet, key descriptors 2023) — scale",
+  "definition": "Peduncle length in cm from topmost node of main tiller to base of inflorescence on five randomly selected plants at maturity (descriptor 12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0220000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for foxtail millet (2023), descriptor 12, printed p.8. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9529bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+    "source_release": "2023"
+  },
+  "scope": {
+    "taxon": "Setaria italica (L.) P. Beauv.",
+    "stage": "maturity",
+    "anatomy": "peduncle"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Peduncle length in cm, topmost node to inflorescence base (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}
