@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "chlorophyll-cci-td-trait",
+  "label": "Chlorophyll content CCI (brachiaria, CO_345 TD v1.0)",
+  "definition": "Leaf chlorophyll content (chlorophyll a+b in green tissue) by handheld chlorophyll meter in CCI units (CO_345:0000188).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000188 LChl_M_CCI (trait CO_345:0000014 Chlorophyll content incl. a+b; method CO_345:0000078 Handheld Chlorophyll meter; scale CCI). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+    "source_release": "v1.0 TD (tag commit 175a6ec8)"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "leaf (green tissue)"
+  },
+  "details": {
+    "trait_domains": [
+      "physiology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

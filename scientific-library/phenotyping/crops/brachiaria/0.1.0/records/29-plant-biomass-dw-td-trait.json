@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000029",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "plant-biomass-dw-td-trait",
+  "label": "Plant biomass dry weight (brachiaria, CO_345 TD v1.0)",
+  "definition": "Aboveground plant biomass (leaves and stems) dry weight in g/plant (CO_345:0000204).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000204 PBm_DW_gPlnt (trait CO_345:0000032 Plant biomass; method CO_345:0000086; scale g/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+    "source_release": "v1.0 TD (tag commit 175a6ec8)"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "aboveground biomass (leaves and stems)"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components",
+      "biomass"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

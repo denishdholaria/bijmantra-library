@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000021",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "crude-protein-chemical-td-trait",
+  "label": "Crude protein content, chemical (brachiaria, CO_345 TD v1.0)",
+  "definition": "Crude protein content of aboveground biomass in percent by chemical analysis (CO_345:0000158).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000158 BmCP_M_pct (trait CO_345:0000016; method CO_345:0000071; scale %). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+    "source_release": "v1.0 TD (tag commit 175a6ec8)"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "aboveground biomass"
+  },
+  "details": {
+    "trait_domains": [
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

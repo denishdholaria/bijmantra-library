@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "seed-gross-yield-td-scale",
+  "label": "Seed gross yield (brachiaria, CO_345 TD v1.0) — scale",
+  "definition": "Weight of total harvested seed in g/plant (gross yield) (CO_345:0000207).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000207 SdGY_M_gplant (trait CO_345:0000053 Seed gross yield; method CO_345:0000107; scale g/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+    "source_release": "v1.0 TD (tag commit 175a6ec8)"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "seed yield"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Seed gross yield in g/plant (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "g/plant"
+  }
+}

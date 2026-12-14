@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3450001-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-brachiaria-wave3",
+  "local_code": "plant-groundcover-image-td-variable",
+  "label": "Plant groundcover by drone image analysis (brachiaria, CO_345 TD v1.0) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Plant groundcover by drone image analysis (brachiaria, CO_345 TD v1.0).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3450000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000196 PGC_Img_cmPlnt (trait CO_345:0000035 Plant groundcover; method CO_345:0000088; scale cm2/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+    "source_release": "v1.0 TD (tag commit 175a6ec8)"
+  },
+  "scope": {
+    "taxon": "Urochloa decumbens / U. brizantha / U. humidicola (TD scope as labelled Brachiaria)",
+    "anatomy": "plant canopy (projected)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3450001-0000-4000-8000-000000000045",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3450001-0000-4000-8000-000000000046",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3450001-0000-4000-8000-000000000047",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
