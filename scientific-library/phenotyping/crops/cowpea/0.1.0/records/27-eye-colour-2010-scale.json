@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "eye-colour-2010-scale",
+  "label": "Eye colour (cowpea, key descriptors 2010) — scale",
+  "definition": "Colour pattern around the hilum (eye) of the seed.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cowpea (2010), descriptor 4.3.4, printed p.2. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+    "source_release": "2010 (based on IBPGR Descriptors for Cowpea, 1983)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 0 eye absent (white, cream); 1 brown splash or gray; 2 tan brown; 3 red; 4 green; 5 blue to black; 6 blue to black spots or mottle; 7 speckled; 8 mottled; 9 mottled and speckled; 99 other.",
+      "allowed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        99
+      ]
+    }
+  }
+}

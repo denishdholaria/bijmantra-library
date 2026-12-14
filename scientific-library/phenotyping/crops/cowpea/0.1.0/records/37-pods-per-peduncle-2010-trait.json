@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000037",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "pods-per-peduncle-2010-trait",
+  "label": "Pods per peduncle (cowpea, key descriptors 2010)",
+  "definition": "Average number of pods per peduncle under total insect control.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cowpea (2010), descriptor 6.2.8, printed p.3. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+    "source_release": "2010 (based on IBPGR Descriptors for Cowpea, 1983)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "anatomy": "pod/peduncle"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

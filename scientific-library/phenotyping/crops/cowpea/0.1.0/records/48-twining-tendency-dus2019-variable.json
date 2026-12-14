@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "twining-tendency-dus2019-variable",
+  "label": "Plant twining tendency (cowpea, DUS draft 2019) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Plant twining tendency (cowpea, DUS draft 2019).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS cowpea draft (2019), grain cowpea characteristic 9 (Table of characteristics; grouping characteristic), observations on 30 plants in 3 replications. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+    "source_release": "Draft guideline file 2019-10-01 (PPV&FRA approval notice 16 of 2019)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "grand growth stage (30-45 DAS)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3400001-0000-4000-8000-000000000045",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3400001-0000-4000-8000-000000000046",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3400001-0000-4000-8000-000000000047",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

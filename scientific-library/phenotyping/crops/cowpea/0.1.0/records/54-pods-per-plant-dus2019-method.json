@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "pods-per-plant-dus2019-method",
+  "label": "Pods per plant, grouped (cowpea, DUS draft 2019) — method",
+  "definition": "Measure pods per plant (MS) at physiological maturity stage (60-90 DAS) and assign DUS group low (<15) or high (>15) (DUS grain cowpea characteristic 10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS cowpea draft (2019), grain cowpea characteristic 10, at physiological maturity (60-90 DAS), MS. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+    "source_release": "Draft guideline file 2019-10-01 (PPV&FRA approval notice 16 of 2019)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "physiological maturity (60-90 DAS)",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "At physiological maturity, measure pods per plant on sampled plants and assign the grouped state (note 1 low <15; note 9 high >15).",
+    "sampling_unit": "individual plants measured (MS); sample count per DUS test design",
+    "assumptions": [
+      "Grouped DUS scale — do NOT convert to a raw count variable; raw counts are a different variable. Boundary value 15 itself is unassigned in the DUS note — record actual counts alongside."
+    ]
+  }
+}

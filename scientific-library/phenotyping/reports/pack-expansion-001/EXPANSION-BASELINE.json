@@ -1,0 +1,129 @@
+{
+  "mission": "PACK-EXPAND-001",
+  "crops": {
+    "cowpea": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology",
+        "seed",
+        "yield-components"
+      ],
+      "after_traits": 14,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "yield-components"
+      ],
+      "added": [
+        {
+          "trait": "days-to-pod-maturity-2010",
+          "label": "Days to pod maturity (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 4.2.X, printed p.2. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_340 index by name/entity search (2026-12-14)",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "testa-texture-2010",
+          "label": "Testa texture (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 4.3.2, printed p.2. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_340:00001015` TesText_Est_1to9 (trait CO_340:0000661 Testa texture; CO scale nominal 1-9) — candidate related; CO granularity (1-9 nominal) differs from key states (1,3,5,7,9), verify before any verdict",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "eye-colour-2010",
+          "label": "Eye colour (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 4.3.4, printed p.2. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_340:00001016` EyeCol_Est_0to9 (trait CO_340:0000662 Eye colour; nominal) — candidate; confirm CO state list matches key states incl. 0 and 99 handling",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-coat-colour-2010",
+          "label": "Seed coat colour (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 4.3.X, printed p.2. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_340:0000909` is seed coat *pattern* (trait CO_340:0000272), a different concept — no seed-coat-colour candidate asserted from that variable; search local index before any claim",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "flower-colour-2010",
+          "label": "Flower colour (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 6.2.2, printed p.3. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_340 index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pods-per-peduncle-2010",
+          "label": "Pods per peduncle (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 6.2.8, printed p.3. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_340:00001011` is pod *attachment* to peduncle (different concept); peduncle length CO_340:00001003 is also different — no pods-per-peduncle candidate asserted",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "pod-colour-2010",
+          "label": "Pod colour at maturity (cowpea, key descriptors 2010)",
+          "locator": "Key descriptors for cowpea (2010), descriptor 6.2.12, printed p.3. PDF sha256 e177067b6b7a1c75f4363903dbca59a2a362389056d7979fc1675eccf3941579.",
+          "source_id": "c3400000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_340:00001040` PodCol_Est_1to5 (trait CO_340:0000686 Pod colour; 1-5 nominal) — candidate related; CO 5-category scale vs key 4+99 states must be compared state-by-state",
+          "domains": [
+            "morphology",
+            "quality"
+          ]
+        },
+        {
+          "trait": "twining-tendency-dus2019",
+          "label": "Plant twining tendency (cowpea, DUS draft 2019)",
+          "locator": "India DUS cowpea draft (2019), grain cowpea characteristic 9 (Table of characteristics; grouping characteristic), observations on 30 plants in 3 replications. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+          "source_id": "c3400000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate found in local CO_340 index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaflet-shape-dus2019",
+          "label": "Terminal leaflet shape (cowpea, DUS draft 2019)",
+          "locator": "India DUS cowpea draft (2019), grain cowpea characteristic 7 + Explanation characteristic 7, at days to 50% flowering. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+          "source_id": "c3400000-0000-4000-8000-000000000002",
+          "co_candidate": "`CO_340:00001008` TermLftShp_Est_1to4 (trait CO_340:0000654 Terminal leaflet shape; nominal) — candidate; confirm CO leaf-position definition matches DUS penultimate-leaf rule",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pods-per-plant-dus2019",
+          "label": "Pods per plant, grouped (cowpea, DUS draft 2019)",
+          "locator": "India DUS cowpea draft (2019), grain cowpea characteristic 10, at physiological maturity (60-90 DAS), MS. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+          "source_id": "c3400000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate found in local CO_340 index by name/entity search (2026-12-14); key-descriptor pods-per-peduncle concept is different and not merged",
+          "domains": [
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Seed protein content % (key 6.3.7) — heading only, no method/scale in booklet: documented gap, not encoded. Drought (7.3) and CPMV (8.4.9) reactions listed without scales: gaps. DUS grouped pod length (char.13) and DUS 3-state growth habit (char.4) duplicate packed key-descriptor concepts at coarser grouping: not duplicated. Vegetable/fodder cowpea DUS sections excluded (pack scope is grain cowpea key descriptors generally; sesquipedalis separation already flagged unresolved in pack report)."
+    }
+  }
+}

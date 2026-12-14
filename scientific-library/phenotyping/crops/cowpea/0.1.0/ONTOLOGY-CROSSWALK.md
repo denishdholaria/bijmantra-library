@@ -12,3 +12,18 @@ Relationships are reviewer candidates only; **no exact equivalence is claimed** 
 
 Eight-digit CO_340 variable IDs (e.g. in the upstream TD) are authoritative publisher numbering
 (Wave 2 Batch C) — preserved as-is wherever cited.
+
+## PACK-EXPAND-001 candidate additions (2026-12-14)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Days to pod maturity (cowpea, key descriptors 2010)** — no candidate found in local CO_340 index by name/entity search (2026-12-14)
+- **Testa texture (cowpea, key descriptors 2010)** — `CO_340:00001015` TesText_Est_1to9 (trait CO_340:0000661 Testa texture; CO scale nominal 1-9) — candidate related; CO granularity (1-9 nominal) differs from key states (1,3,5,7,9), verify before any verdict
+- **Eye colour (cowpea, key descriptors 2010)** — `CO_340:00001016` EyeCol_Est_0to9 (trait CO_340:0000662 Eye colour; nominal) — candidate; confirm CO state list matches key states incl. 0 and 99 handling
+- **Seed coat colour (cowpea, key descriptors 2010)** — `CO_340:0000909` is seed coat *pattern* (trait CO_340:0000272), a different concept — no seed-coat-colour candidate asserted from that variable; search local index before any claim
+- **Flower colour (cowpea, key descriptors 2010)** — no candidate found in local CO_340 index by name/entity search (2026-12-14)
+- **Pods per peduncle (cowpea, key descriptors 2010)** — `CO_340:00001011` is pod *attachment* to peduncle (different concept); peduncle length CO_340:00001003 is also different — no pods-per-peduncle candidate asserted
+- **Pod colour at maturity (cowpea, key descriptors 2010)** — `CO_340:00001040` PodCol_Est_1to5 (trait CO_340:0000686 Pod colour; 1-5 nominal) — candidate related; CO 5-category scale vs key 4+99 states must be compared state-by-state
+- **Plant twining tendency (cowpea, DUS draft 2019)** — no candidate found in local CO_340 index by name/entity search (2026-12-14)
+- **Terminal leaflet shape (cowpea, DUS draft 2019)** — `CO_340:00001008` TermLftShp_Est_1to4 (trait CO_340:0000654 Terminal leaflet shape; nominal) — candidate; confirm CO leaf-position definition matches DUS penultimate-leaf rule
+- **Pods per plant, grouped (cowpea, DUS draft 2019)** — no candidate found in local CO_340 index by name/entity search (2026-12-14); key-descriptor pods-per-peduncle concept is different and not merged

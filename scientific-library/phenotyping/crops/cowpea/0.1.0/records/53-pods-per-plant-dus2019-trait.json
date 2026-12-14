@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "pods-per-plant-dus2019-trait",
+  "label": "Pods per plant, grouped (cowpea, DUS draft 2019)",
+  "definition": "Grouped pods-per-plant class (low/high) measured at physiological maturity (DUS grouping, not a raw count).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS cowpea draft (2019), grain cowpea characteristic 10, at physiological maturity (60-90 DAS), MS. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+    "source_release": "Draft guideline file 2019-10-01 (PPV&FRA approval notice 16 of 2019)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "physiological maturity (60-90 DAS)",
+    "anatomy": "pod"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

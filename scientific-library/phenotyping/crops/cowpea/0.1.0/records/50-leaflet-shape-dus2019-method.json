@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "leaflet-shape-dus2019-method",
+  "label": "Terminal leaflet shape (cowpea, DUS draft 2019) — method",
+  "definition": "Classify terminal leaflet shape (hastate to globose) at days to 50% flowering (DUS grain cowpea characteristic 7, VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS cowpea draft (2019), grain cowpea characteristic 7 + Explanation characteristic 7, at days to 50% flowering. PDF sha256 dbf4b96f4958e6065c3584de453915fc9b95d3cdd9b5b170ac71a09badaffb65.",
+    "source_release": "Draft guideline file 2019-10-01 (PPV&FRA approval notice 16 of 2019)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "days to 50% flowering",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "procedure": "At 50% flowering, classify the shape of the terminal leaflet of the fully expanded penultimate mature leaf.",
+    "sampling_unit": "penultimate mature leaf, tip of plant (per DUS explanation)",
+    "assumptions": [
+      "Leaf position definition follows DUS Explanation characteristic 7; record leaf sampled per study."
+    ]
+  }
+}
