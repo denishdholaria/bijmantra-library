@@ -1,0 +1,366 @@
+{
+  "schema": "gss-012/amendment-overlay/v1",
+  "mission": "GSS-012",
+  "status": "candidate",
+  "base": "IMSCS 2013 (immutable) + GSS-011 canonical records (104); overlay records supersede only the provisions they name, from their effective dates",
+  "overlays": [
+    {
+      "overlay_id": "OVL-SCREEN-2022-WHEAT",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Wheat: T. aestivum",
+      "scope_vs_gss011": "in_gss011_crop_scope",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "1.8s",
+        "2.1s",
+        "2.3s"
+      ],
+      "modified_bottom_screens_mm": [
+        "2.1s",
+        "2.2s",
+        "2.3s",
+        "2.4s"
+      ],
+      "additions": [
+        "2.2s",
+        "2.4s"
+      ],
+      "deletions": [
+        "1.8s"
+      ],
+      "india_2013_traceability": "Appendix VII cereals row 3 'Wheat: T. aestivum' bottom = 1.80s, 2.10s, 2.30s (matches OM recommended column)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-MAIZE",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Maize: Except Popcorn",
+      "scope_vs_gss011": "in_gss011_crop_scope",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "6.4r",
+        "7.0r"
+      ],
+      "modified_bottom_screens_mm": [
+        "6.4r",
+        "7.0r",
+        "8.0r"
+      ],
+      "additions": [
+        "8.0r"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "Appendix VII millets row 1 'Maize except popcorn' bottom = 6.40r, 7.00r (matches OM)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-PADDY-COARSE",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Paddy: Coarse grain/Bold type",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "1.85s"
+      ],
+      "modified_bottom_screens_mm": [
+        "1.85s",
+        "2.00s"
+      ],
+      "additions": [
+        "2.00s"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-PADDY-MEDIUM",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Paddy: Medium Slender",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "1.80s"
+      ],
+      "modified_bottom_screens_mm": [
+        "1.80s",
+        "1.90s"
+      ],
+      "additions": [
+        "1.90s"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-PADDY-FINE",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Paddy: Fine/Super fine",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "1.70s"
+      ],
+      "modified_bottom_screens_mm": [
+        "1.60s",
+        "1.70s"
+      ],
+      "additions": [
+        "1.60s"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-CHICKPEA",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Chickpea: Bengal Gram/Kabuli/Very bold",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "5.0r",
+        "5.5r",
+        "6.0r"
+      ],
+      "modified_bottom_screens_mm": [
+        "5.0r",
+        "5.5r",
+        "6.0r",
+        "6.5r"
+      ],
+      "additions": [
+        "6.5r"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-SOYBEAN",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Soybean",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "4.00s"
+      ],
+      "modified_bottom_screens_mm": [
+        "4.00s",
+        "3.75s"
+      ],
+      "additions": [
+        "3.75s"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-PIGEONPEA",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Pigeonpea",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "3.20s",
+        "4.00r",
+        "4.75r"
+      ],
+      "modified_bottom_screens_mm": [
+        "3.20s",
+        "3.75r",
+        "4.00r",
+        "4.75r",
+        "5.00r"
+      ],
+      "additions": [
+        "3.75r",
+        "5.00r"
+      ],
+      "deletions": [],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-FINGERMILLET",
+      "type": "appendix_vii_bottom_screen_modification",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": "2022-05-11",
+      "effective_basis": "OM: modified screens come into effect from date of issuance",
+      "crop_category": "Finger millet",
+      "scope_vs_gss011": "inventoried_other_crop",
+      "supersedes": "IMSCS 2013 Appendix VII bottom/grading screen list for this category",
+      "old_bottom_screens_mm": [
+        "1.4s"
+      ],
+      "modified_bottom_screens_mm": [
+        "1.2r",
+        "1.4r"
+      ],
+      "additions": [
+        "1.2r",
+        "1.4r (perforation type also changes s->r as printed)"
+      ],
+      "deletions": [
+        "1.4s"
+      ],
+      "india_2013_traceability": "scientific-library/seed-standards-India/appendices/appendix-07-screen-aperture-sizes.md (printed pp.579-583)",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-COTTON-CHECK",
+      "type": "negative_check",
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "effective_from": null,
+      "crop_category": "Cotton (Gossypium spp.)",
+      "scope_vs_gss011": "in_gss011_crop_scope",
+      "result": "no_cotton_row_in_annexure",
+      "basis": "Annexure crops list is exhaustive in OM body: paddy, wheat, maize, chickpea, soybean, pigeon pea, finger millet. Cotton Appendix VII bottom screens (2013) therefore unchanged by this instrument.",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-BASE-2013",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IMSCS-2013-General-XXXI+Appendix-XII",
+      "instrument_date": "2013",
+      "applies_to": "certified seed lots (all crops); request may be made before expiry",
+      "extension_validity": "extension 6 months at each subsequent validation while seed conforms (Appendix XII para 1); General XXXI: 9-month validity, extendable 6 months on retest (physical purity, germination, insect damage; vegetative material re-examined per crop standards); extension period runs 6 months from expiry of previous validity or date of test, whichever earlier (Appendix XII para 5)",
+      "conditions": [
+        "Sample tested for physical purity, germination, insect damage in notified seed laboratory (App XII para 3)",
+        "Tags/labels/seals verified; date of test, validity period and extending agency rubber-stamped on tags (para 5)",
+        "Complete record per lot offered for extension maintained by agency (para 6)"
+      ],
+      "note": "Base provision version. India transcription: 00-general-standards.md \u00a7XXXI (p.21) and appendices/appendix-12-validity-extension.md (pp.590-591).",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2016-WINDOW",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-OM-2016-REVAL",
+      "instrument_date": "2016-02-19",
+      "applies_to": "applications to revalidate after expiry, up to 2016-12-31",
+      "extension_validity": "per Appendix-XII (unchanged)",
+      "conditions": [
+        "Other Appendix-XII conditions unchanged incl. re-testing conformance"
+      ],
+      "note": "Relaxation window instrument; window now closed.",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2017-AMENDMENT",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-AMD-2017-APPXII",
+      "instrument_date": "2017-01-12",
+      "applies_to": "Appendix-XII paras (f)(g)(h) added after para (e); applies when revalidation requested after expiry of previous validity",
+      "extension_validity": "para (f): extension valid only for 3 months from date of test",
+      "conditions": [
+        "(g) post-expiry stock withdrawn from sale, safe custody in ambient/proper required conditions until offered for revalidation; no selling/keeping for sale/offering/bartering/supplying unless validated by Certification Agency",
+        "(h) agency maintains complete record of each lot offered for extension",
+        "Other Annexure-XII conditions unchanged"
+      ],
+      "note": "Only retrieved instrument that amends the Appendix text itself (vs time-window relaxations). Relation to later 6-month statements unresolved (D-GSS012-04).",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2018-WINDOW",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-OM-2018-REVAL",
+      "instrument_date": "2018-04-09/18",
+      "applies_to": "applications after expiry, up to 2018-12-31",
+      "extension_validity": "per Appendix-XII (unchanged)",
+      "conditions": [
+        "Other terms unchanged incl. re-testing conformance"
+      ],
+      "note": "Window now closed. Date as printed 9 Apr, listing/citations 18 Apr (D-GSS012-01).",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2019-WINDOW",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-OM-2019-REVAL",
+      "instrument_date": "2019-08-27",
+      "applies_to": "applications after expiry up to 2020-12-31, first and second revalidation only",
+      "extension_validity": "extension of validity valid for six months only as per IMSCS 2013",
+      "conditions": [
+        "Refrain from revalidating beyond 2nd revalidation",
+        "Other Annexure-XII terms unchanged incl. re-testing conformance"
+      ],
+      "note": "Window now closed.",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2021-WINDOW",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-OM-2021-REVAL",
+      "instrument_date": "2021-04-09",
+      "applies_to": "applications after expiry up to 2021-12-31, first and second revalidation only",
+      "extension_validity": "next revalidation six months only from date of testing",
+      "conditions": [
+        "Refrain beyond 2nd revalidation",
+        "Other Annexure-XII terms unchanged incl. re-testing conformance"
+      ],
+      "note": "Window now closed.",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2022-FIRST",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-OM-2022-REVAL",
+      "instrument_date": "2022-05-04",
+      "applies_to": "first revalidation applications after expiry, period extended till final ICAR recommendation (no end date stated)",
+      "extension_validity": "first revalidation six months only from date of testing",
+      "conditions": [
+        "Agencies to consider first-revalidation requests only; refrain beyond 1st revalidation (tightens 2019/2021 2nd-revalidation allowance; transition unstated \u2014 D-GSS012-05)",
+        "Other Annexure-XII terms unchanged incl. re-testing conformance"
+      ],
+      "note": "Open-ended window; supersession by 2024/2025 instruments unresolved (D-GSS012-06).",
+      "status": "candidate"
+    },
+    {
+      "overlay_id": "OVL-REVAL-2025-ONETIME",
+      "type": "revalidation_provision_version",
+      "instrument_id": "IND-OM-2025-REVAL",
+      "instrument_date": "2025-04-07",
+      "applies_to": "seed lots after expiry of validity period; one-time revalidation only",
+      "extension_validity": "six months from date of testing of seed lots",
+      "conditions": [
+        "Testing in NABL-accredited seed testing lab under control of seed producing agency [wording as printed \u2014 D-GSS012-10]",
+        "Independent quality testing (germination, vigour, moisture, purity) at accredited laboratory passed before approval",
+        "Storage conditions per prescribed standards incl. controlled humidity/temperature, periodic inspections to ensure viability",
+        "Granted only once per seed lot",
+        "Traceability system implemented for revalidated seeds (certification, testing, storage records)",
+        "Distinct marking; labels include test results and expiry details",
+        "Strict penalties for violations incl. falsification of test results / sale of substandard seeds",
+        "Other Annexure-XII terms unchanged incl. re-testing conformance to minimum prescribed standards"
+      ],
+      "note": "Latest retrieved instrument in chain. Candidate current position for developer modelling; legal confirmation outstanding.",
+      "status": "candidate"
+    }
+  ]
+}

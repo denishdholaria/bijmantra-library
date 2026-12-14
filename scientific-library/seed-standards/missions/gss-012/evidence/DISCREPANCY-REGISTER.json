@@ -1,0 +1,57 @@
+{
+  "schema": "gss-012/discrepancy-register/v1",
+  "mission": "GSS-012",
+  "status": "candidate; all preserved open",
+  "discrepancies": [
+    {
+      "id": "D-GSS012-01",
+      "title": "2018 OM date: printed 9 April 2018 vs handwritten 18-04-2018, HSSCA listing 18/04/2018, and 2019 OM citation '18.04.2018'",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-02",
+      "title": "2018 revalidation OM listed twice on HSSCA (2022092978.pdf and 2022093093.pdf) with identical SHA-256 \u2014 duplicate listing of one instrument, not two amendments",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-03",
+      "title": "2022 and 2025 revalidation OMs both bear file number '15-11/2029-SD.IV (Pt-II) (E-82940)' as printed \u2014 series-year anomaly preserved verbatim",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-04",
+      "title": "Post-expiry extension duration: 2017 amendment para (f) = 3 months from date of test, vs 2019/2021/2022/2025 instruments stating 6-month revalidation validity. Harmonisation (relaxation vs amendment) not stated in instruments",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-05",
+      "title": "2019/2021 allow first+second revalidation (refrain beyond 2nd); 2022 restricts to first only (refrain beyond 1st) without transition rule for lots already twice revalidated",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-06",
+      "title": "2022 open-ended window ('till final recommendation of ICAR') vs 2025 one-time regime issued in continuation of unretrieved 19.12.2024 OM \u2014 supersession/overlap unresolved",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-07",
+      "title": "Referenced instruments not retrieved: OMs 26.02.2015, 17.05.2017, 19.12.2024; ICAR final recommendation status unknown",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-08",
+      "title": "Completeness: HSSCA state-agency listing is the retrieval funnel, not a proven-complete central OM/gazette chain. Other CSCB/Seed Division instruments (other appendices, state variations, draft Seeds Bill 2025 noted in India stubs) not assessed",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-09",
+      "title": "2017 amendment locator 'Appendix-XII at para (f) 554' does not map cleanly to printed Appendix XII (6 paras); new para (h) duplicates printed para 6 record duty",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS012-10",
+      "title": "2025 OM condition 1 wording 'NABL accredited Seed testing lab that is on under control of the seed producing agency' as printed \u2014 tension with condition 2 independent accredited testing; interpretation needs reviewer",
+      "status": "open"
+    }
+  ]
+}
