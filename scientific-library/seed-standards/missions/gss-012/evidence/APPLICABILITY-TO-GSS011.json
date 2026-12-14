@@ -1,0 +1,38 @@
+{
+  "schema": "gss-012/applicability-to-gss011/v1",
+  "mission": "GSS-012",
+  "status": "candidate",
+  "checked_against": "all 104 GSS-011 canonical requirement IDs",
+  "findings": [
+    {
+      "overlay_id": "OVL-SCREEN-2022-WHEAT",
+      "target_provision": "IMSCS Appendix VII bottom screens (wheat T. aestivum)",
+      "gss011_canonical_superseded": [],
+      "gss011_canonical_affected": [],
+      "note": "Appendix VII processing screens were not extracted into the 104 canonical records; no canonical value changes. Developer must use modified bottom-screen list for wheat processing specs from 2022-05-11."
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-MAIZE",
+      "target_provision": "IMSCS Appendix VII bottom screens (maize except popcorn)",
+      "gss011_canonical_superseded": [],
+      "gss011_canonical_affected": [],
+      "note": "As wheat. Popcorn screens unchanged by this instrument (not in annexure)."
+    },
+    {
+      "overlay_id": "OVL-SCREEN-2022-COTTON-CHECK",
+      "target_provision": "IMSCS Appendix VII (cotton rows)",
+      "gss011_canonical_superseded": [],
+      "gss011_canonical_affected": [],
+      "note": "Negative check: no cotton row in 2022 annexure; 2013 cotton screens stand per retrieved instruments."
+    },
+    {
+      "overlay_id": "OVL-REVAL-* (chain 2013-2025)",
+      "target_provision": "IMSCS General \u00a7XXXI + Appendix XII validity/revalidation lifecycle",
+      "gss011_canonical_superseded": [],
+      "gss011_canonical_affected": [],
+      "note": "Validity lifecycle was not extracted per-crop in GSS-011 (gap D-GSS011-11). Overlay adds the lifecycle layer; crop standards themselves unchanged. On revalidation, re-testing must conform to minimum prescribed standards \u2014 developer linkage to germination records: GSS011-IN-WH-028, GSS011-IN-WH-029, GSS011-IN-MZHYB-017, GSS011-IN-CT-018, GSS011-IN-CT-019, GSS011-IN-CTHYB-023, GSS011-IN-CTHYB-024 (and corresponding purity/moisture records by crop/seed_class in GSS-011)."
+    }
+  ],
+  "summary": "0 of 104 GSS-011 canonical records superseded by retrieved amendment instruments. 2 provision areas outside the 104 (Appendix VII screens, Appendix XII validity) now have versioned overlays. 'Unaffected' means unaffected by the retrieved instruments only \u2014 completeness caveat D-GSS012-08.",
+  "developer_current_position_candidate": "For app modelling (candidate, pending reviewer confirmation): use modified Appendix VII bottom screens from 2022-05-11; model validity as 9-month initial validity -> 6-month extension on conforming retest (2013 base) -> post-expiry revalidation per latest retrieved regime (2025 OM: one-time only, 6 months from testing, 7 conditions). Preserve earlier provision versions for historical lots (lot date-of-test determines which version applies)."
+}

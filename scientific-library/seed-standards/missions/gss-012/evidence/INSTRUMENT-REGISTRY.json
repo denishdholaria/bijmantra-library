@@ -1,0 +1,245 @@
+{
+  "schema": "gss-012/instrument-registry/v1",
+  "mission": "GSS-012",
+  "status": "candidate",
+  "retrieved_on": "2026-12-14",
+  "retrieval_method": "HSSCA circulars listing (pages 1-2) -> direct CDN PDFs -> rendered to images -> read. Source PDFs not committed; SHA-256 + URL retained for re-verification.",
+  "completeness_note": "HSSCA is a state agency republishing central Seed Division instruments; completeness against a central gazette/OM master list is NOT established (D-GSS012-08).",
+  "instruments": [
+    {
+      "instrument_id": "IND-OM-2022-SCREEN-APPVII",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "F.No. 2-27/2019-SD.IV (E-73240)",
+      "issuer": "Government of India, Ministry of Agriculture & Farmers Welfare (Department of Agriculture & Farmers Welfare)",
+      "date_as_printed": "2022-05-11",
+      "signatory": "Dr Dilip Kumar Srivastava, Deputy Commissioner (QC)",
+      "subject": "Modifications in Bottom/Grading Screen in Appendix VII of Indian Minimum Seed Certification Standards, 2013",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "category_url": "https://hssca.org.in/document-category/circulars-notifications/",
+        "listed_date": "11/05/2022"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022093085.pdf",
+      "sha256": "ebfb7328f49f0901e3ca80e96611c86d5de6e97f56c2068eddc0bb1022e9594f",
+      "pages": 2,
+      "access_status": "retrieved; scanned PDF, read as page images 2026-12-14; no text layer",
+      "operative_summary": "CSCB 21st meeting 13.04.2022 (chair: Secretary, DA&FW) reviewed Appendix VII bottom/grading screens; CSCB approved modifications for paddy, wheat, maize, chickpea, soybean, pigeon pea and finger millet (Annexure enclosed). Modified screens effective from date of issuance of the OM. Annexure markers: * addition proposed under Appendix VII, ** deletion proposed; r = round perforations, s = slotted (oblong) perforations.",
+      "annexure_rows": [
+        {
+          "crop_category": "Paddy: Coarse grain/Bold type",
+          "imscs_recommended_mm": "1.85s",
+          "modified_mm": "1.85s, 2.00s*"
+        },
+        {
+          "crop_category": "Paddy: Medium Slender",
+          "imscs_recommended_mm": "1.80s",
+          "modified_mm": "1.80s, 1.90s*"
+        },
+        {
+          "crop_category": "Paddy: Fine/Super fine",
+          "imscs_recommended_mm": "1.70s",
+          "modified_mm": "1.60s*, 1.70s"
+        },
+        {
+          "crop_category": "Wheat: T. aestivum",
+          "imscs_recommended_mm": "1.8s**, 2.1s, 2.3s",
+          "modified_mm": "2.1s, 2.2s*, 2.3s, 2.4s*"
+        },
+        {
+          "crop_category": "Maize: Except Popcorn",
+          "imscs_recommended_mm": "6.4r, 7.0r",
+          "modified_mm": "6.4r, 7.0r, 8.0r*"
+        },
+        {
+          "crop_category": "Chickpea: Bengal Gram/Kabuli/Very bold",
+          "imscs_recommended_mm": "5.0r, 5.5r, 6.0r",
+          "modified_mm": "5.0r, 5.5r, 6.0r, 6.5r*"
+        },
+        {
+          "crop_category": "Soybean",
+          "imscs_recommended_mm": "4.00s",
+          "modified_mm": "4.00s, 3.75s*"
+        },
+        {
+          "crop_category": "Pigeonpea",
+          "imscs_recommended_mm": "3.20s, 4.00r, 4.75r",
+          "modified_mm": "3.20s, 3.75r*, 4.00r, 4.75r, 5.00r*"
+        },
+        {
+          "crop_category": "Finger millet",
+          "imscs_recommended_mm": "1.4s",
+          "modified_mm": "1.2r*, 1.4r*"
+        }
+      ]
+    },
+    {
+      "instrument_id": "IND-AMD-2017-APPXII",
+      "kind": "amendment_letter",
+      "file_number_as_printed": "File No. 15-114/2014-SD-IV",
+      "issuer": "Government of India, Ministry of Agriculture & Farmers Welfare, Dept. of Agriculture, Cooperation & Farmers Welfare (Seed Division)",
+      "date_as_printed": "2017-01-12",
+      "signatory": "D.S. Mishra, Dy. Commissioner (QC)",
+      "subject": "Amendment in the Indian Minimum Seed Certification Standards-2013 (Appendix-XII)",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "12/01/2017"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022092987.pdf",
+      "sha256": "ee73c43c55a10cbe92d41ddf1d9f519ce873b125a5147f8811ce246e01dd47fd",
+      "pages": 1,
+      "access_status": "retrieved; scanned PDF, read as page image 2026-12-14",
+      "operative_summary": "Competent Authority approved amendment in Appendix-XII: after para (e), three paras (f), (g), (h) added. (f) If revalidation requested after expiry of previous validity period, extension valid only 3 months from date of test. (g) After expiry, holder must withdraw left-over certified seed from sale and keep in safe custody/ambient (proper required) conditions till offered for revalidation; must not sell/keep for sale/offer/barter/otherwise supply unless validated by a Certification Agency. (h) Certification Agency shall maintain complete record of each lot offered for extension. Other Annexure-XII conditions unchanged.",
+      "locator_note": "Letter text references 'Appendix-XII at para (f) 554'; printed Appendix XII in the 2013 transcription has 6 paras and para 6 already imposes the record duty (see D-GSS012-09)."
+    },
+    {
+      "instrument_id": "IND-OM-2016-REVAL",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "No.15-11/2014-SD.IV (Pt.)",
+      "issuer": "Government of India, Ministry of Agriculture & Farmers Welfare (Department of Agriculture & Farmers Welfare)",
+      "date_as_printed": "2016-02-19",
+      "signatory": "(R.K. Trivedi), Dy. Comm. (QC)",
+      "subject": "Relaxation for revalidation of seeds after expiry period",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "19/02/2016"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022093043.pdf",
+      "sha256": "1122c52238c7b68ad73bfad50154123d67c5a45f971c30f33ad542810e54df6f",
+      "pages": 1,
+      "access_status": "retrieved; scanned PDF, read as page image 2026-12-14",
+      "operative_summary": "In continuation of OM of even number dated 26 Feb 2015: period to apply for revalidation of seed lots after expiry extended up to 31 Dec 2016. Agencies should consider applications up to 31.12.2016. Other Appendix-XII conditions unchanged incl. re-testing during revalidation must conform to prescribed standards.",
+      "references": [
+        "IND-OM-2015-02-26 (referenced, not retrieved)"
+      ]
+    },
+    {
+      "instrument_id": "IND-OM-2018-REVAL",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "No13-140/2014-SD.IV",
+      "issuer": "Government of India, Ministry of Agriculture and Farmers Welfare (Department of Agriculture, Cooperation & Farmers Welfare)",
+      "date_as_printed": "9th April 2018 (printed); handwritten 18-04-2018; HSSCA listing 18/04/2018; cited as 18.04.2018 in 2019 OM",
+      "signatory": "Dr Dilip Kr. Srivastava, Asstt. Comm. (QC)",
+      "subject": "Relaxation of revalidation of seed after expiry period",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "18/04/2018",
+        "duplicate_listings": [
+          "2022092978.pdf",
+          "2022093093.pdf \u2014 identical SHA-256, same instrument listed twice"
+        ]
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022092978.pdf",
+      "sha256": "bc564a96090894550d00c33a5f103c19528b1ff97db691c331c58982a3b7e0fb",
+      "pages": 1,
+      "access_status": "retrieved; scanned PDF, read as page image 2026-12-14",
+      "operative_summary": "In continuation of OM of even no. dated 17 May 2017: period to apply for revalidation after expiry further extended up to 31 Dec 2018. Other Annexure-XII terms unchanged incl. re-testing must conform to minimum prescribed standards.",
+      "references": [
+        "IND-OM-2017-05-17 (referenced, not retrieved)"
+      ]
+    },
+    {
+      "instrument_id": "IND-OM-2019-REVAL",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "F. No. 15-11/2019-SD.IV (Pt. II)",
+      "issuer": "Government of India, Ministry of Agriculture and Farmers Welfare (Department of Agriculture, Cooperation & Farmers Welfare)",
+      "date_as_printed": "2019-08-27",
+      "signatory": "Dr Dilip Kr. Srivastava, Asstt. Comm. (QC)",
+      "subject": "Relaxation in revalidation of certified seed after expiry of validity period",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "27/08/2019"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022093084.pdf",
+      "sha256": "11b0e16d1301c0fe352b77184a988af06a4f1951d30338aff3488ece2a76a9dd",
+      "pages": 1,
+      "access_status": "retrieved; scanned PDF, read as page image 2026-12-14",
+      "operative_summary": "In continuation of OM dated 18.04.2018: period to apply for revalidation after expiry extended up to 31 Dec 2020; agencies consider requests up to 31 Dec 2020 for first and second revalidation only; extension of validity valid for six months only as per IMSCS 2013; refrain from revalidating beyond 2nd revalidation. Other Annexure-XII terms unchanged incl. re-testing conforming to minimum prescribed standards."
+    },
+    {
+      "instrument_id": "IND-OM-2021-REVAL",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "File No. 15-11/2020-SD.IV (Pt-II)",
+      "issuer": "Government of India, Ministry of Agriculture & Farmers Welfare, Department of Agriculture, Cooperation & Farmers Welfare",
+      "date_as_printed": "2021-04-09",
+      "signatory": "Dr Dilip Kr. Srivastava, Deputy Comm. (QC)",
+      "subject": "Relaxation for revalidation of certified seed after expiry of validity period",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "09/04/2021"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022093082.pdf",
+      "sha256": "21e8b54148ade25dec8401a09988851527fb67a676e73a53f9849002fadd04b6",
+      "pages": 1,
+      "access_status": "retrieved; scanned PDF, read as page image 2026-12-14",
+      "operative_summary": "In continuation of OM dated 27.08.2019: period to apply for revalidation after expiry extended up to 31 Dec 2021 for first and second revalidation only; next revalidation will be for six months only from date of testing; refrain beyond 2nd revalidation. Other Annexure-XII terms unchanged incl. re-testing conforming to minimum prescribed standards."
+    },
+    {
+      "instrument_id": "IND-OM-2022-REVAL",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "F. No. 15-11/2029-SD.IV (Pt-II) (E-82940) [as printed]",
+      "issuer": "Government of India, Ministry of Agriculture & Farmers Welfare, Department of Agriculture & Farmers Welfare",
+      "date_as_printed": "2022-05-04",
+      "signatory": "Dr Dilip Kr. Srivastava, Deputy Commissioner (QC)",
+      "subject": "Relaxation for revalidation of certified seed after expiry of validity period",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "04/05/2022"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2022/09/2022093083.pdf",
+      "sha256": "577caadf1209c25811e149d5ffb055005b12ff2f52b55edd94bbf6bc35bb0744",
+      "pages": 1,
+      "access_status": "retrieved; scanned PDF, read as page image 2026-12-14",
+      "operative_summary": "In continuation of OM dated 09.04.2021: period to apply for revalidation (first revalidation) after expiry further extended till final recommendation of ICAR (no end date stated); first revalidation will be for six months only from date of testing; agencies may consider requests for first revalidation only and refrain from revalidation beyond 1st revalidation. Other Annexure-XII terms unchanged incl. re-testing conforming to minimum prescribed standards.",
+      "references": [
+        "ICAR-FINAL-RECOMMENDATION-REVAL (final recommendation of ICAR; status not retrieved)"
+      ]
+    },
+    {
+      "instrument_id": "IND-OM-2025-REVAL",
+      "kind": "office_memorandum",
+      "file_number_as_printed": "F. No. 15-11/2029-SD.IV (Pt-II) (E-82940) [as printed]",
+      "issuer": "Government of India, Ministry of Agriculture & Farmers Welfare, Department of Agriculture & Farmers Welfare",
+      "date_as_printed": "2025-04-07",
+      "signatory": "Dr Dilip Kr. Srivastava, Deputy Comm. (QC)",
+      "subject": "Revalidation of certified seeds",
+      "listing": {
+        "agency": "Haryana State Seed Certification Agency",
+        "listed_date": "undated on listing page 2; PDF path 2026/06 (posted June 2026)"
+      },
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3cd0cbcc668fe4bc58e0af3cc7e0a653d/uploads/2026/06/202606051918697558.pdf",
+      "sha256": "c12b56f69983f467fa2cf3d3a0d0f763de2eeb771a0b6ed8c16fa8a4014daf6b",
+      "pages": 2,
+      "access_status": "retrieved; scanned PDF, read as page images 2026-12-14",
+      "operative_summary": "In continuation of OM dated 19.12.2024: revalidation of seed lots shall be done after expiry but only one time, for six months from date of testing, subject to strict adherence to seed standards. Conditions: (1) testing in NABL-accredited seed testing lab under control of seed producing agency [wording as printed]; (2) lot must pass independent quality testing for germination, vigour, moisture content and purity at an accredited laboratory before revalidation approval; (3) storage conditions comply with prescribed standards incl. controlled humidity/temperature with periodic inspections to ensure viability; (4) granted only once per seed lot; (5) traceability system for revalidated seeds (certification, testing, storage records); (6) revalidated seeds marked distinctly, labels include test results and expiry details; (7) strict penalties for violations incl. falsification of test results / sale of substandard seeds. Other Annexure-XII terms unchanged incl. re-testing conforming to minimum prescribed standards.",
+      "references": [
+        "IND-OM-2024-12-19 (referenced, not retrieved)"
+      ]
+    }
+  ],
+  "referenced_not_retrieved": [
+    {
+      "instrument_id": "IND-OM-2015-02-26",
+      "status": "referenced_not_retrieved",
+      "known_from": "IND-OM-2016-REVAL ('OM of even number dated 26th February 2015')",
+      "content": "unknown"
+    },
+    {
+      "instrument_id": "IND-OM-2017-05-17",
+      "status": "referenced_not_retrieved",
+      "known_from": "IND-OM-2018-REVAL ('O.M. of even no. dated 17th May, 2017')",
+      "content": "unknown"
+    },
+    {
+      "instrument_id": "IND-OM-2024-12-19",
+      "status": "referenced_not_retrieved",
+      "known_from": "IND-OM-2025-REVAL ('O.M. of even no. dated 19.12.2024')",
+      "content": "unknown; intervening 2022-2025 position cannot be fully reconstructed"
+    },
+    {
+      "instrument_id": "ICAR-FINAL-RECOMMENDATION-REVAL",
+      "status": "referenced_not_retrieved",
+      "known_from": "IND-OM-2022-REVAL (application period extended 'till final recommendation of ICAR')",
+      "content": "unknown whether issued; 2025 OM does not state that it was"
+    }
+  ]
+}
