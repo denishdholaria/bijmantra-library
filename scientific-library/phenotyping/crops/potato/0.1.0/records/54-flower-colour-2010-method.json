@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-potato-wave3",
+  "local_code": "flower-colour-2010-method",
+  "label": "Flower colour (cultivated potato, key descriptors 2010) — method",
+  "definition": "Code the predominant corolla colour into source states 1-7 (descriptor 3.5.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.5.4, printed p.5. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "flower (corolla)"
+  },
+  "details": {
+    "procedure": "Code the colour present in most of the corolla into the source states 1-7.",
+    "sampling_unit": "flowers (sample count per study)",
+    "assumptions": [
+      "Flowering stage beyond flowering plants not prescribed — declare per study; flowering degree (3.5.14) is recorded at peak flowering separately."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "distribution-of-secondary-tuber-skin-colour-2010-scale",
+  "label": "Distribution of secondary tuber skin colour (cultivated potato, key descriptors 2010) — scale",
+  "definition": "Pattern of distribution of the secondary skin colour on the tuber surface: eyes, eyebrows, splashed, scattered, spectacled, stippled, few spots, or other.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.3, printed p.2. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber skin"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 0 absent; 1 eyes (confined to eyes); 2 eyebrows (in eyebrows only or includes eyes); 3 splashed (around eyes or includes eyes and eyebrows); 4 scattered (at random in one or more areas); 5 spectacled (around eyes unpigmented, remainder pigmented); 6 stippled (more or less uniform spots); 7 few spots; 99 other (specify in Notes).",
+      "allowed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        99
+      ]
+    }
+  }
+}

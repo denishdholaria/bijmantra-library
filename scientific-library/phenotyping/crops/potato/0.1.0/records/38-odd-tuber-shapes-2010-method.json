@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-potato-wave3",
+  "local_code": "odd-tuber-shapes-2010-method",
+  "label": "Odd tuber shapes (cultivated potato, key descriptors 2010) — method",
+  "definition": "Code odd tuber shapes into source states 0-9 (descriptor 3.2.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.9, printed p.3. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "procedure": "Code shape variants not covered by tuber outline (shape): 0 absent; flattened/clavate/reniform/fusiform/falcate/spiral/digitate/concertina-shaped/tuberosed (1-9) per source definitions.",
+    "sampling_unit": "tubers (sample count per study)",
+    "assumptions": [
+      "Distinct from packed tuber outline/shape (3.2.8) — double coding (outline + odd variant) follows the source structure; record both."
+    ]
+  }
+}

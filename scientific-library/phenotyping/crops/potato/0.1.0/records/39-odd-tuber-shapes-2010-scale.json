@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "odd-tuber-shapes-2010-scale",
+  "label": "Odd tuber shapes (cultivated potato, key descriptors 2010) — scale",
+  "definition": "Tuber-shape variants that cannot be described under tuber outline shape: flattened, clavate, reniform, fusiform, falcate, spiral, digitate, concertina-shaped or tuberosed, or absent.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.9, printed p.3. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 0 absent; 1 flattened (transverse length >3x breadth); 2 clavate (club-like, thickened at one end); 3 reniform (kidney-shaped); 4 fusiform (spindle-shaped); 5 falcate (sickle/horseshoe-curved); 6 spiral (long, coiled); 7 digitate (hand/fist-like); 8 concertina-shaped; 9 tuberosed (lumps/small tubers incl. pineapple/grape-cluster forms).",
+      "allowed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-potato-wave3",
+  "local_code": "plant-growth-habit-2010-method",
+  "label": "Plant growth habit (cultivated potato, key descriptors 2010) — method",
+  "definition": "Code plant growth habit at the beginning of flowering into source states 1-6 (descriptor 3.6.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.6.1, printed p.5. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "stage": "beginning of flowering",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "At the beginning of flowering, code growth habit (erect; semi-erect; decumbent; prostrate; semi-rosette; rosette) per source definitions.",
+    "sampling_unit": "plants at beginning of flowering (basis per study)",
+    "assumptions": [
+      "Beginning-of-flowering timing is source-prescribed — record stage per study."
+    ]
+  }
+}

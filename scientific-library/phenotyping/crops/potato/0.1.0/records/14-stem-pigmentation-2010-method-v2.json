@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000014",
+  "version": 2,
+  "kind": "method",
+  "namespace": "bm-potato-wave3",
+  "local_code": "stem-pigmentation-2010-method",
+  "label": "Stem pigmentation (cultivated potato, key descriptors) — method",
+  "definition": "Classify stem pigmentation into the complete source colour classes 1-7 (plus 99 other) (key descriptor 3.3.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.3.4, printed p.4 (complete states 1-7 + 99 verified 2026-12-14). PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "Classify stem colour/pigmentation per the complete source classes (1 green; 2 cream with some red-brown; 3 cream with purple; 4 red-brown with some green; 5 purple with some green; 6 red-brown; 7 purple; 99 other in Notes).",
+    "sampling_unit": "stems (sample count per study)",
+    "assumptions": [
+      "V2 completes the truncated v1 scale (v1 encoded only states 1-3 from read pages) — v1 records retained untouched; v2 is predecessor-linked and must not be pooled with v1-coded data without mapping."
+    ]
+  },
+  "predecessor": {
+    "id": "c3300001-0000-4000-8000-000000000014",
+    "version": 1
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3300001-0000-4000-8000-000000000063",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-potato-wave3",
+  "local_code": "plant-growth-habit-2010-scale",
+  "label": "Plant growth habit (cultivated potato, key descriptors 2010) — scale",
+  "definition": "Growth habit at the beginning of flowering: erect, semi-erect, decumbent, prostrate, semi-rosette or rosette.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for cultivated potato (2010), descriptor 3.6.1, printed p.5. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+    "source_release": "2010"
+  },
+  "scope": {
+    "taxon": "Solanum tuberosum L.",
+    "stage": "beginning of flowering",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 erect; 2 semi-erect; 3 decumbent (stems trail but rise at apex); 4 prostrate (stems trail on ground); 5 semi-rosette; 6 rosette (most leaves at stem base close to soil surface).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  }
+}
