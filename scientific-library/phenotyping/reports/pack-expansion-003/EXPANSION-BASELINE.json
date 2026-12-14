@@ -1,0 +1,361 @@
+{
+  "mission": "PACK-EXPAND-003",
+  "start_commit": "ea98c098709e1e2d5b8a3d2e728b41cec5a5df24",
+  "crops": {
+    "barley": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "seed"
+      ],
+      "before_records": 16,
+      "after_traits": 9,
+      "after_domains": [
+        "morphology",
+        "quality",
+        "seed"
+      ],
+      "after_records": 36,
+      "added": [
+        {
+          "trait": "lemma-awn-hood-2009",
+          "label": "Lemma awn/hood (barley, key descriptors)",
+          "locator": "Key access and utilization descriptors for barley (2010; corrected handle 10568/73325), descriptor 7.2.6 (IPGRI 1994 numbering), printed p.1. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+          "source_id": "c3230000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_323:0000268` AwnTy_E_1to3 and `CO_323:0000271` AwnTy_E_1to5 (trait CO_323:0000099 Awn type) — candidates related; CO 3-state variant cannot represent hood states 4-5, CO 1to5 variant must be compared state-by-state with key 1-5",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lemma-awn-barbs-2009",
+          "label": "Lemma awn barbs (barley, key descriptors)",
+          "locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.2.7, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+          "source_id": "c3230000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_323:0000264` AwnTx_E_cat (trait CO_323:0000108 Awn texture) — candidate related; CO lemma-surface-type variables (e.g. CO_323:0000446) concern the lemma surface, a different structure — not merged",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "rachilla-hair-length-2009",
+          "label": "Length of rachilla hairs (barley, key descriptors)",
+          "locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.2.12, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+          "source_id": "c3230000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_323:0000509` RacllHrLng_E_0to1 (trait CO_323:0000129 Rachilla hair length) — candidate related; CO coding 0-1 vs key states 1-2 — verify code alignment before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lemma-colour-2009",
+          "label": "Lemma colour (barley, key descriptors)",
+          "locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.3.3, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+          "source_id": "c3230000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_323:0000439` LemmCol_E_1to5 (trait CO_323:0000111 Lemma colour) — candidate related; CO 1to5 name vs key 1-4+99 states must be compared; CO_323:0000441 lemma pigmentation 1to3 is a different scale",
+          "domains": [
+            "quality",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "aleurone-colour-2009",
+          "label": "Aleurone colour (barley, key descriptors)",
+          "locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.3.5, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+          "source_id": "c3230000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_323 workbook by 'aleurone' search (2026-12-14) — none-found (recorded, not invented)",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Bounded by source: the key booklet contains only 9 state-bearing descriptors (7.1.1, 7.1.3, 7.2.3, 7.2.6, 7.2.7, 7.2.12, 7.3.1, 7.3.3, 7.3.5) — 4 were packed in v1 and the remaining 5 are added here, exhausting the encodable booklet. Susceptibility to drought (9.3), yellow rust (10.2.1), powdery mildew (10.2.4), scald (10.2.5), net blotch (10.2.7) and spot blotch (10.2.8) are headings only with NO scoring states/method in the booklet — documented gaps, not encoded (no scales invented). Heading-time remains absent from the key booklet (pre-existing pack unresolved retained). Reaching 12-16 barley traits would require a companion source (e.g. full IPGRI Descriptors for Barley 1994) — new retrieval, out of scope for this wave; recommended as a Phase-B barley completion."
+    },
+    "oat": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology",
+        "seed"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "seed"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "seed-lemma-colour-upov20",
+          "label": "Seed colour of lemma (oat, UPOV TG/20/11 char. 1)",
+          "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 1 (QL, VG|A, stage 00), printed p.9. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_350:0005053` HC_E_HCS (trait CO_350:0005414 Hull color) and `CO_350:0000183` GrCol_E_1-10 (trait CO_350:0000069 Grain color) — related only: CO_350 is an agronomic/breeding ontology without UPOV lemma-colour states; 1-10 colour scales vs UPOV 1-4 must not be merged without a reviewed mapping",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "plant-growth-habit-upov20",
+          "label": "Plant growth habit (oat, UPOV TG/20/11 char. 2)",
+          "locator": "UPOV TG/20/11, characteristic 2 (QN, VG|B, stages 25-29) + Ad. 2, printed pp.9/15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_350:0005052` GH_E_0to9 (trait CO_350:0005413 Growth habit; 0-9 rating scale) — candidate related; CO 0-9 rating vs UPOV notes 1/3/5/7/9 and tillering stage must be compared before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lowest-leaf-sheath-hairiness-upov20",
+          "label": "Lowest leaves sheath hairiness (oat, UPOV TG/20/11 char. 3)",
+          "locator": "UPOV TG/20/11, characteristic 3 (QN, VG|A, stages 25-29) + Ad. 3, printed pp.9/15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by sheath/hairiness search (2026-12-14) — none-found (CO_350 trait list contains no sheath-hairiness trait)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-blade-margin-hairiness-upov20",
+          "label": "Leaf blade margin hairiness (oat, UPOV TG/20/11 char. 4)",
+          "locator": "UPOV TG/20/11, characteristic 4 (QN, VG|A, stages 25-60) + Ad. 4, printed pp.10/16. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by hairiness/margin search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "recurved-flag-leaf-frequency-upov20",
+          "label": "Frequency of recurved flag leaves (oat, UPOV TG/20/11 char. 5)",
+          "locator": "UPOV TG/20/11, characteristic 5 (QN, VG|B, stages 47-51) + Ad. 5, printed pp.10/16. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by recurved/flag-leaf search (2026-12-14; flag hits are height/date/rust variables) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-uppermost-node-hairiness-upov20",
+          "label": "Stem uppermost node hairiness (oat, UPOV TG/20/11 char. 7)",
+          "locator": "UPOV TG/20/11, characteristic 7 (QN, VG|A, stages 60-69) + Ad. 7, printed pp.11/17. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by hairiness/node search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-sheath-glaucosity-upov20",
+          "label": "Flag leaf sheath glaucosity (oat, UPOV TG/20/11 char. 8)",
+          "locator": "UPOV TG/20/11, characteristic 8 (QN, VG|B, stages 60-69), printed p.11. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by glaucosity/wax search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "glume-glaucosity-upov20",
+          "label": "Glume glaucosity (oat, UPOV TG/20/11 char. 9)",
+          "locator": "UPOV TG/20/11, characteristic 9 (QN, VG|B, stages 65-69), printed p.11. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by glaucosity/glume search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "panicle-branch-attitude-upov20",
+          "label": "Panicle branch attitude (oat, UPOV TG/20/11 char. 10)",
+          "locator": "UPOV TG/20/11, characteristic 10 (QN, VG|B, stages 70-75) + Ad. 10, printed pp.11/17. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by panicle-branch/attitude search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "glume-length-upov20",
+          "label": "Glume length (oat, UPOV TG/20/11 char. 11)",
+          "locator": "UPOV TG/20/11, characteristic 11 (QN, MS|A/VG|A, stages 70-75), printed p.12. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by glume-length search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "primary-grain-lemma-glaucosity-upov20",
+          "label": "Primary grain lemma glaucosity (oat, UPOV TG/20/11 char. 12, A. sativa only)",
+          "locator": "UPOV TG/20/11, characteristic 12 (QN, VG|A, key (a) A. sativa only, stages 70-75) + Ad. 12, printed pp.12/17; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_350 workbook by glaucosity/lemma search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seasonal-type-upov20",
+          "label": "Seasonal type (oat, UPOV TG/20/11 char. 22)",
+          "locator": "UPOV TG/20/11, characteristic 22 (PQ, VG, (+)) + Ad. 22, printed pp.14/19. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+          "source_id": "c3500000-0000-4000-8000-000000000001",
+          "co_candidate": "no seasonal-type candidate in local CO_350 workbook (2026-12-14); winter-survival/stress traits (e.g. CO_350:0000030 Winter survival) measure hardiness/damage, explicitly a different concept per Ad. 22 — none-found for seasonal type",
+          "domains": [
+            "phenology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred by cap discipline (16-trait ceiling): primary-grain detail set chars. 16-21 (hairiness of lemma back for brown/black lemma varieties, hairiness of base, basal-hair length, awn frequency, lemma length, rachilla length; all key (a) Avena sativa only) — encodable UPOV candidates with Ad. 16-21 explanations, deferred not dropped. UPOV grouped states throughout must not be converted to cm/days/angles without study measurement (pack unresolved retained). Scope A. sativa + A. nuda retained; char. 12 flagged sativa-only in its record."
+    },
+    "quinoa": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "seed",
+        "yield-components"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "harvestability",
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "growth-habit-2010",
+          "label": "Growth habit (quinoa, IPGRI descriptors)",
+          "locator": "Descriptors for quinoa and wild relatives (IPGRI), characterization descriptor 7.3 + Fig. 3, printed p.28. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_367:0000013` GH_E_1to7 (trait CO_367:0000014 Plant growth habit; scale listed 1-3-5-7) — candidate related; CO coding (1to7 name / 1-3-5-7 notes) vs key states 1-4 must be compared before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "main-stem-colour-2010",
+          "label": "Main stem colour (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.5.3 (predominant colour at physiological maturity), printed p.29. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_367:0000075` StmCol_E_4to15 (trait CO_367:0000076 Stem color) — candidate related; CO variable/scale naming (4to15 / 13-4-15) does not align transparently with key states 1-10+99 — compare state lists before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "number-of-primary-branches-2010",
+          "label": "Number of primary branches (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.6.2 (count base to second third at physiological maturity), printed p.30. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_367:0000009` Brnch_E_1to7 (trait CO_367:0000010 Plant branchiness; 1-3-5-7 notes) — related only: CO is an ordinal branchiness score, this source descriptor is a raw branch count — do not merge; no count candidate asserted from that variable",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "panicle-shape-2010",
+          "label": "Panicle shape (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.8.4 + Fig. 6 (minimum descriptor), printed p.33. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_367:0000059` PcleShp_E_1to3 (trait CO_367:0000060 Panicle shape; scale notes listed 1-3-5) — candidate related; verify code alignment (key notes 1,2,3 vs CO scale listing 1-3-5) before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "panicle-length-2010",
+          "label": "Panicle length (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.8.5 (minimum descriptor), printed p.33. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_367:0000041` PcleLng_M_cm (trait CO_367:0000042 Panicle length; cm) — candidate exact pending review; confirm base-to-tip endpoints, maturity timing and >=10-plant basis in CO method text",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "dehiscence-degree-2010",
+          "label": "Dehiscence degree (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.9.1 (minimum descriptor; observe preferably at midday), printed p.34. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_367:0000055` SdSht_E_1to7 (trait CO_367:0000056 Seed shattering; 1-3-5-7 notes) — candidate related under synonym shattering≈dehiscence; scale (1-7 notes vs key 1-3) and direction (persistence vs shattering severity) must be verified — possible inversion, do not merge blindly",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "pericarp-colour-2010",
+          "label": "Pericarp colour (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.9.10 (minimum descriptor), printed p.35. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_367 workbook by pericarp/seed-coat search (2026-12-14) — none-found (recorded, not invented)",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        },
+        {
+          "trait": "grain-shape-2010",
+          "label": "Grain shape (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.9.13 + Fig. 7, printed p.36. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_367 workbook by grain-shape search (2026-12-14; 'shape' hits are panicle/stem-leaf only) — none-found",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "days-to-floral-bud-formation-2010",
+          "label": "Days to floral bud formation (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, evaluation descriptor 8.3 (days from sowing to 50% with floral buds), printed p.37. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_367 workbook by floral-bud/days-to-flowering search (2026-12-14) — none-found; generic maturity-stage hits in CO_367 are different events",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "days-to-start-of-flowering-2010",
+          "label": "Days to start of flowering (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, evaluation descriptor 8.4 (minimum descriptor), printed p.37. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_367 workbook by start-of-flowering search (2026-12-14) — none-found",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "days-to-50pct-flowering-2010",
+          "label": "Days to 50% flowering (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, evaluation descriptor 8.5 (minimum descriptor), printed p.37. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_367 workbook by 50%-flowering search (2026-12-14) — none-found",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "saponin-presence-2010",
+          "label": "Saponin presence (quinoa, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for quinoa, evaluation descriptor 8.10 (presence of saponin; minimum descriptor), printed p.37. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+          "source_id": "c3670000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_367 workbook by saponin/foam search (2026-12-14) — none-found",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred candidates (encodable, cap discipline): type of growth (7.2), main stem shape (7.5.1), main stem diameter (7.5.2), pigmented axils (7.5.4), striae presence/colour (7.5.5-7.5.6), lodging % (7.5.7), branching presence/position (7.6.1/7.6.3), leaf set (7.7.1-7.7.9), male sterility (7.8.1), panicle colours (7.8.2-7.8.3), panicle width/density (7.8.6-7.8.7), perigonium/episperm/grain-thickness/hectolitre set (7.9.2-7.9.3, 7.9.5, 7.9.7, 7.9.9, 7.9.11-7.9.12), emergence vigour (8.2), end-of-flowering/milk/soft-dough days (8.6-8.8), saponin effusion foam test (8.11). Gaps (not encoded): days to 50% physiological maturity (8.9) — definition text blank in the book as printed; harvest index (8.12) — printed formula layout ambiguous (GW/BW+GW), do not encode guessed parentheses; seed protein content (8.13) — unit given but assay method unspecified (separate lab-assay decision); seed protein composition (8.14) — amino-acid name list is not a per-sample scale. Stress chapters 9-10 carry a generic 1-9 susceptibility scale in the ch. 9 introduction (1,3,5,7,9) — reaction descriptors are deferred candidates pending per-stress protocol review, not scale-less gaps. Sowing density (7.1) is a trial-management descriptor, not a variety trait — not encoded."
+    }
+  }
+}
