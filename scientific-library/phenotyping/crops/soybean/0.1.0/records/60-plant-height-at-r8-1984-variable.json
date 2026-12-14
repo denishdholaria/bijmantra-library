@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000060",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-soybean-m029",
+  "local_code": "plant-height-at-r8-1984-variable",
+  "label": "Plant height at R8 (soybean, IBPGR descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Plant height at R8 (soybean, IBPGR descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.1.9, printed p.32 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "stage": "R8 (maturity)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0290001-0000-4000-8000-000000000057",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0290001-0000-4000-8000-000000000058",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0290001-0000-4000-8000-000000000059",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

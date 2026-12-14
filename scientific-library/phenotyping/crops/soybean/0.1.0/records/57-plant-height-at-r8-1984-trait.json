@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-soybean-m029",
+  "local_code": "plant-height-at-r8-1984-trait",
+  "label": "Plant height at R8 (soybean, IBPGR descriptors)",
+  "definition": "Plant height at R8 (maturity) in cm as mean of 20 randomly selected plants (evaluation descriptor 6.1.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.1.9, printed p.32 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "stage": "R8 (maturity)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

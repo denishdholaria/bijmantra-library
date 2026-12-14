@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-soybean-m029",
+  "local_code": "cotyledon-colour-1984-scale",
+  "label": "Cotyledon colour (soybean, IBPGR descriptors) — scale",
+  "definition": "Cotyledon colour: yellow or green (descriptor 4.3.7, states 1/2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.3.7, printed p.30 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "cotyledon"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 yellow; 2 green (cotyledon colour).",
+      "allowed_values": [
+        1,
+        2
+      ]
+    }
+  }
+}

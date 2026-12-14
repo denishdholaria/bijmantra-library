@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-soybean-m029",
+  "local_code": "leaflet-shape-1984-method",
+  "label": "Leaflet shape (soybean, IBPGR descriptors) — method",
+  "definition": "Judge leaflet shape from l/w ratio of fully developed terminal leaflets (middle main stem) into states 3/5/7 (descriptor 4.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.3, printed p.28 (page-image reading of scanned PDF). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "terminal leaflet"
+  },
+  "details": {
+    "procedure": "On fully developed terminal leaflets from middle of main stems, judge shape by l/w ratio: narrow >=2.2 lanceolate (3), intermediate 1.9-2.1 (5), broad <=1.8 ovate (7).",
+    "sampling_unit": "fully developed terminal leaflets, middle main stem",
+    "assumptions": [
+      "Ratio thresholds and leaf position are descriptor-prescribed — record per study.",
+      "Grouped classes from computed ratio — retain measured l/w alongside."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-soybean-m029",
+  "local_code": "mature-pod-colour-1984-method",
+  "label": "Mature pod colour (soybean, IBPGR descriptors) — method",
+  "definition": "Classify mature pod colour into source states 3, 5, 7 (descriptor 4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.2.2, printed p.29 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "stage": "mature pods",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Classify mature pod colour as tan (3), brown (5) or black (7).",
+    "sampling_unit": "mature pods (basis per study)",
+    "assumptions": [
+      "Mature-pod stage as descriptor name — record per study."
+    ]
+  }
+}

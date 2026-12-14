@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-soybean-m029",
+  "local_code": "leaflet-number-1984-method",
+  "label": "Number of leaflets (soybean, IBPGR descriptors) — method",
+  "definition": "Classify leaflet number into source states 3 (3 leaflets), 5 (4-6) or 7 (7 or more) (descriptor 4.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.2, printed p.28 (scanned PDF read via page images). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6 (CGSpace 10568/72944).",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "leaflet (number)"
+  },
+  "details": {
+    "procedure": "Classify leaflet number as 3 (state 3), 4-6 (state 5) or 7 or more (state 7).",
+    "sampling_unit": "leaves/plants (basis per study)",
+    "assumptions": [
+      "Grouped classes as printed — record raw counts alongside where taken."
+    ]
+  }
+}

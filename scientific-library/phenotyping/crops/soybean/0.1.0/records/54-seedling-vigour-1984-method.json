@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-soybean-m029",
+  "local_code": "seedling-vigour-1984-method",
+  "label": "Seedling vigour (soybean, IBPGR descriptors) — method",
+  "definition": "Score seedling vigour at first trifoliolate-leaf expansion into states 3, 5, 7 (descriptor 6.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.1.2, printed p.31 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "stage": "first trifoliolate leaf expanded",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "procedure": "When first trifoliolate leaf expanded, score vigour as poor (3), medium (5) or vigorous (7).",
+    "sampling_unit": "seedlings at first-trifoliolate stage (basis per study)",
+    "assumptions": [
+      "Stage is descriptor-defined — record per study."
+    ]
+  }
+}

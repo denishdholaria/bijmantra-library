@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-soybean-m029",
+  "local_code": "leaflet-shape-1984-scale",
+  "label": "Leaflet shape (soybean, IBPGR descriptors) — scale",
+  "definition": "Leaflet shape judged from length/width ratio of fully developed terminal leaflet on middle part of main stems: narrow lanceolate (l/w >=2.2), intermediate (1.9-2.1) or broad ovate (l/w <=1.8) (descriptor 4.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.3, printed p.28 (page-image reading of scanned PDF). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "terminal leaflet"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 narrow (l/w 2.2 or more) = lanceolate; 5 intermediate (l/w 1.9-2.1); 7 broad (l/w 1.8 or less) = ovate.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

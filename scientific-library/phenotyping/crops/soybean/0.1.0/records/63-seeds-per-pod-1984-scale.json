@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000063",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-soybean-m029",
+  "local_code": "seeds-per-pod-1984-scale",
+  "label": "Seeds per pod (soybean, IBPGR descriptors) — scale",
+  "definition": "Mean seeds per pod from 50 randomly selected pods (evaluation descriptor 6.3.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.3.3, printed p.34 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "pod/seed"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean seeds per pod (minimum 0), 50-pod basis.",
+      "minimum": 0
+    },
+    "unit": "seeds per pod"
+  }
+}

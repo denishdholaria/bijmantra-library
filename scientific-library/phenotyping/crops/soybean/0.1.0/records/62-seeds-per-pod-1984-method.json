@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-soybean-m029",
+  "local_code": "seeds-per-pod-1984-method",
+  "label": "Seeds per pod (soybean, IBPGR descriptors) — method",
+  "definition": "Average seeds over 50 randomly selected pods (descriptor 6.3.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.3.3, printed p.34 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "pod/seed"
+  },
+  "details": {
+    "procedure": "Count seeds in 50 randomly selected pods and average.",
+    "sampling_unit": "50 randomly selected pods",
+    "assumptions": [
+      "50-pod sampling is descriptor-prescribed — record selection per study."
+    ]
+  }
+}

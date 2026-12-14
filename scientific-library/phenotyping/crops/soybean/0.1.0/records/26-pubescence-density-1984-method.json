@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0290001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-soybean-m029",
+  "local_code": "pubescence-density-1984-method",
+  "label": "Pubescence density (soybean, IBPGR descriptors) — method",
+  "definition": "Score pubescence density into source states 3,5,7,9 (descriptor 4.1.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0290000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.5, printed p.28 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+    "source_release": "1984"
+  },
+  "scope": {
+    "taxon": "Glycine max (L.) Merr.",
+    "anatomy": "pubescence (whole plant)"
+  },
+  "details": {
+    "procedure": "Score pubescence density as sparse (3), semi-sparse (5), normal (7) or dense (9).",
+    "sampling_unit": "plants (basis per study)",
+    "assumptions": [
+      "Distinct co-descriptors pubescence presence (4.1.4), colour (4.1.6) and type (4.1.7) deferred — density here only."
+    ]
+  }
+}
