@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000043",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "seed-shape-2010-scale",
+  "label": "Seed shape (chickpea, key descriptors) — scale",
+  "definition": "Seed shape: angular ram's-head, irregular rounded owl's-head, or pea-shaped smooth round (key descriptor 4.3.1, with desi/kabuli glosses in source).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000812"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for chickpea, descriptor 4.3.1, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+    "source_release": "post-2009-prioritized-unpinned"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 angular, ram's head (most desi cultivars); 2 irregular rounded, owl's head (most kabuli cultivars); 3 pea-shaped, smooth round (intermediate types).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

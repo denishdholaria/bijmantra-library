@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "plant-canopy-height-2010-variable",
+  "label": "Plant canopy height (chickpea, key descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Plant canopy height (chickpea, key descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000812"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for chickpea, descriptor 6.1.5, printed p.3. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+    "source_release": "post-2009-prioritized-unpinned"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "stage": "maturity",
+    "anatomy": "whole plant (canopy)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "66060000-0000-4000-8000-000000000061",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "66060000-0000-4000-8000-000000000062",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "66060000-0000-4000-8000-000000000063",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

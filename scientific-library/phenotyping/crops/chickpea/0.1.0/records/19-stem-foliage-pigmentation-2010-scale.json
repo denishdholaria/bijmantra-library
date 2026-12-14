@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "stem-foliage-pigmentation-2010-scale",
+  "label": "Stem/foliage pigmentation (chickpea, key descriptors) — scale",
+  "definition": "Stem/foliage anthocyanin pigmentation before flowering: none (light green/green) to highly purple (key descriptor 4.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000812"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key access and utilization descriptors for chickpea (Bioversity, post-2009 harmonized list based on ICRISAT/ICARDA/IBPGR 1993), descriptor 4.1.1, printed p.1. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3 (CGSpace 10568/73371, re-fetched 2026-12-14).",
+    "source_release": "post-2009-prioritized-unpinned"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "stage": "before flowering",
+    "anatomy": "stem/foliage"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 no anthocyanin (light green); 3 no anthocyanin (green); 5 low anthocyanin (partly light purple); 7 high anthocyanin (predominantly purple); 9 highly purple.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

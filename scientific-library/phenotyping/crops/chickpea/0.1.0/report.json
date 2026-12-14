@@ -3,7 +3,7 @@
   "crop": "Chickpea",
   "status": "candidate",
   "sources_checked": 13,
-  "records_candidate": 16,
+  "records_candidate": 64,
   "coverage_domains": [
     "germplasm-characterization",
     "phenology",
@@ -13,7 +13,12 @@
     "diseases",
     "insect-pests",
     "abiotic-stress",
-    "root-and-nodulation"
+    "root-and-nodulation",
+    "morphology",
+    "yield-components",
+    "reproductive",
+    "seed",
+    "quality"
   ],
   "unresolved": [
     "2026 revised Indian chickpea DUS full guideline not retrieved",
@@ -32,6 +37,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Push workflow 48505939186 passed source-pack schema/semantic validation and Python mutation/unit tests on initial candidate commit de0bda7c; amended documentation/source metadata changes are pending subsequent workflow verification. These engineering outcomes do NOT verify biological method completeness, source rights or field replication."
+    "notes": "Push workflow 48505939186 passed source-pack schema/semantic validation and Python mutation/unit tests on initial candidate commit de0bda7c; amended documentation/source metadata changes are pending subsequent workflow verification. These engineering outcomes do NOT verify biological method completeness, source rights or field replication. PACK-EXPAND-007 (2026-12-14) added 12 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-007/."
   }
 }

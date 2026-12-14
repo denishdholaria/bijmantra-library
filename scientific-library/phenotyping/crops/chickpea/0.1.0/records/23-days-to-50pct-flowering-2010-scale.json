@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "days-to-50pct-flowering-2010-scale",
+  "label": "Days to 50% flowering (chickpea, key descriptors) — scale",
+  "definition": "Days from sowing (or first rain sufficient for germination under rainfed conditions) until 50% of plants have started to flower (key descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000812"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for chickpea, descriptor 4.2.1, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+    "source_release": "post-2009-prioritized-unpinned"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "stage": "50% plants started flowering",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days from sowing/first sufficient rain to 50% started flowering (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}

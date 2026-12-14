@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "66060000-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-chickpea-research-006",
+  "local_code": "pods-per-plant-2010-method",
+  "label": "Pods per plant (chickpea, key descriptors) — method",
+  "definition": "Average pod count from five representative plants at maturity (descriptor 4.2.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "66060000-0000-4000-8000-000000000812"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for chickpea, descriptor 4.2.8, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+    "source_release": "post-2009-prioritized-unpinned"
+  },
+  "scope": {
+    "taxon": "Cicer arietinum L.",
+    "stage": "maturity",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "At maturity, count pods on five representative plants and average.",
+    "sampling_unit": "5 representative plants at maturity",
+    "assumptions": [
+      "Representative-selection per study must be declared."
+    ]
+  }
+}
