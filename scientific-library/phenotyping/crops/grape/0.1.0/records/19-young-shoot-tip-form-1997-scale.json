@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-grape-wave3",
+  "local_code": "young-shoot-tip-form-1997-scale",
+  "label": "Young shoot tip form (grapevine, IPGRI descriptors) — scale",
+  "definition": "Form of young shoot tip: closed to fully open (descriptor 6.1.1, BBCH 53-69).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Grapevine (IPGRI/UPOV/OIV 1997), characterization descriptor 6.1.1 [53-69], printed p.21. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 53-69",
+    "anatomy": "young shoot tip"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 closed; 2 slightly open; 3 half-open; 4 wide open; 5 fully open.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

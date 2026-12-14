@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "berry-particular-flavour-1997-method",
+  "label": "Berry particular flavour (grapevine, IPGRI descriptors) — method",
+  "definition": "Classify particular flavour into source states 0, 1, 2 (plus 99 other special flavour) at stage 89 (descriptor 6.2.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.2.12 [89], printed p.37. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry"
+  },
+  "details": {
+    "procedure": "At stage 89, classify particular flavour as none (0), muscat (1), foxy (2), or other special flavour (99).",
+    "sampling_unit": "berries at stage 89 (tasting basis per study)",
+    "assumptions": [
+      "Tasting basis/sample not prescribed beyond descriptor — declare per study.",
+      "States as printed include 99 other special flavour with its own OIV/UPOV code in source — encoded as 99."
+    ]
+  }
+}

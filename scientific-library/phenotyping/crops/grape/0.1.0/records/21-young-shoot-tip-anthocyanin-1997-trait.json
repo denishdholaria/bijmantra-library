@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000021",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-grape-wave3",
+  "local_code": "young-shoot-tip-anthocyanin-1997-trait",
+  "label": "Young shoot tip anthocyanin colouration (grapevine, IPGRI descriptors)",
+  "definition": "Anthocyanin colouration of young shoot tip: absent to very strong (descriptor 6.1.2, BBCH 53-69).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.1.2 [53-69], printed p.22. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 53-69",
+    "anatomy": "young shoot tip"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-grape-wave3",
+  "local_code": "single-berry-weight-1997-trait",
+  "label": "Single berry weight, grouped (grapevine, IPGRI descriptors)",
+  "definition": "Mean single-berry weight in grouped source classes (very low <1 g to very high >12 g), from 100 berries from central bunch parts of 10 bunches (evaluation descriptor 7.1.15, stage 89).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.15 [89] (mean of 100 berries, central bunch parts, 10 bunches), printed p.42. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry"
+  },
+  "details": {
+    "trait_domains": [
+      "quality",
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

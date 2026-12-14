@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "young-shoot-tip-form-1997-method",
+  "label": "Young shoot tip form (grapevine, IPGRI descriptors) — method",
+  "definition": "Classify young shoot tip form into source states 1-5 (descriptor 6.1.1, stages 53-69; observations on 10 plants/parts per manual preamble).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Grapevine (IPGRI/UPOV/OIV 1997), characterization descriptor 6.1.1 [53-69], printed p.21. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 53-69",
+    "anatomy": "young shoot tip"
+  },
+  "details": {
+    "procedure": "At BBCH 53-69, classify shoot tip form as closed (1), slightly open (2), half-open (3), wide open (4) or fully open (5), per Fig. 3.",
+    "sampling_unit": "young shoot tips, 10 plants/parts (manual preamble), BBCH 53-69",
+    "assumptions": [
+      "Stage window [53-69] and 10-plant preamble are source-prescribed — record per study.",
+      "Figure-based states (Fig. 3) — record figure basis."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "young-leaf-upper-colour-1997-method",
+  "label": "Young leaf upper surface colour (grapevine, IPGRI descriptors) — method",
+  "definition": "Classify young-leaf upper-surface colour into source states 1-7 (plus 99 other) on first 4 distal unfolded leaves (descriptor 6.1.16).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.1.16 [53-69], printed p.25. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 53-69",
+    "anatomy": "young leaf (upper surface)"
+  },
+  "details": {
+    "procedure": "Recorded on the first 4 distal unfolded leaves at BBCH 53-69, classify upper-surface colour (green 1 to reddish 7; other = 99 in descriptor 6.3 Notes) per Fig. 6.",
+    "sampling_unit": "young leaves (first 4 distal unfolded), BBCH 53-69",
+    "assumptions": [
+      "Leaf-selection rule is source-prescribed — record leaves sampled per study.",
+      "Distinct from mature-leaf colour traits — do not merge stages."
+    ]
+  }
+}

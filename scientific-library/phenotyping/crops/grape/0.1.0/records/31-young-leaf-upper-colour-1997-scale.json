@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-grape-wave3",
+  "local_code": "young-leaf-upper-colour-1997-scale",
+  "label": "Young leaf upper surface colour (grapevine, IPGRI descriptors) — scale",
+  "definition": "Colour of upper surface of young (first 4 distal unfolded) leaves: green to reddish variants, or other (descriptor 6.1.16, BBCH 53-69).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.1.16 [53-69], printed p.25. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 53-69",
+    "anatomy": "young leaf (upper surface)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 green; 2 green with bronze spots; 3 yellow; 4 yellow with bronze spots; 5 copper yellow; 6 copper; 7 reddish; 99 other (specify in descriptor 6.3 Notes).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        99
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "mature-leaf-blade-shape-1997-method",
+  "label": "Mature leaf blade shape (grapevine, IPGRI descriptors) — method",
+  "definition": "Classify mature-leaf blade shape into source states 1-5 (plus 99 other) per Fig. 7 (descriptor 6.1.22).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.1.22 [75-81] + Fig. 7, printed p.26. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 75-81",
+    "anatomy": "mature leaf blade"
+  },
+  "details": {
+    "procedure": "At BBCH 75-81 on mature leaves (medium third, above cluster), classify blade shape as cordate (1), wedge-shaped (2), pentagonal (3), circular (4), reniform (5); record other under 99.",
+    "sampling_unit": "mature leaves, medium third above cluster, BBCH 75-81",
+    "assumptions": [
+      "Figure-based states (Fig. 7) — record leaf basis per study.",
+      "Distinct from lobe number (6.1.23, deferred) — overall outline vs sinus/lobe count."
+    ]
+  }
+}

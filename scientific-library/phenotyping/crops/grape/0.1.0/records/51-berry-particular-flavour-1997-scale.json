@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-grape-wave3",
+  "local_code": "berry-particular-flavour-1997-scale",
+  "label": "Berry particular flavour (grapevine, IPGRI descriptors) — scale",
+  "definition": "Particular flavour of berry: none, muscat, foxy, or other special flavour (descriptor 6.2.12, stage 89).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.2.12 [89], printed p.37. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 0 none; 1 muscat; 2 foxy; 99 other special flavour.",
+      "allowed_values": [
+        0,
+        1,
+        2,
+        99
+      ]
+    }
+  }
+}

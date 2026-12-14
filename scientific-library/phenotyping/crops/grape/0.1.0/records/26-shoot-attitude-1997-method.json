@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "shoot-attitude-1997-method",
+  "label": "Shoot attitude (grapevine, IPGRI descriptors) — method",
+  "definition": "Classify shoot attitude before tying into source states 1, 3, 5, 7, 9 (descriptor 6.1.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), characterization descriptor 6.1.5 [60-69], printed p.22. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "BBCH 60-69, before tying",
+    "anatomy": "shoot"
+  },
+  "details": {
+    "procedure": "Before tying at BBCH 60-69, classify shoot attitude as erect (1), semi-erect (3), horizontal (5), semi-drooping (7) or drooping (9), per Fig. 4.",
+    "sampling_unit": "shoots before tying, 10 plants/parts, BBCH 60-69; shoot observations in middle third per manual preamble",
+    "assumptions": [
+      "Before-tying condition and stage window are source-prescribed — record training/tying status per study."
+    ]
+  }
+}

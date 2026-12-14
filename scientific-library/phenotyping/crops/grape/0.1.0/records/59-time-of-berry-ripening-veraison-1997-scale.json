@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-grape-wave3",
+  "local_code": "time-of-berry-ripening-veraison-1997-scale",
+  "label": "Time of berry ripening (veraison) (grapevine, IPGRI descriptors) — scale",
+  "definition": "Time of berry ripening (veraison): very early to very late, defined by ~3-4% berry dry matter / acid maximum passed / ~50% berries softening and colouring (evaluation descriptor 7.1.4, stage 81).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.4 [81] (veraison definition in descriptor text), printed p.39. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "81 (veraison)",
+    "anatomy": "berry / whole vine"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very early; 3 early; 5 medium; 7 late; 9 very late. Veraison definition as in descriptor text (stage 81).",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}
