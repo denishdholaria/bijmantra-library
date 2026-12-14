@@ -1,0 +1,587 @@
+{
+  "mission": "PACK-EXPAND-002",
+  "start_commit": "7cbf7e8e8966f4c51d8ca711a8b6ae91b84880fb",
+  "crops": {
+    "sweetpotato": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "quality",
+        "root-crop"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "twining-ability-2010",
+          "label": "Twining ability (sweetpotato, key descriptors 2010)",
+          "locator": "Key access and utilization descriptors for sweet potato (2010), descriptor 4.1.1, printed p.2. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000149` PtTwg_Et_0to9 (trait CO_331:0000007 Twining; scale PtTwg 5 pt.; xref Huaman1991:Def_4.1.1) — candidate exact pending review; confirm CO state list matches key states 0,3,5,7,9",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "vine-internode-diameter-2010",
+          "label": "Vine internode diameter (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.4.2, printed p.2. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000160` VnInD_Et_1to9 (trait CO_331:0000157 Vine internode diameter; scale mm; xref Huaman1991:Def_4.1.4.2) — candidate related; CO variable is named as a 1to9 estimation while the key source prescribes grouped mm classes — compare scale categories before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "predominant-vine-colour-2010",
+          "label": "Predominant vine colour (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.5.1, printed p.3. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_331 workbook by 'vine colour'/'vine color'/'predominant vine' search (2026-12-14) — none-found (recorded, not invented)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "vine-tip-pubescence-2010",
+          "label": "Vine tip pubescence (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.6, printed p.3. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000152` VnTipP_Et_0to9 (trait CO_331:0000016 Vine tips pubescence; scale VnTipP 4 pt.; xref Huaman1991:Def_4.1.6) — candidate exact pending review; CO name 0to9 vs key states 0,3,5,7 must be compared",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "general-leaf-outline-2010",
+          "label": "General leaf outline (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.7.1, printed p.3. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000161` LfOut_Et_1to7 (trait CO_331:0000019 Leaf general outline; scale LfOut 7 pt.; xref Huaman1991:Def_4.1.7.1) — candidate exact pending review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "mature-leaf-size-2010",
+          "label": "Mature leaf size (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.8, printed p.4. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000165` LfLMS_Et_3to9 (trait CO_331:0000031 Mature leaf size; scale LfLMS 4 pt.; xref Huaman1991:Def_4.1.8) — candidate; the obsolete continuous-cm variant CO_331:0001031 is a different variable and must not be merged",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "abaxial-leaf-vein-pigmentation-2010",
+          "label": "Abaxial leaf vein pigmentation (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.9, printed p.4. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000166` LfAVP_Et_1to9 (trait CO_331:0000034 Abaxial leaf vein pigmentation; scale LfAVP 9 pt.; xref Huaman1991:Def_4.1.9) — candidate exact pending review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "petiole-pigmentation-2010",
+          "label": "Petiole pigmentation (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.1.12, printed p.5. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000169` FrPtP_Et_1to9 (trait CO_331:0000043 Petiole pigmentation; scale FrPtP 9 pt.; xref Huaman1991:Def_4.1.11) — candidate related; CO xref numbering (4.1.11) drifts from the key booklet descriptor number (4.1.12) — verify before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "storage-root-surface-defects-2010",
+          "label": "Storage root surface defects (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.2.2, printed p.6. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000690` RtSDef_Et_1to9 (trait CO_331:0000423 Storage root surface primary defects; xref Huaman1991:Def_4.2.2) — candidate related; CO trait name adds 'primary' and the key states include 0 absent + 99 other — compare state lists",
+          "domains": [
+            "quality",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "storage-root-cortex-thickness-2010",
+          "label": "Storage root cortex thickness (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.2.3, printed p.6. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000691` RtCThk_Et_1to9 (trait CO_331:0000327 Storage root Cortex Thickness; xref Huaman1991:Def_4.2.3) — candidate exact pending review",
+          "domains": [
+            "morphology",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "predominant-storage-root-skin-colour-2010",
+          "label": "Predominant storage root skin colour (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.2.4.1, printed p.6. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000175` RtSknColP_Et_1to9_CIP (trait CO_331:0000049 Storage root skin predominant color; xref Gruneberg2019:Def_23) — candidate related; CO name uses 'color' and reversed word order vs the key trait name (plan trap) — compare state lists before any verdict; NCSU variant CO_331:0000780 is a different scale",
+          "domains": [
+            "quality",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "predominant-storage-root-flesh-colour-2010",
+          "label": "Predominant storage root flesh colour (sweetpotato, key descriptors 2010)",
+          "locator": "Key descriptors for sweet potato (2010), descriptor 4.2.5.1, printed p.7. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+          "source_id": "c3310000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_331:0000178` RtFlsColP_Et_1to9 (trait CO_331:0000058 Storage root predominant Flesh color; xref Gruneberg2019:Def_24) — candidate related; CO name uses 'color' and reversed word order vs the key trait name (plan trap) — compare state lists before any verdict",
+          "domains": [
+            "quality",
+            "root-crop"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred per Lead list/cap discipline: secondary vine colour (4.1.5.2), leaf-lobe set (4.1.7.2-4.1.7.4), immature leaf colour (4.1.10.2) and mature leaf colour (4.1.10.1), petiole length (4.1.11), skin-colour intensity + secondary skin colour (4.2.4.2-3), secondary flesh colour + distribution (4.2.5.2-3), quality % headings DM/starch/carotene (6.2.x, headings only — no method/scale in booklet), boiled-root consistency/texture (6.2.9.x). Abiotic reactions (drought 7.1, flooding 7.2, heat 7.3, salinity 7.4) give conditions but NO scoring states in the booklet — documented gaps, not encoded. All biotic listings (8.x) likewise scale-less here: gaps.",
+      "v2_completions": 0
+    },
+    "potato": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "quality"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive"
+      ],
+      "after_records": 68,
+      "added": [
+        {
+          "trait": "ploidy-level-2010",
+          "label": "Ploidy level (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.1.2, printed p.1. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000262` Pldy_Et_1to5 (trait CO_330:0000120 Ploidy; visual estimation, 5 pt. scale) — related only / scale-method mismatch: CO classes are visual-estimation categories, the key source prescribes a 2n chromosome count — do not merge",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "predominant-tuber-skin-colour-2010",
+          "label": "Predominant tuber skin colour (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.1, printed p.1. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000249` PSknCol_Et_1to9 (trait CO_330:0000078 Predominant tuber skin color; 9 pt. scale) — candidate exact pending review; confirm CO state list matches key 1-9",
+          "domains": [
+            "quality",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "secondary-tuber-skin-colour-2010",
+          "label": "Secondary tuber skin colour (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.2, printed p.2. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000251` SknCSc_Et_0to9 (trait CO_330:0000084 Tuber skin secondary color) — candidate; CO name word order differs — confirm state alignment incl. 0 absent",
+          "domains": [
+            "quality",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "distribution-of-secondary-tuber-skin-colour-2010",
+          "label": "Distribution of secondary tuber skin colour (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.3, printed p.2. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000252` SknCScD_Et_0to7 (trait CO_330:0000087 Distribution of secondary tuber skin color) — candidate; confirm pattern definitions/state list incl. 99 handling",
+          "domains": [
+            "quality",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "secondary-tuber-flesh-colour-2010",
+          "label": "Secondary tuber flesh colour (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.6, printed p.3. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000254` FlsCSc_Et_0to8 (trait CO_330:0000093 Tuber flesh secondary color) — candidate related; CO name 0to8 vs key 0-7+99 — compare state lists",
+          "domains": [
+            "quality",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "odd-tuber-shapes-2010",
+          "label": "Odd tuber shapes (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.2.9, printed p.3. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000257` RtShp_Et_0to9 (trait CO_330:0000102 Unusual tuber shape) — candidate related under the synonym 'unusual' = 'odd'; also cited in the existing crosswalk under tuber outline — confirm state list vs key 0-9",
+          "domains": [
+            "morphology",
+            "quality"
+          ]
+        },
+        {
+          "trait": "tuber-sprout-colour-2010",
+          "label": "Tuber sprout colour (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.3.1, printed p.4. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000259` PSpCol_Et_1to5 (trait CO_330:0000111 Predominant sprout color) — candidate related; CO 1to5 name vs key 1-7+99 states — compare before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-wing-shape-2010",
+          "label": "Stem wing shape (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.3.6, printed p.4. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000248` StWgSh_Et_0to3 (trait CO_330:0000075 Wing stem shape) — candidate; CO name reverses word order ('wing stem') — confirm states 0-3",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lateral-leaflet-numbers-2010",
+          "label": "Lateral leaflet numbers (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.4.1a, printed p.4. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000237` LaLfN_Et_0to8 (trait CO_330:0000042 Primary lateral leaflet number; 9 pt. scale) — candidate related; CO adds qualifier 'primary' and name suggests 0-8 vs key 0-7 pairs — compare",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flower-colour-2010",
+          "label": "Flower colour (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.5.4, printed p.5. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000682` FlwCol_obs_1-3 (trait CO_330:0000480 Flower color; De Haan farmer criteria, 3 pt.) — related only / scale mismatch vs key 1-7 corolla colours; CO_330:0000676 'identified criteria at flowering' is a different concept",
+          "domains": [
+            "morphology",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "flowering-degree-2010",
+          "label": "Flowering degree (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.5.14, printed p.5. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000224` Flwdgr_Et_0to7 (trait CO_330:0000003 Flowering degree; 5 pt. scale) — candidate related; CO name 0to7 vs key states 0,1,3,5,7 — confirm peak-flowering timing in CO method",
+          "domains": [
+            "phenology",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "plant-growth-habit-2010",
+          "label": "Plant growth habit (cultivated potato, key descriptors 2010)",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.6.1, printed p.5. PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000223` PlGwht_Et_1to6 (trait CO_330:0000000 Plant growth habit; 6 pt. scale) — candidate exact pending review; confirm beginning-of-flowering stage in CO method",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-pigmentation-2010 (v2 completion)",
+          "label": "Stem pigmentation (cultivated potato) — v2 scale completion",
+          "locator": "Key descriptors for cultivated potato (2010), descriptor 3.3.4, printed p.4 (complete states 1-7 + 99 verified 2026-12-14). PDF sha256 fa60475b612ac9b507acf84e7bd638c9f0d57023398f224975f45a0931940975.",
+          "source_id": "c3300000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_330:0000247` MStPg_Et_1to7 (trait CO_330:0000072 Main Stem pigmentation) — candidate for the v2 complete scale; compare CO states with key 1-7+99 (99 handling) before any verdict",
+          "domains": [
+            "morphology"
+          ],
+          "v2_completion": true
+        }
+      ],
+      "dropped_or_deferred": "Deferred per Lead list: skin-colour intensity (3.2.1a), interjected leaflets (3.4.1b). Drought (5.2) states are explicitly provisional in the source ('the method of evaluating is in the process of being defined') — gap, not encoded. Soil salinity (5.a), foliar blight (6.1.1.1) and high tuber yield (7.a) are headings only — gaps. Stem-pigmentation truncation (v1 scale had only states 1-3) completed as a v2 chain in this wave (see generator); v1 records untouched.",
+      "v2_completions": 1
+    },
+    "yam": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "root-crop",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "vigour-1997",
+          "label": "Vigour (yam, descriptors for yam 1997, mature stem)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.13 (mature stem, before senescence), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000239` Plant vigor estimation 1-3 (trait CO_343:0000060 Plant Vigor; 1-3 general scale) — candidate related; CO 1-3 scale vs key states 3/5/7 and maturity stage must be compared; day-duration vigor variables CO_343:0100205/0100221 are different concepts",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "twining-habit-1997",
+          "label": "Twining habit (yam, descriptors for yam 1997, mature stem)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.14 (mature stem), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000241` Twining habit estimation 0-1 (trait CO_343:0000240 Twining habit) — candidate; workbook scale name for this variable reads '1-5 scale', inconsistent with its 0-1 name — verify CO scale text before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "twining-direction-1997",
+          "label": "Twining direction (yam, descriptors for yam 1997, mature stem)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.15 (mature stem), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000243` Twining direction estimation 1-2 (trait CO_343:0000242 Twining direction; scale name 'rvt') — candidate related; CO scale naming is unclear in the workbook — compare state meanings before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "mature-stem-colour-1997",
+          "label": "Mature stem colour (yam, descriptors for yam 1997)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.18 (mature stem), printed p.24. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000457` Stem color estimation 1-5 (trait CO_343:0000456 Stem color) — candidate related; CO trait name does not specify mature stage — confirm stage basis and 99 handling",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-diameter-at-15cm-1997",
+          "label": "Stem diameter at 15 cm from base (yam, descriptors for yam 1997, mature stem)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.21 (mature stem; at 15 cm from base), printed p.24. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000229` Stem diameter computation in mm (trait CO_343:0000228 Stem diameter) — related only / mismatch: CO is an mm computation with no stated 15-cm position in its name, the key source is cm at 15 cm from base — do not merge without reviewer unit/position mapping",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-cross-section-shape-at-base-1997",
+          "label": "Stem cross-section shape at base (yam, descriptors for yam 1997, mature stem)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.22 (mature stem, at base), printed p.24. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_343 workbook for stem cross-section shape (2026-12-14); CO_343:0000436 'tuber flesh cross-section color uniformity' is a different organ/attribute — false positive, explicitly not a candidate (plan trap)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "wings-presence-mature-stem-1997",
+          "label": "Wings presence on mature stem (yam, descriptors for yam 1997)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.25 (mature stem), printed p.24. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_343 workbook by wing search (2026-12-14; hits are growing/establishment false positives) — none-found (recorded, not invented)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-shape-1997",
+          "label": "Leaf shape (yam, descriptors for yam 1997, mature leaves)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.2.22 (mature leaves, Fig. 3), printed p.29. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000226` Leaf shape estimation 1-7 (trait CO_343:0000225 Leaf shape) — candidate; confirm mature-leaf basis and Fig. 3 state alignment incl. 99 handling",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "petiole-colour-young-leaf-1997",
+          "label": "Petiole colour (yam, descriptors for yam 1997, young leaves)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.2.6 (young leaves section), printed p.27. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "no petiole-colour candidate found in local CO_343 workbook (2026-12-14); CO_343:0000485 is petiole LENGTH in cm, a different attribute — none-found for colour",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "tuber-shape-1997",
+          "label": "Tuber shape (yam, descriptors for yam 1997)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.14 (recorded a few days after harvest), printed p.38. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000406` Tuber shape estimation 1-4 (trait CO_343:0000024 Tuber shape; 1-4 score) — candidate related; CO 1-4 vs key 1-6+99 states and post-harvest timing must be compared",
+          "domains": [
+            "morphology",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "number-of-tubers-per-hill-1997",
+          "label": "Number of tubers per hill class (yam, descriptors for yam 1997)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.4 (recorded at harvest time), printed p.37. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "no direct candidate: CO_343:0000362 'Total tubers per plant' (trait CO_343:0000361; count per plant) and per-plot size-class counts are different units/groupings — related only, do not merge with the per-hill grouped class",
+          "domains": [
+            "yield-components",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "tuber-length-class-1997",
+          "label": "Tuber length class (yam, descriptors for yam 1997)",
+          "locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.17, printed p.39. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+          "source_id": "c3430000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_343:0000405` Average tuber length measurement in cm (trait CO_343:0000404 Tuber length; continuous cm) — related only / grouping mismatch vs key grouped classes <=20 / 21-40 / >=41 cm; size-class length variables CO_343:0000399-0000403 are also continuous and different",
+          "domains": [
+            "morphology",
+            "root-crop"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred per Lead list: young-stem (20 DAE) parallel descriptor set (incl. young-stem wings 7.1.6 — mature set encoded instead; no concept duplicated at both stages), spine/hair/wing detail sets (7.1.26-7.1.40, 7.1.25.1 wing position), leaf measurement figure dimensions L1-L3/W1-W2 (need figure interpretation), flowering/sex/inflorescence and fruit sets, aerial tubers, evaluation-chapter yield traits. Genus scope Dioscorea spp. retained throughout; no species splits.",
+      "v2_completions": 0
+    },
+    "cassava": {
+      "before_traits": 5,
+      "before_trait_concepts": [
+        "aboveground-fresh-biomass-per-plant",
+        "fresh-storage-root-weight-per-plant-2010",
+        "harvest-index-2010",
+        "hcn-class-2010",
+        "storage-root-dry-matter-pct-2010"
+      ],
+      "before_domains": [
+        "quality",
+        "root-crop",
+        "yield-components"
+      ],
+      "before_records": 25,
+      "after_traits": 10,
+      "after_trait_concepts": [
+        "aboveground-fresh-biomass-per-plant",
+        "fresh-storage-root-weight-per-plant-2010",
+        "harvest-index-2010",
+        "hcn-class-2010",
+        "height-to-first-branching-fukuda2010",
+        "leaf-retention-fukuda2010",
+        "plant-height-at-harvest-fukuda2010",
+        "specific-gravity-fukuda2010",
+        "starch-content-fukuda2010",
+        "storage-root-dry-matter-pct-2010"
+      ],
+      "after_domains": [
+        "morphology",
+        "quality",
+        "root-crop",
+        "yield-components"
+      ],
+      "after_records": 51,
+      "added": [
+        {
+          "trait": "leaf-retention-fukuda2010",
+          "label": "Leaf retention (cassava, Fukuda et al. 2010 desc. 3 + Annex I)",
+          "locator": "Fukuda et al. (2010, IITA) descriptor 3 + Annex I (5-6 MAP, 8 central plants, 1-5 grading), per Lead-verified PACK-EXPAND-002 plan section 2. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "`CO_334:0000048` LfRet_VisSc_1to7 (trait CO_334:0000396 Leaf retention; 7 pt. scale) — related only, NOT exact: CO 1to7 grading vs Fukuda 1-5 (plan trap); CO_334:0000224 (1to9) and percentage variants CO_334:0000251-0000255 are also different scales",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-height-at-harvest-fukuda2010",
+          "label": "Plant height at harvest (cassava, Fukuda et al. 2010 desc. 28)",
+          "locator": "Fukuda et al. (2010, IITA) descriptor 28 (plant height at harvest, cm, 3 plants), per Lead-verified PACK-EXPAND-002 plan section 2. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "`CO_334:0000018` PlntH_Meas_cm (trait CO_334:0000432 Plant Height; cm) — candidate; confirm harvest timing and plant basis in CO method text. Stem-height variants CO_334:0000123 (with leaf) / CO_334:0000125 (without leaf) are different variables",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "height-to-first-branching-fukuda2010",
+          "label": "Height to first branching (cassava, Fukuda et al. 2010 desc. 29)",
+          "locator": "Fukuda et al. (2010, IITA) descriptor 29 (height to first branching, cm, 3 plants, 0 = none), per Lead-verified PACK-EXPAND-002 plan section 2. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "`CO_334:0000106` BrnchHt_Meas_cm (trait CO_334:0000293 Branch height; cm) — candidate related; confirm first-branching definition and 0=none handling in CO method text (CO_334:0000139 is a 0to3 visual variant, different)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "specific-gravity-fukuda2010",
+          "label": "Storage root specific gravity (cassava, Fukuda et al. 2010 Annex II)",
+          "locator": "Fukuda et al. (2010, IITA) Annex II, printed p.12 (3-5 kg samples weighed in air Wa and in water Ww, same basket; SG then DM%/starch formulas citing Kawano et al. 1987), per Lead-verified PACK-EXPAND-002 plan section 3. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "`CO_334:0000163` spgrv (trait CO_334:0000447 Root Dry Matter Content; scale listed as 'g') — related only / mismatch: CO files specific gravity under the dry-matter trait with an unclear unit — compare before any verdict; air/water weight variables CO_334:0000157/0000158 are derivation inputs, different variables",
+          "domains": [
+            "quality",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "starch-content-fukuda2010",
+          "label": "Storage root starch content percentage (cassava, Fukuda et al. 2010 Annex II)",
+          "locator": "Fukuda et al. (2010, IITA) Annex II, printed p.12 (starch% = 112.1*SG - 106.4, ref Kawano et al. 1987 as cited there), per Lead-verified PACK-EXPAND-002 plan section 3. PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "`CO_334:0000071` StrchCt_Est_pct (trait CO_334:0000474 Starch Content; pct) — candidate related; confirm whether the CO method is SG-derived (as here) or assay-based before any verdict; gari starch CO_334:0000238 is a different product",
+          "domains": [
+            "quality",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "storage-root-dry-matter-pct-2010 (v2 SG chain)",
+          "label": "Storage root dry matter percentage (cassava) — v2 SG-derived chain",
+          "locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section (storage root dry matter %), booklet locator as v1; method/formula resolved by Fukuda et al. (2010, IITA) Annex II printed p.12: SG from 3-5 kg air/water weighings in same basket, DM% = 158.3*SG - 142 (ref Kawano et al. 1987 as cited there). PDF sha256 f93780e1b6ec297a2b7821fd5e522170b2c993aeca80d3b962cfba4822bce759 (key descriptors, re-verified MATCH 2026-12-14) and 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (Fukuda pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": [
+            "c3340000-0000-4000-8000-000000000001",
+            "c3340000-0000-4000-8000-000000000002"
+          ],
+          "co_candidate": "`CO_334:0000160` DMCt_Est_kg (trait CO_334:0000447 Root Dry Matter Content; 'dry matter content by specific gravity method') — candidate for the v2 SG-derived variable; scale listed as kg in workbook — compare units/formula before any verdict; CO_334:0000092 (ratio computation) is a different variant",
+          "domains": [
+            "quality",
+            "root-crop"
+          ],
+          "v2_completion": true
+        },
+        {
+          "trait": "storage-root-dry-matter-pct-fukuda2010-derivation",
+          "label": "Cassava dry-matter derivation (SG-derived, Fukuda Annex II) (158.3 * sg - 142)",
+          "locator": "Key descriptors for cassava (Bioversity/CIAT), Evaluation section (storage root dry matter %), booklet locator as v1; method/formula resolved by Fukuda et al. (2010, IITA) Annex II printed p.12: SG from 3-5 kg air/water weighings in same basket, DM% = 158.3*SG - 142 (ref Kawano et al. 1987 as cited there). PDF sha256 f93780e1b6ec297a2b7821fd5e522170b2c993aeca80d3b962cfba4822bce759 (key descriptors, re-verified MATCH 2026-12-14) and 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (Fukuda pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": [
+            "c3340000-0000-4000-8000-000000000001",
+            "c3340000-0000-4000-8000-000000000002"
+          ],
+          "co_candidate": "derivation record (no CO candidate asserted; CO SG/DM/starch variables crosswalked under their trait entries)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "starch-content-fukuda2010-derivation",
+          "label": "Cassava starch derivation (SG-derived, Fukuda Annex II) (112.1 * sg - 106.4)",
+          "locator": "Fukuda et al. (2010, IITA) Annex II, printed p.12 (starch% = 112.1*SG - 106.4, ref Kawano et al. 1987 as cited there). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1 (pack locator). CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy.",
+          "source_id": [
+            "c3340000-0000-4000-8000-000000000002"
+          ],
+          "co_candidate": "derivation record (no CO candidate asserted; CO SG/DM/starch variables crosswalked under their trait entries)",
+          "domains": [
+            "quality"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Fukuda re-fetch failure gates the remaining Lead-listed traits: apical leaf colour (desc. 1, 3 MAP), central leaflet shape (desc. 4, 6 MAP mid-height leaf), petiole colour (desc. 5), flowering presence + date (desc. 15), branching habit (desc. 31), root shape (desc. 38) and root pulp colour (desc. 40) are NOT encoded in this wave because their Fukuda state sets/definitions could not be re-verified from source text on 2026-12-14 (CGSpace Limited Access) and encoding them would require invented scales or borrowing states from a different source under a Fukuda locator. Deferred per Lead list regardless of access: lobe number/length/width/ratio measurement set (descs. 7-10, figure/measurement set), stem colours (descs. 18-20), commercial roots >20 cm (desc. 35), peel/cortex thickness (desc. 45), CNP 1-9 score (Annex IV — distinct from packed HCN class; lab assay, separate trait decision), postharvest deterioration (Annex V, optional descriptor). NOTE for a future wave: the re-verified key-descriptors booklet (source 01) itself contains overlapping colour/shape descriptors with full state lists (storage root pulp colour p.1; colour of unexpanded apical leaves, shape of central lobe, petiole colour p.2) — those could be encoded under a key-source locator in a later wave if the program chooses; they were not encoded here to avoid misattributing key-booklet states to Fukuda descriptors. Cassava key-source SHA re-verified MATCH on 2026-12-14 (f93780e1...).",
+      "v2_completions": 1,
+      "derivations": [
+        "storage-root-dry-matter-pct-fukuda2010-derivation: 158.3 * sg - 142",
+        "starch-content-fukuda2010-derivation: 112.1 * sg - 106.4"
+      ],
+      "fukuda_sha_reverified": false,
+      "fukuda_refetch_note": "CGSpace re-fetch attempted 2026-12-14: item 10568/88053 is Limited Access / metadata-only and no mirror with matching bytes was found, so SHA-256 could not be recomputed for this wave; locator SHA is the pack locator from PACK-HARDEN-002 retrieval 2026-12-12 and descriptor/formula details are per the Lead-verified PACK-EXPAND-002 plan sections 2-3 (source inspected by Lead). Reviewer must re-verify against source text before any use beyond candidacy."
+    }
+  }
+}
