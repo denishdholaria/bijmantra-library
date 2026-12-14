@@ -1,0 +1,1279 @@
+{
+  "mission": "PACK-EXPAND-007",
+  "start_commit": "66e7cd12af0abed424dd96afdc59c706a5d37a65",
+  "crops": {
+    "chickpea": {
+      "before_traits": 4,
+      "before_domains": [
+        "germplasm-characterization",
+        "postharvest-quality",
+        "reproductive-phenology",
+        "seed-morphology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "germplasm-characterization",
+        "morphology",
+        "phenology",
+        "postharvest-quality",
+        "quality",
+        "reproductive",
+        "reproductive-phenology",
+        "seed",
+        "seed-morphology",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "stem-foliage-pigmentation-2010",
+          "label": "Stem/foliage pigmentation (chickpea, key descriptors)",
+          "locator": "Key access and utilization descriptors for chickpea (Bioversity, post-2009 harmonized list based on ICRISAT/ICARDA/IBPGR 1993), descriptor 4.1.1, printed p.1. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3 (CGSpace 10568/73371, re-fetched 2026-12-14).",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000302` PLPIG_Est_1to3 (trait CO_338:0000015 Plant pigmentation) — candidate related; CO 1-3 category scale vs key states 1,3,5,7,9 must be compared before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "days-to-50pct-flowering-2010",
+          "label": "Days to 50% flowering (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.2.1, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000279` DFTFL_Count_day (trait CO_338:0000043 Days to 50% flowering) and CO_338:0000280 (Time to flowering) — candidates related; confirm origin (sowing vs first rain) and threshold in CO method text",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "days-to-maturity-2010",
+          "label": "Days to maturity (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.2.2, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000281` TimMat_Count_day (trait CO_338:0000044 Time to maturity) — candidate related; confirm 90%-yellow criterion and origin in CO method text",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "seeds-per-pod-2010",
+          "label": "Seeds per pod (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.2.3, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000286` SDPD_Comp_sdpod (trait CO_338:0000005 Seeds per pod) — candidate exact pending review; confirm 10x5 sampling in CO method text",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "flower-colour-2010",
+          "label": "Flower colour (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.2.4 (RHS codes), printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000269` FLCOL_Est_1to5 (trait CO_338:0000017 Flower color) — candidate related; CO 1to5 scale vs key 1-7 RHS classes must be compared state-by-state",
+          "domains": [
+            "morphology",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "pods-per-plant-2010",
+          "label": "Pods per plant (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.2.8, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000285` PDPL_Comp_PodPlnt (trait CO_338:0000004 Pods per plant) — candidate; fertile-pods variant CO_338:0000301 and pod-number CO_338:0000358 are related variants — confirm basis (all vs fertile pods) before verdict",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "seed-shape-2010",
+          "label": "Seed shape (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.3.1, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000296` SDSHP_Est_1to3 (trait CO_338:0000019 Seed shape) — candidate exact pending review",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-testa-texture-2010",
+          "label": "Seed testa texture (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.3.2, printed p.2. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "no candidate found in local CO_338 workbook by testa search (2026-12-14; seed-colour variable CO_338:0000288 is a different trait) — none-found for texture",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-colour-2010",
+          "label": "Seed colour (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 4.3.3 (RHS codes), printed p.3. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000288` SDCOL_Est_1to21 (trait CO_338:0000020 Seed color) — candidate exact pending review; confirm RHS code alignment state-by-state",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "growth-habit-2010",
+          "label": "Growth habit by branch angle (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 6.1.1 (angle at pod filling), printed p.3. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000287` GRH_Est_1to5 (trait CO_338:0000011 Growth habit) — candidate exact pending review; confirm angle-at-pod-filling basis in CO method text",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "primary-branches-2010",
+          "label": "Primary branches per plant (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 6.1.4.1, printed p.3. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000329` APBR_Av_brnch (Apical primary branches number per plant) is a DIFFERENT branch position (apical vs basal) — related only, not asserted for basal count (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-canopy-height-2010",
+          "label": "Plant canopy height (chickpea, key descriptors)",
+          "locator": "Key descriptors for chickpea, descriptor 6.1.5, printed p.3. PDF sha256 ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3.",
+          "source_id": "66060000-0000-4000-8000-000000000812",
+          "co_candidate": "`CO_338:0000270` PLHGT_Av_cm (Plant height) and CO_338:0000309 CH_Comp_cm (Canopy height) — candidates related; confirm canopy endpoint/stage alignment before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Key-booklet deferred: seed yield per plant heading (6.2.2.2, printed unit 'kg ha-1' contradicts per-plant name — ambiguous, not encoded), seed protein content (6.3.1.1 dye-binding/analyzer assay — deferred lab-assay decision), primary-branch and canopy descriptors were NOT deferred (both packed here). Key 100-seed weight (4.3.5, 10% air-dry) NOT encoded: duplicates packed DUS07 hundred-seed-mass concept (char. 16) — DUS version retained. Abiotic drought/salinity (7.5/7.X) and biotic listings (8.1.2-8.6.1) carry no scales in key booklet → gaps. DUS07 additional characteristics beyond packed chars. 3/16/20 deferred (2026 revised DUS guideline still not retrieved per pack unresolved). New records follow the wave-standard record structure (pack v1 used external_origin blocks) — flagged for reviewer harmonization."
+    },
+    "sesame": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "plant-growth-type-2004",
+          "label": "Plant growth type (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.2.1 + Fig. 3, printed p.29. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame in external-sources (2026-12-14) — none-found recorded (index absent, not searched)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-growth-habit-2004",
+          "label": "Plant growth habit (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.2.2 + Fig. 4, printed p.29. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "main-stem-colour-2004",
+          "label": "Main stem colour (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.3.2, printed p.30. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "branching-pattern-2004",
+          "label": "Branching pattern by position (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.3.8, printed p.32. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "primary-branch-number-2004",
+          "label": "Number of primary branches (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.3.10, printed p.32. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-shape-2004",
+          "label": "Leaf shape (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.4.5 + Fig. 12, printed p.34. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flowers-per-leaf-axil-2004",
+          "label": "Flowers per leaf axil (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.5.3, printed p.37. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "exterior-corolla-colour-2004",
+          "label": "Exterior corolla colour (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.5.14, printed p.39. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "reproductive",
+            "quality"
+          ]
+        },
+        {
+          "trait": "capsules-per-plant-2004",
+          "label": "Capsules per plant (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.6.1, printed p.41. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "locules-per-capsule-2004",
+          "label": "Locules per capsule (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.6.2, printed p.41. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "capsule-length-2004",
+          "label": "Mean capsule length (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.6.8, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-coat-colour-2004",
+          "label": "Seed coat colour (sesame, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for sesame (2004), characterization descriptor 7.7.2 (multi-colour descending-intensity rule), printed p.45. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+          "source_id": "f0300000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for sesame — none-found recorded (index absent)",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred encodable characterization set: seedling characters (7.1.1-7.1.7), root system (7.2.3), stem colour is PACKED here (7.3.2) — deferred instead: stem hairiness/shape/fasciation (7.3.3-7.3.6), stem branching arrangement (7.3.7, opposite/alternate/ternate/mixed — distinct from packed positional pattern 7.3.8), internode length (7.3.9, 10-internode × 5-branch protocol), secondary branches (7.3.11), entire leaf set 7.4.1-7.4.22 (colours, hairiness, arrangement, profile/margin/lobes, six dimension descriptors, glands, angle, petiole set), flower-initiation days (7.5.1), nodes to first flower (7.5.6), corolla/calyx dimensions and interior colours (7.5.7-7.5.22), capsule shape/arrangement/hairiness/width/thickness/anthocyanin/dry colour/beak/mesocarp (7.6.4-7.6.15), seeds per capsule (7.6.16), seed dormancy days (7.6.17), seed texture/shape/coat %/1000-seed weight (7.7.1-7.7.5), evaluation emergence/lodging/biomass/yield/harvest-index (8.1.1-8.1.8), quality lab set (8.2.1-8.3.3). Abiotic (ch. 9) and biotic (ch. 10) reactions carry a generic 1-9 susceptibility scale in chapter introductions — deferred candidates pending per-stress protocol review, not scale-less gaps. Oil-quality methods not read in packed v1 descriptors (pack unresolved retained for deferred oil traits)."
+    },
+    "indian-mustard": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "leaf-hairiness-juncea",
+          "label": "Leaf hairiness (Indian mustard, DUS char. 1)",
+          "locator": "PPV&FRA Guidelines for DUS Indian Mustard (Brassica juncea) SG guideline, Table of Characteristics char. 1 (VS, stages 50-60), printed guideline p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by hairiness search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-colour-juncea",
+          "label": "Leaf colour (Indian mustard, DUS char. 2)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 2 (VG, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by leaf-colour search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-lobes-presence-juncea",
+          "label": "Leaf lobes presence (Indian mustard, DUS char. 3)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 3 (VS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by lobes search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-lobe-number-juncea",
+          "label": "Leaf lobe number grouped (Indian mustard, DUS char. 4)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 4 (MS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by lobes search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-dentation-juncea",
+          "label": "Leaf dentation of margin (Indian mustard, DUS char. 5)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 5 (VS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by dentation search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-length-juncea",
+          "label": "Leaf length grouped, juncea bands (Indian mustard, DUS char. 6)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 6 B. juncea states (MS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by leaf-length search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "petal-colour-juncea",
+          "label": "Petal colour (Indian mustard, DUS char. 9)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 9 (VG, stages 60-62), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by petal search (2026-12-14) — none-found",
+          "domains": [
+            "morphology",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "main-shoot-length-juncea",
+          "label": "Main shoot length grouped (Indian mustard, DUS char. 12)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 12 (MS, stage 79), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by main-shoot search (2026-12-14; only hit is an unrelated BBCH inter-node time variable) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "siliqua-number-main-shoot-juncea",
+          "label": "Siliqua number on main shoot grouped (Indian mustard, DUS char. 16)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 16 (MS, stage 85), printed p.24. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by siliqua search (2026-12-14) — none-found",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "siliqua-angle-juncea",
+          "label": "Siliqua angle with main shoot (Indian mustard, DUS char. 18)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 18 (VG, stage 85), printed p.24. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by siliqua search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seeds-per-siliqua-juncea",
+          "label": "Seeds per siliqua grouped (Indian mustard, DUS char. 20)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 20 (MS, stage 85), printed p.24. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by siliqua search (2026-12-14) — none-found",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "seed-colour-juncea",
+          "label": "Seed colour (Indian mustard, DUS char. 22)",
+          "locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 22 (VG, stage 100), printed p.25. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+          "source_id": "f0310000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_348 workbook by seed-colour search (2026-12-14) — none-found",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred juncea-characteristic candidates: leaf width grouped (char. 7), petal length/width grouped (chars. 10-11), siliqua beak length (15), siliqua density on main shoot (17, 0.7/0.8 bands as printed), siliqua texture (19), seed size juncea bands (23, 1000-seed weight <5.0/5.0-6.0/>6.0 g), seed oil content % (24, lab/MG basis in guideline). B. carinata bands/examples in the same table are a separate species scope (pack resolution retained) — never pooled with juncea bands. Guideline currency: pack source is the historical SG guideline; 2026-style currentness not assessed here."
+    },
+    "barnyard-millet": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "harvestability",
+        "morphology",
+        "phenology"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "growth-habit-1983",
+          "label": "Growth habit (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.1.1 (Vegetative), §4.1. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet in external-sources (2026-12-14) — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "basal-tiller-number-1983",
+          "label": "Basal tiller number (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.1.3. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "culm-branching-degree-1983",
+          "label": "Degree of culm branching (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.1.4. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lodging-at-maturity-1983",
+          "label": "Lodging degree at maturity (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.1.5. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "pedicel-length-1983",
+          "label": "Pedicel length (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.1 (Inflorescence and Fruit). PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-length-1983",
+          "label": "Inflorescence length (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.2. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "racemes-per-inflorescence-1983",
+          "label": "Racemes per inflorescence (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.3. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-colour-1983",
+          "label": "Inflorescence colour (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.4. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lower-raceme-shape-1983",
+          "label": "Lower raceme shape (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.8 + Fig. 3. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "spikelet-arrangement-1983",
+          "label": "Spikelet arrangement (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.11. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-length-1983",
+          "label": "Flag leaf blade length (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 6.1.1 (further characterization, Plant Data). PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-width-1983",
+          "label": "Flag leaf blade width (barnyard millet, IBPGR descriptors)",
+          "locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 6.1.2. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+          "source_id": "f0240000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for barnyard-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: senescence (4.1.6, printed '4.16'), lower-raceme length mm (4.2.9), lower-raceme branching presence (4.2.10), flag sheath length (6.1.3), straw yield kg/ha (6.1.4), nodes per primary axis (6.2.2), inflorescence width mm (6.2.4), shattering % remaining (6.2.5, direction as printed), population/individual maturity uniformity % (6.2.6-6.2.7), grain yield kg/ha (6.3.2). Stress chapters 7-8 carry generic 1-9 (3/5/7) susceptibility scales — deferred candidates pending per-stress protocol review. Genus Echinochloa spp. scope sensu IBPGR 1983 retained; Indian frumentacea vs Japanese utilis/esculenta split needs species originals (pack unresolved retained)."
+    },
+    "foxtail-millet": {
+      "before_traits": 5,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 20,
+      "after_traits": 16,
+      "after_domains": [
+        "harvestability",
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "plant-pigmentation-2023",
+          "label": "Plant pigmentation (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023; FAO/ICRISAT OAR 12649), descriptor 5, printed p.7. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet in external-sources (2026-12-14) — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-length-2023",
+          "label": "Flag leaf blade length (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 8, printed p.8. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "peduncle-length-2023",
+          "label": "Peduncle length (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 12, printed p.8. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-length-2023",
+          "label": "Inflorescence length (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 14 (Characterization), printed p.9. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "panicle-growth-habit-2023",
+          "label": "Panicle growth habit (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 17, printed p.9. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-shape-2023",
+          "label": "Inflorescence shape (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 21, printed p.10. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-colour-2023",
+          "label": "Seed colour (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 22, printed p.10. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-shape-2023",
+          "label": "Seed shape (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 23, printed p.10. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "thousand-seed-weight-2023",
+          "label": "1000-seed weight (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), descriptor 24, printed p.10. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "seed",
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "inflorescence-shattering-2023",
+          "label": "Shattering of inflorescence (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), Evaluation descriptor 25, printed p.11. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "grain-yield-per-plant-2023",
+          "label": "Grain yield per plant (foxtail millet, key descriptors 2023)",
+          "locator": "Key descriptors for foxtail millet (2023), Evaluation descriptor 26, printed p.11. PDF sha256 a9bfbf8ea1874017f2d2fb8da2ed9429bb2b988d4b05af6ba28d0ff4fd06a5cf.",
+          "source_id": "f0220000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for foxtail-millet — none-found recorded (index absent)",
+          "domains": [
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred 2023-key descriptors: culm branches (6), leaf colour (7), flag blade width (9), sheath length (10), leaf senescence (11), peduncle exsertion (13), inflorescence lobes size (16), panicle branching (18), bristle length (19), straw yield (27), carbohydrate/fibre/calcium contents (28-31, lab), starch type waxy (32), biotic susceptibility set (33-41, generic 1-9 scale in manual), abiotic susceptibility (42-45). 1985 Genesys transcription source (pack source 2) not used for new traits (printed PDF not inspected in v1 either; 2023 key preferred). Packed descriptor 2 wording keeps heading/anthesis conflation flagged in pack unresolved."
+    },
+    "soybean": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive",
+        "seed",
+        "seedling",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "leaflet-number-1984",
+          "label": "Number of leaflets (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.2, printed p.28 (scanned PDF read via page images). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6 (CGSpace 10568/72944).",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_336 workbook by leaflet-number search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaflet-shape-1984",
+          "label": "Leaflet shape (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.3, printed p.28 (page-image reading of scanned PDF). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_336:0000326` LfletShp_Comp_1to4 (trait CO_336:0000219 Leaflet shape) — candidate related; CO 1-4 scale vs key ratio classes 3/5/7 must be compared (1to2 variant CO_336:0000345 is coarser)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pubescence-density-1984",
+          "label": "Pubescence density (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.1.5, printed p.28 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no density-specific candidate asserted: CO_336 pubescence variables found are colour (CO_336:0000296), form (0000327) and presence (0000330) — different attributes (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "corolla-colour-1984",
+          "label": "Corolla colour (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.2.1, printed p.29 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_336 workbook by corolla search (2026-12-14) — none-found",
+          "domains": [
+            "reproductive",
+            "quality"
+          ]
+        },
+        {
+          "trait": "mature-pod-colour-1984",
+          "label": "Mature pod colour (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.2.2, printed p.29 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_336:0000280` PodCol_Est_1to4 (trait CO_336:0000090 Pod color) — candidate related; CO 1-4 scale vs key states 3/5/7 must be compared",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-coat-colour-1984",
+          "label": "Seed coat colour (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.3.1, printed p.29 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no seed-coat-colour candidate asserted from CO_336 mottling/quality variables (different traits, 2026-12-14) — none-found for coat colour itself",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "hilum-colour-1984",
+          "label": "Hilum colour (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.3.3, printed p.30 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_336:0000281` HilumCol_Est_1to12 (trait CO_336:0000093 Hilum color) — candidate related; CO 1-12 scale vs key 1-8 states must be compared",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "cotyledon-colour-1984",
+          "label": "Cotyledon colour (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), descriptor 4.3.7, printed p.30 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_336 workbook by cotyledon search (2026-12-14) — none-found",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "days-to-emergence-1984",
+          "label": "Days to emergence (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.1.1, printed p.31 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_336 workbook for days-to-emergence (2026-12-14; germination-time variable CO_336:0000303 is a different event basis) — none-found for emergence duration",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "seedling-vigour-1984",
+          "label": "Seedling vigour (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.1.2, printed p.31 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_336 workbook by vigour search in emergence terms (2026-12-14) — none-found",
+          "domains": [
+            "morphology",
+            "seedling"
+          ]
+        },
+        {
+          "trait": "plant-height-at-r8-1984",
+          "label": "Plant height at R8 (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.1.9, printed p.32 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no stage-specific candidate asserted from generic CO_336 height variables without R8-stage check (2026-12-14) — none-found for R8-specific height",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seeds-per-pod-1984",
+          "label": "Seeds per pod (soybean, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for soyabean (1984), evaluation descriptor 6.3.3, printed p.34 (page-image reading). PDF sha256 cbfd0951074b94fe8e6ae71f5418ddaf2c733c0b62e753f0402257d6cdbf0aa6.",
+          "source_id": "f0290000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_336 workbook by seeds-per-pod search (2026-12-14) — none-found",
+          "domains": [
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: pubescence presence/colour/type (4.1.4/4.1.6/4.1.7 — density packed here), seed coat pattern (4.3.2), seed coat lustre (4.3.4), strophiole presence (4.3.5, 0/+ coding), hypocotyl colour (6.1.3, primary-leaf stage), leaflet size grouped cm2 (6.1.4), petiole presence (6.1.5, 0/+), node numbers at R1/R8 (6.1.7/6.1.8 — R8 details 'to be worked out at each centre' as printed, R1 defined only by cross-reference to 6.1.8), primary branches at maturity (6.1.10, >=2-node branches, mean 20), lodging score (6.1.11 — Table 1 leaning-angle columns as printed skip 30-39 degrees, flagged), nodulation natural inoculation (6.1.12), maturity-group time (6.1.13, US/Canadian groups), photoperiod sensitivity endpoints-only score (6.2.1, states 0/9 as printed), shattering score (6.2.3), grain yield kg/ha at 13% moisture (6.3.1), seed quality (6.3.2), hard seeds % (6.3.4), oil % dry basis (6.3.5), fatty-acid composition set (6.3.6.1-6.3.6.5), pest/disease susceptibility section (norm (b) 1-8 extension note on printed p.22 — not encoded without per-pest protocols). Protein/oil deeper evaluation beyond p.34 not read (pack unresolved retained). Scanned source read via page images; printed pages cited from book pagination."
+    },
+    "kodo-millet": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "harvestability",
+        "morphology",
+        "phenology",
+        "seed"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "basal-tiller-number-1983",
+          "label": "Basal tiller number (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.1.3, printed p.11 (scanned PDF read via page images). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26 (CGSpace 10568/73434).",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet in external-sources (2026-12-14) — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "culm-branching-degree-1983",
+          "label": "Degree of culm branching (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.1.4, printed p.11 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-length-1983",
+          "label": "Flag leaf blade length (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.1.5, printed p.11 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lodging-at-maturity-1983",
+          "label": "Lodging degree at maturity (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.1.6 (lodging occurrence), printed p.11 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "peduncle-length-1983",
+          "label": "Peduncle length (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.1, printed p.12 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-width-1983",
+          "label": "Inflorescence width (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.3, printed p.12 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "basal-raceme-number-1983",
+          "label": "Racemes at basal inflorescence node (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.5 + Fig. 1, printed p.13 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "sterile-primary-axis-length-1983",
+          "label": "Sterile primary axis length between first and second nodes (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.6 + Fig. 1B, printed p.13 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-second-node-1983",
+          "label": "Flag leaf at second primary axis node (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.7 + Fig. 2, printed p.14 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "spikelet-arrangement-1983",
+          "label": "Spikelet arrangement on rachis (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.11 + Fig. 3, printed p.15 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "glume-nerves-1983",
+          "label": "Glume nervation (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), further-characterization descriptor 6.2.1 (Inflorescence and Fruit), printed p.19 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "grain-shape-1983",
+          "label": "Grain shape (kodo millet, IBPGR descriptors)",
+          "locator": "IBPGR Descriptors for Kodo Millet (1983), further-characterization descriptor 6.3.1 (Seed, post harvest), printed p.21 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+          "source_id": "f0250000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for kodo-millet — none-found recorded (index absent)",
+          "domains": [
+            "seed",
+            "morphology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: senescence (second '4.1.6' on printed p.12 — numbering collision with lodging 4.1.6 on p.11 flagged in packed lodging record), racemes above thumb count (4.2.8), thumb length (4.2.9), longest raceme length (4.2.10), sheath width (6.1.3), sheath/sheath-base/juncture/internode/lamina-margin pigmentation presence set (6.1.4-6.1.9), photosensitivity (6.1.10), green fodder yield score (6.1.11, composite tillering/height/leafiness judgement), days to maturity (6.1.12 — encodable, cap-deferred), straw yield kg/ha (6.1.13), ear exsertion/appearance, spike branching/curvature/density (6.2.2-6.2.6), shattering % remaining (6.2.7), maturity uniformities (6.2.8-6.2.9), grain colour (6.3.2), grain weight 1000 (6.3.3), yield potential/yield kg/ha (6.3.4-6.3.5), protein/lysine/methionine/mineral/calcium contents (6.3.6-6.3.10, lab assays deferred; no grain-quality/safety records per pack protection). Races regularis/variabilis/irregularis taxonomy in book not encoded as traits."
+    },
+    "little-millet": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "harvestability",
+        "morphology",
+        "phenology"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "plant-pigmentation-1985",
+          "label": "Plant pigmentation (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum miliaceum and P. sumatrense (1985), descriptor 4.1.3, printed p.7 (scanned PDF read via page images). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652 (CGSpace 10568/73380).",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet in external-sources (2026-12-14) — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "culm-branches-1985",
+          "label": "Culm branches (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum miliaceum and P. sumatrense (1985), descriptor 4.1.5, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-length-1985",
+          "label": "Flag leaf blade length (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.6, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-width-1985",
+          "label": "Flag leaf blade width (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.7, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "blade-pubescence-1985",
+          "label": "Blade pubescence (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.8, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "lodging-at-maturity-1985",
+          "label": "Lodging at maturity (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.12, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "peduncle-length-1985",
+          "label": "Peduncle length (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.1, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "peduncle-exsertion-1985",
+          "label": "Peduncle exsertion (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.2, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "nodes-per-primary-axis-1985",
+          "label": "Nodes per primary axis of inflorescence (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.5, printed p.9 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-shape-1985",
+          "label": "Inflorescence shape (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.7 + Fig. 1, printed pp.9-10 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-compactness-1985",
+          "label": "Inflorescence compactness (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.8 + Fig. 2, printed pp.9/11 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "shattering-1985",
+          "label": "Shattering of inflorescence, % remaining (little millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), further-characterization descriptor 6.2.3, printed p.12 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0230000-0000-4000-8000-000000000002",
+          "co_candidate": "no local CO index for little-millet — none-found recorded (index absent)",
+          "domains": [
+            "harvestability"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Expansion uses the packed 1985 shared Panicum list (source 2) because the 2021 paper PDF (source 1) could not be re-downloaded in this wave (OAR downloads timed out repeatedly); 2021-paper traits already packed stay untouched and 1985 readings are suffixed -1985 to avoid pooling with 2021 bases (day-zero/endpoint/moisture caveats in pack unresolved retained). Deferred 1985 descriptors: sheath pubescence (4.1.10), ligule pubescence (4.1.11), senescence (4.1.13), secondary inflorescence branches (4.2.6), fruit colour/apiculus colour (4.2.9-4.2.10, headings only in book), fruit width (4.2.12), days to flowering (4.2.13 — packed from 2021 paper under different basis, not duplicated), population/individual maturity uniformity % (6.2.1-6.2.2), straw yield (6.2.5), plant aspect (6.2.6). Stress/pest chapters 7-8 carry generic 1-9 (3/5/7) scales — deferred candidates pending per-stress protocols. Shared-list figures exemplify P. miliaceum races (flagged in shape/compactness records)."
+    },
+    "proso-millet": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "plant-pigmentation-1985",
+          "label": "Plant pigmentation (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum miliaceum and P. sumatrense (1985), descriptor 4.1.3, printed p.7 (scanned PDF read via page images). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652 (CGSpace 10568/73380). Section 4 plant data, little/proso shared list.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet in external-sources (2026-12-14) — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "basal-tiller-number-1985",
+          "label": "Number of basal tillers (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.4, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "culm-branches-1985",
+          "label": "Culm branches (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.5, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-length-1985",
+          "label": "Flag leaf blade length (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.6, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-blade-width-1985",
+          "label": "Flag leaf blade width (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.7, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flag-leaf-sheath-length-1985",
+          "label": "Flag leaf sheath length (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.9, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "peduncle-length-1985",
+          "label": "Peduncle length (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.1, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-length-1985",
+          "label": "Inflorescence length (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.3, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "primary-inflorescence-branches-1985",
+          "label": "Primary inflorescence branches (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.4, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-shape-1985",
+          "label": "Inflorescence shape (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.7 + Fig. 1, printed pp.9-10 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "fruit-length-1985",
+          "label": "Fruit length (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.11, printed p.9 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "grain-yield-1985",
+          "label": "Grain yield (proso millet, IBPGR Panicum descriptors)",
+          "locator": "IBPGR Descriptors for Panicum (1985), further-characterization descriptor 6.2.4, printed p.12 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+          "source_id": "f0260000-0000-4000-8000-000000000001",
+          "co_candidate": "no local CO index for proso-millet — none-found recorded (index absent)",
+          "domains": [
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred 1985 descriptors: blade pubescence (4.1.8), sheath pubescence (4.1.10), ligule pubescence (4.1.11), lodging (4.1.12), senescence (4.1.13), peduncle exsertion (4.2.2 — packed in little pack from same shared list; deferred here by cap), nodes per primary axis (4.2.5), secondary branches (4.2.6), compactness (4.2.8 — PACKED in v1), fruit colour/apiculus colour (4.2.9-4.2.10 headings only), fruit width (4.2.12), maturity uniformities (6.2.1-6.2.2), shattering % remaining (6.2.3 — packed in little pack), straw yield (6.2.5), plant aspect (6.2.6). Shared-list scope: proso readings only (pack unresolved retained); heading/flowering/maturity distinctions beyond packed descriptors per book text."
+    }
+  }
+}
