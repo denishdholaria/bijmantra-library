@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "days-to-start-of-flowering-2010-method",
+  "label": "Days to start of flowering (quinoa, IPGRI descriptors) — method",
+  "definition": "Count days from sowing until 50% of plants have started flowering (evaluation descriptor 8.4, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for quinoa, evaluation descriptor 8.4 (minimum descriptor), printed p.37. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "IPGRI quinoa descriptors book (descriptor numbering as printed)"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "50% plants started flowering",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "From sowing, count days until 50% of plants have started flowering.",
+    "sampling_unit": "plot plants (50% threshold), single sowing date",
+    "assumptions": [
+      "Origin sowing and 50% threshold as printed — declare observation frequency per study.",
+      "Distinct from days to 50% flowering (8.5, 50% of plants at 50% flowering) — do not merge the two events."
+    ]
+  }
+}

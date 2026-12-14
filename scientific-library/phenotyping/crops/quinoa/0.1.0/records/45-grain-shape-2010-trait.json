@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "grain-shape-2010-trait",
+  "label": "Grain shape (quinoa, IPGRI descriptors)",
+  "definition": "Grain shape (Fig. 7): lenticular, cylindrical, ellipsoid or conical.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.9.13 + Fig. 7, printed p.36. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "IPGRI quinoa descriptors book (descriptor numbering as printed)"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "grain"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

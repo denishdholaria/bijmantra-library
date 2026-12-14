@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "panicle-shape-2010-method",
+  "label": "Panicle shape (quinoa, IPGRI descriptors) — method",
+  "definition": "Classify panicle shape into source states 1-3 following Fig. 6 (descriptor 7.8.4), a minimum (discriminating) descriptor.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.8.4 + Fig. 6 (minimum descriptor), printed p.33. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "IPGRI quinoa descriptors book (descriptor numbering as printed)"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "panicle"
+  },
+  "details": {
+    "procedure": "Classify panicle shape as glomerulate (1; glomerules on primary axis, globose), intermediate (2; both shapes) or amarantiform (3; glomerules on secondary axis, elongated) per source definitions/Fig. 6.",
+    "sampling_unit": "main panicles (basis per study)",
+    "assumptions": [
+      "Asterisked minimum descriptor in source list — figure-based states; record figure basis per study.",
+      "Distinct from panicle colour/density/length/width (7.8.2-7.8.3, 7.8.5-7.8.7) — do not merge."
+    ]
+  }
+}

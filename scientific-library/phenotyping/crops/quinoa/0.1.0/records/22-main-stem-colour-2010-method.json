@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "main-stem-colour-2010-method",
+  "label": "Main stem colour (quinoa, IPGRI descriptors) — method",
+  "definition": "Record predominant main-stem colour at physiological maturity into source states 1-10 (plus 99 other) (descriptor 7.5.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.5.3 (predominant colour at physiological maturity), printed p.29. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "IPGRI quinoa descriptors book (descriptor numbering as printed)"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "main stem"
+  },
+  "details": {
+    "procedure": "At physiological maturity, record the predominant colour of the main stem (states 1-10; other = 99 in descriptor 7.10 Remarks).",
+    "sampling_unit": "main stems at physiological maturity (basis per study)",
+    "assumptions": [
+      "Predominant-colour rule and physiological-maturity timing are source-prescribed — record basis per study.",
+      "Distinct from striae colour (7.5.6), petiole colour (7.7.7) and leaf lamina colour (7.7.8) — different organs; do not merge."
+    ]
+  }
+}

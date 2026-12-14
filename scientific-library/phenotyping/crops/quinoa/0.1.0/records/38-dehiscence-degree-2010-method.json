@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "dehiscence-degree-2010-method",
+  "label": "Dehiscence degree (quinoa, IPGRI descriptors) — method",
+  "definition": "Observe grain persistence in the plant at physiological maturity, preferably at midday, into source states 1 (light), 2 (regular), 3 (strong) (descriptor 7.9.1, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.9.1 (minimum descriptor; observe preferably at midday), printed p.34. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "IPGRI quinoa descriptors book (descriptor numbering as printed)"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "grain (in panicle)"
+  },
+  "details": {
+    "procedure": "At physiological maturity (preferably midday), observe grain persistence/dehiscence degree and assign light (1), regular (2) or strong (3).",
+    "sampling_unit": "plants/grain at physiological maturity, preferably midday",
+    "assumptions": [
+      "State direction as printed: 1 light to 3 strong (persistence/dehiscence degree wording) — record scoring direction per study when mapping to shattering-severity variables (possible inversion).",
+      "Midday timing preference is source-prescribed — record observation time."
+    ]
+  }
+}

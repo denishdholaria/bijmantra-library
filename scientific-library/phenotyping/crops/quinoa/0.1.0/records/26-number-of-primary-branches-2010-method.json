@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "number-of-primary-branches-2010-method",
+  "label": "Number of primary branches (quinoa, IPGRI descriptors) — method",
+  "definition": "Count primary branches from base to second third at physiological maturity (descriptor 7.6.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IPGRI Descriptors for quinoa, characterization descriptor 7.6.2 (count base to second third at physiological maturity), printed p.30. File sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "IPGRI quinoa descriptors book (descriptor numbering as printed)"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "primary branches"
+  },
+  "details": {
+    "procedure": "At physiological maturity, count primary branches arising from the base to the second third of the plant.",
+    "sampling_unit": "individual plants at physiological maturity (plant count per study)",
+    "assumptions": [
+      "Branch-position bounds (base to second third) and timing are source-prescribed — record counting rule per study.",
+      "Raw count here — distinct from any ordinal branchiness score; do not convert to classes."
+    ]
+  }
+}
