@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "stem-hairiness-2000-method",
+  "label": "Stem hairiness (bambara groundnut, descriptors 2000) — method",
+  "definition": "Score stem hairiness after harvest (descriptor 7.1.4; states 0, 3, 7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for bambara groundnut (2000), characterization descriptor 7.1.4 (recorded after harvest), printed p.26. PDF sha256 711190de7ae139de.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "after harvest",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "After harvest, score stem hairiness as absent (0), sparse (3) or dense (7).",
+    "sampling_unit": "stems after harvest",
+    "assumptions": [
+      "Density assessment basis per study (source gives states only)."
+    ]
+  }
+}

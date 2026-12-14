@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-shape-2000-scale",
+  "label": "Seed shape (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Shape of seeds from one-seeded pods, recorded within two months after harvest.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for bambara groundnut (2000), characterization descriptor 7.4.1, printed p.28. PDF sha256 711190de7ae139de.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 round; 2 oval; 99 other.",
+      "allowed_values": [
+        1,
+        2,
+        99
+      ]
+    }
+  }
+}

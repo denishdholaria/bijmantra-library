@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "plant-spread-2000-scale",
+  "label": "Plant spread (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Plant spread in cm: widest length between two opposite points, average of five plants at 10 weeks after planting.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for bambara groundnut (2000), evaluation descriptor 8.1.7 (10 weeks after planting, average of five plants), printed p.32. PDF sha256 711190de7ae139de.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "10 weeks after planting",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Plant spread in cm (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}

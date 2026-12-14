@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "terminal-leaflet-shape-2000-method",
+  "label": "Terminal leaflet shape (bambara groundnut, descriptors 2000) — method",
+  "definition": "Classify terminal leaflet shape at 10 weeks after planting (descriptor 7.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for bambara groundnut (2000), characterization descriptor 7.1.2 (recorded 10 weeks after planting), printed p.26. PDF sha256 711190de7ae139de.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "10 weeks after planting",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "procedure": "At 10 weeks after planting, classify terminal leaflet shape as round, oval, lanceolate or elliptic (record other under 99 in Notes).",
+    "sampling_unit": "terminal leaflets at 10 weeks after planting",
+    "assumptions": [
+      "Leaflet position beyond 'terminal' not prescribed — declare per study."
+    ]
+  }
+}

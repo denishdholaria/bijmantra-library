@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-testa-pure-colour-2000-method",
+  "label": "Seed testa pure colour, no eye pattern (bambara groundnut, 2000) — method",
+  "definition": "Classify pure testa colour (no eye pattern) into source states 1-8 (plus 99) within two months (descriptor 7.4.2.1; Munsell codes given in source).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for bambara groundnut (2000), characterization descriptors 7.4.2/7.4.2.1, printed pp.28-29. PDF sha256 711190de7ae139de.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Within two months after harvest, for seeds with pure testa colour and no eye pattern, classify colour as cream, grey, light red, dark red, light brownish red, dark brown, dark purple or black (other = 99).",
+    "sampling_unit": "seeds within two months after harvest, pure-colour/no-eye subgroup",
+    "assumptions": [
+      "Eye-pattern (7.4.2.2) and mixed-colour (7.4.2.3) subgroups are separate descriptors — recorded as deferred candidates, not merged into this variable.",
+      "Munsell colour codes are listed in the source per state; record chart/code used per study if applied."
+    ]
+  }
+}

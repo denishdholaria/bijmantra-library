@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "nodulation-capacity-2000-scale",
+  "label": "Nodulation capacity (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Nodulation capacity scored none/few/abundant at 10 weeks after planting, average of five healthy plants.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for bambara groundnut (2000), evaluation descriptor 8.1.9 (10 weeks after planting, five healthy plants), printed p.32. PDF sha256 711190de7ae139de.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "10 weeks after planting",
+    "anatomy": "roots (nodules)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 0 none; 3 few nodules; 7 abundant nodules.",
+      "allowed_values": [
+        0,
+        3,
+        7
+      ]
+    }
+  }
+}
