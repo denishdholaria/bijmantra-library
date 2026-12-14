@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0240001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barnyard-millet-m024",
+  "local_code": "pedicel-length-1983-method",
+  "label": "Pedicel length (barnyard millet, IBPGR descriptors) — method",
+  "definition": "Measure pedicel length in mm (descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0240000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.1 (Inflorescence and Fruit). PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis",
+    "anatomy": "pedicel"
+  },
+  "details": {
+    "procedure": "Measure pedicel length (mm) on sampled spikelets/inflorescences per study protocol.",
+    "sampling_unit": "pedicels (sample basis per study)",
+    "assumptions": [
+      "Descriptor gives unit only — spikelet sampling/instrument per study must be declared."
+    ]
+  }
+}

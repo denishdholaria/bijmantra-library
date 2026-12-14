@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0240001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-barnyard-millet-m024",
+  "local_code": "flag-leaf-blade-length-1983-scale",
+  "label": "Flag leaf blade length (barnyard millet, IBPGR descriptors) — scale",
+  "definition": "Flag-leaf blade length in mm measured from ligule to tip (descriptor 6.1.1, further characterization).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0240000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 6.1.1 (further characterization, Plant Data). PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis",
+    "anatomy": "flag leaf blade"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Flag-leaf blade length in mm, ligule to tip (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}

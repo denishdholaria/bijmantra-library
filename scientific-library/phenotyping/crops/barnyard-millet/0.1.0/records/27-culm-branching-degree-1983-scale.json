@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0240001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-barnyard-millet-m024",
+  "local_code": "culm-branching-degree-1983-scale",
+  "label": "Degree of culm branching (barnyard millet, IBPGR descriptors) — scale",
+  "definition": "Culm branching degree: low (upper 1-4 nodes rarely branched), medium (upper 2-4 nodes produce inflorescences) or high (most nodes produce inflorescences) (descriptor 4.1.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0240000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.1.4. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis",
+    "anatomy": "culm"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 low (upper one to four nodes rarely branched); 5 medium (upper two to four nodes produce inflorescences); 7 high (most nodes produce inflorescences).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

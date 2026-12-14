@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0240001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barnyard-millet-m024",
+  "local_code": "racemes-per-inflorescence-1983-method",
+  "label": "Racemes per inflorescence (barnyard millet, IBPGR descriptors) — method",
+  "definition": "Count racemes per inflorescence (descriptor 4.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0240000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Echinochloa Millet Descriptors (1983), descriptor 4.2.3. PDF sha256 86aefec5c0719ac310dec55cd5b35912b5c3c0a4e1f0d5373d918ac172d6895a.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Echinochloa spp. sensu IBPGR (1983): E. colona, E. crus-galli, E. frumentacea, E. utilis",
+    "anatomy": "inflorescence (racemes)"
+  },
+  "details": {
+    "procedure": "Count racemes on sampled inflorescences.",
+    "sampling_unit": "inflorescences (count basis per study)",
+    "assumptions": [
+      "No sampling protocol in descriptor — declare per study."
+    ]
+  }
+}
