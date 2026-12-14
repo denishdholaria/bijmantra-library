@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "stipe-weight-td-method",
+  "label": "Stipe weight (sugar kelp, CO_360 TD) — method",
+  "definition": "Direct measurement of stipe weight (CO_360:0000239, method CO_360:0000204).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-006 specialized (sugar-kelp) expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000239 SW_M_g (trait CO_360:0000221 Stipe weight; method CO_360:0000204 Stipe weight - Measurement; scale CO_360:0000002 g). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+    "source_release": "TD HEAD retrieval 2026-12-12"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "stage": "Harvest",
+    "anatomy": "stipe"
+  },
+  "details": {
+    "procedure": "Directly weigh stipes in g at harvest.",
+    "sampling_unit": "stipes at harvest (direct measurement basis)",
+    "assumptions": [
+      "Fresh/dry basis beyond TD method text must be declared per study (TD method does not state drying for this variable)."
+    ]
+  }
+}

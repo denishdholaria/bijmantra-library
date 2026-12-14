@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "moisture-content-td-method",
+  "label": "Moisture content (sugar kelp, CO_360 TD) — method",
+  "definition": "Determine moisture content (external laboratory per TD method text) (CO_360:0000296, method CO_360:0000294).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-006 specialized (sugar-kelp) expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000296 MC_M_% (trait CO_360:0000295 Moisture content; method CO_360:0000294 Moisture content - Measurement; scale CO_360:0000186 %). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+    "source_release": "TD HEAD retrieval 2026-12-12"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "stage": "Harvest",
+    "anatomy": "tissue"
+  },
+  "details": {
+    "procedure": "Submit tissue samples for moisture-content determination (%) per TD external-lab method; record laboratory/protocol per study.",
+    "sampling_unit": "tissue samples at harvest (external lab assay)",
+    "assumptions": [
+      "TD method text names a specific external laboratory ('Done by New Jersey Feed Labs') — paraphrased as external laboratory; record actual laboratory/method version per study, do not assume current identity.",
+      "Moisture % here complements (does not duplicate) tissue percent-dry-weight computation (packed separately) — record basis for each."
+    ]
+  }
+}

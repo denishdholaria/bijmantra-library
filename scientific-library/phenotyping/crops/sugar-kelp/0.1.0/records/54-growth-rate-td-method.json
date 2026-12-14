@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "growth-rate-td-method",
+  "label": "Growth rate (sugar kelp, CO_360 TD) — method",
+  "definition": "Compute growth rate (cm/day) at harvest per TD computation method (CO_360:0000035, method CO_360:0000033).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-006 specialized (sugar-kelp) expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000035 GR_Comp_cmd (trait CO_360:0000032 Growth rate; method CO_360:0000033 Growth rate - Computation; scale CO_360:0000034 cm/day). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+    "source_release": "TD HEAD retrieval 2026-12-12"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "stage": "Harvest",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Compute harvest growth rate in cm/day per TD method; record length measurements and day-count basis used.",
+    "sampling_unit": "plants at harvest (computation inputs per study)",
+    "assumptions": [
+      "TD row contains no Formula — the exact numerator/denominator (which length, which days) MUST be declared per study; do not invent a formula (e.g. length/age) as TD-specified.",
+      "Computation variable — retain input lengths/dates alongside."
+    ]
+  }
+}

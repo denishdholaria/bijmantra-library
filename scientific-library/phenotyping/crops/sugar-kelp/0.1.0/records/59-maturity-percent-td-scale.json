@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "maturity-percent-td-scale",
+  "label": "Maturity percent at harvest (sugar kelp, CO_360 TD) — scale",
+  "definition": "Visually estimated percent maturity at harvest in % (current variable CO_360:0000235; obsolete nominal variant excluded).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-006 specialized (sugar-kelp) expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000235 M_E_0to1 (trait CO_360:0000036 Maturity; method CO_360:0000198 Maturity - Estimation; scale CO_360:0000186 %). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+    "source_release": "TD HEAD retrieval 2026-12-12"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "stage": "Harvest",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Visually estimated maturity at harvest in % (TD limits 0-100).",
+      "minimum": 0,
+      "maximum": 100
+    }
+  }
+}

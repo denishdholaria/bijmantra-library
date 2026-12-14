@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000029",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "sporophyte-wet-weight-td-trait",
+  "label": "Sporophyte wet weight (sugar kelp, CO_360 TD)",
+  "definition": "Wet weight of a single sporophyte in g by direct measurement (CO_360:0000237).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-006 specialized (sugar-kelp) expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000237 SPW_WM_g (trait CO_360:0000220 Sporophyte weight; method CO_360:0000202 Wet weight of sporophyte - Measurement; scale CO_360:0000002 g). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+    "source_release": "TD HEAD retrieval 2026-12-12"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "stage": "Harvest",
+    "anatomy": "sporophyte (whole plant)"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

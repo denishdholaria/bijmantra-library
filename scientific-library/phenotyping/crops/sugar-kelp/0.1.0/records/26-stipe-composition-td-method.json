@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3600001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarkelp-wave3",
+  "local_code": "stipe-composition-td-method",
+  "label": "Stipe composition, hollow/solid (sugar kelp, CO_360 TD) — method",
+  "definition": "Assess stipe composition as hollow or solid (CO_360:0000251, method CO_360:0000206).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3600000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-006 specialized (sugar-kelp) expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Sugar Kelp Trait Dictionary (CO_360 TD, upstream HEAD; https://raw.githubusercontent.com/Planteome/CO_360-sugar-kelp-traits/main/sugar-kelp_TD.csv (upstream HEAD, retrieved 2026-12-12; re-fetched 2026-12-14 MATCH)), variable CO_360:0000251 SCO_M_sc (trait CO_360:0000224 Stipe composition; method CO_360:0000206 Stipe composition - Measurement; scale CO_360:0000185 stipe composition). File sha256 bf4ccc240dbe87fef98c181796fac913de27aba55d306e22ff97ca4af376bbb2.",
+    "source_release": "TD HEAD retrieval 2026-12-12"
+  },
+  "scope": {
+    "taxon": "Saccharina latissima (syn. Laminaria saccharina) — TD scope as labelled Sugar Kelp",
+    "stage": "Harvest",
+    "anatomy": "stipe"
+  },
+  "details": {
+    "procedure": "Assess stipe composition: hollow if any hollow portion present (0), solid if completely solid (1).",
+    "sampling_unit": "stipes at harvest (assessment basis per TD)",
+    "assumptions": [
+      "Binary composition rule as TD method text ('either hollow if there is any hollow portion, or solid if completely solid') — encode verbatim codes 0/1."
+    ]
+  }
+}
