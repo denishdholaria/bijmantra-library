@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "bark-thickness-357-method",
+  "label": "Bark thickness (woody plant, CO_357 workbook) — method",
+  "definition": "Measure bark thickness randomly at 130 cm with calliper, ruler, or bark gauge per workbook protocol (CO_357:0000007).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_357 workbook, variable CO_357:0000007 BarkT (trait CO_357:1000005 Bark thickness; method CO_357:2000007 Bark thickness protocol; scale mm). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296.",
+    "source_release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "stage": "130 cm from ground",
+    "anatomy": "bark (stem)"
+  },
+  "details": {
+    "procedure": "At ~130 cm from ground, measure bark thickness in mm randomly positioned, using calliper/ruler or bark gauge as workbook specifies.",
+    "sampling_unit": "stems at 130 cm (random positions per protocol)",
+    "assumptions": [
+      "130 cm position and instrument alternatives are workbook-prescribed — record instrument per study.",
+      "Bark = part external to wood/xylem incl. cambium per workbook trait description."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "crown-size-357-scale",
+  "label": "Crown size (woody plant, CO_357 workbook) — scale",
+  "definition": "Crown size as average of two perpendicular crown diameter measurements (longest axis first), computed in m (CO_357:0000101 crown_size).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_357 workbook, variable CO_357:0000101 crown_size (trait CO_357:1000086 Crown size; method CO_357:2000040 Crown size protocol + Formula; scale m). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296.",
+    "source_release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "crown"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Crown size in m: mean of two perpendicular crown diameters (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "m"
+  }
+}

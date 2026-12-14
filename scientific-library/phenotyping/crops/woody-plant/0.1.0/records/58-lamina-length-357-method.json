@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "lamina-length-357-method",
+  "label": "Lamina length (woody plant, CO_357 workbook) — method",
+  "definition": "Measure lamina length in cm (CO_357:0000253, method CO_357:2100002 Measurement).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_357 workbook, variable CO_357:0000253 LL (trait CO_357:1000212 Lamina length; method CO_357:2100002; scale cm). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296.",
+    "source_release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "leaf lamina"
+  },
+  "details": {
+    "procedure": "Measure lamina length in centimetres on sampled leaves.",
+    "sampling_unit": "leaves (basis per study)",
+    "assumptions": [
+      "Workbook method row generic — leaf selection/position per study must be declared.",
+      "Distinct from lamina largest width (packed separately) and leaf area (deferred)."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "branch-angle-357-method",
+  "label": "Branch angle (woody plant, CO_357 workbook) — method",
+  "definition": "Visually assess branch angle with reference scale on minimum 2-3 successive whorls, discarding last two whorls (CO_357:0000003, method CO_357:2000005).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_357 workbook, variable CO_357:0000003 ANG_n5 (trait CO_357:1000003 Branch angle; method CO_357:2000005; scale CO_357:3000005 on 5). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296.",
+    "source_release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "branch"
+  },
+  "details": {
+    "procedure": "On 2-3 successive whorls (last two discarded), assign angle quarter: 1 below 23°, 2 23-45°, 3 45-67°, 4 67-90°, 5 hanging down >90°.",
+    "sampling_unit": "branches on successive whorls (last two discarded)",
+    "assumptions": [
+      "Whorl-selection rule is workbook-prescribed — record whorls assessed per study.",
+      "5-state variant ANG_n5 used (3-state ANG_n3/ANG_n3b and 4-state ANG_n4 workbook variants are different scales — deferred)."
+    ]
+  }
+}

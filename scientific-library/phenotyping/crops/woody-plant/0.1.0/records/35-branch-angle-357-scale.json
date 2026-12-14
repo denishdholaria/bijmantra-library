@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "branch-angle-357-scale",
+  "label": "Branch angle (woody plant, CO_357 workbook) — scale",
+  "definition": "Branch angle quarter score 1-5 by angle to vertical axis, assessed on successive whorls discarding the last two (CO_357:0000003 ANG_n5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_357 workbook, variable CO_357:0000003 ANG_n5 (trait CO_357:1000003 Branch angle; method CO_357:2000005; scale CO_357:3000005 on 5). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296.",
+    "source_release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "branch"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Workbook categories: 1 4th quarter (below 23°); 2 3rd quarter (23-45°); 3 2nd quarter (45-67°); 4 1st quarter (67-90°); 5 hanging down (>90°).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

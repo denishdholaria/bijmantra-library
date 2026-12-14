@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3570001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-woodyplant-wave3",
+  "local_code": "branch-height-357-scale",
+  "label": "Branch height (woody plant, CO_357 workbook) — scale",
+  "definition": "Height of the branch in cm measured with a pole graduated in centimetres (CO_357:0000049 HBM).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3570000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_357 supplied workbook (CO_357.xlsx), variable CO_357:0000049 HBM (trait CO_357:1000038 Branch height; method CO_357:2000028 Pole protocol; scale cm). Workbook sha256 396ca1e2e66667104b3be308f50ce97b03551856d2b869d80fd5dbcbd9756296.",
+    "source_release": "CO_357 workbook snapshot (2025-04-10 export; portal OWL identity verified Wave 2 Batch D)"
+  },
+  "scope": {
+    "taxon": "Woody plants (multi-species generic scope of CO_357)",
+    "anatomy": "branch"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Branch height in cm (minimum 0), pole measurement.",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}
