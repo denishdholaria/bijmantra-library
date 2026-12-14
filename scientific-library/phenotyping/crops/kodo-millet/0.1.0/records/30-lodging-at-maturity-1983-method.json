@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0250001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-kodo-millet-m025",
+  "local_code": "lodging-at-maturity-1983-method",
+  "label": "Lodging degree at maturity (kodo millet, IBPGR descriptors) — method",
+  "definition": "Score lodging degree at maturity into states 3, 5, 7 (descriptor 4.1.6, p.11 occurrence).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.1.6 (lodging occurrence), printed p.11 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Paspalum scrobiculatum L.",
+    "stage": "maturity",
+    "anatomy": "whole plant (lodging)"
+  },
+  "details": {
+    "procedure": "At maturity, score lodging as low (3), intermediate (5) or high (7).",
+    "sampling_unit": "whole stand/plants at maturity (basis per study)",
+    "assumptions": [
+      "NUMBERING COLLISION in source: '4.1.6' is used twice (lodging on printed p.11 and Senescence on printed p.12) — this record is the lodging occurrence (p.11); senescence descriptor deferred. Flagged for reviewer."
+    ]
+  }
+}

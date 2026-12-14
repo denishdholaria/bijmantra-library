@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0250001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-kodo-millet-m025",
+  "local_code": "sterile-primary-axis-length-1983-scale",
+  "label": "Sterile primary axis length between first and second nodes (kodo millet, IBPGR descriptors) — scale",
+  "definition": "Length in mm of sterile primary axis between first and second nodes, measured from basal thumb node to next (second) raceme (descriptor 4.2.6, Fig. 1 'B').",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.6 + Fig. 1B, printed p.13 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Paspalum scrobiculatum L.",
+    "anatomy": "primary axis (sterile segment)"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Sterile primary axis length in mm, basal thumb node to second raceme (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}

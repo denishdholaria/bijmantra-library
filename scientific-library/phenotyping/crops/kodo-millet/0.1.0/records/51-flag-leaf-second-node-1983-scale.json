@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0250001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-kodo-millet-m025",
+  "local_code": "flag-leaf-second-node-1983-scale",
+  "label": "Flag leaf at second primary axis node (kodo millet, IBPGR descriptors) — scale",
+  "definition": "Flag leaf at second primary axis node: absent, rudimentary or well-developed (descriptor 4.2.7, Fig. 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.7 + Fig. 2, printed p.14 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Paspalum scrobiculatum L.",
+    "anatomy": "flag leaf (second primary axis node)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 0 absent; 1 rudimentary; 2 well-developed (flag leaf at second primary axis node).",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}

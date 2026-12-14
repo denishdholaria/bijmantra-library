@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0250001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-kodo-millet-m025",
+  "local_code": "basal-tiller-number-1983-method",
+  "label": "Basal tiller number (kodo millet, IBPGR descriptors) — method",
+  "definition": "Count basal tillers at ground level/basal nodes (descriptor 4.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.1.3, printed p.11 (scanned PDF read via page images). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26 (CGSpace 10568/73434).",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Paspalum scrobiculatum L.",
+    "anatomy": "basal tillers"
+  },
+  "details": {
+    "procedure": "Count tillers at ground level or from basal nodes per plant.",
+    "sampling_unit": "individual plants (count basis per study)",
+    "assumptions": [
+      "No sampling protocol in descriptor — declare per study.",
+      "Scanned source read via page images; printed pages cited from book pagination."
+    ]
+  }
+}

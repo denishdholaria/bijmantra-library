@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0250001-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-kodo-millet-m025",
+  "local_code": "sterile-primary-axis-length-1983-variable",
+  "label": "Sterile primary axis length between first and second nodes (kodo millet, IBPGR descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Sterile primary axis length between first and second nodes (kodo millet, IBPGR descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0250000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Kodo Millet (1983), descriptor 4.2.6 + Fig. 1B, printed p.13 (page-image reading). PDF sha256 4813027ee68be3d393af2ca1f4a7c5fc77a93c1e0822dbad4331233fe20d9b26.",
+    "source_release": "1983"
+  },
+  "scope": {
+    "taxon": "Paspalum scrobiculatum L.",
+    "anatomy": "primary axis (sterile segment)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0250001-0000-4000-8000-000000000045",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0250001-0000-4000-8000-000000000046",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0250001-0000-4000-8000-000000000047",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
