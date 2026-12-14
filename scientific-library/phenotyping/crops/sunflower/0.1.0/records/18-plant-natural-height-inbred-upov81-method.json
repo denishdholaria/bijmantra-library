@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "plant-natural-height-inbred-upov81-method",
+  "label": "Plant natural height, inbred lines (sunflower, UPOV TG/81 char. 27) — method",
+  "definition": "Assess natural height for inbred lines at stages 69-73 into grouped UPOV states 1-9 (TG characteristic 27, MS).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7 Sunflower (2023-08-31), characteristic 27 (QN, MS, inbred lines only, stages 69-73), printed p.15. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "69-73",
+    "anatomy": "whole plant (natural height)"
+  },
+  "details": {
+    "procedure": "For inbred-line varieties at stages 69-73, assign natural-height group (very short 1 to very tall 9); record measured height_basis per study where taken.",
+    "sampling_unit": "inbred-line plants at stages 69-73 (MS)",
+    "assumptions": [
+      "Scope is inbred lines ONLY as printed — parallel characteristic to packed hybrid/OP height (char. 28); never pool inbred/hybrid height without variety-type labelling.",
+      "Grouped ordinal — do not convert to cm without study measurement."
+    ]
+  }
+}

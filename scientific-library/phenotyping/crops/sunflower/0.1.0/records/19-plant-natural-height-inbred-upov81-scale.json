@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "plant-natural-height-inbred-upov81-scale",
+  "label": "Plant natural height, inbred lines (sunflower, UPOV TG/81 char. 27) — scale",
+  "definition": "Natural height of inbred-line plants in grouped UPOV states: very short to very tall (UPOV characteristic 27, QN, inbred lines only).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7 Sunflower (2023-08-31), characteristic 27 (QN, MS, inbred lines only, stages 69-73), printed p.15. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "69-73",
+    "anatomy": "whole plant (natural height)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 very short; 2 very short to short; 3 short; 4 short to medium; 5 medium; 6 medium to tall; 7 tall; 8 tall to very tall; 9 very tall.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

@@ -3,10 +3,14 @@
   "crop": "Sunflower",
   "status": "candidate",
   "sources_checked": 1,
-  "records_candidate": 16,
+  "records_candidate": 64,
   "coverage_domains": [
     "phenology",
-    "morphology"
+    "morphology",
+    "quality",
+    "reproductive",
+    "seed",
+    "seedling"
   ],
   "unresolved": [
     "Natural-height characteristic is split by variety type (inbred char.27 vs hybrid/OP char.28) -- this pack encodes char.28 only.",
@@ -19,6 +23,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval."
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval. PACK-EXPAND-005 (2026-12-14) added 12 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-005/."
   }
 }

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "seed-shape-upov81-variable",
+  "label": "Seed shape (sunflower, UPOV TG/81 char. 37) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Seed shape (sunflower, UPOV TG/81 char. 37).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7, characteristic 37 (PQ, VG, (+), stage 99) + Ad. 37, printed p.18. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "99",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3590001-0000-4000-8000-000000000053",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3590001-0000-4000-8000-000000000054",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3590001-0000-4000-8000-000000000055",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

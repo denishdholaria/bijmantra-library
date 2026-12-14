@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "leaf-shape-upov81-method",
+  "label": "Leaf shape (sunflower, UPOV TG/81 char. 6) — method",
+  "definition": "Classify leaf shape on fully developed upper-third leaves (key (a)) at stages 53-55 into UPOV states 1-7 (TG characteristic 6 + Ad. 6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7, characteristic 6 (PQ, VG, key (a), stages 53-55) + Ad. 6, printed p.10. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "53-55",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "procedure": "On upper-third fully developed leaves (key (a)), classify shape as elliptic (1) through triangular grades (2-5) to triangular-to-rounded (6) or rounded (7).",
+    "sampling_unit": "fully developed upper-third leaves (VG, key (a))",
+    "assumptions": [
+      "Key (a) basis as printed.",
+      "PQ states encode verbatim."
+    ]
+  }
+}

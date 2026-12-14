@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "leaf-green-intensity-upov81-method",
+  "label": "Leaf green colour intensity (sunflower, UPOV TG/81 char. 2) — method",
+  "definition": "Assess leaf green intensity on fully developed upper-third leaves (key (a)) at stages 51-55 into UPOV states 1-5 (TG characteristic 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7, characteristic 2 (QN, VG, key (a), stages 51-55), printed p.9; key (a)/preamble in Explanations 8.1 printed p.20. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "51-55",
+    "anatomy": "leaf (green intensity)"
+  },
+  "details": {
+    "procedure": "On fully developed leaves of upper third (key (a)) at stages 51-55, assign green intensity (very light 1 to very dark 5).",
+    "sampling_unit": "fully developed upper-third leaves (VG, key (a))",
+    "assumptions": [
+      "Key (a) leaf basis as printed; unless otherwise indicated observations on main stem (TG ch. 8.1 preamble)."
+    ]
+  }
+}

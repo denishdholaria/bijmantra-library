@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "stem-attitude-upov81-method",
+  "label": "Stem attitude (sunflower, UPOV TG/81 char. 32) — method",
+  "definition": "Assess stem attitude at stages 80-89 into UPOV states 1-3 (TG characteristic 32 + Ad. 32).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7, characteristic 32 (QN, VG, (+), stages 80-89) + Ad. 32, printed p.17. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "80-89",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "At stages 80-89, visually assess stem attitude as straight (1), slightly curved (2) or strongly curved (3).",
+    "sampling_unit": "main stems (VG) — TG preamble: observations on main stem unless otherwise indicated",
+    "assumptions": [
+      "Three-state scale as printed — encode verbatim."
+    ]
+  }
+}

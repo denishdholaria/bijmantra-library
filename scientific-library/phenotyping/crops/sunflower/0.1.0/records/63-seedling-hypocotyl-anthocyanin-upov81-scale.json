@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000063",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "seedling-hypocotyl-anthocyanin-upov81-scale",
+  "label": "Seedling hypocotyl anthocyanin (sunflower, UPOV TG/81 char. 1) — scale",
+  "definition": "Anthocyanin colouration of seedling hypocotyl: absent/very weak to very strong (UPOV characteristic 1, QN, stage 10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7, characteristic 1 (QN, VG, stage 10), printed p.9. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "10 (seedling)",
+    "anatomy": "seedling hypocotyl"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 absent or very weak; 2 weak; 3 medium; 4 strong; 5 very strong.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

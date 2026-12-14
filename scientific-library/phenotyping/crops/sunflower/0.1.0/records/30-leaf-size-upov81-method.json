@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3590001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sunflower-wave3",
+  "local_code": "leaf-size-upov81-method",
+  "label": "Leaf size (sunflower, UPOV TG/81 char. 10) — method",
+  "definition": "Assess leaf size on fully developed upper-third leaves (key (a)) at stages 55-57 into grouped UPOV states 1-9 (TG characteristic 10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3590000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/81/7, characteristic 10 (QN, MS/VG, key (a), stages 55-57), printed p.11. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+    "source_release": "TG/81/7 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Helianthus annuus L.",
+    "stage": "55-57",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "procedure": "On upper-third leaves (key (a)), assign size group (very small 1 to very large 9); record measured size alongside where taken.",
+    "sampling_unit": "fully developed upper-third leaves (MS/VG, key (a))",
+    "assumptions": [
+      "Grouped ordinal — do not convert to cm without study measurement."
+    ]
+  }
+}
