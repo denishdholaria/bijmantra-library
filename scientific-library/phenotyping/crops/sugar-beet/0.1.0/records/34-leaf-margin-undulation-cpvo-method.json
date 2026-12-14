@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-margin-undulation-cpvo-method",
+  "label": "Leaf blade margin undulation (sugar beet, CPVO char. 5) — method",
+  "definition": "Visually assess margin undulation at stages 40-45 into CPVO states 3, 5, 7 (char. 5, VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CPVO-TP/Sugarbeet/1, characteristic 5 (stages 40-45, VG), printed p.6. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+    "source_release": "CPVO-TP/Sugarbeet/1 Partial Rev. 2018"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "stage": "40-45",
+    "anatomy": "leaf blade margin"
+  },
+  "details": {
+    "procedure": "At stages 40-45, assess leaf-blade margin undulation as weak (3), medium (5) or strong (7).",
+    "sampling_unit": "leaf blades (VG)",
+    "assumptions": [
+      "Grouped notes as printed."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-blade-width-cpvo-method",
+  "label": "Leaf blade width (sugar beet, CPVO char. 10) — method",
+  "definition": "Measure blade width (MS) at stages 40-45 on leaves from 2nd row from bottom and assign grouped state (char. 10 + Ad. 9+10+12 leaf selection).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CPVO-TP/Sugarbeet/1, characteristic 10 (stages 40-45, MS) printed p.7 + Ad. 9+10+12 printed p.11. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+    "source_release": "CPVO-TP/Sugarbeet/1 Partial Rev. 2018"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "stage": "40-45",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "procedure": "At stages 40-45, measure blade width on 2nd-row-from-bottom leaves (MS) and assign narrow (3), medium (5) or broad (7); record measurement alongside.",
+    "sampling_unit": "leaf blades, 2nd row from bottom, stages 40-45 (MS; >=60 plants/parts per protocol test design)",
+    "assumptions": [
+      "Grouped CPVO notes — underlying MS measurements retained per study (pack unresolved).",
+      "Leaf-selection rule Ad. 9+10+12 as printed."
+    ]
+  }
+}

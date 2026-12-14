@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-attitude-cpvo-method",
+  "label": "Leaf attitude (sugar beet, CPVO char. 3) — method",
+  "definition": "Visually assess leaf attitude from angle of average petioles to vertical axis through root (Ad. 3) into CPVO states 1,3,5,7,9 (char. 3, VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CPVO-TP/Sugarbeet/1, characteristic 3 (stages 35-39, VG) printed p.6 + Ad. 3 printed p.10. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+    "source_release": "CPVO-TP/Sugarbeet/1 Partial Rev. 2018"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "stage": "35-39 (rosette growth)",
+    "anatomy": "leaf (attitude)"
+  },
+  "details": {
+    "procedure": "At stages 35-39, visually assess leaf attitude (erect 1, semi-erect 3, intermediate 5, semi-prostrate 7, prostrate 9) per Ad. 3 figure.",
+    "sampling_unit": "whole plants/rosettes at stages 35-39 (VG)",
+    "assumptions": [
+      "Angle basis is Ad. 3-prescribed — record basis per study."
+    ]
+  }
+}

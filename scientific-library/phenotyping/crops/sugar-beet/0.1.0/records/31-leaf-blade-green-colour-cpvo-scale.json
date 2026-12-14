@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-blade-green-colour-cpvo-scale",
+  "label": "Leaf blade green colour (sugar beet, CPVO char. 4) — scale",
+  "definition": "Leaf blade green colour: light, medium or dark (CPVO characteristic 4, stages 35-39).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CPVO-TP/Sugarbeet/1, characteristic 4 (stages 35-39, VG), printed p.6. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+    "source_release": "CPVO-TP/Sugarbeet/1 Partial Rev. 2018"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "stage": "35-39 (rosette growth)",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "CPVO states: 3 light; 5 medium; 7 dark (green colour).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

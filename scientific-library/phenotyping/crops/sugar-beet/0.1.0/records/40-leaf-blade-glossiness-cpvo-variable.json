@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000040",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "leaf-blade-glossiness-cpvo-variable",
+  "label": "Leaf blade glossiness (sugar beet, CPVO char. 6) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Leaf blade glossiness (sugar beet, CPVO char. 6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CPVO-TP/Sugarbeet/1, characteristic 6 (stages 40-45, VG), printed p.7. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+    "source_release": "CPVO-TP/Sugarbeet/1 Partial Rev. 2018"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "stage": "40-45",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3330001-0000-4000-8000-000000000037",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3330001-0000-4000-8000-000000000038",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3330001-0000-4000-8000-000000000039",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

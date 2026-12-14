@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3330001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sugarbeet-wave3",
+  "local_code": "petiole-length-cpvo-method",
+  "label": "Petiole length (sugar beet, CPVO char. 12) — method",
+  "definition": "Calculate petiole length as measured total leaf length minus blade length (Ad. 12) on 2nd-row leaves at stages 40-45 and assign grouped state (char. 12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3330000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CPVO-TP/Sugarbeet/1, characteristic 12 (stages 40-45, MS) printed p.7 + Ad. 9+10+12/Ad. 12 printed p.11. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+    "source_release": "CPVO-TP/Sugarbeet/1 Partial Rev. 2018"
+  },
+  "scope": {
+    "taxon": "Beta vulgaris L. ssp. vulgaris var. altissima Döll",
+    "stage": "40-45",
+    "anatomy": "petiole"
+  },
+  "details": {
+    "procedure": "Measure total leaf length including petiole and blade length on 2nd-row leaves; petiole length = total minus blade (Ad. 12); assign short (3), medium (5) or long (7); record measurements alongside.",
+    "sampling_unit": "leaves, 2nd row from bottom, stages 40-45 (MS derived length)",
+    "assumptions": [
+      "Derived-length definition is Ad.-prescribed — record both input measurements per study; direct petiole measurement would be a different method.",
+      "Grouped notes — retain cm values per study."
+    ]
+  }
+}
