@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-castor-wave3",
+  "local_code": "capsule-yield-td-method",
+  "label": "Capsule yield (castor, CO_347 TD v1.0) — method",
+  "definition": "Record harvested capsule weight per sampling unit (plant basis for this variable's g/plant scale) (CO_347:0000039).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000039 CY_M_gplnt (trait CO_347:0000037 Capsule yield; method CO_347:0000038; scale g/plant). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+    "source_release": "v1.0 TD (tag commit 4bd874c0)"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "anatomy": "capsules (yield)"
+  },
+  "details": {
+    "procedure": "Harvest capsules and weigh per plant in g.",
+    "sampling_unit": "plants (harvested capsules per plant)",
+    "assumptions": [
+      "TD method text allows plot/plant/branch/raceme units generically — this record is the g/plant variable only; record unit per study and do not pool units.",
+      "Distinct from seed yield (packed separately, fresh-weight basis per TD)."
+    ]
+  }
+}

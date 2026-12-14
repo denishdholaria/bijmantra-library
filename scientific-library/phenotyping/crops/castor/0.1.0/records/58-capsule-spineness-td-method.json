@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-castor-wave3",
+  "local_code": "capsule-spineness-td-method",
+  "label": "Capsule spineness (castor, CO_347 TD v1.0) — method",
+  "definition": "Observe capsule spineness and rate on TD 1-9 scale (CO_347:0000107, method CO_347:0000105).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000107 CSpine_E_1to9 (trait CO_347:0000104 Capsule spineness; method CO_347:0000105; scale CO_347:0000106 1-9 ordinal). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+    "source_release": "v1.0 TD (tag commit 4bd874c0)"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "anatomy": "capsule"
+  },
+  "details": {
+    "procedure": "Observe capsules and assign spineness state 1 (non-spiny) to 9 (extremely spiny) per TD categories.",
+    "sampling_unit": "capsules (visual rating basis)",
+    "assumptions": [
+      "TD category 4 is printed with code '3=' (duplicate) in the TD file — meanings encoded by position (4 = fairly to moderately spiny); reviewer must confirm code alignment from TD scale CO_347:0000106 before use.",
+      "Spelling 'extremly' in TD cleaned to 'extremely' in paraphrase description."
+    ]
+  }
+}

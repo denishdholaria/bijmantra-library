@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000028",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-castor-wave3",
+  "local_code": "productive-raceme-number-td-variable",
+  "label": "Productive raceme number (castor, CO_347 TD v1.0) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Productive raceme number (castor, CO_347 TD v1.0).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000062 PRN_Ct_racplnt (trait CO_347:0000060; method CO_347:0000061; scale racemes/plant). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+    "source_release": "v1.0 TD (tag commit 4bd874c0)"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "anatomy": "racemes"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3470001-0000-4000-8000-000000000025",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3470001-0000-4000-8000-000000000026",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3470001-0000-4000-8000-000000000027",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

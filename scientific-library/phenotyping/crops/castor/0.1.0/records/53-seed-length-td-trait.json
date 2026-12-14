@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-castor-wave3",
+  "local_code": "seed-length-td-trait",
+  "label": "Seed length (castor, CO_347 TD v1.0)",
+  "definition": "Seed length in mm (CO_347:0000207). TD method text as printed says 'Measure seeds width' — flagged inconsistency; this record encodes the length variable.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000207 SdLng_M_mm (trait CO_347:0000205 Seed length; method CO_347:0000206; scale mm). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+    "source_release": "v1.0 TD (tag commit 4bd874c0)"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

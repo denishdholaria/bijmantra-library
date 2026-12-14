@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3470001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-castor-wave3",
+  "local_code": "primary-raceme-capsule-number-td-scale",
+  "label": "Primary raceme capsule number (castor, CO_347 TD v1.0) — scale",
+  "definition": "Number of capsules on primary raceme (count) (CO_347:0000043).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3470000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-005 forage & industrial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000043 PRCN_Ct_capsule (trait CO_347:0000040; method CO_347:0000041; scale capsule). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+    "source_release": "v1.0 TD (tag commit 4bd874c0)"
+  },
+  "scope": {
+    "taxon": "Ricinus communis L.",
+    "anatomy": "primary raceme (capsules)"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Capsule count on primary raceme (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "capsules per primary raceme"
+  }
+}
