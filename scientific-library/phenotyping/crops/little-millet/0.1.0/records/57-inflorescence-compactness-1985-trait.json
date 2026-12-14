@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0230001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-little-millet-m023",
+  "local_code": "inflorescence-compactness-1985-trait",
+  "label": "Inflorescence compactness (little millet, IBPGR Panicum descriptors)",
+  "definition": "Compactness of inflorescence within each shape type (descriptor 4.2.7 types): open, intermediate or compact (descriptor 4.2.8, Fig. 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.8 + Fig. 2, printed pp.9/11 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+    "anatomy": "inflorescence"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

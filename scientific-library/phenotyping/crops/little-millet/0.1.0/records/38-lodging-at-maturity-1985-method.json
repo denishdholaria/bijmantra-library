@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0230001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-little-millet-m023",
+  "local_code": "lodging-at-maturity-1985-method",
+  "label": "Lodging at maturity (little millet, IBPGR Panicum descriptors) — method",
+  "definition": "Score lodging at maturity into states 3, 5, 7 (descriptor 4.1.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.12, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+    "stage": "maturity",
+    "anatomy": "whole plant (lodging)"
+  },
+  "details": {
+    "procedure": "At maturity, score lodging as slight (3), medium (5) or extensive (7).",
+    "sampling_unit": "whole stand/plants at maturity (basis per study)",
+    "assumptions": [
+      "Timing descriptor-defined — record per study."
+    ]
+  }
+}

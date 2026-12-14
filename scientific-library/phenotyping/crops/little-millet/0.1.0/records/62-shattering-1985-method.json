@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0230001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-little-millet-m023",
+  "local_code": "shattering-1985-method",
+  "label": "Shattering of inflorescence, % remaining (little millet, IBPGR Panicum descriptors) — method",
+  "definition": "Record percent spikelets remaining on racemes at full maturity (descriptor 6.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum (1985), further-characterization descriptor 6.2.3, printed p.12 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+    "stage": "full maturity",
+    "anatomy": "inflorescence (spikelet retention)"
+  },
+  "details": {
+    "procedure": "At full maturity, record percentage of spikelets remaining on racemes.",
+    "sampling_unit": "racemes at full maturity (sample basis per study)",
+    "assumptions": [
+      "Direction caution (as in foxtail precedent): value is % REMAINING (retention), so higher = less shattering loss; record raw % and never invert silently when pooling.",
+      "Further-characterization section descriptor."
+    ]
+  }
+}

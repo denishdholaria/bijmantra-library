@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0230001-0000-4000-8000-000000000044",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-little-millet-m023",
+  "local_code": "peduncle-length-1985-variable",
+  "label": "Peduncle length (little millet, IBPGR Panicum descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Peduncle length (little millet, IBPGR Panicum descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.1, printed p.8 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+    "anatomy": "peduncle"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0230001-0000-4000-8000-000000000041",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0230001-0000-4000-8000-000000000042",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0230001-0000-4000-8000-000000000043",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

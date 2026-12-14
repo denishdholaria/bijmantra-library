@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0230001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-little-millet-m023",
+  "local_code": "nodes-per-primary-axis-1985-method",
+  "label": "Nodes per primary axis of inflorescence (little millet, IBPGR Panicum descriptors) — method",
+  "definition": "Average node count per primary inflorescence axis over 5 plants (descriptor 4.2.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.2.5, printed p.9 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum sumatrense Roth ex Roem. & Schult.",
+    "anatomy": "inflorescence primary axis"
+  },
+  "details": {
+    "procedure": "Count nodes per primary axis on 5 plants and average.",
+    "sampling_unit": "5 plants (primary axis node count)",
+    "assumptions": [
+      "Five-plant average is descriptor-prescribed."
+    ]
+  }
+}
