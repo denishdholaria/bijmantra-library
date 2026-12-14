@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000033",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-barley-wave3",
+  "local_code": "aleurone-colour-2009-trait",
+  "label": "Aleurone colour (barley, key descriptors)",
+  "definition": "Aleurone colour: white or blue (trait noted in source as difficult to observe, used for market-type classification in several countries).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.3.5, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "aleurone (grain)"
+  },
+  "details": {
+    "trait_domains": [
+      "quality",
+      "seed"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

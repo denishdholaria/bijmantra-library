@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "lemma-awn-barbs-2009-method",
+  "label": "Lemma awn barbs (barley, key descriptors) — method",
+  "definition": "Score lemma awn barbs into source states 3 (smooth), 5 (intermediate), 7 (rough) (key descriptor 7.2.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.2.7, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "lemma awn barbs"
+  },
+  "details": {
+    "procedure": "Score awn barb development as smooth (few barbs at tip, 3), intermediate (small barbs on upper half, 5) or rough (7).",
+    "sampling_unit": "awns (sample count per study)",
+    "assumptions": [
+      "Awn sample/position not prescribed in key booklet — declare per study.",
+      "Only applicable where awns are present (cf. lemma awn/hood 7.2.6) — record awn type alongside; handling of awnless material per study, no code invented."
+    ]
+  }
+}

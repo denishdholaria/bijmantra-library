@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000024",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-barley-wave3",
+  "local_code": "lemma-awn-barbs-2009-variable",
+  "label": "Lemma awn barbs (barley, key descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Lemma awn barbs (barley, key descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.2.7, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "lemma awn barbs"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3230001-0000-4000-8000-000000000021",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3230001-0000-4000-8000-000000000022",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3230001-0000-4000-8000-000000000023",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

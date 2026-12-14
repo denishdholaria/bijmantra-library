@@ -16,6 +16,26 @@
     "records/13-kernel-covering-2009-trait.json": "0e9aa2b2fb0696a618c943b3931593173011bc49cfa705f25a25554f33d6f301",
     "records/14-kernel-covering-2009-method.json": "043880ee8c9c2c13f9d86a4d760c388c6b0be5d2409dce27135fec0defac5ffa",
     "records/15-kernel-covering-2009-scale.json": "d60b9395c44bfa23c9b1663cd70a58120d4bf09a96b509c973c715f1ba915a3d",
-    "records/16-kernel-covering-2009-variable.json": "cc69db629a0e9cf2e35550b026d8eb46c825944861c03cd3d8e6d75fc747e9a7"
+    "records/16-kernel-covering-2009-variable.json": "cc69db629a0e9cf2e35550b026d8eb46c825944861c03cd3d8e6d75fc747e9a7",
+    "records/17-lemma-awn-hood-2009-trait.json": "5583458812551e1435a0588fa5efd6113895c1112978d4333a2a24244ed53ac0",
+    "records/18-lemma-awn-hood-2009-method.json": "975f14c4849a47008fac4fa5c81fff0c62b64236f68b424b06f215a2ededf434",
+    "records/19-lemma-awn-hood-2009-scale.json": "b8e4204df79d1507638a30802094bf0787d606f266bd30d16093f7abd1500e49",
+    "records/20-lemma-awn-hood-2009-variable.json": "ede568b6be1597e208372595a71de7bb5ea343853dc2b183fef5b8400adc0822",
+    "records/21-lemma-awn-barbs-2009-trait.json": "a93b116fb84bb535e6677e95dd2e07b614347f36e330f9fcad160951b21799d0",
+    "records/22-lemma-awn-barbs-2009-method.json": "10d4cb684c676030fe8f7bee34f99f63caa3c489da36f87b0306655552a0956c",
+    "records/23-lemma-awn-barbs-2009-scale.json": "ec8433e361d148762bd82b1a08961797627290cfcb54cdefaaa1f6d8264a7822",
+    "records/24-lemma-awn-barbs-2009-variable.json": "1e06de6d94d0209407dd4c5f845e259dfbc4ee6162545d457c34f7e459d711b5",
+    "records/25-rachilla-hair-length-2009-trait.json": "b5760a37c838747e283c1cf04454a8b2349c1bdb6583f61c4b54bad5df16898a",
+    "records/26-rachilla-hair-length-2009-method.json": "253bc0f3ac8f80173459d72de014b3ad65921f531958339b5fab03ed2ac9afdb",
+    "records/27-rachilla-hair-length-2009-scale.json": "dc6e1413320ba3677cb2556b9e6049d78784352f3196b53edb7b1944664dec79",
+    "records/28-rachilla-hair-length-2009-variable.json": "73d3d9b93067e326bc4d60eb82482c8dab69c5520ac3a3902474614858487599",
+    "records/29-lemma-colour-2009-trait.json": "08b86f8d8665c885575eed4bd4ac59645aa078a163032126a8bacdd58a84a829",
+    "records/30-lemma-colour-2009-method.json": "d48abaebf320af54751185f690b4cb76fdcbd429561ce80c51767fdc1c0081d9",
+    "records/31-lemma-colour-2009-scale.json": "06b8f26a5f06d5ce9aa6ec7cd3ba6a567ab1683f12fa93da624bfb2eb91f62f0",
+    "records/32-lemma-colour-2009-variable.json": "c1983bd1d6417c7d532ecf92b234f00a696d7397348aa0ec733dfe7b4d5e8581",
+    "records/33-aleurone-colour-2009-trait.json": "7a4ef4f076a4b58509d5f3748f8341ff3f31d879f3e3fb5c42665a6e67bd9956",
+    "records/34-aleurone-colour-2009-method.json": "682cfdbec83d024fe9ccfde6ffc56a34fbde358f8cb43f5942f9f5f8cd9851a6",
+    "records/35-aleurone-colour-2009-scale.json": "865227eb5002aeb0ef363e5345eec05132a6ab2b0f11d27fd04adc2eb8a2f5af",
+    "records/36-aleurone-colour-2009-variable.json": "74793f2d5d3fd122eefe71f7f3f0b276083148b5b257486454932b2aa394044e"
   }
 }

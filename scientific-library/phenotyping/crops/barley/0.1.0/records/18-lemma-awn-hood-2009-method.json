@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "lemma-awn-hood-2009-method",
+  "label": "Lemma awn/hood (barley, key descriptors) — method",
+  "definition": "Classify lemma awn/hood type into source states 1-5 (key descriptor 7.2.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key access and utilization descriptors for barley (2010; corrected handle 10568/73325), descriptor 7.2.6 (IPGRI 1994 numbering), printed p.1. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "lemma (awn/hood)"
+  },
+  "details": {
+    "procedure": "Classify the lemma awn/hood as awnless (1), awnleted (2), awned (3), sessile hoods (4) or elevated hoods (5).",
+    "sampling_unit": "spikes/lemmas (sample count per study)",
+    "assumptions": [
+      "Observation stage beyond the descriptor heading is not prescribed in the key booklet — declare per study.",
+      "Distinct from lemma awn BARBS (7.2.7) — do not merge awn presence/type with barb roughness."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "aleurone-colour-2009-method",
+  "label": "Aleurone colour (barley, key descriptors) — method",
+  "definition": "Classify aleurone colour as white (1) or blue (2) (key descriptor 7.3.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.3.5, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "aleurone (grain)"
+  },
+  "details": {
+    "procedure": "Classify aleurone colour as white or blue; record observation difficulty/basis per study (source flags this trait as difficult to observe).",
+    "sampling_unit": "grains (sample count and viewing basis per study)",
+    "assumptions": [
+      "Viewing preparation/instrument not prescribed in key booklet — declare per study.",
+      "Distinct from lemma colour (7.3.3, outer lemma) — different layer; do not merge."
+    ]
+  }
+}

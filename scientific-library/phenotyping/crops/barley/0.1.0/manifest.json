@@ -23,7 +23,27 @@
     "records/13-kernel-covering-2009-trait.json",
     "records/14-kernel-covering-2009-method.json",
     "records/15-kernel-covering-2009-scale.json",
-    "records/16-kernel-covering-2009-variable.json"
+    "records/16-kernel-covering-2009-variable.json",
+    "records/17-lemma-awn-hood-2009-trait.json",
+    "records/18-lemma-awn-hood-2009-method.json",
+    "records/19-lemma-awn-hood-2009-scale.json",
+    "records/20-lemma-awn-hood-2009-variable.json",
+    "records/21-lemma-awn-barbs-2009-trait.json",
+    "records/22-lemma-awn-barbs-2009-method.json",
+    "records/23-lemma-awn-barbs-2009-scale.json",
+    "records/24-lemma-awn-barbs-2009-variable.json",
+    "records/25-rachilla-hair-length-2009-trait.json",
+    "records/26-rachilla-hair-length-2009-method.json",
+    "records/27-rachilla-hair-length-2009-scale.json",
+    "records/28-rachilla-hair-length-2009-variable.json",
+    "records/29-lemma-colour-2009-trait.json",
+    "records/30-lemma-colour-2009-method.json",
+    "records/31-lemma-colour-2009-scale.json",
+    "records/32-lemma-colour-2009-variable.json",
+    "records/33-aleurone-colour-2009-trait.json",
+    "records/34-aleurone-colour-2009-method.json",
+    "records/35-aleurone-colour-2009-scale.json",
+    "records/36-aleurone-colour-2009-variable.json"
   ],
   "source_files": [
     "sources/01-source.json"

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "rachilla-hair-length-2009-method",
+  "label": "Length of rachilla hairs (barley, key descriptors) — method",
+  "definition": "Classify rachilla hair length as short (1) or long (2) (key descriptor 7.2.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for barley (corrected handle 10568/73325), descriptor 7.2.12, printed p.2. PDF sha256 ff632a9cafda895eb7d71ca0e7c10323a2af7300ec5b0ba9366291ad2c0ab8ee.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "rachilla hairs"
+  },
+  "details": {
+    "procedure": "Classify rachilla hair length as short (1) or long (2) per source states.",
+    "sampling_unit": "rachillae (sample count per study)",
+    "assumptions": [
+      "Grain/husk basis (covered vs naked grain) not prescribed in key booklet — declare per study; do not pool covered/naked without labelling."
+    ]
+  }
+}
