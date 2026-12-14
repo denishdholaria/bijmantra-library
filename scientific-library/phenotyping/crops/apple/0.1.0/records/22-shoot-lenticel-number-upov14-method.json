@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "shoot-lenticel-number-upov14-method",
+  "label": "One-year-old shoot lenticel number (apple, UPOV TG/14 char. 5) — method",
+  "definition": "Assess lenticel number on one-year-old shoots (middle third of lateral dormant shoots in winter, key (b)) into UPOV states 1-3 (TG characteristic 5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 5 (QN, MG/VG, key (b), stage 00), printed p.9; key (b) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "dormant season (winter)",
+    "anatomy": "one-year-old shoot (lenticels)"
+  },
+  "details": {
+    "procedure": "In winter, on middle-third lateral dormant one-year-old shoots, assess lenticel number as few (1), medium (2) or many (3).",
+    "sampling_unit": "one-year-old shoots, middle third of lateral dormant shoots (MG/VG)",
+    "assumptions": [
+      "Key (b) organ/position/timing as printed — record shoot basis per study.",
+      "Grouped notes only — binocular counts if taken are a different (continuous) variable. Distinct from fruit lenticels (char. 38, deferred)."
+    ]
+  }
+}

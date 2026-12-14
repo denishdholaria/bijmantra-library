@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-flesh-main-colour-upov14-variable",
+  "label": "Fruit flesh main colour (apple, UPOV TG/14 char. 45) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Fruit flesh main colour (apple, UPOV TG/14 char. 45).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 45 (PQ, VG, key (e), stage 89), printed p.22; key (e) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit flesh"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3700001-0000-4000-8000-000000000053",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3700001-0000-4000-8000-000000000054",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3700001-0000-4000-8000-000000000055",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-shape-upov14-method",
+  "label": "Fruit shape (apple, UPOV TG/14 char. 26) — method",
+  "definition": "Classify fruit shape on ripe-for-eating fruits (key (e)) at stage 89 into UPOV states 1-10 (TG characteristic 26).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 26 (PQ, VG, key (e), stage 89), printed p.16; key (e) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "procedure": "On fruits ripe for eating (key (e), stage 89), classify shape into UPOV states 1-10 as printed.",
+    "sampling_unit": "ripe fruits (VG), excluding study basis per TG design",
+    "assumptions": [
+      "Key (e) ripeness basis as printed — fruit states are variety descriptions at eating ripeness, not harvest measurements (pack unresolved retained)."
+    ]
+  }
+}

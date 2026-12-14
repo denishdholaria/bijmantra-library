@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "time-for-harvest-upov14-method",
+  "label": "Time for harvest (apple, UPOV TG/14 char. 50) — method",
+  "definition": "Assess time for harvest into grouped UPOV states 1-13 (TG characteristic 50, MG/VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 50 (QN, MG/VG, (+)), printed p.24. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "whole tree (harvest)"
+  },
+  "details": {
+    "procedure": "Record harvest-time state (extremely early 1 to extremely late 13) per TG examination; record actual dates/basis alongside where taken.",
+    "sampling_unit": "whole trees/plot (MG/VG timing basis per TG)",
+    "assumptions": [
+      "13-state grouped scale as printed (notes 1-13) — encode verbatim; do not convert to days.",
+      "Distinct from time of eating maturity (char. 51, deferred) and beginning of flowering (char. 49, packed here)."
+    ]
+  }
+}

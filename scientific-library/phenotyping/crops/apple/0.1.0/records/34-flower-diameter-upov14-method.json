@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "flower-diameter-upov14-method",
+  "label": "Flower diameter (apple, UPOV TG/14 char. 17) — method",
+  "definition": "Assess flower diameter on second/subsequent flowers at start of anther dehiscence (key (d)) at stages 60-65 into grouped UPOV states 1-5 (TG characteristic 17).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 17 (QN, MG/VG, key (d), stages 60-65), printed p.13; key (d) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "60-65 (anther dehiscence)",
+    "anatomy": "flower"
+  },
+  "details": {
+    "procedure": "On second or subsequent flowers at start of anther dehiscence (key (d)), assign diameter group (very small 1 to very large 5); record measured diameter alongside where taken.",
+    "sampling_unit": "flowers (second/subsequent, at anther dehiscence) (MG/VG)",
+    "assumptions": [
+      "Key (d) flower basis as printed — terminal/first flowers excluded.",
+      "Grouped ordinal — do not convert to mm without study measurement."
+    ]
+  }
+}

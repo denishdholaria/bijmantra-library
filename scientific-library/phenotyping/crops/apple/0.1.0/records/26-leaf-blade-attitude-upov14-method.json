@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-attitude-upov14-method",
+  "label": "Leaf blade attitude to shoot (apple, UPOV TG/14 char. 6) — method",
+  "definition": "Assess leaf-blade attitude on fully developed leaves from the middle third of vigorous current-season shoots (key (c)) at stages 71-77 into UPOV states 1-4 (TG characteristic 6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 6 (QN, VG, key (c), stages 71-77), printed p.9; key (c) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "procedure": "On fully developed middle-third leaves of vigorous current-season shoots (key (c)), assess blade attitude as upwards (1), upwards to outwards (2), outwards (3) or downwards (4).",
+    "sampling_unit": "fully developed leaves, middle third of vigorous shoots (VG)",
+    "assumptions": [
+      "Key (c) leaf basis/stage window 71-77 as printed — record per study."
+    ]
+  }
+}

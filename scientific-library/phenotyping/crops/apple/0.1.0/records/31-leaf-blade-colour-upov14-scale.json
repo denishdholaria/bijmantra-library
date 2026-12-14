@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-colour-upov14-scale",
+  "label": "Leaf blade colour (apple, UPOV TG/14 char. 10) — scale",
+  "definition": "Leaf blade colour: light green through dark green to purple-red grades (UPOV characteristic 10, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 10 (PQ, VG, key (c), stages 71-77), printed p.11; key (c) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "UPOV states: 1 light green; 2 light to medium green; 3 medium green; 4 medium to dark green; 5 dark green; 6 light purple red; 7 medium purple red; 8 dark purple red.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000020",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-apple-wave3",
+  "local_code": "tree-type-upov14-variable",
+  "label": "Tree type (apple, UPOV TG/14 char. 2) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Tree type (apple, UPOV TG/14 char. 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 2 (QL, VG, key (a), stage 00), printed p.8; key (a) printed p.26 (Explanations 8.1). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "00 (after at least one satisfactory crop)",
+    "anatomy": "tree"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3700001-0000-4000-8000-000000000017",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3700001-0000-4000-8000-000000000018",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3700001-0000-4000-8000-000000000019",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

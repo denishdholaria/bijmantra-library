@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-colour-upov14-method",
+  "label": "Leaf blade colour (apple, UPOV TG/14 char. 10) — method",
+  "definition": "Classify leaf-blade colour on fully developed middle-third leaves (key (c)) at stages 71-77 into UPOV states 1-8 (TG characteristic 10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/14/10, characteristic 10 (PQ, VG, key (c), stages 71-77), printed p.11; key (c) printed p.26. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "procedure": "On fully developed middle-third leaves (key (c)), classify blade colour (light green 1 to dark purple red 8) as printed.",
+    "sampling_unit": "fully developed leaves, middle third of vigorous shoots (VG)",
+    "assumptions": [
+      "Key (c) basis as printed.",
+      "PQ pseudo-qualitative states encode verbatim; colour-chart use per study must be declared."
+    ]
+  }
+}
