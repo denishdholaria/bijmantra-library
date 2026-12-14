@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000040",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "fruit-soluble-solids-td-variable",
+  "label": "Fruit soluble solids, Brix from 200 g (blueberry, CO_371 TD v1.0) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Fruit soluble solids, Brix from 200 g (blueberry, CO_371 TD v1.0).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_371 TD v1.0 (tag commit 3541a8d724ff6dbbfc3ccf36bfcba6237774bf0f), variable CO_371:0000093 SS (trait CO_371:0000266 Fruit soluble solids; method CO_371:0000503 Brix reading from juice of 200 g of fruit; scale CO_371:0000552 brix). File sha256 d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d.",
+    "source_release": "v1.0 TD (tag commit 3541a8d7)"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "fruit juice"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3710001-0000-4000-8000-000000000037",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3710001-0000-4000-8000-000000000038",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3710001-0000-4000-8000-000000000039",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

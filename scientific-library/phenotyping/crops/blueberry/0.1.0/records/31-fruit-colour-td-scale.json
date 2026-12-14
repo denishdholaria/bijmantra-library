@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "fruit-colour-td-scale",
+  "label": "Fruit colour (blueberry, CO_371 TD v1.0) — scale",
+  "definition": "Fruit colour rated on TD 1-9 scale from black fruit to aluminum blue fruits (CO_371:0000034 FRCL).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_371 TD v1.0 (tag commit 3541a8d724ff6dbbfc3ccf36bfcba6237774bf0f), variable CO_371:0000034 FRCL (trait CO_371:0000209 Fruit color; method CO_371:0000497; scale CO_371:0000536 1-9 fruit color). File sha256 d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d.",
+    "source_release": "v1.0 TD (tag commit 3541a8d7)"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "TD categories: 1 black fruit; 2 light black fruit; 3 dark purple fruit; 4 light purple fruit; 5 dark red fruit; 6 light red fruit; 7 dark blue fruits; 8 light blue fruits; 9 aluminum blue fruits.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

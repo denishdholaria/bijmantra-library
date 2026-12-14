@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "fruit-firmness-scale-td-method",
+  "label": "Fruit firmness rating (blueberry, CO_371 TD v1.0) — method",
+  "definition": "Rate fruit firmness on a scale of 1 to 9 (CO_371:0000053, method CO_371:0000397 Rating of fruit firmness).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_371 TD v1.0 (tag commit 3541a8d724ff6dbbfc3ccf36bfcba6237774bf0f), variable CO_371:0000053 FRFRM (trait CO_371:0000227 Fruit firmness, scale; method CO_371:0000397; scale CO_371:0000541 1-9 fruit firmness). File sha256 d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d.",
+    "source_release": "v1.0 TD (tag commit 3541a8d7)"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "procedure": "Rate fruit firmness 1 (very soft) to 9 (very firm) per TD categories (8 = nice pop, optimal firmness).",
+    "sampling_unit": "fruits (rating basis per TD context)",
+    "assumptions": [
+      "Rated (estimation) firmness here — distinct from measured firmness variables (penetrometer g/mm CO_371:0000022, machine N CO_371:0000052, deferred).",
+      "Category spellings paraphrased from TD ('moderatly firm' in TD cleaned to moderately in description only)."
+    ]
+  }
+}

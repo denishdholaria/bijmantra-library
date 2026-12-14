@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3710001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-blueberry-wave3",
+  "local_code": "plant-growth-habit-td-method",
+  "label": "Plant growth habit rating (blueberry, CO_371 TD v1.0) — method",
+  "definition": "Visually rate plant growth habit on the TD 1-9 scale (CO_371:0000144, method CO_371:0000390).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3710000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-004 fruit & perennial expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "CO_371 TD v1.0 (tag commit 3541a8d724ff6dbbfc3ccf36bfcba6237774bf0f), variable CO_371:0000144 GRH (trait CO_371:0000310 Plant growth habit; method CO_371:0000390; scale CO_371:0000548 1-9 growth habit). File sha256 d5cffe152aea7970154f76be2a11652ff11ab94be79bf8296b74d3ef23db7f9d.",
+    "source_release": "v1.0 TD (tag commit 3541a8d7)"
+  },
+  "scope": {
+    "taxon": "Vaccinium spp. (section Cyanococcus)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Visually rate growth habit 1 (willowy) to 9 (stocky) per TD percentage categories.",
+    "sampling_unit": "whole plants (visual rating)",
+    "assumptions": [
+      "TD percentage-of-willowy categories as printed — encode verbatim.",
+      "Distinct from monopodial-growth observation (CO_371:0000175, deferred)."
+    ]
+  }
+}
