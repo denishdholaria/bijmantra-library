@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "seed-size-100seed-dus2007-method",
+  "label": "Seed size, 100-seed weight grouped (mungbean, DUS SG/08/2007) — method",
+  "definition": "Weigh 100 mature seeds (MG) and assign DUS group small (<3 g), medium (3-5 g) or large (>5 g) (characteristic 24).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS green gram SG/08/2007, characteristic 24, Table of characteristics printed p.6 (stage: mature seeds, MG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+    "source_release": "SG/08/2007 (2007-02-20)"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Weigh 100 mature seeds and assign the grouped state; record the measured gram weight alongside the group.",
+    "sampling_unit": "100 mature seeds (MG)",
+    "assumptions": [
+      "Grouped DUS scale — do not convert groups to continuous grams; moisture basis not stated in DUS table — declare per study.",
+      "Distinct from a continuous 100-seed-weight variable."
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "leaf-size-5th-node-dus2007-scale",
+  "label": "Leaf size at 5th node from base (mungbean, DUS SG/08/2007) — scale",
+  "definition": "Grouped leaf size (small/medium/large) of the leaf at the 5th node from the base at 50% flowering.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS green gram SG/08/2007, characteristic 12, Table of characteristics printed p.5 (stage: 50% flowering, MS). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+    "source_release": "SG/08/2007 (2007-02-20)"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "stage": "50% flowering",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "DUS states: 3 small; 5 medium; 7 large.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

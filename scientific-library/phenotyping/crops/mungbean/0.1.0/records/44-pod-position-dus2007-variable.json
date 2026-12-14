@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000044",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "pod-position-dus2007-variable",
+  "label": "Pod position (mungbean, DUS SG/08/2007) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Pod position (mungbean, DUS SG/08/2007).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS green gram SG/08/2007, characteristic 16, Table of characteristics printed p.5 (stage: fully developed green pods, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+    "source_release": "SG/08/2007 (2007-02-20)"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "stage": "fully developed green pods",
+    "anatomy": "pod"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3460001-0000-4000-8000-000000000041",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3460001-0000-4000-8000-000000000042",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3460001-0000-4000-8000-000000000043",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

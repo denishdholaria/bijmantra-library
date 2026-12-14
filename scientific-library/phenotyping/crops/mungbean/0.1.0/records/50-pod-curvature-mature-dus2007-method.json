@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "pod-curvature-mature-dus2007-method",
+  "label": "Mature pod curvature (mungbean, DUS SG/08/2007) — method",
+  "definition": "Classify mature pod curvature at harvest maturity (DUS characteristic 19, VG).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS green gram SG/08/2007, characteristic 19, Table of characteristics printed p.6 (stage: harvest maturity, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+    "source_release": "SG/08/2007 (2007-02-20)"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "stage": "harvest maturity",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "At harvest maturity, classify mature pod curvature as straight or curved.",
+    "sampling_unit": "mature pods at harvest maturity (VG)",
+    "assumptions": [
+      "Binary DUS states as printed (notes 1 and 3)."
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3460001-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-mungbean-wave3",
+  "local_code": "leaf-shape-terminal-dus2007-scale",
+  "label": "Terminal leaflet shape (mungbean, DUS SG/08/2007) — scale",
+  "definition": "Shape of the terminal leaflet: deltoid, ovate, lanceolate or cuneate.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3460000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "India DUS green gram SG/08/2007, characteristic 8, Table of characteristics printed p.4 (stage: 50% flowering, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+    "source_release": "SG/08/2007 (2007-02-20)"
+  },
+  "scope": {
+    "taxon": "Vigna radiata (L.) R. Wilczek",
+    "stage": "50% flowering",
+    "anatomy": "leaf (terminal leaflet)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "DUS states: 1 deltoid; 2 ovate; 3 lanceolate; 4 cuneate.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

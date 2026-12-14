@@ -272,6 +272,150 @@
         }
       ],
       "dropped_or_deferred": "Harvest index % (6.1.X) — heading only in key booklet, no formula/states: documented gap (contrast cassava HI resolved via companion manual in PACK-HARDEN-002; no lentil companion retrieved this wave). Pods per peduncle maximum (6.2.1) — deferred candidate (maximum-of-10 statistic; cap discipline, CO candidate CO_339:0000233 noted). Frost/drought/rust/blight/wilt reactions listed without scales: gaps."
+    },
+    "mungbean": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "seedling",
+        "yield-components"
+      ],
+      "added": [
+        {
+          "trait": "hypocotyl-anthocyanin-dus2007",
+          "label": "Hypocotyl anthocyanin colouration (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 1, Table of characteristics printed p.4 (stage: cotyledons unfolded, VS). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_346:0000150` HypocCol_E_1to5 (trait CO_346:0000147 Hypocotyl colour; 1-5 nominal) — candidate related; CO grades colour intensity (1-5) vs DUS binary absent/present — do not merge without grade mapping",
+          "domains": [
+            "morphology",
+            "seedling"
+          ]
+        },
+        {
+          "trait": "plant-determinacy-dus2007",
+          "label": "Plant habit: determinacy (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 4, Table of characteristics printed p.4 (stage: 50% flowering, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_346 index by name/entity search for determinacy (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-colour-dus2007",
+          "label": "Stem colour (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 5, Table of characteristics printed p.4 (stage: 50% flowering, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_346 index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-pubescence-dus2007",
+          "label": "Stem pubescence (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 6, Table of characteristics printed p.4 (stage: 50% flowering, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_346:0000163/0000164` are LEAF pubescence (trait CO_346:0000005) and `CO_346:0000200/0000201` POD pubescence — different organs; no stem-pubescence candidate asserted",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-shape-terminal-dus2007",
+          "label": "Terminal leaflet shape (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 8, Table of characteristics printed p.4 (stage: 50% flowering, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_346 index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-size-5th-node-dus2007",
+          "label": "Leaf size at 5th node from base (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 12, Table of characteristics printed p.5 (stage: 50% flowering, MS). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_346 index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pod-position-dus2007",
+          "label": "Pod position (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 16, Table of characteristics printed p.5 (stage: fully developed green pods, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_346:0000138` FPodPos_Ct_nodPos is first pod *node position* count (trait CO_346:0000135) — different measurand; no position-class candidate asserted",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pod-colour-mature-dus2007",
+          "label": "Mature pod colour (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 18, Table of characteristics printed p.6 (stage: harvest maturity, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_346 index by name/entity search (2026-12-14)",
+          "domains": [
+            "morphology",
+            "quality"
+          ]
+        },
+        {
+          "trait": "pod-curvature-mature-dus2007",
+          "label": "Mature pod curvature (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 19, Table of characteristics printed p.6 (stage: harvest maturity, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_346:0000193` PodCurv_E_1to2 (trait CO_346:0000190 Pod curvature; ordinal 1-3 scale name) — candidate related; verify CO state count vs DUS binary",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-colour-dus2007",
+          "label": "Seed colour (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 21, Table of characteristics printed p.6 (stage: mature seeds, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_346:0000208` SdCoatCol_E_1to7 (trait CO_346:0000205 Seed colour; 1-7 nominal) — candidate related; CO 7-state scale vs DUS 4 states must be compared state-by-state",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-lustre-dus2007",
+          "label": "Seed lustre (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 22, Table of characteristics printed p.6 (stage: mature seeds, VG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_346:0000219` SdLust_E_1to2 (trait CO_346:0000216 Seed lustre; nominal) — candidate; confirm state alignment",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-size-100seed-dus2007",
+          "label": "Seed size, 100-seed weight grouped (mungbean, DUS SG/08/2007)",
+          "locator": "India DUS green gram SG/08/2007, characteristic 24, Table of characteristics printed p.6 (stage: mature seeds, MG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795.",
+          "source_id": "c3460000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_346 index by name/entity search for '<3g/3-5g/>5g' grouping (2026-12-14); candidate seed-shape variable CO_346:0000226 is a different concept",
+          "domains": [
+            "seed",
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Leaf colour (char.9), flower petal colour (char.13), pod pubescence (char.15), seed shape (char.23) — encodable DUS candidates deferred by cap discipline (16-trait ceiling); CO_346:0000226 seed shape noted. SG/08/2007 edition may since be amended (pack report flag) — expansion uses the pack's pinned 2007 edition only."
     }
   }
 }
