@@ -30,6 +30,7 @@
     "value_domain": {
       "description": "Stipe length in cm by direct measurement at harvest (minimum 0).",
       "minimum": 0
-    }
+    },
+    "unit": "cm"
   }
 }

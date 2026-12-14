@@ -30,6 +30,7 @@
     "value_domain": {
       "description": "Subplot wet weight in g (minimum 0); subsample dimensions per study (TD '1cm' text flagged).",
       "minimum": 0
-    }
+    },
+    "unit": "g"
   }
 }

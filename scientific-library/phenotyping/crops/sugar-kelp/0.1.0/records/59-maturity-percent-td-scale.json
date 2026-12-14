@@ -31,6 +31,7 @@
       "description": "Visually estimated maturity at harvest in % (TD limits 0-100).",
       "minimum": 0,
       "maximum": 100
-    }
+    },
+    "unit": "%"
   }
 }

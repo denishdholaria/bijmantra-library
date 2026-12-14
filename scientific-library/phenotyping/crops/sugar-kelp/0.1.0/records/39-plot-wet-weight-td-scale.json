@@ -30,6 +30,7 @@
     "value_domain": {
       "description": "Whole-plot wet weight in kg (minimum 0).",
       "minimum": 0
-    }
+    },
+    "unit": "kg"
   }
 }

@@ -30,6 +30,7 @@
     "value_domain": {
       "description": "Stipe weight in g by direct measurement (minimum 0).",
       "minimum": 0
-    }
+    },
+    "unit": "g"
   }
 }

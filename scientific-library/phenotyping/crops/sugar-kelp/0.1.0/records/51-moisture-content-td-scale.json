@@ -31,6 +31,7 @@
       "description": "Moisture content in % by external laboratory assay (TD limits 0-100).",
       "minimum": 0,
       "maximum": 100
-    }
+    },
+    "unit": "%"
   }
 }

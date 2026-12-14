@@ -31,6 +31,7 @@
       "description": "Tissue-sample percent dry weight in % (TD limits 0-100), computed dry/wet*100 basis to be recorded.",
       "minimum": 0,
       "maximum": 100
-    }
+    },
+    "unit": "%"
   }
 }

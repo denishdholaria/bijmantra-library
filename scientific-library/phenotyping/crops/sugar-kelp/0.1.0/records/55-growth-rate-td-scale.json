@@ -30,6 +30,7 @@
     "value_domain": {
       "description": "Growth rate in cm/day by TD computation at harvest (minimum 0); formula inputs per study (TD row has no formula field).",
       "minimum": 0
-    }
+    },
+    "unit": "cm/day"
   }
 }
