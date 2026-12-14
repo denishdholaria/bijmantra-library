@@ -1,0 +1,867 @@
+{
+  "mission": "PACK-EXPAND-005",
+  "start_commit": "77745f864cb3b91675adb380be2502b39bd064d8",
+  "crops": {
+    "brachiaria": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "quality"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "biomass",
+        "morphology",
+        "physiology",
+        "quality",
+        "roots",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "adf-chemical-td",
+          "label": "Acid detergent fiber content, chemical (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000156 BmADF_M_pct (trait CO_345:0000001; method CO_345:0000071 Chemical Analysis; scale CO_345:0000119 %). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000156 BmADF_M_pct (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "crude-protein-chemical-td",
+          "label": "Crude protein content, chemical (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000158 BmCP_M_pct (trait CO_345:0000016; method CO_345:0000071; scale %). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000158 BmCP_M_pct (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "ndf-chemical-td",
+          "label": "Neutral detergent fiber content, chemical (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000164 BmNDF_M_pct (trait CO_345:0000029; method CO_345:0000071; scale %). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000164 BmNDF_M_pct (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "plant-biomass-dw-td",
+          "label": "Plant biomass dry weight (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000204 PBm_DW_gPlnt (trait CO_345:0000032 Plant biomass; method CO_345:0000086; scale g/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000204 PBm_DW_gPlnt (identity noted; TD method-text FW/DW inconsistency flagged in record)",
+          "domains": [
+            "yield-components",
+            "biomass"
+          ]
+        },
+        {
+          "trait": "shoot-biomass-dw-td",
+          "label": "Shoot biomass dry weight (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000209 ShootBm_DW_gPlnt (trait CO_345:0000056 Shoot biomass; method CO_345:0000110; scale g/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000209 ShootBm_DW_gPlnt (identity noted)",
+          "domains": [
+            "yield-components",
+            "biomass"
+          ]
+        },
+        {
+          "trait": "root-biomass-dw-td",
+          "label": "Root biomass dry weight (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000206 RBm_M_gPlnt (trait CO_345:0000049 Root biomass; method CO_345:0000102; scale g/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000206 RBm_M_gPlnt (identity noted)",
+          "domains": [
+            "roots",
+            "biomass"
+          ]
+        },
+        {
+          "trait": "green-leaf-area-td",
+          "label": "Green leaf area (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000195 GLA_M_cm2Plnt (trait CO_345:0000021 Green leaf area; method CO_345:0000068 Area Meter; scale cm2/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000195 GLA_M_cm2Plnt (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-groundcover-image-td",
+          "label": "Plant groundcover by drone image analysis (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000196 PGC_Img_cmPlnt (trait CO_345:0000035 Plant groundcover; method CO_345:0000088; scale cm2/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000196 PGC_Img_cmPlnt (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-diameter-td",
+          "label": "Plant diameter (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000191 PDia_M_cm (trait CO_345:0000034 Plant diameter; method CO_345:0000093; scale cm). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000191 PDia_M_cm (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "root-length-td",
+          "label": "Root length (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000194 RL_M_cmPlnt (trait CO_345:0000050 Root length; method CO_345:0000103; scale cm/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000194 RL_M_cmPlnt (identity noted)",
+          "domains": [
+            "roots"
+          ]
+        },
+        {
+          "trait": "seed-gross-yield-td",
+          "label": "Seed gross yield (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000207 SdGY_M_gplant (trait CO_345:0000053 Seed gross yield; method CO_345:0000107; scale g/plant). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000207 SdGY_M_gplant (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "chlorophyll-cci-td",
+          "label": "Chlorophyll content CCI (brachiaria, CO_345 TD v1.0)",
+          "locator": "CO_345 TD v1.0 (tag commit 175a6ec892f9029d691454ec7d1eaf2c2932fd85), variable CO_345:0000188 LChl_M_CCI (trait CO_345:0000014 Chlorophyll content incl. a+b; method CO_345:0000078 Handheld Chlorophyll meter; scale CCI). File sha256 125985077f7cfb77ce6c661e673d34008d924d9c1230be17aa76dec596566f61.",
+          "source_id": "c3450000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_345:0000188 LChl_M_CCI (identity noted)",
+          "domains": [
+            "physiology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred TD variants (documented, not pooled): NIR spectroscopy variants of ADF/CP/NDF/IVDMD (CO_345:0000157/159/161/163/165), IVDMD of NDF fraction (0000162/163), fresh-weight and drone-image biomass variants (0000205/0213), net seed yield (0000208), leaf width/length estimation-score variants (0000179 etc. — packed traits use measured cm variants), spittlebug antibiosis/damage/count species sets (0000151-176, 215-224), Rhizoctonia/chlorosis severity scores, drought/aluminium/waterlogging tolerance indexes, root length density, water extraction. Packed v1 traits (plant height, leaf length/width measured, IVDMD chemical) untouched. TD scope is Brachiaria/Urochloa forage grasses as labelled; species-specific interpretation per study (pack unresolved retained)."
+    },
+    "sainfoin": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "quality",
+        "yield-components"
+      ],
+      "before_records": 18,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "physiology",
+        "quality",
+        "reproductive",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 66,
+      "added": [
+        {
+          "trait": "compound-leaf-length-td",
+          "label": "Compound leaf length (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000002 CLL_CLLmsr_mm (trait CO_369:0001002; method CO_369:0002003; scale mm). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000002 CLL_CLLmsr_mm (identity noted; v1 pack crosswalk 'none-found' reflected the empty supplied workbook — see PACK-HARDEN-002 correction)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "compound-leaf-area-td",
+          "label": "Compound leaf area (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000106 CLA_PAmsr_mm2 (trait CO_369:0001086; method CO_369:0002042; scale mm2). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000106 CLA_PAmsr_mm2 (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaflet-width-td",
+          "label": "Leaflet width, ruler (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000027 LfW_LfWmsr_mm (trait CO_369:0001025; method CO_369:0002025; scale mm). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000027 LfW_LfWmsr_mm (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaflet-number-td",
+          "label": "Leaflet number per compound leaf (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000101 LfN_LfCLcmp_n/CL (trait CO_369:0001084; method CO_369:0002086 + Formula; scale n/CL). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000101 LfN_LfCLcmp_n/CL (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "inflorescence-number-td",
+          "label": "Inflorescence number (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000020 InfN_InfNcnt_n (trait CO_369:0001019; method CO_369:0002018; scale n). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000020 InfN_InfNcnt_n (identity noted)",
+          "domains": [
+            "reproductive",
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "raceme-length-td",
+          "label": "Raceme length (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000061 RaL_RaLmsr_cm (trait CO_369:0001054; method CO_369:0002053; scale cm). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000061 RaL_RaLmsr_cm (identity noted)",
+          "domains": [
+            "morphology",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "forage-crude-protein-td",
+          "label": "Forage crude protein content (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000010 FoCPC_CPCmsr_g/kg (trait CO_369:0001009; method CO_369:0002004; scale g/kg). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000010 FoCPC_CPCmsr_g/kg (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "forage-adf-td",
+          "label": "Forage ADF content (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000007 FoADFC_ADFmsr_g/kg (trait CO_369:0001006; method CO_369:0002001 + Formula; scale g/kg). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000007 FoADFC_ADFmsr_g/kg (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        },
+        {
+          "trait": "forage-dry-mass-td",
+          "label": "Forage dry mass (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000011 FoDM_FoMmsr_kg (trait CO_369:0001010; method CO_369:0002014; scale kg). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000011 FoDM_FoMmsr_kg (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "stem-number-per-plant-td",
+          "label": "Stem number per plant (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000097 StN_StNPlcmp_n/Pl (trait CO_369:0001082; method CO_369:0002081; scale n/Pl). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000097 StN_StNPlcmp_n/Pl (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-1000k-weight-td",
+          "label": "Seed 1000-seed weight, measured (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000065 Sd1KK_SdMmsr_g (trait CO_369:0001056 Seed 1000K weight; method CO_369:0002062; scale g). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000065 Sd1KK_SdMmsr_g (identity noted)",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        },
+        {
+          "trait": "leaflet-spad-td",
+          "label": "Leaflet SPAD index (sainfoin, CO_369 TD v1.2)",
+          "locator": "CO_369 TD v1.2 (tag commit 67c476d9157a639f5d04c8033643f0b8971963e6), variable CO_369:0000025 LfSPAD_CLSPADmsr_idx (trait CO_369:0001023 Leaflet SPAD; method CO_369:0002024; scale index). File sha256 bc054085b54c2225a76aa5c2c664cb73e0eb2436113f6a4e156271bad0f0114a.",
+          "source_id": "c3690000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_369:0000025 LfSPAD_CLSPADmsr_idx (identity noted)",
+          "domains": [
+            "physiology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: image-prediction variants of leaflet length/width (CO_369:0000024/0000028), computed 1000K from seed-mass ratio (0000138), generic stem-count variant (0000098), flower colour CIELAB vector variable CO_369:0000003 (scale class Code — vector-valued, not a single numeric scale; deferred pending vector-scale handling), seed colour HSV vector variable CO_369:0000069 (same reason), forage fresh mass/subsamples, legume-fruit and seed image-morphometric trait blocks (perimeter/area/solidity/convexity etc.), chemistry analyte blocks, DTF phenology/bbch date sets. Sainfoin pre-existing method-v2 records (canopy height, leaflet length methods) untouched; new IDs continue from suffix 17. Genus/species scope note in pack report retained."
+    },
+    "castor": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology",
+        "seed"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "capsule-yield-td",
+          "label": "Capsule yield (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000039 CY_M_gplnt (trait CO_347:0000037 Capsule yield; method CO_347:0000038; scale g/plant). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000039 CY_M_gplnt (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "primary-raceme-capsule-number-td",
+          "label": "Primary raceme capsule number (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000043 PRCN_Ct_capsule (trait CO_347:0000040; method CO_347:0000041; scale capsule). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000043 PRCN_Ct_capsule (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "productive-raceme-number-td",
+          "label": "Productive raceme number (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000062 PRN_Ct_racplnt (trait CO_347:0000060; method CO_347:0000061; scale racemes/plant). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000062 PRN_Ct_racplnt (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "thousand-seed-dry-weight-td",
+          "label": "Thousand seed dry weight (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000074 TSdDW_M_g (trait CO_347:0000073 Thousand seed dry weight; method CO_347:0000005; scale g). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000074 TSdDW_M_g (identity noted)",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        },
+        {
+          "trait": "seed-yield-per-plant-td",
+          "label": "Seed yield per plant, fresh basis (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000079 SdY_M_gplant (trait CO_347:0000001 Seed yield fresh weight basis; method CO_347:0000006; scale g/plant). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000079 SdY_M_gplant (identity noted)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "leaf-area-td",
+          "label": "Leaf area (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000118 LA_M_cm2plnt (trait CO_347:0000115 Leaf area; method CO_347:0000116; scale cm2/plant). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000118 LA_M_cm2plnt (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "main-stem-diameter-td",
+          "label": "Main stem diameter (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000148 MStmDia_M_cm (trait CO_347:0000146; method CO_347:0000147; scale cm). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000148 MStmDia_M_cm (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-lobe-number-td",
+          "label": "Leaf lobe number (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000134 LLobeN_Ct_lobe (trait CO_347:0000131; method CO_347:0000132; scale lobe). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000134 LLobeN_Ct_lobe (identity noted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-colour-td",
+          "label": "Seed colour (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000204 SdCol_E_1to5 (trait CO_347:0000201 Seed color; method CO_347:0000202; scale CO_347:0000203 1-5 nominal). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000204 SdCol_E_1to5 (identity noted)",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        },
+        {
+          "trait": "seed-length-td",
+          "label": "Seed length (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000207 SdLng_M_mm (trait CO_347:0000205 Seed length; method CO_347:0000206; scale mm). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000207 SdLng_M_mm (identity noted; TD method-text inconsistency flagged)",
+          "domains": [
+            "seed",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "capsule-spineness-td",
+          "label": "Capsule spineness (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000107 CSpine_E_1to9 (trait CO_347:0000104 Capsule spineness; method CO_347:0000105; scale CO_347:0000106 1-9 ordinal). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000107 CSpine_E_1to9 (identity noted; TD category-code typo flagged)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-oil-content-td",
+          "label": "Seed oil content (castor, CO_347 TD v1.0)",
+          "locator": "CO_347 TD v1.0 (tag commit 4bd874c010922f3a47fae3d7b68377e0ab57e073), variable CO_347:0000243 SdOil_M_pct (trait CO_347:0000241 Seed oil content; method CO_347:0000242; scale %). File sha256 a0f9d4eb27fb04cd3e7c6ec05524fe469db78e73114302a72df5e03982e96885.",
+          "source_id": "c3470000-0000-4000-8000-000000000001",
+          "co_candidate": "source variable itself: CO_347:0000243 SdOil_M_pct (identity noted)",
+          "domains": [
+            "quality"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred TD variants/sets: tolerance estimation consumables with mismatched scale names in TD (aluminium/drought/high-temperature/salinity 1to5 variables filed under 'Seed yield FW basis' scale name — TD anomaly flagged, not encoded until scale identity is reviewer-confirmed), frost/capsule-shattering incidence, secondary/tertiary raceme sets, primary raceme length/weights, leaf lamina length/width/dry weight, leaf number/shape, main stem length/nodes/dry weight, male flower/petiole lengths, raceme compactness/shape, oil yield computed (kg/ha), ricin/ricinine lab contents, gray mold/root rot resistances, emergence/plate date variants of packed phenology traits (date variables are different scale kinds). Packed flowering/maturity TD methods allow sowing OR emergence origin — pack assumption (mandatory origin declaration) retained for new traits where applicable."
+    },
+    "sunflower": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology",
+        "seed"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive",
+        "seed",
+        "seedling"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "plant-natural-height-inbred-upov81",
+          "label": "Plant natural height, inbred lines (sunflower, UPOV TG/81 char. 27)",
+          "locator": "UPOV TG/81/7 Sunflower (2023-08-31), characteristic 27 (QN, MS, inbred lines only, stages 69-73), printed p.15. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no inbred-specific candidate in local CO_359 workbook (2026-12-14); generic plant-height variables already crosswalked under packed char. 28 must not be reused for char. 27 without variety-type check — none-found for inbred-specific height",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-green-intensity-upov81",
+          "label": "Leaf green colour intensity (sunflower, UPOV TG/81 char. 2)",
+          "locator": "UPOV TG/81/7, characteristic 2 (QN, VG, key (a), stages 51-55), printed p.9; key (a)/preamble in Explanations 8.1 printed p.20. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook by green-colour search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-shape-upov81",
+          "label": "Leaf shape (sunflower, UPOV TG/81 char. 6)",
+          "locator": "UPOV TG/81/7, characteristic 6 (PQ, VG, key (a), stages 53-55) + Ad. 6, printed p.10. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_359:0000501` BldShp_E_cat (trait CO_359:0000499 Blade shape; ISU Leaf shape scale) — candidate related; ISU scale vs UPOV 1-7 states must be compared (bract shape CO_359:0000513 and leaf-shape RATIO CO_359:0000660 are different traits)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-size-upov81",
+          "label": "Leaf size (sunflower, UPOV TG/81 char. 10)",
+          "locator": "UPOV TG/81/7, characteristic 10 (QN, MS/VG, key (a), stages 55-57), printed p.11. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_359:0000935` LfSz_E_1to9 (trait CO_359:0000030 Leaf size; IBPGR 1-9 scale) — candidate related; CO_359:0000662 ISU categorical variant is a different scale — compare before any verdict",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "ray-floret-colour-upov81",
+          "label": "Ray floret colour (sunflower, UPOV TG/81 char. 17)",
+          "locator": "UPOV TG/81/7, characteristic 17 (PQ, VG, (+)), printed p.13; Ad. 17 in Explanations 8.2. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook by ray-floret-colour search (2026-12-14; ray length/width CO variables are different traits) — none-found for colour",
+          "domains": [
+            "quality",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "plant-branching-upov81",
+          "label": "Plant branching presence (sunflower, UPOV TG/81 char. 29)",
+          "locator": "UPOV TG/81/7, characteristic 29 (QL, VG, stages 69-89), printed p.16. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no presence/absence candidate asserted: CO_359 branching variables are angle/form/height/intensity/date/type and % no-branching (e.g. CO_359:0000710) — related family only, none-found for the QL binary (2026-12-14)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-attitude-upov81",
+          "label": "Stem attitude (sunflower, UPOV TG/81 char. 32)",
+          "locator": "UPOV TG/81/7, characteristic 32 (QN, VG, (+), stages 80-89) + Ad. 32, printed p.17. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook by stem-attitude search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "head-attitude-upov81",
+          "label": "Head attitude (sunflower, UPOV TG/81 char. 33)",
+          "locator": "UPOV TG/81/7, characteristic 33 (QN, VG, (+), stages 80-89) + Ad. 33, printed p.17. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook by head-attitude search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seed-size-upov81",
+          "label": "Seed size (sunflower, UPOV TG/81 char. 36)",
+          "locator": "UPOV TG/81/7, characteristic 36 (QN, MS/VG, stage 99), printed p.18. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook by seed-size search (2026-12-14) — none-found",
+          "domains": [
+            "morphology",
+            "seed"
+          ]
+        },
+        {
+          "trait": "seed-shape-upov81",
+          "label": "Seed shape (sunflower, UPOV TG/81 char. 37)",
+          "locator": "UPOV TG/81/7, characteristic 37 (PQ, VG, (+), stage 99) + Ad. 37, printed p.18. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook by seed-shape search (2026-12-14) — none-found",
+          "domains": [
+            "morphology",
+            "seed"
+          ]
+        },
+        {
+          "trait": "seed-colour-upov81",
+          "label": "Seed colour (sunflower, UPOV TG/81 char. 39)",
+          "locator": "UPOV TG/81/7, characteristic 39 (PQ, VG, (+), stage 99) + Ad. 39, printed p.18. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no seed-colour candidate asserted from CO_359:0000900 Achene colour (IBPGR scale) without state comparison — achene colour in CO_359 is related family only; no UPOV-state candidate claimed (2026-12-14)",
+          "domains": [
+            "quality",
+            "seed"
+          ]
+        },
+        {
+          "trait": "seedling-hypocotyl-anthocyanin-upov81",
+          "label": "Seedling hypocotyl anthocyanin (sunflower, UPOV TG/81 char. 1)",
+          "locator": "UPOV TG/81/7, characteristic 1 (QN, VG, stage 10), printed p.9. PDF sha256 f6983cf2f2818e092d7f2951704fc01f04696cdb9a8b3c2a30ac371754f4571f.",
+          "source_id": "c3590000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_359 workbook for hypocotyl anthocyanin (2026-12-14; achene/petiole anthocyanin variables are different organs) — none-found",
+          "domains": [
+            "morphology",
+            "seedling"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred by cap discipline: leaf blistering/serration/profile/lobes/parenchyma/vein-angle set (chars. 3,4,5,7,8,9), ray-floret attitude/length/width/density (12,14,15,16), disc-floret anthocyanin/colour/pollen (18-22), bract set (23-26), branching-conditional habit/attitude (30,31, varieties with branching only), head shape of seed side (35), seed stripes margin/between/colour (40-42). Char. 27 (inbred height) packed here WITH variety-type scoping alongside packed char. 28 (hybrid/OP) — the pair must never be pooled. Excludes ornamental varieties (TG subject clause)."
+    },
+    "sugar-beet": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "quality",
+        "roots",
+        "seed",
+        "seedling"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "germity-monogerm-pct-cpvo",
+          "label": "Germity: monogerm seed percentage class (sugar beet, CPVO char. 1)",
+          "locator": "CPVO-TP/Sugarbeet/1 Partial Rev. (2018), Table characteristic 1 (stage 10-11, method C) printed p.6 + Ad. 1 printed p.10. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000361` GERM (trait CO_333:0000213 Seed quality; Germity scale) — candidate related; CO_333:1000322 Multigerm seed (Grain germination trait) is a different framing — verify % basis/thresholds before any verdict",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "hypocotyl-anthocyanin-pct-cpvo",
+          "label": "Seedling hypocotyl anthocyanin percentage class (sugar beet, CPVO char. 2)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 2 (stage 10-11, method C) printed p.6 + Ad. 2 printed p.10. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_333 workbook by anthocyanin search (2026-12-14) — none-found",
+          "domains": [
+            "morphology",
+            "seedling"
+          ]
+        },
+        {
+          "trait": "leaf-attitude-cpvo",
+          "label": "Leaf attitude (sugar beet, CPVO char. 3)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 3 (stages 35-39, VG) printed p.6 + Ad. 3 printed p.10. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_333 workbook by leaf-attitude search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-blade-green-colour-cpvo",
+          "label": "Leaf blade green colour (sugar beet, CPVO char. 4)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 4 (stages 35-39, VG), printed p.6. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000257` L COL (trait CO_333:0000153 Leaf blade color) — candidate related; confirm CO scale states match CPVO light/medium/dark notes 3/5/7",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-margin-undulation-cpvo",
+          "label": "Leaf blade margin undulation (sugar beet, CPVO char. 5)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 5 (stages 40-45, VG), printed p.6. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000259` L UND (trait CO_333:0000162 Leaf blade undulation) — candidate related; confirm state alignment",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-blade-glossiness-cpvo",
+          "label": "Leaf blade glossiness (sugar beet, CPVO char. 6)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 6 (stages 40-45, VG), printed p.7. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000258` L GLO (trait CO_333:0000154 Leaf blade glossiness) — candidate related; confirm state alignment",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-blade-blistering-cpvo",
+          "label": "Leaf blade blistering (sugar beet, CPVO char. 7)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 7 (stages 40-45, VG), printed p.7. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000256` BLIST (trait CO_333:0000116 Blistering) — candidate related; confirm state alignment",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-blade-width-cpvo",
+          "label": "Leaf blade width (sugar beet, CPVO char. 10)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 10 (stages 40-45, MS) printed p.7 + Ad. 9+10+12 printed p.11. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_333 workbook by leaf-width search (2026-12-14) — none-found (CO_333:1000252 leaf blade LENGTH is packed char. 9, different dimension)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-width-length-ratio-cpvo",
+          "label": "Leaf blade width compared to length (sugar beet, CPVO char. 11)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 11 (stages 40-45, MS) printed p.7 + Ad. 11 printed p.11. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_333 workbook by width:length-ratio search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "petiole-length-cpvo",
+          "label": "Petiole length (sugar beet, CPVO char. 12)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 12 (stages 40-45, MS) printed p.7 + Ad. 9+10+12/Ad. 12 printed p.11. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000243` PETLENMAX / `CO_333:1000244` PETLENMIN (trait CO_333:0000175 Petiole length; cm scales) — related only: CO max/min cm variants are continuous measurements, CPVO char. 12 is a grouped derived length — do not merge without mapping",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "petiole-width-cpvo",
+          "label": "Petiole width (sugar beet, CPVO char. 13)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 13 (stages 40-45, MS) printed p.8 + Ad. 13 printed p.11. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000245` PETWIDMAX / `CO_333:1000246` PETWIDMIN (trait CO_333:0000176 Petiole width; cm) — related only (continuous CO variants vs grouped CPVO states; max/min basis differs from Ad. 13 position)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "root-width-cpvo",
+          "label": "Root width (sugar beet, CPVO char. 16)",
+          "locator": "CPVO-TP/Sugarbeet/1, characteristic 16 (stage 49, MS) printed p.8 + Ad. 15+16 printed p.12. PDF sha256 ab4bbbd520972cac62c58b2a54ed5191a1946f5bfda5aa1efd3f77113efa6043.",
+          "source_id": "c3330000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_333:1000289` RWIDT (trait CO_333:0000189 Root width; Mean scale) and beet-width variants CO_333:1000284/1000285 — related only: CO continuous/mean variants vs CPVO grouped states at broadest extension — compare measurement definitions before any verdict",
+          "domains": [
+            "morphology",
+            "roots"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: root width compared to length ratio (char. 17, Ad. 17 ratio — encodable but cap-deferred; root length/width packed in v1). Protocol scope excludes commercial hybrids (CPVO subject clause) — record variety type per study. All CPVO grouped notes retained verbatim (MS measurements retained alongside per pack unresolved). CO_333 has no Planteome GitHub repo (pack unresolved retained); CO candidates above are workbook variables only."
+    },
+    "red-clover": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "before_records": 16,
+      "after_traits": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "seedling"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "plant-ploidy-upov5",
+          "label": "Plant ploidy (red clover, UPOV TG/5 char. 1)",
+          "locator": "UPOV TG/5/8 Red Clover (2020-12-17), characteristic 1 (QL, MG|C, (+)) + Ad. 1 (standard cytological methods), printed p.14 (Ad. 1) / Table p.8. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook (28 variables; ploidy search 0 hits, 2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "cotyledon-width-upov5",
+          "label": "Cotyledon width (red clover, UPOV TG/5 char. 3)",
+          "locator": "UPOV TG/5/8, characteristic 3 (QN, MS|C, stages 11) + Ad. 3, printed p.8 / Ad. printed p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by cotyledon-width search (2026-12-14) — none-found",
+          "domains": [
+            "morphology",
+            "seedling"
+          ]
+        },
+        {
+          "trait": "petiole-hair-density-upov5",
+          "label": "Petiole hair density (red clover, UPOV TG/5 char. 4)",
+          "locator": "UPOV TG/5/8, characteristic 4 (QN, VG|C, stages 13-19), printed p.8. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by petiole-hair search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "leaf-green-intensity-no-vernalization-upov5",
+          "label": "Leaf green intensity without vernalization (red clover, UPOV TG/5 char. 6)",
+          "locator": "UPOV TG/5/8, characteristic 6 (QN, VG|B, stage 29), printed p.9. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by green-colour search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-growth-habit-upov5",
+          "label": "Plant growth habit (red clover, UPOV TG/5 char. 7)",
+          "locator": "UPOV TG/5/8, characteristic 7 (QN, VS|A, stage 29) + Ad. 7, printed p.9 (Ad. p.14). PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by growth-habit search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "flowering-tendency-no-vernalization-upov5",
+          "label": "Tendency to flower without vernalization (red clover, UPOV TG/5 char. 8)",
+          "locator": "UPOV TG/5/8, characteristic 8 (QN, VG|B/VS|A, (+)), printed p.10. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by vernalization search (2026-12-14) — none-found",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "leaf-petiole-length-upov5",
+          "label": "Leaf petiole length (red clover, UPOV TG/5 char. 12)",
+          "locator": "UPOV TG/5/8, characteristic 12 (QN, MS|A, key (b), stages 31-69), printed p.11; key (b) printed p.14 (8.1). PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by petiole-length search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "middle-leaflet-length-upov5",
+          "label": "Middle leaflet length (red clover, UPOV TG/5 char. 13)",
+          "locator": "UPOV TG/5/8, characteristic 13 (QN, MS|A, key (b), stages 31-69), printed p.11; key (b) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by leaflet-length search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "middle-leaflet-width-upov5",
+          "label": "Middle leaflet width (red clover, UPOV TG/5 char. 14)",
+          "locator": "UPOV TG/5/8, characteristic 14 (QN, MS|A, key (b), stages 31-69), printed p.12; key (b) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by leaflet-width search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-thickness-upov5",
+          "label": "Stem thickness (red clover, UPOV TG/5 char. 17)",
+          "locator": "UPOV TG/5/8, characteristic 17 (QN, MS|A, key (a), stages 39-69), printed p.13; key (a) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by stem-thickness search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-internode-number-upov5",
+          "label": "Stem internode number (red clover, UPOV TG/5 char. 18)",
+          "locator": "UPOV TG/5/8, characteristic 18 (QN, MS|A, key (a), stages 39-69), printed p.13; key (a) p.14. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by internode search (2026-12-14; CO_374:0000019 main-stem node number is a count variable, related only — different grouping/basis, not asserted)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "plant-natural-height-aftermath-upov5",
+          "label": "Plant natural height in aftermath (red clover, UPOV TG/5 char. 19)",
+          "locator": "UPOV TG/5/8, characteristic 19 (QN, MG|B/VG|B, (+)), printed p.13. PDF sha256 11ec8413530d39c1e664045e023b9cade8b0a23c91fefa6cb49b26459053aabb.",
+          "source_id": "c3740000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_374 workbook by aftermath search (2026-12-14) — none-found",
+          "domains": [
+            "morphology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: leaf conspicuousness of green colour (char. 9), green intensity after vernalization (char. 11 — packed char. 6 is the without-vernalization counterpart; do not pool regimes), and any chars beyond 19 if present in TG/5/8 table tail (table as printed ends at char. 19 in excerpts read pp.8-14). CO_374 workbook is a 28-variable agronomic subset (curator/publisher unknown per pack unresolved) — all new UPOV traits none-found there except char. 18 node-count related-only note. Grouped ordinal states retained faithfully throughout."
+    }
+  }
+}
