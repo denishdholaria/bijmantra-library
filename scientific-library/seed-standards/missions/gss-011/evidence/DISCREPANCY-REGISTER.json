@@ -1,0 +1,98 @@
+{
+  "schema": "gss-011/discrepancy-register/v1",
+  "mission": "GSS-011",
+  "status": "candidate; all items preserved open, none guessed-corrected",
+  "discrepancies": [
+    {
+      "id": "D-GSS011-01",
+      "title": "Hybrid cotton moisture: reader strikethrough in annotated PDF vs printed 10.0%",
+      "evidence": "India cotton-hybrids.md p.142 shows ~~Moisture 10.0%~~ with reader-marking note; printed-text/05-fibre-crops/cotton-hybrids.txt p.142 prints 'Moisture (maximum) 10.0% 10.0%' unstruck. Strikethrough is a reader marking, not printed standard.",
+      "disposition": "Canonical records HY-MOIST-F/C carry printed value 10.0% with this flag; intent of reader marking unresolved; rights/regulatory review required.",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS011-02",
+      "title": "Hybrid cotton Certified germination: 2013 manual 75% vs TNAU webpage 65% (inherited GSS007-C001)",
+      "evidence": "Manual p.142 Foundation 65 / Certified 75. GSS-007 C001 records TNAU hybrid page Certified 65%.",
+      "disposition": "Canonical uses manual table (Foundation 65, Certified 75); external conflict preserved open.",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS011-03",
+      "title": "Hybrid cotton Certified off-types: 2013 manual 0.50% vs TNAU webpage 0.20% (inherited GSS007-C002); grow-out reading (GSS007-C003) also open",
+      "evidence": "Manual p.141 Certified off-types 0.50 (seed parent/pollinator separately). GSS-007 C002/C003.",
+      "disposition": "Canonical uses manual value with grow-out qualifiers; conflicts preserved.",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS011-04",
+      "title": "Wheat taxon: GSS004 'Triticum aestivum (other taxa need review)' vs printed 'Triticum spp.'",
+      "evidence": "India wheat.md frontmatter/printed title Triticum spp.; GSS004-IN-WHEAT-HIST taxon narrower with own qualifier.",
+      "disposition": "Canonical taxon = printed 'Triticum spp.'; GSS004 narrowing flagged, not propagated.",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS011-05",
+      "title": "Wheat isolation: GSS-002 merged other-varieties + nonconforming-same-variety rows into one record per class (both 3 m); India table has separate rows",
+      "evidence": "India wheat.md p.35 isolation table rows 1-2; GSS002-INDIA-009/010 single merged characteristic per class.",
+      "disposition": "Canonical keeps separate row-level records WH-ISO-OTHER-* and WH-ISO-NONCONF-* (same values, distinct traceability).",
+      "status": "open_preserved_structural"
+    },
+    {
+      "id": "D-GSS011-06",
+      "title": "Hybrid maize legacy gaps: GSS-001/002 omitted same-hybrid-nonconforming (200 m) and common-male-nonconforming (200 m) isolation rows, male-parent pollen-shed off-types (0.50%), border-row conditional table, seed-ear off-types, and most Seed Standards rows",
+      "evidence": "India maize-hybrids-sweet-corn.md pp.49-52 tables vs GSS001 4 maize records, GSS002 8 maize records.",
+      "disposition": "Canonical extracts all chapter table rows; omissions recorded as legacy incompleteness, not as negative requirements.",
+      "status": "open_preserved"
+    },
+    {
+      "id": "D-GSS011-07",
+      "title": "Conventional cotton legacy gaps: GSS-005 omitted different-ploidy isolation (5/5 m), nonconforming-same-variety isolation (50/30 m), field off-types, minimum inspections, inert matter / other-crop / weed seed rows",
+      "evidence": "India cotton.md pp.137-138 vs GSS005-IN-CV-* (7 records).",
+      "disposition": "Canonical extracts complete chapter tables; gaps flagged.",
+      "status": "open_preserved"
+    },
+    {
+      "id": "D-GSS011-08",
+      "title": "Hybrid cotton legacy gaps: GSS-005 omitted Foundation pollen-shedding (0.050%), most isolation rows, inspections, inert/other-crop/weed rows",
+      "evidence": "India cotton-hybrids.md pp.139-142 vs GSS005-IN-HY-* (10 records).",
+      "disposition": "Canonical extracts complete chapter tables; gaps flagged.",
+      "status": "open_preserved"
+    },
+    {
+      "id": "D-GSS011-09",
+      "title": "India source identity variants across missions; canonical mapping unapproved",
+      "evidence": "NAT-IN-IMSC-2013-USER-PROVIDED (GSS-001), IM-SCS-2013 (GSS-002), IN-IMSC-2013 (GSS-004/005); GSS-008 proposes SOURCE-INDIA-CSCB-IMSC-2013, status probable_same_source_proposed_not_approved, record_rewrites=false.",
+      "disposition": "GSS-011 uses IN-IMSC-2013 as working id, records mapping in every canonical record, does not rewrite legacy files.",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS011-10",
+      "title": "Amendments after 2013 inventoried only (2017-01-12 IMC S amendment, 2022-05-11 Appendix VII screens, revalidation circulars); content unreviewed",
+      "evidence": "seed-standards-India/amendments/README.md status NOT fully checked.",
+      "disposition": "Reserved to GSS-012 per owner decision; GSS-011 claims no current applicability.",
+      "status": "open_GSS012"
+    },
+    {
+      "id": "D-GSS011-11",
+      "title": "General Standards (India pp.12-21: classes/generations, lot size, genetic purity XXIII, tags, validity) apply to extracted crops but are not extracted per-crop in GSS-011",
+      "evidence": "India 00-general-standards.md; GSS-001/002 records are chapter-specific.",
+      "disposition": "Gap recorded; chapter-level extraction only in GSS-011 to bound scope. General-standards extraction is a future prioritisation decision.",
+      "status": "open_gap"
+    },
+    {
+      "id": "D-GSS011-12",
+      "title": "Public exposure of source PDF / printed-text / transcriptions on main predates rights clearance",
+      "evidence": "GSS-001 rights posture: do not commit manual; commit b5583f5 placed PDF (sha256 in SOURCE-REGISTRY) + 218 printed-text files on public main. No file-level redistribution clearance recorded.",
+      "disposition": "Containment documented in governance/CONTAINMENT-AND-RIGHTS.md; no deletion/history rewrite in GSS-011 (separate owner authorisation required); no new redistribution added by GSS-011.",
+      "status": "open_containment"
+    },
+    {
+      "id": "D-GSS011-13",
+      "title": "Hybrid maize pollen-shed labelling: GSS-002 labels rows 'pollen-shedding female plants' vs India table wording (seed-parent tassels / male-parent off-types shed)",
+      "evidence": "GSS002-INDIA-020..022 vs India maize p.51 specific-requirements table rows.",
+      "disposition": "Canonical uses India table wording per row; legacy mapping retained in reconciliation.",
+      "status": "open_preserved"
+    }
+  ]
+}

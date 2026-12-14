@@ -1,0 +1,725 @@
+{
+  "schema": "gss-011/india-legacy-reconciliation/v1",
+  "mission": "GSS-011",
+  "status": "candidate",
+  "inventory_sources": [
+    "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json (13)",
+    "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json (23 India)",
+    "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json (3 India of 19)",
+    "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json (17 India cotton of 35)",
+    "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json (3 links referencing GSS-002; not independent India requirements)",
+    "scientific-library/seed-standards/missions/gss-007/evidence/PORTFOLIO-CLAIM-LEDGER.json (240 records; India-source subset cross-checked: GSS-001 13, GSS-004 3, GSS-005 17 with IN-IMSC-2013)",
+    "pilots/: scientific-library/seed-standards/pilots/{RICE,WHEAT,MAIZE}-SEED-STANDARDS.md and missions/gss-002/pilots/*-CROSSWALK.md (narrative duplicates, inventoried not separately structured)"
+  ],
+  "out_of_scope_inventoried": "rice/paddy + hybrid rice records (17 legacy: GSS-001 5, GSS-002 8, GSS-004 1, GSS-003 link 1) and all other India crops: retained in seed-standards-India transcription, not extracted in GSS-011 per owner scope (cotton, wheat, hybrid maize only). Wheat-hybrids and non-hybrid maize chapters likewise inventoried only.",
+  "entries": [
+    {
+      "legacy_id": "IN-2013-RICE-CERT-GERM",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-RICE-FOUND-GERM",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-RICE-CERT-PURITY",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-RICE-CERT-ISOLATION",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 29,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-RICE-CERT-MOISTURE",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-WHEAT-CERT-GERM",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-029"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-WHEAT-FOUND-GERM",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-028"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-WHEAT-CERT-MOISTURE",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-031"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-WHEAT-CERT-OFFTYPES",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-009"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-MAIZE-HYBRID-CERT-GERM",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-017"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 52,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-MAIZE-HYBRID-CERT-ISOL-SAME",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-002"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 49,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-MAIZE-HYBRID-CERT-ISOL-DIFF",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-003"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 49,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "IN-2013-MAIZE-HYBRID-CERT-PURITY",
+      "legacy_path": "scientific-library/seed-standards/evidence/INDIA-2013-CANDIDATE-REQUIREMENTS.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-013"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 52,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-001",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 29,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-002",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 29,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-003",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-004",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-005",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-006",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy-hybrids.md",
+      "printed_pdf_page": 32,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-007",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy-hybrids.md",
+      "printed_pdf_page": 32,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-008",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy-hybrids.md",
+      "printed_pdf_page": 31,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-009",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-002"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 35,
+      "discrepancy_ids": [
+        "D-GSS011-05"
+      ]
+    },
+    {
+      "legacy_id": "GSS002-INDIA-010",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-003"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 35,
+      "discrepancy_ids": [
+        "D-GSS011-05"
+      ]
+    },
+    {
+      "legacy_id": "GSS002-INDIA-011",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-001"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 35,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-012",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-008"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-013",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-009"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-014",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-006",
+        "GSS011-IN-WH-007"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 35,
+      "discrepancy_ids": [
+        "D-GSS011-05"
+      ]
+    },
+    {
+      "legacy_id": "GSS002-INDIA-015",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-028",
+        "GSS011-IN-WH-029"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-016",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-002"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 49,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-017",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-003"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 49,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-018",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-005"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 49,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-019",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-001"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 49,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS002-INDIA-020",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-009"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 51,
+      "discrepancy_ids": [
+        "D-GSS011-13"
+      ]
+    },
+    {
+      "legacy_id": "GSS002-INDIA-021",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-010"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 51,
+      "discrepancy_ids": [
+        "D-GSS011-13"
+      ]
+    },
+    {
+      "legacy_id": "GSS002-INDIA-022",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-011"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 51,
+      "discrepancy_ids": [
+        "D-GSS011-13"
+      ]
+    },
+    {
+      "legacy_id": "GSS002-INDIA-023",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-002/evidence/INDIA-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-017"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 52,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS004-IN-RICE-HIST",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json",
+      "crop": "rice",
+      "disposition": "inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS004-IN-WHEAT-HIST",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json",
+      "crop": "wheat",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-028",
+        "GSS011-IN-WH-029"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": [
+        "D-GSS011-04"
+      ]
+    },
+    {
+      "legacy_id": "GSS004-IN-MZ-HIST",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-004/evidence/NATIONAL-REQUIREMENT-REGISTER.json",
+      "crop": "hybrid_maize",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-017"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 52,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-GF",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-018"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 138,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-GC",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-019"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 138,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-P",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-010",
+        "GSS011-IN-CT-011"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 138,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-M",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-020",
+        "GSS011-IN-CT-021"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 138,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-MVP",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-022",
+        "GSS011-IN-CT-023"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 138,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-ISO-F",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-002"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 137,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-CV-ISO-C",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_conventional",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CT-003"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton.md",
+      "printed_pdf_page": 137,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-GF",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-023"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 142,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-GC",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-024"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 142,
+      "discrepancy_ids": [
+        "D-GSS011-02"
+      ]
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-P",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-015",
+        "GSS011-IN-CTHYB-016"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 142,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-M",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-025",
+        "GSS011-IN-CTHYB-026"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 142,
+      "discrepancy_ids": [
+        "D-GSS011-01"
+      ]
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-MVP",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical_split_by_class",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-027",
+        "GSS011-IN-CTHYB-028"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 142,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-GEN",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-014"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 141,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-OTF",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-010"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 141,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-OTC",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-011"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 141,
+      "discrepancy_ids": [
+        "D-GSS011-03"
+      ]
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-POLL",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-013"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 141,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS005-IN-HY-ISO",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-005/evidence/CROP-REQUIREMENT-REGISTER.json",
+      "crop": "cotton_hybrid",
+      "disposition": "reconciled_to_canonical",
+      "canonical_requirement_ids": [
+        "GSS011-IN-CTHYB-009"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/05-fibre-crops/cotton-hybrids.md",
+      "printed_pdf_page": 140,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS003-LINK-001",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json",
+      "crop": "rice",
+      "disposition": "reference_only_inventoried_not_extracted_scope",
+      "canonical_requirement_ids": [],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/paddy.md",
+      "printed_pdf_page": 30,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS003-LINK-002",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json",
+      "crop": "wheat",
+      "disposition": "reference_only_threshold_link",
+      "canonical_requirement_ids": [
+        "GSS011-IN-WH-028",
+        "GSS011-IN-WH-029"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/01-cereals/wheat.md",
+      "printed_pdf_page": 36,
+      "discrepancy_ids": []
+    },
+    {
+      "legacy_id": "GSS003-LINK-003",
+      "legacy_path": "scientific-library/seed-standards/missions/gss-003/evidence/REGULATORY-THRESHOLD-LINKS.json",
+      "crop": "hybrid_maize",
+      "disposition": "reference_only_threshold_link",
+      "canonical_requirement_ids": [
+        "GSS011-IN-MZHYB-017"
+      ],
+      "india_transcription_file": "scientific-library/seed-standards-India/02-millets/maize-hybrids-sweet-corn.md",
+      "printed_pdf_page": 52,
+      "discrepancy_ids": []
+    }
+  ]
+}
