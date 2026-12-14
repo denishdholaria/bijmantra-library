@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-yam-wave3",
+  "local_code": "mature-stem-colour-1997-scale",
+  "label": "Mature stem colour (yam, descriptors for yam 1997) — scale",
+  "definition": "Mature stem colour: green, purplish green, brownish green, dark brown or purple, or other.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.18 (mature stem), printed p.24. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature stem",
+    "anatomy": "stem"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 green; 2 purplish green; 3 brownish green; 4 dark brown; 5 purple; 99 other (specify in descriptor 7.7 Notes).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        99
+      ]
+    }
+  }
+}

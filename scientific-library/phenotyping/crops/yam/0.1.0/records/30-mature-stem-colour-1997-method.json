@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "mature-stem-colour-1997-method",
+  "label": "Mature stem colour (yam, descriptors for yam 1997) — method",
+  "definition": "Classify mature stem colour into source states 1-5 (plus 99 other) (descriptor 7.1.18).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.18 (mature stem), printed p.24. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature stem",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "Classify mature stem colour as green, purplish green, brownish green, dark brown or purple; record other under 99 in descriptor 7.7 Notes.",
+    "sampling_unit": "mature stems (basis per study)",
+    "assumptions": [
+      "Mature-stem section (contrast young-stem 20-DAE descriptor set, not encoded here) — do not duplicate concepts at both stages.",
+      "Stem position/stage detail beyond mature stem not prescribed — declare per study."
+    ]
+  }
+}

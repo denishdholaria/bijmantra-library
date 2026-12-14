@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "vigour-1997-method",
+  "label": "Vigour (yam, descriptors for yam 1997, mature stem) — method",
+  "definition": "Score vigour into source states 3 (low), 5 (intermediate), 7 (high) in the mature-stem (before senescence) section (descriptor 7.1.13).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.13 (mature stem, before senescence), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature stem, before senescence",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "On mature stems before senescence, score vigour as low (3), intermediate (5) or high (7).",
+    "sampling_unit": "plants, mature-stem stage (basis per study)",
+    "assumptions": [
+      "Section basis is 'Mature stem - before senescence' as printed — record stage per study.",
+      "Distinct from CO emergence/crop-vigor day-duration computations — do not merge."
+    ]
+  }
+}

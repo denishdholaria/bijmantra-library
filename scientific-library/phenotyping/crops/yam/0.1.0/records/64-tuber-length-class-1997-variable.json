@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-yam-wave3",
+  "local_code": "tuber-length-class-1997-variable",
+  "label": "Tuber length class (yam, descriptors for yam 1997) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Tuber length class (yam, descriptors for yam 1997).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.17, printed p.39. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3430001-0000-4000-8000-000000000061",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3430001-0000-4000-8000-000000000062",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3430001-0000-4000-8000-000000000063",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

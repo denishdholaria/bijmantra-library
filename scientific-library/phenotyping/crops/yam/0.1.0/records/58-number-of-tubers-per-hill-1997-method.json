@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "number-of-tubers-per-hill-1997-method",
+  "label": "Number of tubers per hill class (yam, descriptors for yam 1997) — method",
+  "definition": "At harvest, assign tubers-per-hill group one / few (2-5) / several (>5) (descriptor 7.6.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.4 (recorded at harvest time), printed p.37. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "harvest",
+    "anatomy": "tuber (per hill)"
+  },
+  "details": {
+    "procedure": "At harvest time, assign the hill to the grouped class: 1 one; 2 few (2-5 tubers); 3 several (>5 tubers). Record the underlying count alongside where taken.",
+    "sampling_unit": "hills at harvest (basis per study)",
+    "assumptions": [
+      "Grouped classes encoded as given per plan — do not convert to a per-plant/per-plot count variable.",
+      "Harvest-time recording follows the section preamble as printed."
+    ]
+  }
+}

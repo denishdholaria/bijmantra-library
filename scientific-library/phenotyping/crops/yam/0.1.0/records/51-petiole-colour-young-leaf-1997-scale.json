@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-yam-wave3",
+  "local_code": "petiole-colour-young-leaf-1997-scale",
+  "label": "Petiole colour (yam, descriptors for yam 1997, young leaves) — scale",
+  "definition": "Young-leaf petiole colour pattern states 1-11 (green/purplish combinations with purple base/junction/ends, green, purple, brownish green, brown, dark brown) or other.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.2.6 (young leaves section), printed p.27. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "young leaves",
+    "anatomy": "petiole"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 all green with purple base; 2 all green with purple leaf junction; 3 all green with purple at both ends; 4 all purplish green with purple base; 5 all purplish green with purple leaf junction; 6 all purplish green with purple at both ends; 7 green; 8 purple; 9 brownish green; 10 brown; 11 dark brown; 99 other.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        99
+      ]
+    }
+  }
+}

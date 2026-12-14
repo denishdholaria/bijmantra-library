@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-yam-wave3",
+  "local_code": "tuber-shape-1997-scale",
+  "label": "Tuber shape (yam, descriptors for yam 1997) — scale",
+  "definition": "Tuber shape recorded a few days after harvest: round, oval, oval-oblong, cylindrical, flattened or irregular, or other.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.14 (recorded a few days after harvest), printed p.38. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "a few days after harvest",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 round; 2 oval; 3 oval-oblong; 4 cylindrical; 5 flattened; 6 irregular; 99 other (specify in descriptor 7.7 Notes).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        99
+      ]
+    }
+  }
+}

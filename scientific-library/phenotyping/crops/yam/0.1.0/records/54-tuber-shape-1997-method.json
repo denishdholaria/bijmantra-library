@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "tuber-shape-1997-method",
+  "label": "Tuber shape (yam, descriptors for yam 1997) — method",
+  "definition": "Classify tuber shape into source states 1-6 (plus 99 other) a few days after harvest (descriptor 7.6.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.14 (recorded a few days after harvest), printed p.38. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "a few days after harvest",
+    "anatomy": "tuber"
+  },
+  "details": {
+    "procedure": "A few days after harvest, classify tuber shape as round, oval, oval-oblong, cylindrical, flattened or irregular; record other under 99.",
+    "sampling_unit": "tubers a few days after harvest (basis per study)",
+    "assumptions": [
+      "Post-harvest timing ('a few days after harvest') is source-prescribed — record harvest/assessment dates.",
+      "Genus scope Dioscorea spp. retained — no species split."
+    ]
+  }
+}

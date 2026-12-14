@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-yam-wave3",
+  "local_code": "vigour-1997-scale",
+  "label": "Vigour (yam, descriptors for yam 1997, mature stem) — scale",
+  "definition": "Mature-stem vigour (before senescence): low, intermediate or high.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.13 (mature stem, before senescence), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature stem, before senescence",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 low; 5 intermediate; 7 high.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

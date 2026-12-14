@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-yam-wave3",
+  "local_code": "number-of-tubers-per-hill-1997-trait",
+  "label": "Number of tubers per hill class (yam, descriptors for yam 1997)",
+  "definition": "Grouped number of tubers per hill at harvest: one, few (2-5), or several (>5) — grouped classes as given, not a raw count.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.6.4 (recorded at harvest time), printed p.37. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "harvest",
+    "anatomy": "tuber (per hill)"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components",
+      "root-crop"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

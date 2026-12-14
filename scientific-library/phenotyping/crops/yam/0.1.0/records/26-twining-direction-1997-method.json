@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "twining-direction-1997-method",
+  "label": "Twining direction (yam, descriptors for yam 1997, mature stem) — method",
+  "definition": "Record twining direction as clockwise (1) or anticlockwise (2) (descriptor 7.1.15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.15 (mature stem), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature stem, before senescence",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "For twining mature stems, record direction as clockwise/left (1) or anticlockwise/right (2) as printed.",
+    "sampling_unit": "twining plants, mature-stem stage (basis per study)",
+    "assumptions": [
+      "Applicability to non-twining plants is not stated in the source — record twining habit (7.1.14) alongside and declare handling of non-twiners per study; do not invent a code."
+    ]
+  }
+}

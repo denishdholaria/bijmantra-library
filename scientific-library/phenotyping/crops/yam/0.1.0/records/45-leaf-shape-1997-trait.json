@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-yam-wave3",
+  "local_code": "leaf-shape-1997-trait",
+  "label": "Leaf shape (yam, descriptors for yam 1997, mature leaves)",
+  "definition": "Mature leaf shape per Fig. 3: ovate, cordate variants, sagittate variants, hastate, or other.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.2.22 (mature leaves, Fig. 3), printed p.29. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature leaves",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000052",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-yam-wave3",
+  "local_code": "petiole-colour-young-leaf-1997-variable",
+  "label": "Petiole colour (yam, descriptors for yam 1997, young leaves) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Petiole colour (yam, descriptors for yam 1997, young leaves).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.2.6 (young leaves section), printed p.27. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "young leaves",
+    "anatomy": "petiole"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3430001-0000-4000-8000-000000000049",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3430001-0000-4000-8000-000000000050",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3430001-0000-4000-8000-000000000051",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

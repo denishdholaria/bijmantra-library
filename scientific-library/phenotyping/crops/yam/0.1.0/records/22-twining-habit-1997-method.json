@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3430001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-yam-wave3",
+  "local_code": "twining-habit-1997-method",
+  "label": "Twining habit (yam, descriptors for yam 1997, mature stem) — method",
+  "definition": "Assess twining habit as no (0) / yes (1) for mature stems (descriptor 7.1.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3430000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Descriptors for Yam (IPGRI 1997), characterization descriptor 7.1.14 (mature stem), printed p.23. PDF sha256 020dda38c60933e774302dd47fe708ab72e9940a5dbd26209e51495dcec18223.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Dioscorea spp.",
+    "stage": "mature stem, before senescence",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "For mature stems, assess twining habit (0 no; 1 yes).",
+    "sampling_unit": "plants, mature-stem stage (basis per study)",
+    "assumptions": [
+      "Mature-stem section basis as printed — record stage per study. Distinct from packed plant type (7.1.12 dwarf/shrub-like/climbing)."
+    ]
+  }
+}
