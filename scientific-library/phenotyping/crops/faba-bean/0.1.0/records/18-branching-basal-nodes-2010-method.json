@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "branching-basal-nodes-2010-method",
+  "label": "Branching from basal nodes (faba bean, key descriptors) — method",
+  "definition": "Count branches per plant on five representative plants at late flowering and average to the nearest whole number per plant (descriptor 4.1.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.1.4, printed p.1 (1985-based numbering). PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "late flowering",
+    "anatomy": "whole plant (basal nodes)"
+  },
+  "details": {
+    "procedure": "At late flowering, count basal-node branches on five representative plants and average (per-plant counts to nearest whole number).",
+    "sampling_unit": "5 representative plants at late flowering",
+    "assumptions": [
+      "'Representative' selection procedure per study must be declared."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-faba-wave3",
+  "local_code": "seeds-per-pod-2010-scale",
+  "label": "Seeds per pod (faba bean, key descriptors) — scale",
+  "definition": "Mean number of seeds per dry pod.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.3.2, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "pod/seed"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean seeds per dry pod (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "seeds per pod"
+  }
+}

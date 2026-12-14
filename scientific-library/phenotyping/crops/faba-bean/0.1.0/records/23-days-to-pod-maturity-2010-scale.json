@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000023",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-faba-wave3",
+  "local_code": "days-to-pod-maturity-2010-scale",
+  "label": "Days to pod maturity (faba bean, key descriptors) — scale",
+  "definition": "Number of days from sowing until 90% of pods have dried (dryland origin clause as for flowering).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.2.2 (see 4.2.1 origin clause), printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "90% pods dried",
+    "anatomy": "pod"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days to 90% dried pods (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}

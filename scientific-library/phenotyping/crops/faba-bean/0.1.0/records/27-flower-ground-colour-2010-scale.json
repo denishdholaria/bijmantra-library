@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-faba-wave3",
+  "local_code": "flower-ground-colour-2010-scale",
+  "label": "Flower ground colour (faba bean, key descriptors) — scale",
+  "definition": "Ground colour of the standard petal (flag).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.2.3, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "flower (standard petal)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 white; 2 violet; 3 dark brown; 4 light brown; 5 pink; 6 red; 7 yellow; 99 other (mixed, specify).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        99
+      ]
+    }
+  }
+}

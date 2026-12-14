@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "flower-ground-colour-2010-method",
+  "label": "Flower ground colour (faba bean, key descriptors) — method",
+  "definition": "Classify standard-petal ground colour into source states 1-7 (plus 99 other/mixed) (descriptor 4.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.2.3, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "flower (standard petal)"
+  },
+  "details": {
+    "procedure": "Classify the ground colour of the standard petal (flag) as white, violet, dark brown, light brown, pink, red or yellow; record mixed/other under 99.",
+    "sampling_unit": "flowers (count per study)",
+    "assumptions": [
+      "Flower sample size/stage not prescribed in source — declare per study."
+    ]
+  }
+}

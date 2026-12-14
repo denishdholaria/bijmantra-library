@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "days-to-pod-maturity-2010-method",
+  "label": "Days to pod maturity (faba bean, key descriptors) — method",
+  "definition": "Count days from sowing (or first sufficient rain/irrigation in dry soils) until 90% of pods dried (descriptor 4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.2.2 (see 4.2.1 origin clause), printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "90% pods dried",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Count days from sowing — or from first sufficient rain/irrigation in dryland plantings per descriptor 4.2.1 clause — until 90% of pods have dried.",
+    "sampling_unit": "plot plants (90% threshold)",
+    "assumptions": [
+      "Origin (sowing vs first sufficient rain/irrigation) must be declared per study; do not pool origins."
+    ]
+  }
+}

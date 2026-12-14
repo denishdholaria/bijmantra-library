@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-faba-wave3",
+  "local_code": "lodging-resistance-2010-scale",
+  "label": "Resistance to lodging (faba bean, key descriptors) — scale",
+  "definition": "Resistance to lodging scored low/medium/high (states 3, 5, 7 as labelled in source).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 6.1.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 low (resistance); 5 medium; 7 high.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

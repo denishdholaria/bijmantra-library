@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "pods-per-node-2010-method",
+  "label": "Pods per node (faba bean, key descriptors) — method",
+  "definition": "Count pods on the second pod-bearing node of five plants and average (descriptor 6.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 6.2.3, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "pod/node"
+  },
+  "details": {
+    "procedure": "Count pods on the second pod-bearing node of five plants and report the mean.",
+    "sampling_unit": "second pod-bearing node of 5 plants",
+    "assumptions": [
+      "Node identification per source ('second pod-bearing node') — record counting rule per study."
+    ]
+  }
+}

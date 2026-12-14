@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "pod-shattering-2010-method",
+  "label": "Pod shattering (faba bean, key descriptors) — method",
+  "definition": "Classify pod shattering into source states 0 (non-shattering, wrinkled-pod type) or 1 (shattering) (descriptor 6.2.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 6.2.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "maturity",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Classify pod shattering type as non-shattering (wrinkled-pod type, 0) or shattering (1).",
+    "sampling_unit": "mature pods/plants (count per study)",
+    "assumptions": [
+      "Observation timing not prescribed in key booklet — declare per study."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "lodging-resistance-2010-method",
+  "label": "Resistance to lodging (faba bean, key descriptors) — method",
+  "definition": "Score lodging resistance into source states 3 (low), 5 (medium), 7 (high) (descriptor 6.1.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 6.1.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Score resistance to lodging as low, medium or high resistance using source states 3, 5, 7.",
+    "sampling_unit": "whole stand (timing per study)",
+    "assumptions": [
+      "Observation timing/method not prescribed in key booklet — declare per study. Direction is RESISTANCE (7 = high resistance), opposite to incidence scoring — do not merge with incidence variables."
+    ]
+  }
+}

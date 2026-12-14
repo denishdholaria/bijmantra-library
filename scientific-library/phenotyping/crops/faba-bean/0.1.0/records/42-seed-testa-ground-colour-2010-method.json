@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "seed-testa-ground-colour-2010-method",
+  "label": "Ground colour of testa (faba bean, key descriptors) — method",
+  "definition": "Classify testa ground colour into source states 1-10 (plus 99 other/mixed) within one month after harvest (descriptor 4.3.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for faba bean, descriptor 4.3.4, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+    "source_release": "see title"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "within one month after harvest",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Within one month after harvest, classify testa ground colour (black, dark brown, light brown, light green, dark green, red, violet, yellow, white, grey; other/mixed = 99).",
+    "sampling_unit": "seeds within one month after harvest (count per study)",
+    "assumptions": [
+      "Post-harvest timing condition is source-prescribed — record harvest date/seed age."
+    ]
+  }
+}

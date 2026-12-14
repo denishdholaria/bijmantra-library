@@ -416,6 +416,138 @@
         }
       ],
       "dropped_or_deferred": "Leaf colour (char.9), flower petal colour (char.13), pod pubescence (char.15), seed shape (char.23) — encodable DUS candidates deferred by cap discipline (16-trait ceiling); CO_346:0000226 seed shape noted. SG/08/2007 edition may since be amended (pack report flag) — expansion uses the pack's pinned 2007 edition only."
+    },
+    "faba-bean": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology"
+      ],
+      "after_traits": 15,
+      "after_domains": [
+        "harvestability",
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "yield-components"
+      ],
+      "added": [
+        {
+          "trait": "branching-basal-nodes-2010",
+          "label": "Branching from basal nodes (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.1.4, printed p.1 (1985-based numbering). PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000278` PBrnchN_Ct_brnch (trait CO_365:0000040 Branch number per plant; numerical) — candidate; confirm basal-node/late-flowering sampling in CO method (branch length CO_365:0000190 is different)",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "days-to-pod-maturity-2010",
+          "label": "Days to pod maturity (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.2.2 (see 4.2.1 origin clause), printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000204` Mat_dtFirstPd_day (trait CO_365:0000007 Pod maturity time; day duration) and date variant CO_365:0000198 — candidates related; confirm 90%-dried criterion and origin in CO method (date variables are a different scale kind)",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "flower-ground-colour-2010",
+          "label": "Flower ground colour (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.2.3, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "no standard-petal colour candidate found in local CO_365 index by name search (2026-12-14); wing-petal candidate below is a different organ",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "wing-petal-colour-2010",
+          "label": "Wing petal colour (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.2.5, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000312` WPetalCol_E_Cat (trait CO_365:0000081 Wing petal colour; nominal) — candidate; confirm CO state list vs key 1/2/3/99",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pod-angle-maturity-2010",
+          "label": "Pod angle/attitude at maturity (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.2.6, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000296` PdAngle_E_Cat (trait CO_365:0000074 Pod angle; nominal) — candidate; confirm maturity stage in CO method",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seeds-per-pod-2010",
+          "label": "Seeds per pod (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.3.2, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_365 index by name/entity search (2026-12-14)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "seed-testa-ground-colour-2010",
+          "label": "Ground colour of testa (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.3.4, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000302` STCol_E_Cat (trait CO_365:0000077 Seed testa ground colour; nominal) — candidate; confirm CO state list and seed-age condition",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-shape-2010",
+          "label": "Seed shape (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 4.3.6, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000300` SSh_E_Cat (trait CO_365:0000076 Seed shape; nominal) — candidate; confirm CO states",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "lodging-resistance-2010",
+          "label": "Resistance to lodging (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 6.1.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000274` LodgRes_E_1to9 (trait CO_365:0000024 Lodging resistance) — candidate related; CO incidence variables CO_365:0000264/0000272 are the opposite direction and must not be merged",
+          "domains": [
+            "harvestability",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "pods-per-node-2010",
+          "label": "Pods per node (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 6.2.3, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate found in local CO_365 index by name/entity search (2026-12-14)",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "pod-shattering-2010",
+          "label": "Pod shattering (faba bean, key descriptors)",
+          "locator": "Key descriptors for faba bean, descriptor 6.2.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab.",
+          "source_id": "c3650000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_365:0000130` PdShatt_E_0to1 (trait CO_365:0000011 Pod shattering; ordinal 0-1) — candidate; seed-shattering CO_365:0000132 is a different organ/process",
+          "domains": [
+            "harvestability"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "100-seed weight (4.3.3) — definition text blank in key booklet (pack report already records this): not encoded, gap retained. Flowers per node (6.2.X) — heading only: gap. Abiotic/biotic reaction listings without scales: gaps."
     }
   }
 }

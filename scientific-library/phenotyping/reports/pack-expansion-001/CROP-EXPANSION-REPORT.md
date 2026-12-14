@@ -50,3 +50,19 @@ Dropped/deferred: Harvest index % (6.1.X) — heading only in key booklet, no fo
 - **Seed size, 100-seed weight grouped (mungbean, DUS SG/08/2007)** — `seed-size-100seed-dus2007` · locator: India DUS green gram SG/08/2007, characteristic 24, Table of characteristics printed p.6 (stage: mature seeds, MG). PDF sha256 d34c1d9a72fa64bc7daa15fcbd795. · domains: seed, yield-components
 
 Dropped/deferred: Leaf colour (char.9), flower petal colour (char.13), pod pubescence (char.15), seed shape (char.23) — encodable DUS candidates deferred by cap discipline (16-trait ceiling); CO_346:0000226 seed shape noted. SG/08/2007 edition may since be amended (pack report flag) — expansion uses the pack's pinned 2007 edition only.
+
+## faba-bean (+11 traits: 4 → 15)
+
+- **Branching from basal nodes (faba bean, key descriptors)** — `branching-basal-nodes-2010` · locator: Key descriptors for faba bean, descriptor 4.1.4, printed p.1 (1985-based numbering). PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: morphology
+- **Days to pod maturity (faba bean, key descriptors)** — `days-to-pod-maturity-2010` · locator: Key descriptors for faba bean, descriptor 4.2.2 (see 4.2.1 origin clause), printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: phenology
+- **Flower ground colour (faba bean, key descriptors)** — `flower-ground-colour-2010` · locator: Key descriptors for faba bean, descriptor 4.2.3, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: morphology
+- **Wing petal colour (faba bean, key descriptors)** — `wing-petal-colour-2010` · locator: Key descriptors for faba bean, descriptor 4.2.5, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: morphology
+- **Pod angle/attitude at maturity (faba bean, key descriptors)** — `pod-angle-maturity-2010` · locator: Key descriptors for faba bean, descriptor 4.2.6, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: morphology
+- **Seeds per pod (faba bean, key descriptors)** — `seeds-per-pod-2010` · locator: Key descriptors for faba bean, descriptor 4.3.2, printed p.2. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: yield-components
+- **Ground colour of testa (faba bean, key descriptors)** — `seed-testa-ground-colour-2010` · locator: Key descriptors for faba bean, descriptor 4.3.4, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: seed, quality
+- **Seed shape (faba bean, key descriptors)** — `seed-shape-2010` · locator: Key descriptors for faba bean, descriptor 4.3.6, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: seed, quality
+- **Resistance to lodging (faba bean, key descriptors)** — `lodging-resistance-2010` · locator: Key descriptors for faba bean, descriptor 6.1.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: harvestability, morphology
+- **Pods per node (faba bean, key descriptors)** — `pods-per-node-2010` · locator: Key descriptors for faba bean, descriptor 6.2.3, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: yield-components
+- **Pod shattering (faba bean, key descriptors)** — `pod-shattering-2010` · locator: Key descriptors for faba bean, descriptor 6.2.5, printed p.3. PDF sha256 bd7ee83783328fcc6b9d60ec310ab. · domains: harvestability
+
+Dropped/deferred: 100-seed weight (4.3.3) — definition text blank in key booklet (pack report already records this): not encoded, gap retained. Flowers per node (6.2.X) — heading only: gap. Abiotic/biotic reaction listings without scales: gaps.
