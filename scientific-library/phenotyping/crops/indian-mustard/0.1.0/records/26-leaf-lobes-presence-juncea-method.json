@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "leaf-lobes-presence-juncea-method",
+  "label": "Leaf lobes presence (Indian mustard, DUS char. 3) — method",
+  "definition": "Visually assess leaf-lobe presence at stages 50-60 (char. 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 3 (VS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "50-60",
+    "anatomy": "leaf (lobes)"
+  },
+  "details": {
+    "procedure": "At stages 50-60, score lobes absent (1) or present (9) (VS).",
+    "sampling_unit": "leaves at stages 50-60 (VS)",
+    "assumptions": [
+      "Notes 1/9 as printed — encode verbatim. Distinct from lobe NUMBER grouped char. 4 (packed separately here)."
+    ]
+  }
+}

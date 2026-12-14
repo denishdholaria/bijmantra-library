@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "seeds-per-siliqua-juncea-trait",
+  "label": "Seeds per siliqua grouped (Indian mustard, DUS char. 20)",
+  "definition": "Grouped seeds per siliqua: very few (<12) to many (>20) at stage 85 (DUS characteristic 20, MS).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 20 (MS, stage 85), printed p.24. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "85",
+    "anatomy": "siliqua (seeds)"
+  },
+  "details": {
+    "trait_domains": [
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

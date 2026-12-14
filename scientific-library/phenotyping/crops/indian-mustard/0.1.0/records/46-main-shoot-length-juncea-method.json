@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "main-shoot-length-juncea-method",
+  "label": "Main shoot length grouped (Indian mustard, DUS char. 12) — method",
+  "definition": "Measure main-shoot length (MS) at stage 79 and assign DUS group (char. 12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 12 (MS, stage 79), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "79",
+    "anatomy": "main shoot"
+  },
+  "details": {
+    "procedure": "At stage 79, measure main shoot length (MS) and assign short <40 (3), medium 41-<50 (5), long 51-<60 (7) or very long >60 cm (9); record measured cm alongside.",
+    "sampling_unit": "main shoots at stage 79 (MS measured)",
+    "assumptions": [
+      "Bands as printed in combined table (examples span juncea/carinata columns) — applied here within juncea pack scope; record measured cm per study.",
+      "Grouped classes — retain measurements."
+    ]
+  }
+}

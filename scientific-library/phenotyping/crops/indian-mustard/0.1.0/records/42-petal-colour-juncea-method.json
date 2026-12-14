@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000042",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "petal-colour-juncea-method",
+  "label": "Petal colour (Indian mustard, DUS char. 9) — method",
+  "definition": "Visually classify petal colour at stages 60-62 into DUS states 1-4 (char. 9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 9 (VG, stages 60-62), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "60-62",
+    "anatomy": "petal"
+  },
+  "details": {
+    "procedure": "At stages 60-62, classify petal colour as white (1), light yellow (2), yellow (3) or orange (4) (VG).",
+    "sampling_unit": "flowers at stages 60-62 (VG)",
+    "assumptions": [
+      "States as printed (white/orange examples blank for juncea in guideline — definitions still apply)."
+    ]
+  }
+}

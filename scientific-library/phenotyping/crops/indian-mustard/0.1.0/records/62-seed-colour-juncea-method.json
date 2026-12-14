@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "seed-colour-juncea-method",
+  "label": "Seed colour (Indian mustard, DUS char. 22) — method",
+  "definition": "Visually classify seed colour at stage 100 into DUS states 1-5 (char. 22).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 22 (VG, stage 100), printed p.25. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "100",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "At stage 100, classify seed colour as yellow (1), reddish brown (2), brown (3), dark brown (4) or black (5) (VG).",
+    "sampling_unit": "seeds at stage 100 (VG)",
+    "assumptions": [
+      "States as printed. Distinct from seed size bands (char. 23 juncea, deferred) and oil content (char. 24, deferred)."
+    ]
+  }
+}

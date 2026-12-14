@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "leaf-length-juncea-scale",
+  "label": "Leaf length grouped, juncea bands (Indian mustard, DUS char. 6) — scale",
+  "definition": "Grouped leaf length for B. juncea: short (<25 cm), medium (26-<30 cm) or long (>30 cm) at stages 50-60 (DUS characteristic 6, MS) — juncea bands only.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 6 B. juncea states (MS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "50-60",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "DUS juncea states: 3 short (<25 cm); 5 medium (26-<30 cm); 7 long (>30 cm).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

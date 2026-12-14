@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "seeds-per-siliqua-juncea-method",
+  "label": "Seeds per siliqua grouped (Indian mustard, DUS char. 20) — method",
+  "definition": "Count seeds per siliqua (MS) at stage 85 and assign DUS group (char. 20).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 20 (MS, stage 85), printed p.24. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "85",
+    "anatomy": "siliqua (seeds)"
+  },
+  "details": {
+    "procedure": "At stage 85, count seeds per siliqua (MS) and assign very few <12 (3), few 13-<16 (5), medium 17-<20 (7) or many >20 (9); record raw counts alongside.",
+    "sampling_unit": "siliqua at stage 85 (MS counted)",
+    "assumptions": [
+      "Grouped classes as given — retain counts per study.",
+      "Grouping characteristic in guideline (seed-number grouping) — bands as printed."
+    ]
+  }
+}

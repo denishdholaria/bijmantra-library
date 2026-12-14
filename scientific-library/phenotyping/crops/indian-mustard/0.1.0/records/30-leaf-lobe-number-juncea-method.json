@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0310001-0000-4000-8000-000000000030",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-indian-mustard-m031",
+  "local_code": "leaf-lobe-number-juncea-method",
+  "label": "Leaf lobe number grouped (Indian mustard, DUS char. 4) — method",
+  "definition": "Measure/count lobes (MS) at stages 50-60 and assign DUS group (char. 4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "PPV&FRA DUS Indian Mustard guideline, characteristic 4 (MS, stages 50-60), printed p.23. PDF sha256 1658b374e02905a80c988e011f9f7bcffb5dca4c8fab99cd2d651a15fff51b9e.",
+    "source_release": "2009/2010 (guideline as published)"
+  },
+  "scope": {
+    "taxon": "Brassica juncea (L.) Czern. & Coss.",
+    "stage": "50-60",
+    "anatomy": "leaf (lobes)"
+  },
+  "details": {
+    "procedure": "At stages 50-60, count lobes (MS) and assign low <5 (3), medium 6-<8 (5) or high >8 (7); record raw count alongside.",
+    "sampling_unit": "leaves at stages 50-60 (MS measured)",
+    "assumptions": [
+      "Grouped DUS classes encoded as given — raw counts retained alongside per study.",
+      "Boundary wording as printed ('6 – <8', '> 8') retained; value 5 and 8 edge handling per guideline text must be declared."
+    ]
+  }
+}
