@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000041",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "abaxial-leaf-vein-pigmentation-2010-trait",
+  "label": "Abaxial leaf vein pigmentation (sweetpotato, key descriptors 2010)",
+  "definition": "Most frequent distribution of anthocyanin (purple) pigmentation in the veins of the lower leaf surface, from yellow/green veins to a totally purple lower surface.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.9, printed p.4. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "leaf (abaxial veins)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

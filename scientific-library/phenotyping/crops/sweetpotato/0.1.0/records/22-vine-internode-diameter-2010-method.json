@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "vine-internode-diameter-2010-method",
+  "label": "Vine internode diameter (sweetpotato, key descriptors 2010) — method",
+  "definition": "Average the diameter of at least three middle-section vine internodes and assign the grouped source state (descriptor 4.1.4.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.4.2, printed p.2. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "vine internode"
+  },
+  "details": {
+    "procedure": "Measure the diameter of at least three internodes located in the middle section of the vine, average, and assign the grouped state in mm as printed in the source.",
+    "sampling_unit": "at least 3 internodes, middle section of the vine",
+    "assumptions": [
+      "Grouped ordinal classes as printed (3 thin 4-6 mm; 5 intermediate 7-9 mm) — the 6-7 mm boundary is as printed in the source; record measured mm alongside the group where taken.",
+      "Distinct measurand from packed vine internode LENGTH (4.1.4.1) — do not merge."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-surface-defects-2010-method",
+  "label": "Storage root surface defects (sweetpotato, key descriptors 2010) — method",
+  "definition": "Classify storage root surface defects into source states 0-7 (plus 99 other) (descriptor 4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.2.2, printed p.6. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "harvested storage roots",
+    "anatomy": "storage root surface"
+  },
+  "details": {
+    "procedure": "Classify the storage root surface defect as absent, alligator-like skin, veins, shallow/deep horizontal constrictions, shallow/deep longitudinal grooves, or deep constrictions and grooves; record other under 99 in Notes.",
+    "sampling_unit": "storage roots (sample count per study)",
+    "assumptions": [
+      "Root sample size/grading basis not prescribed in source — declare per study."
+    ]
+  }
+}

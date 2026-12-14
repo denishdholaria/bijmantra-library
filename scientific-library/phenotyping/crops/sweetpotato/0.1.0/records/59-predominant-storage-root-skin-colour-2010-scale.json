@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "predominant-storage-root-skin-colour-2010-scale",
+  "label": "Predominant storage root skin colour (sweetpotato, key descriptors 2010) — scale",
+  "definition": "Predominant storage root skin colour: white, cream, yellow, orange, brownish orange, pink, red, purple-red or dark purple.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.2.4.1, printed p.6. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "harvested storage roots",
+    "anatomy": "storage root skin"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 white; 2 cream; 3 yellow; 4 orange; 5 brownish orange; 6 pink; 7 red; 8 purple-red; 9 dark purple.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

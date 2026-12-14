@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000032",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "vine-tip-pubescence-2010-variable",
+  "label": "Vine tip pubescence (sweetpotato, key descriptors 2010) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Vine tip pubescence (sweetpotato, key descriptors 2010).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.6, printed p.3. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "vine tip (immature leaf)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3310001-0000-4000-8000-000000000029",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3310001-0000-4000-8000-000000000030",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3310001-0000-4000-8000-000000000031",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

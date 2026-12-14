@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000039",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "mature-leaf-size-2010-scale",
+  "label": "Mature leaf size (sweetpotato, key descriptors 2010) — scale",
+  "definition": "Mature leaf length from the basal lobes to the tip, averaged over at least three middle-vine leaves, grouped small (<8 cm) to very large (>25 cm).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.1.8, printed p.4. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 small (<8 cm); 5 medium (8-15 cm); 7 large (16-25 cm); 9 very large (>25 cm).",
+      "allowed_values": [
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

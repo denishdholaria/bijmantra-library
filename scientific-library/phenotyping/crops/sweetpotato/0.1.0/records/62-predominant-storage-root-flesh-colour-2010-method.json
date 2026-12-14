@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "predominant-storage-root-flesh-colour-2010-method",
+  "label": "Predominant storage root flesh colour (sweetpotato, key descriptors 2010) — method",
+  "definition": "Classify predominant storage root flesh colour into source states 1-9 (descriptor 4.2.5.1) on cut roots.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for sweet potato (2010), descriptor 4.2.5.1, printed p.7. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "harvested storage roots (cut)",
+    "anatomy": "storage root flesh"
+  },
+  "details": {
+    "procedure": "On cut harvested storage roots, classify the predominant flesh colour into the source states 1-9.",
+    "sampling_unit": "cut harvested storage roots (sample count per study)",
+    "assumptions": [
+      "Distinct from secondary flesh colour (4.2.5.2) and its distribution (4.2.5.3), both deferred — do not merge."
+    ]
+  }
+}

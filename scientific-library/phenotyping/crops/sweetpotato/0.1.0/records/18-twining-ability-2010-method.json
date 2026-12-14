@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "twining-ability-2010-method",
+  "label": "Twining ability (sweetpotato, key descriptors 2010) — method",
+  "definition": "Assess twining ability into source states 0, 3, 5, 7, 9 (key descriptor 4.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-002 roots & tubers expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key access and utilization descriptors for sweet potato (2010), descriptor 4.1.1, printed p.2. PDF sha256 89df4cf4fcc14620ffb197775f91dea5bb9e6df54a54c09a6b20b2a45e2e0a52.",
+    "source_release": "2010 (based on CIP/AVRDC/IBPGR 1991 descriptors)"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "anatomy": "vine"
+  },
+  "details": {
+    "procedure": "Assess the vines' ability to climb adjacent stakes placed in accessions showing twining characteristics, and assign the source state (non-twining to very twining).",
+    "sampling_unit": "vines with adjacent stakes (basis per study)",
+    "assumptions": [
+      "Stake provision follows the source condition ('stakes placed in those accessions showing twining characteristics') — declare staking per study; sample size/timing not prescribed in source."
+    ]
+  }
+}
