@@ -1,0 +1,26 @@
+{
+  "schema": "gss-011/source-registry/v1",
+  "mission": "GSS-011",
+  "status": "candidate",
+  "sources": [
+    {
+      "source_id": "IN-IMSC-2013",
+      "canonical_candidate_unapproved": "SOURCE-INDIA-CSCB-IMSC-2013",
+      "title": "Indian Minimum Seed Certification Standards (2013)",
+      "issuer": "Central Seed Certification Board, Government of India",
+      "edition": "2013",
+      "jurisdiction": "IN",
+      "restricted_evidence_store": "scientific-library/seed-standards-India/ (source PDF + printed-text + transcriptions, commit b5583f5 on main; preserved immutable in GSS-011)",
+      "source_pdf_sha256": "fdaa3db625c6bc17d2f7cf2f6bc3daf7875bd16fcc345e7865ec2d911c668c33",
+      "official_url_recorded_in_legacy": "https://agriculture.hp.gov.in/wp-content/uploads/2022/03/INDIAN_MINIMUM_SEED_CERTIFICATION_STANDARDS.pdf",
+      "verification_status": "transcription checked against PDF numeric completeness per seed-standards-India/README.md (spot/manual ~30 tables; not a full human read of 605 pages)",
+      "redistribution_rights": "not-established; no file-level clearance recorded; treat PDF/printed-text/transcriptions as restricted evidence pending assessment",
+      "current_legal_effect": "unverified (GSS-012)",
+      "amendments_inventoried_not_incorporated": [
+        "2017-01-12 amendment to IMSCS-2013 (listed, not opened)",
+        "2022-05-11 Appendix VII screen modification (listed, not opened)",
+        "2016-2022 revalidation/relaxation letters + undated June 2026 revalidation circular (listed, not opened)"
+      ]
+    }
+  ]
+}
