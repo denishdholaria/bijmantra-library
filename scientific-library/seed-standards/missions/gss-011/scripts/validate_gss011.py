@@ -169,13 +169,15 @@ ok(len(src["amendments_inventoried_not_incorporated"]) == 3, "3 amendments inven
 # --- working-tree scope guard ---
 try:
     out = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+    outside = []
     for line in out.splitlines():
         path = line[3:]
         if path.startswith("scientific-library/phenotyping/validation/__pycache__"):
             warnings.append("pre-existing untracked __pycache__ excluded (not GSS-011)")
             continue
-        ok(path.startswith("scientific-library/seed-standards/missions/gss-011/"),
-           f"changed file outside GSS-011 scope: {path}")
+        if not path.startswith("scientific-library/seed-standards/missions/gss-011/"):
+            outside.append(path)
+    ok(not outside, f"changed files outside GSS-011 scope: {outside}")
 except Exception as ex:  # pragma: no cover
     warnings.append(f"git scope guard unavailable: {ex}")
 
