@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000027",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-oat-wave3",
+  "local_code": "lowest-leaf-sheath-hairiness-upov20-scale",
+  "label": "Lowest leaves sheath hairiness (oat, UPOV TG/20/11 char. 3) — scale",
+  "definition": "Hairiness of sheaths of the lowest leaves: absent or weak, medium or strong (UPOV characteristic 3, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 3 (QN, VG|A, stages 25-29) + Ad. 3, printed pp.9/15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "25-29 (tillering)",
+    "anatomy": "leaf sheath (lowest leaves)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 absent or weak; 2 medium; 3 strong.",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

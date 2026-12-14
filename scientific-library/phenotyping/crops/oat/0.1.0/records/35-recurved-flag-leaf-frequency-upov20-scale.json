@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000035",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-oat-wave3",
+  "local_code": "recurved-flag-leaf-frequency-upov20-scale",
+  "label": "Frequency of recurved flag leaves (oat, UPOV TG/20/11 char. 5) — scale",
+  "definition": "Frequency of plants with recurved (drooping) flag leaves: absent/very low to very high (UPOV characteristic 5, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 5 (QN, VG|B, stages 47-51) + Ad. 5, printed pp.10/16. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "47-51 (flag-leaf stage)",
+    "anatomy": "flag leaf"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states (Ad. 5): 1 absent or very low (all/almost all flag leaves rectilinear); 3 low (about 1/4 of plants recurved); 5 medium (about 1/2); 7 high (about 3/4); 9 very high (almost all/all recurved).",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "glume-glaucosity-upov20-method",
+  "label": "Glume glaucosity (oat, UPOV TG/20/11 char. 9) — method",
+  "definition": "Assess glume glaucosity at Zadoks 65-69 into UPOV states 1, 3, 5, 7, 9 (TG characteristic 9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 9 (QN, VG|B, stages 65-69), printed p.11. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "65-69 (anthesis)",
+    "anatomy": "glume"
+  },
+  "details": {
+    "procedure": "At stages 65-69, visually assess glume glaucosity (absent or very weak 1 to very strong 9).",
+    "sampling_unit": "glumes (VG)",
+    "assumptions": [
+      "Grouped UPOV notes only — do not convert to wax measurements without study measurement."
+    ]
+  }
+}

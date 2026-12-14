@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000022",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "plant-growth-habit-upov20-method",
+  "label": "Plant growth habit (oat, UPOV TG/20/11 char. 2) — method",
+  "definition": "Visually assess growth habit from leaf/tiller angle to an imaginary vertical axis at Zadoks 25-29 into UPOV states 1, 3, 5, 7, 9 (TG characteristic 2 + Ad. 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 2 (QN, VG|B, stages 25-29) + Ad. 2, printed pp.9/15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "25-29 (tillering)",
+    "anatomy": "whole plant (leaves/tillers)"
+  },
+  "details": {
+    "procedure": "At stages 25-29, visually assess growth habit from the attitude/angle of leaves and tillers (erect 1 to prostrate 9 per Ad. 2).",
+    "sampling_unit": "whole plants/plot at tillering (VG)",
+    "assumptions": [
+      "Grouped UPOV notes only — do not convert to measured angles without study measurement.",
+      "Stage window 25-29 (tillering, Zadoks) as printed."
+    ]
+  }
+}

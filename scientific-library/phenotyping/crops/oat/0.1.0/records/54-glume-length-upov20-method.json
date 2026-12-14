@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "glume-length-upov20-method",
+  "label": "Glume length (oat, UPOV TG/20/11 char. 11) — method",
+  "definition": "Assess glume length at Zadoks 70-75 into grouped UPOV states 1, 3, 5, 7, 9 (TG characteristic 11, MS|A/VG|A).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 11 (QN, MS|A/VG|A, stages 70-75), printed p.12. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "70-75 (early milk)",
+    "anatomy": "glume"
+  },
+  "details": {
+    "procedure": "At stages 70-75, assign glume length to the grouped state (very short 1 to very long 9); record measured mm/cm alongside where taken.",
+    "sampling_unit": "glumes measured/assessed (MS) or visually (VG) per TG method code",
+    "assumptions": [
+      "Grouped DUS ordinal — underlying cm measurement not the primary scale; record measured length alongside group if taken. Must not be converted to cm without study measurement."
+    ]
+  }
+}

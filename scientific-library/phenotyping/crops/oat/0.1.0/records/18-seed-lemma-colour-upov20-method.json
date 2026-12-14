@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "seed-lemma-colour-upov20-method",
+  "label": "Seed colour of lemma (oat, UPOV TG/20/11 char. 1) — method",
+  "definition": "Classify seed lemma colour into UPOV states 1-4 at Zadoks stage 00 (dry seed) (TG/20/11 characteristic 1, VG|A).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 1 (QL, VG|A, stage 00), printed p.9. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "00 (dry seed)",
+    "anatomy": "seed (lemma)"
+  },
+  "details": {
+    "procedure": "At stage 00 (dry seed), visually classify lemma colour as white (1), yellow (2), brown (3) or black (4).",
+    "sampling_unit": "dry seeds (VG group visual assessment; sample per TG test design)",
+    "assumptions": [
+      "Stage 00 = dry seed per Zadoks key in TG/20/11 ch. 8.3.",
+      "Lemma colour is the outer lemma/hull colour — distinct from groat colour after dehulling; do not pool with groat-colour variables."
+    ]
+  }
+}

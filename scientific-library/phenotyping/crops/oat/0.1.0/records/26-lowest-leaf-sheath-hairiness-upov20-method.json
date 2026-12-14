@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000026",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "lowest-leaf-sheath-hairiness-upov20-method",
+  "label": "Lowest leaves sheath hairiness (oat, UPOV TG/20/11 char. 3) — method",
+  "definition": "Assess lowest-leaf sheath hairiness at Zadoks 25-29 into UPOV states 1, 2, 3 (TG characteristic 3 + Ad. 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 3 (QN, VG|A, stages 25-29) + Ad. 3, printed pp.9/15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "25-29 (tillering)",
+    "anatomy": "leaf sheath (lowest leaves)"
+  },
+  "details": {
+    "procedure": "At stages 25-29, visually assess hairiness of sheaths on the lowest leaves (absent or weak 1; medium 2; strong 3).",
+    "sampling_unit": "lowest leaves at tillering (VG)",
+    "assumptions": [
+      "Three-state grouped scale as printed (notes 1-3, not 1/3/5/7/9) — encode verbatim."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "seasonal-type-upov20-method",
+  "label": "Seasonal type (oat, UPOV TG/20/11 char. 22) — method",
+  "definition": "Assess seasonal type on spring-sown plots by Zadoks stage reached when the latest spring type is fully mature (91/92) (TG characteristic 22 + Ad. 22).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 22 (PQ, VG, (+)) + Ad. 22, printed pp.14/19. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "spring-sown plots to stage 91/92",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Sow in springtime with example varieties; when latest spring type is fully mature (stage 91/92), classify candidate by stage reached: winter type (1, high vernalization need, stage <=45 at maximum), alternative type (2, partial need, exceeded 45 and reached <=90), spring type (3, no/very weak need, exceeded 90) per Ad. 22 definitions.",
+    "sampling_unit": "spring-sown plots with example varieties (VG)",
+    "assumptions": [
+      "Ad. 22 stage definitions are source-prescribed — encode PQ states 1-3 verbatim.",
+      "Seasonal type is NOT winter hardiness (Ad. 22 explicit) — do not merge with winter-survival/hardiness variables.",
+      "Example varieties must behave as described for candidate description (Ad. 22)."
+    ]
+  }
+}

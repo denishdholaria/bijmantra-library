@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-oat-wave3",
+  "local_code": "panicle-branch-attitude-upov20-scale",
+  "label": "Panicle branch attitude (oat, UPOV TG/20/11 char. 10) — scale",
+  "definition": "Attitude of panicle branches: erect, semi-erect, horizontal or semi-drooping (UPOV characteristic 10, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 10 (QN, VG|B, stages 70-75) + Ad. 10, printed pp.11/17. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "70-75 (early milk)",
+    "anatomy": "panicle branches"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 erect; 2 semi-erect; 3 horizontal; 4 semi-drooping.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

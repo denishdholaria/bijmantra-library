@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-oat-wave3",
+  "local_code": "glume-length-upov20-variable",
+  "label": "Glume length (oat, UPOV TG/20/11 char. 11) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Glume length (oat, UPOV TG/20/11 char. 11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 11 (QN, MS|A/VG|A, stages 70-75), printed p.12. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "70-75 (early milk)",
+    "anatomy": "glume"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3500001-0000-4000-8000-000000000053",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3500001-0000-4000-8000-000000000054",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3500001-0000-4000-8000-000000000055",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

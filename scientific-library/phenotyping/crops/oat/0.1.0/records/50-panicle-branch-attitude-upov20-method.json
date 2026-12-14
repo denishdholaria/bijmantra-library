@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "panicle-branch-attitude-upov20-method",
+  "label": "Panicle branch attitude (oat, UPOV TG/20/11 char. 10) — method",
+  "definition": "Assess panicle branch attitude at Zadoks 70-75 into UPOV states 1-4 (TG characteristic 10 + Ad. 10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-003 cereals MVP expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "UPOV TG/20/11, characteristic 10 (QN, VG|B, stages 70-75) + Ad. 10, printed pp.11/17. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "70-75 (early milk)",
+    "anatomy": "panicle branches"
+  },
+  "details": {
+    "procedure": "At stages 70-75, visually assess branch attitude as erect (1), semi-erect (2), horizontal (3) or semi-drooping (4) per Ad. 10 figure.",
+    "sampling_unit": "panicles (VG)",
+    "assumptions": [
+      "Four states as printed in TG/20/11 table/Ad. 10 — no 'drooping' state 5 is listed in this edition; encode 1-4 verbatim."
+    ]
+  }
+}
