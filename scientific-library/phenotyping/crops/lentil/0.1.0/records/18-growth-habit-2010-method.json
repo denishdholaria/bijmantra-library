@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000018",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "growth-habit-2010-method",
+  "label": "Plant growth habit (lentil, key descriptors 2010) — method",
+  "definition": "Observe growth habit after flowering and assign source states 1-5 (plus 99 other/mixed) (descriptor 4.1.X).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for lentil, descriptor 4.1.X, printed p.1. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+    "source_release": "2010 key descriptors (1985-based numbering)"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "after flowering",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "After flowering, classify whole-plant growth habit as prostrate, semi-prostrate, intermediate, upright or erect; record 'mixed' under 99 in Notes.",
+    "sampling_unit": "whole plants after flowering",
+    "assumptions": [
+      "Observation timing is 'after flowering' per source; plant count per study."
+    ]
+  }
+}

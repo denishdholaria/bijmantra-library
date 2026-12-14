@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "seed-yield-per-plant-2010-method",
+  "label": "Seed yield per plant (lentil, key descriptors 2010) — method",
+  "definition": "Record seed mass after drying per plant (descriptor 6.3.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for lentil, descriptor 6.3.1, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+    "source_release": "2010 key descriptors (1985-based numbering)"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Dry harvested seed and record seed yield per plant (g/plant).",
+    "sampling_unit": "individual plants (count per study)",
+    "assumptions": [
+      "Drying protocol, moisture basis and plant count not prescribed in source — declare per study; do not assume a moisture %.",
+      "Distinct from biological yield per plant (whole dried plant) and yield per area."
+    ]
+  }
+}

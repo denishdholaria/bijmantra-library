@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "pod-dehiscence-2010-scale",
+  "label": "Pod dehiscence (lentil, key descriptors 2010) — scale",
+  "definition": "Pod dehiscence scored one week after maturity.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for lentil, descriptor 6.2.4, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+    "source_release": "2010 key descriptors (1985-based numbering)"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "one week after maturity",
+    "anatomy": "pod"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 0 none; 3 low; 5 medium; 7 high.",
+      "allowed_values": [
+        0,
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

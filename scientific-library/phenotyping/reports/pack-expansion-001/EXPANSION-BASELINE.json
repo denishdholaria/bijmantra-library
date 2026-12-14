@@ -124,6 +124,154 @@
         }
       ],
       "dropped_or_deferred": "Seed protein content % (key 6.3.7) — heading only, no method/scale in booklet: documented gap, not encoded. Drought (7.3) and CPMV (8.4.9) reactions listed without scales: gaps. DUS grouped pod length (char.13) and DUS 3-state growth habit (char.4) duplicate packed key-descriptor concepts at coarser grouping: not duplicated. Vegetable/fodder cowpea DUS sections excluded (pack scope is grain cowpea key descriptors generally; sesquipedalis separation already flagged unresolved in pack report)."
+    },
+    "lentil": {
+      "before_traits": 4,
+      "before_domains": [
+        "morphology",
+        "phenology",
+        "seed",
+        "yield-components"
+      ],
+      "after_traits": 16,
+      "after_domains": [
+        "biomass",
+        "harvestability",
+        "morphology",
+        "phenology",
+        "quality",
+        "seed",
+        "yield-components"
+      ],
+      "added": [
+        {
+          "trait": "growth-habit-2010",
+          "label": "Plant growth habit (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 4.1.X, printed p.1. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000222` GwthHab_Est_1to5 (trait CO_339:0000069 Growth habit; nominal) — candidate; confirm CO observation stage matches 'after flowering'",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "seeds-per-pod-2010",
+          "label": "Seeds per pod (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 4.3.1, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000234` NbSdpPod_Calc_Sd (trait CO_339:0000105 Number of seeds per pod; numerical) — candidate exact pending review; confirm CO sampling (10 dry pods) in method text",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "seed-testa-ground-colour-2010",
+          "label": "Ground colour of seed testa (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 4.3.3, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000221` SdCol_VisClsn_1to6 (trait CO_339:0000066 Ground colour of seed testa; nominal) — candidate; CO 1to6 range vs key 1-5 states must be compared",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "seed-testa-pattern-2010",
+          "label": "Pattern of seed testa (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 4.3.4, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000236` TesPat_Est_1to5 (trait CO_339:0000111 Pattern of seed testa; nominal) — candidate related; CO coding starts at 1 vs key 0=absent — verify code alignment",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "cotyledon-colour-2010",
+          "label": "Cotyledon colour (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 4.3.6, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000210` CotCol_Est_1to3 (trait CO_339:0000039 Cotyledon colour; nominal) — candidate; confirm seed-age condition in CO method",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "lodging-susceptibility-2010",
+          "label": "Lodging susceptibility (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.1.1, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000229` LodgSuscp_Est_1to7 (trait CO_339:0000090 Lodging susceptibility) — candidate related; compare CO state meanings with key 0/3/5/7 before any verdict",
+          "domains": [
+            "morphology",
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "biological-yield-per-plant-2010",
+          "label": "Biological yield per plant (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.1.2, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000200` BYPL_Meas_gplnt (trait CO_339:0000009 Biological yield per plant, g/plant) — candidate exact pending review; per-area variant CO_339:0000201 is a different variable",
+          "domains": [
+            "yield-components",
+            "biomass"
+          ]
+        },
+        {
+          "trait": "height-of-lowest-pod-2010",
+          "label": "Height of lowest pod (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.2.2, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000225` HghtPod_Est_cm (trait CO_339:0000078 Height of the lowest pod; cm numerical) — candidate; confirm unlodged-plant condition in CO method",
+          "domains": [
+            "morphology",
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "pod-shedding-2010",
+          "label": "Pod shedding (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.2.3, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000243` PodShg_Est_0to7 (trait CO_339:0000132 Pod shedding) — candidate; compare CO state meanings/timing",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "pod-dehiscence-2010",
+          "label": "Pod dehiscence (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.2.4, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000241` PodDhsce_Est_1to7 (trait CO_339:0000126 Pod dehiscence) — candidate related; verify CO timing/state alignment",
+          "domains": [
+            "harvestability"
+          ]
+        },
+        {
+          "trait": "pods-per-plant-2010",
+          "label": "Pods per plant (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.2.X, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000231` NbPodpPlnt_Calc_Pod (trait CO_339:0000096 Number of pods per plant; numerical) — candidate exact pending review",
+          "domains": [
+            "yield-components"
+          ]
+        },
+        {
+          "trait": "seed-yield-per-plant-2010",
+          "label": "Seed yield per plant (lentil, key descriptors 2010)",
+          "locator": "Key descriptors for lentil, descriptor 6.3.1, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+          "source_id": "c3390000-0000-4000-8000-000000000001",
+          "co_candidate": "`CO_339:0000255` SYPL_Meas_g (trait CO_339:0000165 Seed yield per plant; g) — candidate; per-area variant CO_339:0000256 is different",
+          "domains": [
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Harvest index % (6.1.X) — heading only in key booklet, no formula/states: documented gap (contrast cassava HI resolved via companion manual in PACK-HARDEN-002; no lentil companion retrieved this wave). Pods per peduncle maximum (6.2.1) — deferred candidate (maximum-of-10 statistic; cap discipline, CO candidate CO_339:0000233 noted). Frost/drought/rust/blight/wilt reactions listed without scales: gaps."
     }
   }
 }

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "lodging-susceptibility-2010-method",
+  "label": "Lodging susceptibility (lentil, key descriptors 2010) — method",
+  "definition": "Score lodging susceptibility at maturity (descriptor 6.1.1; source states 0, 3, 5, 7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for lentil, descriptor 6.1.1, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+    "source_release": "2010 key descriptors (1985-based numbering)"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "maturity",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "At maturity, score lodging susceptibility as none (all plants standing), low, medium or high using source states 0, 3, 5, 7.",
+    "sampling_unit": "whole plot/stand at maturity",
+    "assumptions": [
+      "Source header says 'scale 1-9' but lists states 0, 3, 5, 7 — encode the listed states verbatim; do not invent intermediate grades."
+    ]
+  }
+}

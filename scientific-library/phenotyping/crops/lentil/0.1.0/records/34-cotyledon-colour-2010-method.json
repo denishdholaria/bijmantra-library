@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000034",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "cotyledon-colour-2010-method",
+  "label": "Cotyledon colour (lentil, key descriptors 2010) — method",
+  "definition": "Classify cotyledon colour into source states 1-3 on seed <3 months old (descriptor 4.3.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for lentil, descriptor 4.3.6, printed p.2. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+    "source_release": "2010 key descriptors (1985-based numbering)"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "anatomy": "seed (cotyledon)"
+  },
+  "details": {
+    "procedure": "On seeds less than three months old (opened to expose cotyledons), classify cotyledon colour as yellow, orange-red or olive-green.",
+    "sampling_unit": "mature seeds <3 months old (count per study)",
+    "assumptions": [
+      "Seed age condition (<3 months) is source-prescribed."
+    ]
+  }
+}

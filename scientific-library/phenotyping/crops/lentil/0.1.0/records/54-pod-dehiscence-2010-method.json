@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3390001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-lentil-wave3",
+  "local_code": "pod-dehiscence-2010-method",
+  "label": "Pod dehiscence (lentil, key descriptors 2010) — method",
+  "definition": "Score pod dehiscence one week after maturity (descriptor 6.2.4; source states 0, 3, 5, 7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3390000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-001 pulses expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "Key descriptors for lentil, descriptor 6.2.4, printed p.3. PDF sha256 92ade69357cbc79d8a5f283532b6a8e32db907bbdaca620096e0.",
+    "source_release": "2010 key descriptors (1985-based numbering)"
+  },
+  "scope": {
+    "taxon": "Lens culinaris Medik.",
+    "stage": "one week after maturity",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "One week after maturity, score pod dehiscence as none, low, medium or high (states 0, 3, 5, 7).",
+    "sampling_unit": "whole stand one week after maturity",
+    "assumptions": [
+      "Distinct from pod shedding (seed/pod drop) — do not merge. Source header 'scale 1-9' vs listed states 0,3,5,7: encode listed states."
+    ]
+  }
+}
