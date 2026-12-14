@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0260001-0000-4000-8000-000000000031",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-proso-millet-m026",
+  "local_code": "flag-leaf-blade-length-1985-scale",
+  "label": "Flag leaf blade length (proso millet, IBPGR Panicum descriptors) — scale",
+  "definition": "Flag-leaf blade length in mm measured from ligule to tip (descriptor 4.1.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum (1985), descriptor 4.1.6, printed p.7 (page-image reading). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum miliaceum L.",
+    "anatomy": "flag leaf blade"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Flag-leaf blade length in mm, ligule to tip (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}

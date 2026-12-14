@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0260001-0000-4000-8000-000000000019",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-proso-millet-m026",
+  "local_code": "plant-pigmentation-1985-scale",
+  "label": "Plant pigmentation (proso millet, IBPGR Panicum descriptors) — scale",
+  "definition": "Plant pigmentation: not pigmented (green) or pigmented, scored 0 / + as printed (descriptor 4.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0260000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-007 Phase B thin-packs expansion (agent)",
+    "accessed_date": "2026-12-14",
+    "evidence_locator": "IBPGR Descriptors for Panicum miliaceum and P. sumatrense (1985), descriptor 4.1.3, printed p.7 (scanned PDF read via page images). PDF sha256 1e158445826b5b5098008981c600f2fa9cdce86244445b14f6c4e77e647ce652 (CGSpace 10568/73380). Section 4 plant data, little/proso shared list.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Panicum miliaceum L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 0 not pigmented (green); + pigmented (encoded 1 here, '+' in source).",
+      "allowed_values": [
+        0,
+        1
+      ]
+    }
+  }
+}
