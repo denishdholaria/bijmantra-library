@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000150",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "cold-tolerance-vegetative-ses-method",
+  "label": "Cold tolerance, vegetative scale (rice, SES) — method",
+  "definition": "Score vegetative cold damage (grouped 1-9) at 17-18°C±1 (SES vegetative scale).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) vegetative scale (Temp 17-18°C±1), printed p.35, trait 75. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "vegetative (17-18°C±1 exposure)",
+    "anatomy": "leaves/whole plant"
+  },
+  "details": {
+    "procedure": "Expose vegetative-stage plants at 17-18°C±1 (duration per study declared) and score 1-3 all leaves normal color (tolerant), 4-6 pale green (moderately tolerant) or 7-9 yellowing with stunted growth (sensitive); retain exact score alongside group.",
+    "sampling_unit": "vegetative-stage plants at 17-18°C±1 (exposure per study)",
+    "assumptions": [
+      "VEGETATIVE scale only — seedling (10°C±1, packed Wave 9) and reproductive/booting (17-18°C±1 with fertility criteria, packed below as separate concept) never pooled across stage/temperature."
+    ]
+  }
+}

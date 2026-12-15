@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000147",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "alkali-injury-ses-scale",
+  "label": "Alkali injury (rice, SES, problem soils) — scale",
+  "definition": "Alkali injury scored 1-9 at growth stages 3-4 against resistant/susceptible checks, alkali-specific symptom wording (leaf discoloration) from the shared Alk/Sal scale (SES traits 70-71).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, traits 70-71 Alkali/Salt Injury (Alk alkali variants), printed p.34. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stages 3-4",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (alkali variants): 1 growth/tillering nearly normal; 3 near normal, some tillering reduction, some leaves discolored; 5 growth/tillering reduced, most leaves discolored, few elongating; 7 growth completely ceases, most leaves dry, some plants dying; 9 almost all plants dead or dying.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

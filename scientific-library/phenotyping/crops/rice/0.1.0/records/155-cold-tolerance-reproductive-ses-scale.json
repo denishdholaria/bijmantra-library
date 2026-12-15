@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000155",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "cold-tolerance-reproductive-ses-scale",
+  "label": "Cold tolerance at booting, reproductive scale (rice, SES) — scale",
+  "definition": "Reproductive/booting cold tolerance scored 1-9 (grouped) at 17-18°C±1 by heading behaviour and spikelet fertility outcome: normal growth/>70% fertility (tolerant) through reduced height, delayed heading, high sterility <10% fertility (sensitive) (SES reproductive scale).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) reproductive/booting scale (Temp 17-18°C±1), printed p.36. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "booting/reproductive (17-18°C±1 exposure)",
+    "anatomy": "panicle/spikelet fertility (cold outcome)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (grouped as printed): 1-3 normal growth, spikelet fertility >70% (tolerant); 4-6 heading delay, spikelet fertility 11-69% (moderately tolerant); 7-9 reduced plant height, delayed heading, high sterility (<10%) (sensitive) — reproductive/booting scale at 17-18°C±1.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

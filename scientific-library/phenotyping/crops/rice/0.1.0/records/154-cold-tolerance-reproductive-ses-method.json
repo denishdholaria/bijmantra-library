@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000154",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "cold-tolerance-reproductive-ses-method",
+  "label": "Cold tolerance at booting, reproductive scale (rice, SES) — method",
+  "definition": "Score booting cold tolerance (grouped 1-9) at 17-18°C±1 (SES reproductive scale).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) reproductive/booting scale (Temp 17-18°C±1), printed p.36. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "booting/reproductive (17-18°C±1 exposure)",
+    "anatomy": "panicle/spikelet fertility (cold outcome)"
+  },
+  "details": {
+    "procedure": "Expose at booting to 17-18°C±1 (duration per study declared); score 1-3 normal growth with spikelet fertility >70%, 4-6 heading delay with 11-69% fertility, or 7-9 reduced height/delayed heading/high sterility (<10% fertility); retain exact score and measured fertility % alongside.",
+    "sampling_unit": "booting plants at 17-18°C±1 (fertility % recorded alongside group)",
+    "assumptions": [
+      "REPRODUCTIVE scale only — fertility % here is a cold-exposure OUTCOME under the booting protocol, distinct from packed non-stress spikelet-fertility scale (SES trait 9); never pool.",
+      "Grouped states as printed — retain exact scores/fertility measurements."
+    ]
+  }
+}

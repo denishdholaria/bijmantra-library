@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000142",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "zinc-deficiency-ses-method",
+  "label": "Zinc deficiency score (rice, SES) — method",
+  "definition": "Score Zn deficiency at stages 2-4 into source states 1,2,3,5,7,9 (SES ZDef).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Zinc Deficiency (ZDef) scale, printed p.35. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stages 2-4",
+    "anatomy": "whole plant (Zn deficiency)"
+  },
+  "details": {
+    "procedure": "At growth stages 2-4, score from 1 (near normal, healthy) through 9 (growth ceases, most/all plants dead or dying) per SES state definitions as printed.",
+    "sampling_unit": "plants at growth stages 2-4 (basis per study)",
+    "assumptions": [
+      "Grouped-state wording as printed (states 2 and 4-6/8 bands in SES text recorded in scale description) — encode printed state set exactly.",
+      "Single-nutrient deficiency basis; declare soil/culture Zn context per study."
+    ]
+  }
+}

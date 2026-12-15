@@ -136,6 +136,26 @@
     "records/133-cold-tolerance-seedling-ses-trait.json": "50682baa82b8841f890beeccc555e248f44f0afb2839a906dc72a62379a548e4",
     "records/134-cold-tolerance-seedling-ses-method.json": "6722bef33e695810dce3875abc81772c70c269621c4056175b0c3269d851a4f1",
     "records/135-cold-tolerance-seedling-ses-scale.json": "cb1c025b53db629a40769df5d5916e674dac4ffde3bdb23aa6140bdf52c79005",
-    "records/136-cold-tolerance-seedling-ses-variable.json": "c93172ea4d58b43b63b5408297dd450fc097b32d9dce9ab15b7c62810c02b3ee"
+    "records/136-cold-tolerance-seedling-ses-variable.json": "c93172ea4d58b43b63b5408297dd450fc097b32d9dce9ab15b7c62810c02b3ee",
+    "records/137-phosphorus-deficiency-ses-trait.json": "fec15a6ffa0e9ee8dc4bcd66844b30c320be7cede4c99d1ab90bb20a035195a9",
+    "records/138-phosphorus-deficiency-ses-method.json": "ef68b2a029331e174512bdcbe77e609c0e4f5b5c7880b9690b4abdf515b2f6b1",
+    "records/139-phosphorus-deficiency-ses-scale.json": "e8d3925ff099e1bcbf0244642833d2f9015d7fa93c8b9e6073d2599a5f018061",
+    "records/140-phosphorus-deficiency-ses-variable.json": "dda415975b0d17377053769498797c7e28d7e858b3e53d1d2af07a3d416f7cf2",
+    "records/141-zinc-deficiency-ses-trait.json": "0066f195b2852750096f98f0d14ee189274a91af37cd257261348fff6ae51705",
+    "records/142-zinc-deficiency-ses-method.json": "25d9a97ebf23513296664964f9f8254781d310c5604c1c424afd7af47a36f3eb",
+    "records/143-zinc-deficiency-ses-scale.json": "da80e608742259a5931d75fd883da3e1dbadeba427781481678250d7ad5c68c2",
+    "records/144-zinc-deficiency-ses-variable.json": "b410439584f7f37480bce901c7cb0e884f8aae82cac6b0d5b294d53951ddb429",
+    "records/145-alkali-injury-ses-trait.json": "749acb6c5bf78060b9ca4461b9fa76279f98e94cfa8ef2c937f3272be6b0eb77",
+    "records/146-alkali-injury-ses-method.json": "6178d48f946a3aa36a0a5e9b9ecd646c8cc4d2cfe19d5dcf03b20058771dd74c",
+    "records/147-alkali-injury-ses-scale.json": "ed64425d0f7bb4033c3aad4db4b18a35d0811b97f1543a02bb4282e01f419ffa",
+    "records/148-alkali-injury-ses-variable.json": "885539e3a2b2231d2cd81534f529ae0585a516b745cbb64e9e0486d579186eda",
+    "records/149-cold-tolerance-vegetative-ses-trait.json": "0260649d12c6d38e0eeaf7ed9813389a5e6c23999f012d1ab98b1dd153f8cbba",
+    "records/150-cold-tolerance-vegetative-ses-method.json": "4633c57cca1aa88e7474ccc849a55c82e5c12501f7f8c3a5c94b2265c4dba437",
+    "records/151-cold-tolerance-vegetative-ses-scale.json": "5de4f6b9bc48af770c9ffac4b8327aac0e19d906b1bb0230fc30119d8f0c7d60",
+    "records/152-cold-tolerance-vegetative-ses-variable.json": "77a6bc58a20fe08f294be8dae915f0548bc28b17802dae4cb5f8a628e8850417",
+    "records/153-cold-tolerance-reproductive-ses-trait.json": "86bf48b12b5097eca27f5dfebd4098b70c6b281e760b85f5ecc751d804fb055f",
+    "records/154-cold-tolerance-reproductive-ses-method.json": "8dd848114459b0b7c4cd2176864f270338f5b1a851c530fe3eff280a7081f2c2",
+    "records/155-cold-tolerance-reproductive-ses-scale.json": "730e9f3e29d9e57fc78faf661026560ec5d9b951e8acc7fdbcdd1a26e98ea02c",
+    "records/156-cold-tolerance-reproductive-ses-variable.json": "62f1505bc6dd333802bee17e44b66b247a811a0079802c53a87d9d44e716806e"
   }
 }
