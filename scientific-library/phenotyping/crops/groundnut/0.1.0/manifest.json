@@ -74,7 +74,11 @@
     "records/64-rust-reaction-modified-1995-trait.json",
     "records/65-rust-reaction-modified-1995-method.json",
     "records/66-rust-reaction-modified-1995-scale.json",
-    "records/67-rust-reaction-modified-1995-variable.json"
+    "records/67-rust-reaction-modified-1995-variable.json",
+    "records/68-rosette-severity-2022-trait.json",
+    "records/69-rosette-severity-2022-method.json",
+    "records/70-rosette-severity-2022-scale.json",
+    "records/71-rosette-severity-2022-variable.json"
   ],
   "source_files": [
     "sources/s01-descriptors-1992.json",

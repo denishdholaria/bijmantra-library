@@ -21,3 +21,9 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Number of seeds per pod, pattern codes (groundnut, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_337 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Pod constriction (groundnut, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_337 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Rust reaction, modified 9-point scale (groundnut screening bulletin)** — no candidate verdict asserted in this wave: local CO_337 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+
+## PACK-EXPAND-009 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Groundnut rosette severity score 1-5 (Waliyar scale as applied 2022)** — no candidate verdict asserted in this wave: local CO_337 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

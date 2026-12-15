@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000071",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "rosette-severity-2022-variable",
+  "label": "Groundnut rosette severity score 1-5 (Waliyar scale as applied 2022) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Groundnut rosette severity score 1-5 (Waliyar scale as applied 2022).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Exploration of Alternative Approaches to Phenotyping of Late Leaf Spot and Groundnut Rosette Virus Disease (Frontiers in Plant Science, 2022), Table 3 GRD severity scale (Waliyar et al. 2007) applied at R2/R4/R7/R8. HTML sha256 8b21657205f582a559238adf1802b4d881621bcb487b4fae7ebf362f34b32f25 (as retrieved).",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "foliage (rosette severity)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "83000000-0000-4000-8000-000000000068",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "83000000-0000-4000-8000-000000000069",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "83000000-0000-4000-8000-000000000070",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

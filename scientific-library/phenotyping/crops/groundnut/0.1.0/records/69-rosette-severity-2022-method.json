@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000069",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "rosette-severity-2022-method",
+  "label": "Groundnut rosette severity score 1-5 (Waliyar scale as applied 2022) — method",
+  "definition": "Score rosette severity 1-5 per Waliyar Table 3 at declared growth stages (2022 application).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Exploration of Alternative Approaches to Phenotyping of Late Leaf Spot and Groundnut Rosette Virus Disease (Frontiers in Plant Science, 2022), Table 3 GRD severity scale (Waliyar et al. 2007) applied at R2/R4/R7/R8. HTML sha256 8b21657205f582a559238adf1802b4d881621bcb487b4fae7ebf362f34b32f25 (as retrieved).",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "foliage (rosette severity)"
+  },
+  "details": {
+    "procedure": "Score foliar rosette symptoms 1-5 per Table 3 (% foliage bands + stunting/death states as printed) at beginning peg formation (R2), beginning pod formation (R4), beginning maturity (R7) and/or harvest maturity (R8) — declare stage per observation; rain-fed hotspot screening context as in study.",
+    "sampling_unit": "plots at R2/R4/R7/R8 stages (stage declared per score)",
+    "assumptions": [
+      "Severity (foliage %) basis ONLY — GRD incidence % collected in the same study (R2-R7, Equation 1) is a different measure and is deferred, never pooled with severity scores.",
+      "Late-leaf-spot 1-9 visual scores in same study use Subrahmanyam scale already packed via 1995 bulletin modified scale — different publication basis flagged in pack; rosette is a distinct virus disease, never pooled with LLS."
+    ]
+  }
+}

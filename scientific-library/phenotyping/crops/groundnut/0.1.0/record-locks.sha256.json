@@ -67,6 +67,10 @@
     "records/64-rust-reaction-modified-1995-trait.json": "9e986a85cda5e6302f546ed40665bf86b514d1d8e79a1417b1990caf1185052b",
     "records/65-rust-reaction-modified-1995-method.json": "4ba315dee6352078fcf819019dca73cacb32a5cef1262ef3ae5c1965b898933f",
     "records/66-rust-reaction-modified-1995-scale.json": "5dddea78fd49805f03b4b54ad957bdd75380c303b6f55c99381fdf7442527f76",
-    "records/67-rust-reaction-modified-1995-variable.json": "ea6e5d72071e6d3f28cb05d443fffde1141829fe007287297b252fc141adebca"
+    "records/67-rust-reaction-modified-1995-variable.json": "ea6e5d72071e6d3f28cb05d443fffde1141829fe007287297b252fc141adebca",
+    "records/68-rosette-severity-2022-trait.json": "cc3fb0030c946a0b673e47530fbcf776035a26cb18cbc8e281aae52026340981",
+    "records/69-rosette-severity-2022-method.json": "c904ae0198ab19fdef5934512cf1a59ccbf981a58dfa5eab87887ac1c2fbf0a9",
+    "records/70-rosette-severity-2022-scale.json": "efeac6a92fd027a672e3714f7f4c2b77bc02c182596374eaf4db4abd8d0d3e59",
+    "records/71-rosette-severity-2022-variable.json": "8d591db12d8b4243918ec00e92b62583fa946f13bedac2a6b69714957d6f5530"
   }
 }
