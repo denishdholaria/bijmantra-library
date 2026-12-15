@@ -1,0 +1,96 @@
+{
+  "schema": "gss-013/appendix-disposition/v1",
+  "mission": "GSS-013",
+  "status": "candidate",
+  "appendices": [
+    {
+      "appendix": "I Labelling of breeder seed (p.565)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "referenced by GEN-BREEDER-QUALITY; label format detail deferred"
+    },
+    {
+      "appendix": "II Inter-cropping oilseeds/pulses (p.566)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "outside GSS-011 crop scope"
+    },
+    {
+      "appendix": "III ODV standards (pp.567-568)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "variety-distinguishability detail; candidate future mission"
+    },
+    {
+      "appendix": "IV ODV determination (pp.569-570)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "as Appendix III"
+    },
+    {
+      "appendix": "V Maximum lot size (pp.571-575)",
+      "disposition": "extracted_scope_crops_only",
+      "records": [
+        "GSS013-IN-GEN-062",
+        "GSS013-IN-GEN-063",
+        "GSS013-IN-GEN-064"
+      ],
+      "reason": "wheat/maize/cotton rows extracted; remaining crops inventoried in transcription"
+    },
+    {
+      "appendix": "VI Construction of lot numbers (pp.576-578)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "numbering procedure; referenced by GEN-LOT-NUMBER"
+    },
+    {
+      "appendix": "VII Screen aperture sizes (pp.579-583)",
+      "disposition": "extracted_via_GSS012_overlay",
+      "reason": "2022 modified bottom screens overlaid in GSS-012 for wheat/maize (+inventoried others); 2013 lists in transcription"
+    },
+    {
+      "appendix": "VIII Screen apertures certain varieties (p.584)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "variety-specific screens; deferred"
+    },
+    {
+      "appendix": "IX Grow-out test (pp.585-587)",
+      "disposition": "sampling_extracted_procedure_inventoried",
+      "records": [
+        "GSS013-IN-GEN-065",
+        "GSS013-IN-GEN-066"
+      ],
+      "reason": "sample-size groups for scope crops extracted; full procedure inventoried"
+    },
+    {
+      "appendix": "X Certification tag specification (p.588)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "tag layout detail; referenced by GEN-TAG-SPEC"
+    },
+    {
+      "appendix": "XI Appellate Authority model (p.589)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "referenced by GEN-REFUSAL"
+    },
+    {
+      "appendix": "XII Extension of validity (pp.590-591)",
+      "disposition": "modelled_in_GSS012",
+      "reason": "base text summarised in GSS-012 overlay chain (2013 base + 2017 amendment + OMs to 2025); GEN-VALIDITY-* records here are the 2013 base version"
+    },
+    {
+      "appendix": "XIII Central Seed Certification Board (p.592)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "institutional composition"
+    },
+    {
+      "appendix": "XIV Certification agencies list (pp.593-595)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "dated agency directory (2013); freshness unverified"
+    },
+    {
+      "appendix": "XV Label potato minituber (p.596)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "tissue-culture label; outside GSS-011 crop scope"
+    },
+    {
+      "appendix": "XVI Label tissue-culture propagule (p.597)",
+      "disposition": "inventoried_not_extracted",
+      "reason": "tissue-culture label; outside GSS-011 crop scope"
+    }
+  ]
+}
