@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "seed-shape-1993-trait",
+  "label": "Seed shape (pigeonpea, IBPGR/ICRISAT descriptors)",
+  "definition": "Seed shape: oval (egg-shaped), globular (pea-shaped), square (angular) or elongate (descriptor 4.3.6, Fig. 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pigeonpea (1993), descriptor 4.3.6 + Fig. 3, printed p.19. PDF sha256 d761300f5fe2f68b3b98e2de033b00ade9fdf3fe1468b0e0f3929620d9500812.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "base-seed-colour-1993-scale",
+  "label": "Base seed colour (pigeonpea, IBPGR/ICRISAT descriptors) — scale",
+  "definition": "Base (major) seed-coat colour scored white through dark grey with RHS codes (descriptor 4.3.2, states 1-10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pigeonpea (1993), descriptor 4.3.2, printed p.18. PDF sha256 d761300f5fe2f68b3b98e2de033b00ade9fdf3fe1468b0e0f3929620d9500812.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "anatomy": "seed coat"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 white (yellow-white 158C); 2 cream (greyed-white 156C); 3 orange (greyed-orange 163B); 4 light brown (yellow-orange 22C); 5 reddish-brown (200D); 6 light grey (grey-brown 199B); 7 grey (greyed-green 197A); 8 purple (greyed-purple 187A); 9 dark purple (black 202A); 10 dark grey (black 202B).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "base-seed-colour-1993-method",
+  "label": "Base seed colour (pigeonpea, IBPGR/ICRISAT descriptors) — method",
+  "definition": "Classify base seed colour into source states 1-10 with RHS codes (descriptor 4.3.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000902"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pigeonpea (1993), descriptor 4.3.2, printed p.18. PDF sha256 d761300f5fe2f68b3b98e2de033b00ade9fdf3fe1468b0e0f3929620d9500812.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "anatomy": "seed coat"
+  },
+  "details": {
+    "procedure": "Classify base seed colour (white 1 to dark grey 10) per RHS groups as printed (state list in scale description).",
+    "sampling_unit": "seeds (sample basis per study)",
+    "assumptions": [
+      "RHS edition declared per study; seed-colour-pattern (4.3.1) and second colour (4.3.3) deferred separately — never pool pattern with base colour."
+    ]
+  }
+}

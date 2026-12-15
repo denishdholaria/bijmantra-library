@@ -15,3 +15,15 @@ Further publisher pages confirmed:
 - [CO_341:0000184](https://cropontology.org/term/CO_341:0000184): distinct 1-9 susceptibility scale (1 highly resistant, 3 resistant, 5 moderately resistant, 7 susceptible, 9 highly susceptible); **not equivalent** to ICRISAT 1981 generic disease grades.
 
 Only the complete, publisher-linked vigour bundle is promoted to machine-readable D2 candidates here. Its original four CO identifiers are preserved verbatim in the corresponding external-origin fields. No fictitious publisher identifiers and no assumed equivalence between the original ontology's 1-5 scale and the 1993 3/5/7 vigour descriptor. The catalogue's immutable publisher release and item reuse permissions are **unverified**.
+
+## PACK-EXPAND-008 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Plant height at maturity (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Stem colour (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Leaflet shape (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Base flower colour (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Pod colour (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Base seed colour (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Seed shape (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
