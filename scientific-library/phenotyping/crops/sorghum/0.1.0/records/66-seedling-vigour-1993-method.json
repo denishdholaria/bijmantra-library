@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000066",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "seedling-vigour-1993-method",
+  "label": "Seedling vigour (sorghum, IBPGR descriptors) — method",
+  "definition": "Score seedling vigour at 15 days after emergence into states 3,5,7 (descriptor 6.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IBPGR/ICRISAT Descriptors for Sorghum (1993), evaluation descriptor 6.1.1, printed p.24. PDF sha256 0b0658debb61a5bc7026328f2e4813e806589cdd10a463a5a5dfa329815431a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "15 days after emergence",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "procedure": "15 days after emergence, score vigour as low (3), intermediate (5) or high (7).",
+    "sampling_unit": "seedlings at 15 days after emergence (basis per study)",
+    "assumptions": [
+      "Timing is descriptor-prescribed — record emergence basis per study."
+    ]
+  }
+}

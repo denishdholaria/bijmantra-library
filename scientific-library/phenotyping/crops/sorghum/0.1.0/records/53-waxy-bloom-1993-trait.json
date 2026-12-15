@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "waxy-bloom-1993-trait",
+  "label": "Waxy bloom (sorghum, IBPGR descriptors)",
+  "definition": "Waxy bloom (epicuticular bloom) presence scored slightly present through completely bloomy (descriptor 4.1.6, states 3/5/7/9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IBPGR/ICRISAT Descriptors for Sorghum (1993), descriptor 4.1.6, printed p.16. PDF sha256 0b0658debb61a5bc7026328f2e4813e806589cdd10a463a5a5dfa329815431a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "plant surface (bloom)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

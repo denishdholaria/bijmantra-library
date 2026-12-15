@@ -7,3 +7,14 @@ Two further publisher term pages were directly inspected:
 Original ontology release checksum and public licensing for bulk commercial redistribution were not verified. Therefore pack records retain local BijMantra identifiers only, with publisher identifiers appearing as evidence-linked references, and **zero** assertion of equivalent Crop Ontology observation-variable identities. No speculative term IDs are generated.
 
 Indian Protection of Plant Varieties and Farmers' Rights Authority sorghum guideline is a regulatory characterization source lead, not automatically a synonym for the Crop Ontology or the 1993 genebank list.
+
+## PACK-EXPAND-008 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Leaf midrib colour (sorghum, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Waxy bloom (sorghum, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Grain covering by glumes (sorghum, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Shattering (sorghum, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Seedling vigour (sorghum, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Lodging susceptibility (sorghum, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

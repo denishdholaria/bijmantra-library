@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "shattering-1993-method",
+  "label": "Shattering (sorghum, IBPGR descriptors) — method",
+  "definition": "Score shattering into source states 1,3,5,7,9 (descriptor 4.2.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IBPGR/ICRISAT Descriptors for Sorghum (1993), descriptor 4.2.6, printed p.18. PDF sha256 0b0658debb61a5bc7026328f2e4813e806589cdd10a463a5a5dfa329815431a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "panicle (shattering)"
+  },
+  "details": {
+    "procedure": "Score shattering as very low (1), low (3), intermediate (5), high (7) or very high (9).",
+    "sampling_unit": "panicles/plants (basis per study)",
+    "assumptions": [
+      "Descriptor gives no stage/sampling — declare per study; harvestability domain was uncovered in pack."
+    ]
+  }
+}

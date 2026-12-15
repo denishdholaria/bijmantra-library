@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000063",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "shattering-1993-scale",
+  "label": "Shattering (sorghum, IBPGR descriptors) — scale",
+  "definition": "Shattering scored very low through very high (descriptor 4.2.6, states 1/3/5/7/9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IBPGR/ICRISAT Descriptors for Sorghum (1993), descriptor 4.2.6, printed p.18. PDF sha256 0b0658debb61a5bc7026328f2e4813e806589cdd10a463a5a5dfa329815431a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "anatomy": "panicle (shattering)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very low; 3 low; 5 intermediate; 7 high; 9 very high (shattering).",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

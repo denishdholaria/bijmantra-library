@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "grain-covering-1993-trait",
+  "label": "Grain covering by glumes (sorghum, IBPGR descriptors)",
+  "definition": "Amount of grain covered by glumes at maturity: 25%, 50%, 75%, fully covered, or glumes longer than grain (descriptor 4.2.4, Fig. 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IBPGR/ICRISAT Descriptors for Sorghum (1993), descriptor 4.2.4 + Fig. 3, printed p.17. PDF sha256 0b0658debb61a5bc7026328f2e4813e806589cdd10a463a5a5dfa329815431a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "maturity",
+    "anatomy": "glumes/grain"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "seed"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}
