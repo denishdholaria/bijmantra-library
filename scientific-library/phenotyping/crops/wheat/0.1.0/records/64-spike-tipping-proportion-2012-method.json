@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "spike-tipping-proportion-2012-method",
+  "label": "Spike tipping, proportion of spikes affected (wheat field guide) — method",
+  "definition": "Score proportion of tipped spikes 0-10 (10% increments) per Guide Ch. 20 protocol.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Physiological Breeding II: A Field Guide to Wheat Phenotyping (CIMMYT, 2012; dataset v2.1 2017), Chapter 20 Spike tipping scoring, printed pp.113-114. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9.",
+    "source_release": "2012 original guide; dataset version 2.1 published in repository 2017"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "around mid grain-filling / post-event + 7-10 d",
+    "anatomy": "spike (tipping)"
+  },
+  "details": {
+    "procedure": "From 45-degree plot view plus close culm inspection, rate proportion of spikes affected 0 (0%) to 10 (100%) in 10% increments around mid grain-filling (stress effects) or within a few days of an exceptional event (e.g. frost); repeat after 7-10 days; record DAE, developmental stage and probable cause; calibrate observers (one observer per replicate).",
+    "sampling_unit": "10 plants/culms per plot (aim 30 per treatment); two assessments",
+    "assumptions": [
+      "Proportion-of-spikes basis ONLY — within-spike severity proportion (second Ch. 20 sub-score, Fig. 20.2) is a separate deferred concept; never pool.",
+      "Subjective scoring with observer-calibration requirement as printed — record observer(s) per study."
+    ]
+  }
+}

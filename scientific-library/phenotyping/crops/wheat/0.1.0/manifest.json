@@ -79,7 +79,15 @@
     "records/59-seasonal-type-upov-trait.json",
     "records/60-seasonal-type-upov-method.json",
     "records/61-seasonal-type-upov-scale.json",
-    "records/62-seasonal-type-upov-variable.json"
+    "records/62-seasonal-type-upov-variable.json",
+    "records/63-spike-tipping-proportion-2012-trait.json",
+    "records/64-spike-tipping-proportion-2012-method.json",
+    "records/65-spike-tipping-proportion-2012-scale.json",
+    "records/66-spike-tipping-proportion-2012-variable.json",
+    "records/67-lodging-proportion-2012-trait.json",
+    "records/68-lodging-proportion-2012-method.json",
+    "records/69-lodging-proportion-2012-scale.json",
+    "records/70-lodging-proportion-2012-variable.json"
   ],
   "source_files": [
     "sources/01-source.json",

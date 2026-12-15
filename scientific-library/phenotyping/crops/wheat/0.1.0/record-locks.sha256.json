@@ -72,6 +72,14 @@
     "records/59-seasonal-type-upov-trait.json": "8c61e1acdb5c881f75e625cf8ad38ab6c972019191ec888c19e4238bf8d7d23a",
     "records/60-seasonal-type-upov-method.json": "daffb10ef8ccc49cf5acce6d411045ba88f0519cda4b941612c07688fdd228a3",
     "records/61-seasonal-type-upov-scale.json": "ba695f8cb0c428667425ce0b1e7c3191c699af473bc10a29fdc0e5008f97809d",
-    "records/62-seasonal-type-upov-variable.json": "3286018bd6fb91ba0cc375f44f0e3af739c7c831d4d6c4352ba93c9e150e7b0a"
+    "records/62-seasonal-type-upov-variable.json": "3286018bd6fb91ba0cc375f44f0e3af739c7c831d4d6c4352ba93c9e150e7b0a",
+    "records/63-spike-tipping-proportion-2012-trait.json": "da951cced181e39bac3fb96f0da2ce223217cdcdf322bf05d4e3a93a9b12b984",
+    "records/64-spike-tipping-proportion-2012-method.json": "a1822c191d1f1595cc60a4c665f10f912289f8ab28d5ce5fd0557cebce72c287",
+    "records/65-spike-tipping-proportion-2012-scale.json": "3db4aafb3a6396191c234c8002f6b2cf4f83599864a8001f2422aa447c650ea2",
+    "records/66-spike-tipping-proportion-2012-variable.json": "a276f42ca1e10bab8879d9a9edb378b76ee11779a763affb74d909b30ac22ff3",
+    "records/67-lodging-proportion-2012-trait.json": "4a2da05f708a67a8c1f17c0ef9ebdda6f0afd518aab4eabb3244e36b9f099add",
+    "records/68-lodging-proportion-2012-method.json": "1300b333c3b233941a6aa4a5d2c9cbeecf9897409c32717d3f76822618ccc5b4",
+    "records/69-lodging-proportion-2012-scale.json": "6240eacee1335e1053391f7b0b79484b8e6857d2391505d3584c9ca60d853c03",
+    "records/70-lodging-proportion-2012-variable.json": "e44df223f91ebcf619054021b14f61f7ba2b1f43486eff13109b28b714ee9e54"
   }
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000068",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "lodging-proportion-2012-method",
+  "label": "Lodging, proportion of culms affected (wheat field guide) — method",
+  "definition": "Score proportion lodged 0-10 (10% increments) plus angle class/formula per Guide Ch. 20.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Physiological Breeding II (CIMMYT 2012), Chapter 20 Lodging scoring + Eq. 20.1, printed p.115. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9.",
+    "source_release": "2012 original guide; dataset version 2.1 published in repository 2017"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "post-anthesis, as soon as possible after event; re-assess 7-10 d",
+    "anatomy": "culm (lodging proportion)"
+  },
+  "details": {
+    "procedure": "As soon as possible after lodging event (angle changes with time), rate proportion of culms affected 0-10 in 10% increments and average angle class (0, 1 to 45°, 2 45-90° from vertical), record lodging type (stem vs root); re-assess at least every 7-10 days; compute LS = proportion x degree per Eq. 20.1 where reported (example: 0.50 x 30 = 15 as printed).",
+    "sampling_unit": "plot culms post-anthesis (10 plants/culms per plot sampling in Ch. 20 general protocol)",
+    "assumptions": [
+      "Proportion basis is the encoded scale; angle class and LS formula are companion records per study. Guide inconsistency flagged: Eq. 20.1 example multiplies by 30 (degrees) while scoring ii defines 0/1/2 angle classes — transcribe both as printed, flag for reviewer, never silently reconcile.",
+      "Post-anthesis timing/protocol as printed — declare event timing per study."
+    ]
+  }
+}
