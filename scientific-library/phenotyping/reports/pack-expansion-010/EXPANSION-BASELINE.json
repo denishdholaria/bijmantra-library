@@ -1,0 +1,284 @@
+{
+  "mission": "PACK-EXPAND-010",
+  "start_commit": "a8b4979196d73602a81d10a5cb37a0cfc8e9ed8a",
+  "crops": {
+    "rice": {
+      "before_distinct_trait_slugs": 27,
+      "before_trait_records": 27,
+      "before_domains": [
+        "abiotic-stress",
+        "agronomy",
+        "architecture",
+        "disease",
+        "grain-quality",
+        "harvestability",
+        "morphology",
+        "phenology",
+        "physiology",
+        "reproduction",
+        "reproductive",
+        "yield"
+      ],
+      "before_records": 136,
+      "after_distinct_trait_slugs": 32,
+      "after_trait_records": 32,
+      "after_domains": [
+        "abiotic-stress",
+        "agronomy",
+        "architecture",
+        "disease",
+        "grain-quality",
+        "harvestability",
+        "morphology",
+        "phenology",
+        "physiology",
+        "reproduction",
+        "reproductive",
+        "yield"
+      ],
+      "after_records": 156,
+      "added": [
+        {
+          "trait": "phosphorus-deficiency-ses",
+          "label": "Phosphorus deficiency, relative tillers (rice, SES)",
+          "locator": "IRRI SES fifth edition (2013), trait 73 Phosphorus Deficiency (PDef) scale + equations, printed p.34. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+          "source_id": "33000000-0000-4000-8000-000000000701",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "abiotic-stress",
+            "physiology"
+          ]
+        },
+        {
+          "trait": "zinc-deficiency-ses",
+          "label": "Zinc deficiency score (rice, SES)",
+          "locator": "IRRI SES fifth edition, Zinc Deficiency (ZDef) scale, printed p.35. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+          "source_id": "33000000-0000-4000-8000-000000000701",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "abiotic-stress",
+            "physiology"
+          ]
+        },
+        {
+          "trait": "alkali-injury-ses",
+          "label": "Alkali injury (rice, SES, problem soils)",
+          "locator": "IRRI SES fifth edition, traits 70-71 Alkali/Salt Injury (Alk alkali variants), printed p.34. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+          "source_id": "33000000-0000-4000-8000-000000000701",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "abiotic-stress"
+          ]
+        },
+        {
+          "trait": "cold-tolerance-vegetative-ses",
+          "label": "Cold tolerance, vegetative scale (rice, SES)",
+          "locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) vegetative scale (Temp 17-18°C±1), printed p.35, trait 75. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+          "source_id": "33000000-0000-4000-8000-000000000701",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "abiotic-stress",
+            "physiology"
+          ]
+        },
+        {
+          "trait": "cold-tolerance-reproductive-ses",
+          "label": "Cold tolerance at booting, reproductive scale (rice, SES)",
+          "locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) reproductive/booting scale (Temp 17-18°C±1), printed p.36. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+          "source_id": "33000000-0000-4000-8000-000000000701",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "abiotic-stress",
+            "physiology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Phase C-2 deferred: iron toxicity scale (SES trait 72, inspected — deferred to keep nutrient pair focused on P/Zn + alkali/cold completions), heat tolerance spikelet-fertility scale (overlaps packed spikelet-fertility basis), panicle blast severity formula, virus/MLO and sheath/grain/stem-rot sets, remaining insect set (BPH/WBPH/delphacid/leaffolder/gall midge/etc.), whiteheads stem-borer scale, rodent/bird injury. Alkali packed here completes the Alk/Sal split started with salt in Wave 8 (shared scale, symptom variants only, never pooled)."
+    },
+    "sorghum": {
+      "before_distinct_trait_slugs": 25,
+      "before_trait_records": 25,
+      "before_domains": [
+        "canopy-physiology",
+        "disease",
+        "disease-response",
+        "drought-physiology",
+        "grain-productivity",
+        "grain-quality",
+        "harvestability",
+        "insect-response",
+        "morphology",
+        "panicle-architecture",
+        "parasitic-weed-response",
+        "physiology",
+        "remote-sensing",
+        "reproductive-phenology",
+        "seed",
+        "senescence",
+        "sweet-sorghum-juice-quality",
+        "yield-components"
+      ],
+      "before_records": 88,
+      "after_distinct_trait_slugs": 29,
+      "after_trait_records": 29,
+      "after_domains": [
+        "canopy-physiology",
+        "disease",
+        "disease-response",
+        "drought-physiology",
+        "grain-productivity",
+        "grain-quality",
+        "harvestability",
+        "insect-response",
+        "morphology",
+        "panicle-architecture",
+        "parasitic-weed-response",
+        "physiology",
+        "remote-sensing",
+        "reproductive-phenology",
+        "seed",
+        "senescence",
+        "sweet-sorghum-juice-quality",
+        "yield-components"
+      ],
+      "after_records": 104,
+      "added": [
+        {
+          "trait": "stem-borer-deadhearts-1992",
+          "label": "Spotted stem borer deadhearts % rating (sorghum screening manual)",
+          "locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (ICRISAT manual, 1992), Deadhearts evaluation + Table 3, printed pp.19-20. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+          "source_id": "90090000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "disease"
+          ]
+        },
+        {
+          "trait": "stem-borer-chaffy-panicles-1992",
+          "label": "Spotted stem borer chaffy/broken panicles rating (sorghum manual)",
+          "locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Chaffy Panicles evaluation + Table 3, printed pp.19-20. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+          "source_id": "90090000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "disease"
+          ]
+        },
+        {
+          "trait": "head-bug-grain-damage-1992",
+          "label": "Head bug grain damage rating 1-9 (sorghum manual)",
+          "locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Grain Damage Rating + Plate 23, printed pp.41-42. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+          "source_id": "90090000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "disease"
+          ]
+        },
+        {
+          "trait": "head-bug-counts-1992",
+          "label": "Head bug counts per panicle (sorghum manual)",
+          "locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Head Bug Counts, printed p.41. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+          "source_id": "90090000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "disease"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: head-bug grain hardness 1-5, floaters % (1000-grain NaNO3 density 1.31), germination % and grain-yield-loss % criteria in manual damage-evaluation section (in-depth-study measures; yield-loss paired infested/noninfested basis not encoded this wave), Eurystylus-specific variant protocols (same headcage family — species must be declared; not duplicated as separate traits), midge/stem-borer trap and rearing methods (exposure production, not traits)."
+    },
+    "pigeonpea": {
+      "before_distinct_trait_slugs": 19,
+      "before_trait_records": 19,
+      "before_domains": [
+        "agronomic-vigour",
+        "disease",
+        "germplasm-morphology",
+        "historical-regulatory-phenology",
+        "morphology",
+        "quality",
+        "reproductive",
+        "reproductive-architecture",
+        "reproductive-morphology",
+        "reproductive-phenology",
+        "seed",
+        "seed-development",
+        "seed-quality"
+      ],
+      "before_records": 76,
+      "after_distinct_trait_slugs": 20,
+      "after_trait_records": 20,
+      "after_domains": [
+        "agronomic-vigour",
+        "disease",
+        "germplasm-morphology",
+        "historical-regulatory-phenology",
+        "morphology",
+        "quality",
+        "reproductive",
+        "reproductive-architecture",
+        "reproductive-morphology",
+        "reproductive-phenology",
+        "seed",
+        "seed-development",
+        "seed-quality"
+      ],
+      "after_records": 80,
+      "added": [
+        {
+          "trait": "sterility-mosaic-spreader-reaction-1981",
+          "label": "Sterility mosaic reaction, spreader-row field screening (pigeonpea)",
+          "locator": "Pigeonpea Diseases: Resistance-Screening Techniques (ICRISAT IB 9, 1981), Sterility Mosaic Spreader Rows + Table 1, printed pp.13-14 (scanned PDF read via page images). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312.",
+          "source_id": "67070000-0000-4000-8000-000000000906",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "disease"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: multiple-disease-resistance combined screening (printed p.13 composite procedure — no single scale, not encoded as one trait), rating scale for >50-plant lines (bulletin states scale differs but does not print it here — gap recorded, not invented). Spreader-row basis now encoded separately from leaf-stapling basis (Wave 9) with never-pool flags."
+    },
+    "wheat": {
+      "before_distinct_trait_slugs": 16,
+      "before_trait_records": 18,
+      "before_domains": [
+        "disease",
+        "harvestability",
+        "morphology",
+        "phenology",
+        "physiology",
+        "quality",
+        "reproductive",
+        "seed",
+        "yield"
+      ],
+      "before_records": 80,
+      "after_distinct_trait_slugs": 17,
+      "after_trait_records": 19,
+      "after_domains": [
+        "disease",
+        "harvestability",
+        "morphology",
+        "phenology",
+        "physiology",
+        "quality",
+        "reproductive",
+        "seed",
+        "yield"
+      ],
+      "after_records": 84,
+      "added": [
+        {
+          "trait": "spike-tipping-severity-2012",
+          "label": "Spike tipping severity within spike (wheat field guide)",
+          "locator": "Physiological Breeding II: A Field Guide to Wheat Phenotyping (CIMMYT, 2012), Chapter 20 Spike tipping scoring ii + Fig. 20.2, printed p.114. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9.",
+          "source_id": "6e500000-0000-4000-8000-000000000001",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_321 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "physiology"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred: vegetative-damage proportion/severity pair (Ch. 20 generic damage recording with cause — no single crop-specific scale beyond guides), lodging angle-class-only and LS-formula-only variants (companion records within packed lodging-proportion concept, Eq. 20.1 inconsistency flagged there), disease scoring Fig. 20.5 (adapted Cobb image; packed rust trait covers)."
+    }
+  }
+}

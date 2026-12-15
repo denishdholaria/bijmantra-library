@@ -532,6 +532,15 @@ def is_wave8(r):
     return MARKER8 in r.get("provenance", {}).get("created_by", "")
 
 
+MARKER10 = "PACK-EXPAND-010"
+
+
+def is_wave10(r):
+    # Wave-10 scoping (2026-12-15): era-009 assertions exclude later
+    # PACK-EXPAND-010 records; covered by test_pack_expand_010.py.
+    return MARKER10 in r.get("provenance", {}).get("created_by", "")
+
+
 class Expand009Tests(unittest.TestCase):
     def test_counts_and_id_continuity(self):
         baseline = load(R2 / "EXPANSION-BASELINE.json")
@@ -539,15 +548,16 @@ class Expand009Tests(unittest.TestCase):
         for pack, (n_new, n_files, n_slugs, n_trait_recs, n_before) in EXPECTED.items():
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
-            self.assertEqual(len(man["record_files"]), n_files, pack)
             recs = [load(base / rel) for rel in man["record_files"]]
-            slugs = {r["local_code"].removesuffix("-trait") for r in recs if r["kind"] == "trait"}
+            era009 = [r for r in recs if not is_wave10(r)]
+            self.assertEqual(len(era009), n_files, pack)
+            slugs = {r["local_code"].removesuffix("-trait") for r in era009 if r["kind"] == "trait"}
             self.assertEqual(len(slugs), n_slugs, pack)
-            self.assertEqual(sum(1 for r in recs if r["kind"] == "trait"), n_trait_recs, pack)
+            self.assertEqual(sum(1 for r in era009 if r["kind"] == "trait"), n_trait_recs, pack)
             self.assertEqual(baseline["crops"][pack]["after_records"], n_files, pack)
             self.assertEqual(baseline["crops"][pack]["before_records"], n_before, pack)
             new_recs = [r for r in recs if is_new(r)]
-            old_recs = [r for r in recs if not is_new(r)]
+            old_recs = [r for r in recs if not is_new(r) and not is_wave10(r)]
             self.assertEqual(len(old_recs), n_before, pack)
             self.assertEqual(len([r for r in new_recs if r["kind"] == "trait"]), n_new, pack)
             prev_max = max(int(r["id"].split("-")[-1]) for r in old_recs)
@@ -555,7 +565,7 @@ class Expand009Tests(unittest.TestCase):
             self.assertEqual(new_suffixes, list(range(prev_max + 1, prev_max + 4 * n_new + 1)), pack)
             self.assertTrue({r["local_code"] for r in new_recs}.isdisjoint({r["local_code"] for r in old_recs}), pack)
             rep = load(base / "report.json")
-            self.assertEqual(rep["records_candidate"], n_files, pack)
+            self.assertEqual(rep["records_candidate"], len(man["record_files"]), pack)
             locks = load(base / "record-locks.sha256.json")["files"]
             for rel in man["record_files"]:
                 expect = hashlib.sha256((base / rel).read_bytes()).hexdigest()
@@ -569,7 +579,7 @@ class Expand009Tests(unittest.TestCase):
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
             for r in recs:
-                if r["kind"] == "trait" and not is_new(r):
+                if r["kind"] == "trait" and not is_new(r) and not is_wave10(r):
                     self.assertTrue((pack, r["id"], r["version"]) in audited or is_wave8(r),
                                     (pack, r["local_code"]))
 

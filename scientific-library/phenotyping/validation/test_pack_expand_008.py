@@ -9,10 +9,10 @@ resolve; locators carry descriptor/characteristic/trait tokens + source
 SHAs computed on re-fetch; maize gained exactly one new source (1991
 descriptor book). No approvals.
 
-Wave-9 scoping (2026-12-15): PACK-EXPAND-009 later expanded six of these
-packs additively. Era-008 assertions below therefore scope live records to
-pre-Wave-9 records (records not marked PACK-EXPAND-009); Wave-9 integrity is
-covered by test_pack_expand_009.py. No Wave-8 assertion is weakened for
+Wave-9/10 scoping (2026-12-15): PACK-EXPAND-009/010 later expanded some of
+these packs additively. Era-008 assertions below therefore scope live records
+to pre-Wave-9 records (records not marked PACK-EXPAND-009/010); later-wave
+integrity is covered by their own tests. No Wave-8 assertion is weakened for
 pre-Wave-9 records.
 """
 from __future__ import annotations
@@ -562,6 +562,7 @@ PREEXISTING_LOCKS = {
 }
 MARKER = "PACK-EXPAND-008"
 MARKER9 = "PACK-EXPAND-009"
+MARKER10 = "PACK-EXPAND-010"
 
 
 def load(p):
@@ -576,6 +577,10 @@ def is_wave9(r):
     return MARKER9 in r.get("provenance", {}).get("created_by", "")
 
 
+def is_wave10(r):
+    return MARKER10 in r.get("provenance", {}).get("created_by", "")
+
+
 class Expand008Tests(unittest.TestCase):
     def test_counts_and_id_continuity(self):
         baseline = load(R2 / "EXPANSION-BASELINE.json")
@@ -586,7 +591,7 @@ class Expand008Tests(unittest.TestCase):
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
-            era008 = [r for r in recs if not is_wave9(r)]
+            era008 = [r for r in recs if not is_wave9(r) and not is_wave10(r)]
             self.assertEqual(len(era008), n_files, pack)
             slugs = {r["local_code"].removesuffix("-trait") for r in era008 if r["kind"] == "trait"}
             self.assertEqual(len(slugs), n_slugs, pack)
@@ -594,7 +599,7 @@ class Expand008Tests(unittest.TestCase):
             self.assertEqual(baseline["crops"][pack]["after_records"], n_files, pack)
             self.assertEqual(baseline["crops"][pack]["before_records"], n_before, pack)
             new_recs = [r for r in recs if is_new(r)]
-            old_recs = [r for r in recs if not is_new(r) and not is_wave9(r)]
+            old_recs = [r for r in recs if not is_new(r) and not is_wave9(r) and not is_wave10(r)]
             self.assertEqual(len(old_recs), n_before, pack)
             self.assertEqual(len([r for r in new_recs if r["kind"] == "trait"]), n_new, pack)
             prev_max = max(int(r["id"].split("-")[-1]) for r in old_recs)
@@ -618,10 +623,10 @@ class Expand008Tests(unittest.TestCase):
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
             for r in recs:
-                if r["kind"] == "trait" and not is_new(r) and not is_wave9(r):
+                if r["kind"] == "trait" and not is_new(r) and not is_wave9(r) and not is_wave10(r):
                     self.assertIn((pack, r["id"], r["version"]), audited, (pack, r["local_code"]))
             self.assertEqual(audit["packs"][pack]["trait_records"],
-                             sum(1 for r in recs if r["kind"] == "trait" and not is_new(r) and not is_wave9(r)), pack)
+                             sum(1 for r in recs if r["kind"] == "trait" and not is_new(r) and not is_wave9(r) and not is_wave10(r)), pack)
 
     def test_preexisting_content_unchanged(self):
         for pack, files in PREEXISTING_LOCKS.items():
