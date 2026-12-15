@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000036",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "coleoptile-anthocyanin-upov-method",
+  "label": "Coleoptile anthocyanin coloration (wheat, UPOV TG/3/12) — method",
+  "definition": "Score coleoptile anthocyanin into source notes 1,3,5,7,9 at stages 09-11 (UPOV characteristic 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/3/12 Rev., characteristic 3 Coleoptile: anthocyanin coloration, printed p.9. PDF sha256 e6c1e9ef3555a210f6112fca8bc96952f08c4c755a86b6d9de680c7da52699cf.",
+    "source_release": "2017-04-05, revised 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "stages 09-11",
+    "anatomy": "coleoptile"
+  },
+  "details": {
+    "procedure": "At stages 09-11, score coleoptile anthocyanin as absent/very weak (1), weak (3), medium (5), strong (7) or very strong (9).",
+    "sampling_unit": "coleoptiles at stages 09-11 (basis per study)",
+    "assumptions": [
+      "Stage window is guideline-prescribed — declare actual stage per study."
+    ]
+  }
+}

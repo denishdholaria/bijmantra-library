@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000052",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "ear-density-upov-method",
+  "label": "Ear density (wheat, UPOV TG/3/12) — method",
+  "definition": "Score ear density into source notes 1,3,5,7,9 at stages 80-92 (UPOV characteristic 15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/3/12 Rev., characteristic 15 Ear: density, printed p.12. PDF sha256 e6c1e9ef3555a210f6112fca8bc96952f08c4c755a86b6d9de680c7da52699cf.",
+    "source_release": "2017-04-05, revised 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "stages 80-92",
+    "anatomy": "ear"
+  },
+  "details": {
+    "procedure": "At stages 80-92, score ear density as very lax (1), lax (3), medium (5), dense (7) or very dense (9).",
+    "sampling_unit": "ears at stages 80-92 (basis per study)",
+    "assumptions": [
+      "Stage window guideline-prescribed — declare per study."
+    ]
+  }
+}

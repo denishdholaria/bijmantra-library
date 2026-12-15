@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "ear-scur-or-awn-upov-method",
+  "label": "Ear scurs or awns presence (wheat, UPOV TG/3/12) — method",
+  "definition": "Classify scur/awn presence into source notes 1,2,3 (UPOV characteristic 17).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/3/12 Rev., characteristic 17 Ear: scurs or awns, printed p.12. PDF sha256 e6c1e9ef3555a210f6112fca8bc96952f08c4c755a86b6d9de680c7da52699cf.",
+    "source_release": "2017-04-05, revised 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "stages 80-92",
+    "anatomy": "ear (scurs/awns)"
+  },
+  "details": {
+    "procedure": "At stages 80-92, classify as both absent (1), scurs present (2) or awns present (3).",
+    "sampling_unit": "ears at stages 80-92 (basis per study)",
+    "assumptions": [
+      "Scur length is separate characteristic 18 (deferred) — presence only here."
+    ]
+  }
+}

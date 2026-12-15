@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "seasonal-type-upov-scale",
+  "label": "Seasonal type (wheat, UPOV TG/3/12) — scale",
+  "definition": "Seasonal (development) type: winter, alternative or spring type (UPOV characteristic 27, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/3/12 Rev., characteristic 27 Seasonal type, printed p.14. PDF sha256 e6c1e9ef3555a210f6112fca8bc96952f08c4c755a86b6d9de680c7da52699cf.",
+    "source_release": "2017-04-05, revised 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "anatomy": "whole plant (development type)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 winter type; 2 alternative type; 3 spring type (seasonal type).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

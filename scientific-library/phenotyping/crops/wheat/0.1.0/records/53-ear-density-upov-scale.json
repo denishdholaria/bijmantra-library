@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000053",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "ear-density-upov-scale",
+  "label": "Ear density (wheat, UPOV TG/3/12) — scale",
+  "definition": "Ear density from very lax through very dense at stages 80-92 (UPOV characteristic 15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/3/12 Rev., characteristic 15 Ear: density, printed p.12. PDF sha256 e6c1e9ef3555a210f6112fca8bc96952f08c4c755a86b6d9de680c7da52699cf.",
+    "source_release": "2017-04-05, revised 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "stages 80-92",
+    "anatomy": "ear"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very lax; 3 lax; 5 medium; 7 dense; 9 very dense (ear density, stages 80-92).",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

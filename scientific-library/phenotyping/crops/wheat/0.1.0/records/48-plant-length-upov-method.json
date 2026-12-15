@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000048",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "plant-length-upov-method",
+  "label": "Plant length, grouped note states (wheat, UPOV TG/3/12) — method",
+  "definition": "Record plant length and classify into grouped source notes 1,3,5,7,9 (UPOV characteristic 13).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/3/12 Rev., characteristic 13 Plant: length, printed p.11. PDF sha256 e6c1e9ef3555a210f6112fca8bc96952f08c4c755a86b6d9de680c7da52699cf.",
+    "source_release": "2017-04-05, revised 2022-10-25"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "stages 75-92",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Measure plant length (MG per guideline explanations) at stages 75-92 and record grouped note state (very short 1 to very long 9); retain raw measurement alongside.",
+    "sampling_unit": "plants at stages 75-92 (MG measurement basis per study)",
+    "assumptions": [
+      "GROUPED characteristic: UPOV prescribes note classes, not cm thresholds in the table — raw measurements must be retained and never back-converted from notes.",
+      "Distinct from any measured-height basis (none packed); Mission-045 GS-numbering caveat in pack unresolved retained."
+    ]
+  }
+}

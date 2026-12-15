@@ -3,14 +3,18 @@
   "crop": "Wheat",
   "status": "candidate",
   "sources_checked": 8,
-  "records_candidate": 40,
+  "records_candidate": 72,
   "coverage_domains": [
     "phenology",
     "yield",
     "physiology",
     "disease",
     "grain-quality lead",
-    "heat-and-drought lead"
+    "heat-and-drought lead",
+    "seed",
+    "quality",
+    "morphology",
+    "reproductive"
   ],
   "unresolved": [
     "No field or laboratory independent replication",
@@ -35,6 +39,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "GitHub Actions run 48499463177 on 56ee6c3b2a8d86291eabdb250937ec17b6358615: original foundation structural validation and adversarial unit suite both passed. Semantic flag means local reference and invariant checks, NOT correctness of wheat biology, physical reproducibility, source rights or scientific approval."
+    "notes": "GitHub Actions run 48499463177 on 56ee6c3b2a8d86291eabdb250937ec17b6358615: original foundation structural validation and adversarial unit suite both passed. Semantic flag means local reference and invariant checks, NOT correctness of wheat biology, physical reproducibility, source rights or scientific approval. PACK-EXPAND-008 (2026-12-15) added 8 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/."
   }
 }
