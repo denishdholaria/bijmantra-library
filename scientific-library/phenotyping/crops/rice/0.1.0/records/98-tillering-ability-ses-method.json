@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000098",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "tillering-ability-ses-method",
+  "label": "Tillering ability (rice, SES) — method",
+  "definition": "Score tillering ability into source states 1,3,5,7,9 at stage 5 (SES trait 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, trait 2 Tillering Ability (Ti), printed p.12. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stage 5",
+    "anatomy": "tillers"
+  },
+  "details": {
+    "procedure": "At growth stage 5, score tillering as very high (1) to very low (9) per SES tiller-count bands, representing most plants in the plot.",
+    "sampling_unit": "plot plants at growth stage 5 (20x20 cm spacing note as printed)",
+    "assumptions": [
+      "Spacing/nutrient/environment strongly influence the score as printed — declare per study.",
+      "State 3 printed as '20/25 tillers/plant' (ambiguous slash retained verbatim in scale description) — flag for reviewer; do not silently reinterpret."
+    ]
+  }
+}

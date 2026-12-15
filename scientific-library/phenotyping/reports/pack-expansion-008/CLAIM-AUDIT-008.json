@@ -1,0 +1,2539 @@
+{
+  "mission": "PACK-EXPAND-008",
+  "scope": "Claim-level locator/basis audit of pre-existing trait records in the nine Phase B deep packs, run before expansion additions.",
+  "method": "supported_locator_complete = locator names a descriptor/characteristic/page with a number and carries no ambiguity phrase; partially_supported_locator_partial = locator lacks descriptor/characteristic/page numbering; partially_supported_ambiguity_flagged = locator itself flags transcription/abstract/unverified/restricted basis. Pack unresolved items are carried verbatim; no grade claims re-inspection of every original.",
+  "packs": {
+    "rice": {
+      "trait_records": 16,
+      "distinct_trait_slugs": 16,
+      "status_counts": {
+        "supported_locator_complete": 16
+      },
+      "version_duplicate_local_codes": {},
+      "unresolved_from_pack_report": [
+        "Ontology CO_320 pinned release and licence",
+        "Disease scoring boundary and inoculum controls",
+        "Detailed Indian research screening comparison",
+        "Full salinity and drought stress regimes"
+      ]
+    },
+    "sorghum": {
+      "trait_records": 15,
+      "distinct_trait_slugs": 15,
+      "status_counts": {
+        "supported_locator_complete": 8,
+        "partially_supported_locator_partial": 3,
+        "partially_supported_ambiguity_flagged": 4
+      },
+      "version_duplicate_local_codes": {},
+      "unresolved_from_pack_report": [
+        "1996 green-leaf-area-duration fitted equation and complete sampling",
+        "2020 multispectral sensor-specific protocol",
+        "1980/1984 descriptor versions",
+        "mould-scale intermediate states",
+        "current India DUS guideline edition and amendments",
+        "sweet-stalk sugar conversion and forage drying",
+        "cross-cereal method equivalence",
+        "independent reproducibility and source rights"
+      ]
+    },
+    "pearl-millet": {
+      "trait_records": 19,
+      "distinct_trait_slugs": 19,
+      "status_counts": {
+        "supported_locator_complete": 12,
+        "partially_supported_locator_partial": 5,
+        "partially_supported_ambiguity_flagged": 2
+      },
+      "version_duplicate_local_codes": {},
+      "unresolved_from_pack_report": [
+        "1981 edition primary descriptor crosswalk, 2009 key descriptors",
+        "Individual official Crop Ontology CO_327 trait/method/scale IDs and versions",
+        "Restricted 1981 infector-row downy mildew method and denominator",
+        "Original pollen viability and stigma receptivity assays",
+        "Detailed grain iron/zinc calibration and contamination control",
+        "Matched drought trial environment and PNHI harvest moisture context",
+        "Quantitative yield and forage original harvest methods",
+        "Independent experimental and scientific review",
+        "2026 Indian variety guideline amendment applicability"
+      ]
+    },
+    "groundnut": {
+      "trait_records": 8,
+      "distinct_trait_slugs": 8,
+      "status_counts": {
+        "partially_supported_ambiguity_flagged": 4,
+        "supported_locator_complete": 1,
+        "partially_supported_locator_partial": 3
+      },
+      "version_duplicate_local_codes": {},
+      "unresolved_from_pack_report": [
+        "1981/1985 original descriptor editions and 1992 printed descriptor pages not independently inspected",
+        "Source-verified 2013 full original bibliographic title needs final metadata check",
+        "Harvested tags lost/uncounted; source-specific 2022 tagged and 2013 whole-plant percentages not interchangeable",
+        "Exact underground excavation recovery efficiency, plot sampling and pod moisture not established",
+        "Full aflatoxin assay and nitrogen fixation methods not inspected; no candidate variables issued",
+        "Groundnut Crop Ontology versioned release rights and 2026 India DUS applicability outstanding",
+        "No independent field observations, multi-scorer repeatability, instrument calibration or cross-location validation"
+      ]
+    },
+    "pigeonpea": {
+      "trait_records": 9,
+      "distinct_trait_slugs": 9,
+      "status_counts": {
+        "supported_locator_complete": 8,
+        "partially_supported_locator_partial": 1
+      },
+      "version_duplicate_local_codes": {},
+      "unresolved_from_pack_report": [
+        "Full amended 2026 Indian pigeonpea DUS characteristic table not retrieved",
+        "Complete 1981-1993 descriptor crosswalk not yet exhaustive",
+        "1993 ten-pod / three-plant sampling allocation ambiguous",
+        "2007 historic DUS study replication number contradicts across sections",
+        "CO_341 immutable version and item-level reuse license not verified",
+        "Most disease, insect, root and abiotic stress techniques insufficient for D3",
+        "No independent method repeatability or between-environment calibration"
+      ]
+    },
+    "wheat": {
+      "trait_records": 8,
+      "distinct_trait_slugs": 6,
+      "status_counts": {
+        "supported_locator_complete": 7,
+        "partially_supported_locator_partial": 1
+      },
+      "version_duplicate_local_codes": {
+        "heading-gs55-trait": 2,
+        "anthesis-gs61-trait": 2
+      },
+      "unresolved_from_pack_report": [
+        "No field or laboratory independent replication",
+        "Crop Ontology frozen release and source usage rights",
+        "Full rust challenge method",
+        "Plot sampling definitions and canopy sensor calibration",
+        "India wheat field pilot",
+        "Durum/winter wheat laboratory research",
+        "Mission 045: v2 GS55/GS61 plot-event clarifications are candidates; sterile/spikeless eligibility, DAE offset in applications, and UPOV GS60-vs-GS61 numbering need reviewer ruling"
+      ]
+    },
+    "maize": {
+      "trait_records": 14,
+      "distinct_trait_slugs": 11,
+      "status_counts": {
+        "supported_locator_complete": 14
+      },
+      "version_duplicate_local_codes": {
+        "anthesis-50-trait": 2,
+        "silking-50-trait": 2,
+        "asi-50-trait": 2
+      },
+      "unresolved_from_pack_report": [
+        "Independent physical replication of all eleven candidate observations",
+        "Current 2026 Indian amended maize DUS characteristic pages not inspected",
+        "Frozen Crop Ontology CO_322 release metadata and rights not secured",
+        "Additional original pathogen- and insect-specific rubrics",
+        "Kernel fertilization and kernel abortion denominators; pollen viability versus pollen germination",
+        "Independent quantification of heat/drought exposure and genotype-by-environment replicability",
+        "Site-specific plant eligibility, calibration, border, negative event and missingness policies",
+        "Mission 046: v2 anthesis/silking/ASI clarifications are candidates; day-zero convention, barren/missing-ear eligibility and censored-plot handling need reviewer/study ruling"
+      ]
+    },
+    "cotton": {
+      "trait_records": 19,
+      "distinct_trait_slugs": 19,
+      "status_counts": {
+        "supported_locator_complete": 12,
+        "partially_supported_ambiguity_flagged": 2,
+        "partially_supported_locator_partial": 5
+      },
+      "version_duplicate_local_codes": {},
+      "unresolved_from_pack_report": [
+        "Boll-open denominator, loss/abscission, plant and plot selection, repeated measures and local five-day schedule not standardized.",
+        "Indian DUS guideline issue and release not conclusively pinned.",
+        "Stress, insects and disease candidate protocols need original ICAR-CICR and peer-reviewed evidence.",
+        "Cross-crop and cross-instrument transformations not scientifically verified."
+      ]
+    },
+    "finger-millet": {
+      "trait_records": 32,
+      "distinct_trait_slugs": 26,
+      "status_counts": {
+        "supported_locator_complete": 17,
+        "partially_supported_ambiguity_flagged": 6,
+        "partially_supported_locator_partial": 9
+      },
+      "version_duplicate_local_codes": {
+        "neck-blast-lesion-class-2012": 2,
+        "ear-head-length-dus": 2,
+        "grain-iron-concentration": 2,
+        "grain-zinc-concentration": 2,
+        "mineral-bioaccessibility": 2,
+        "finger-blast-percent": 2
+      },
+      "unresolved_from_pack_report": [
+        "Printed 1985 original descriptor figures and page-level comparison",
+        "Current Indian regulatory guideline amendments and exact developmental-stage appendix",
+        "Leaf and finger blast full primary rating/denominator protocol",
+        "Instrument-specific calcium, iron and zinc analytical standard operating procedures and reference materials",
+        "Direct mineral in-vitro bioaccessibility assays vs molar ratio proxies",
+        "Grain/plot yield moisture basis and sampled harvest methods",
+        "Original Crop Ontology CO_328 individual term identifiers and licence",
+        "Independent field/laboratory execution, repeatability, cross-site reproducibility",
+        "Original 2012 ICRISAT institutional abstract reports physiological maturity, whereas Mission 012 assumed dough stage; full 2012 paper Methods remain restricted and must be rechecked.",
+        "2012 finger-blast exact biological numerator and denominator; distinct 2013 visual percent blasted florets method must not be retroactively applied.",
+        "Full 2012 original in-vitro equilibrium-dialysis method, independent assay transfer, observer repeatability, applicable regulatory edition and redistribution rights."
+      ]
+    }
+  },
+  "rows": [
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "plant-height",
+      "label": "Plant height",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 13",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "grain-yield",
+      "label": "Paddy grain yield",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 15",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000011",
+      "version": 1,
+      "local_code": "leaf-blast",
+      "label": "Rice leaf blast injury",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 18",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000020",
+      "version": 1,
+      "local_code": "bacterial-blight",
+      "label": "Bacterial blight leaf damage",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 21",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000029",
+      "version": 1,
+      "local_code": "drought-injury",
+      "label": "Drought injury",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 36",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000034",
+      "version": 1,
+      "local_code": "drought-recovery",
+      "label": "Recovery after drought",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 37",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000039",
+      "version": 1,
+      "local_code": "submergence-survival",
+      "label": "Submergence survival response",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 38",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000048",
+      "version": 1,
+      "local_code": "spikelet-fertility",
+      "label": "Spikelet fertility",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 14",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000053",
+      "version": 1,
+      "local_code": "grain-length",
+      "label": "Intact paddy grain length",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 44",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000058",
+      "version": 1,
+      "local_code": "grain-width",
+      "label": "Intact paddy grain width",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 44",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000063",
+      "version": 1,
+      "local_code": "grain-weight",
+      "label": "One hundred grain mass",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 45",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000068",
+      "version": 1,
+      "local_code": "chalkiness",
+      "label": "Milled rice chalkiness",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 44",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000073",
+      "version": 1,
+      "local_code": "brown-kernel-length",
+      "label": "Brown rice kernel length",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 45",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000078",
+      "version": 1,
+      "local_code": "culm-strength",
+      "label": "Culm mechanical strength",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 13",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000083",
+      "version": 1,
+      "local_code": "leaf-senescence",
+      "label": "Leaf senescence at harvest",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 13",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "rice",
+      "record_id": "33000000-0000-4000-8000-000000000088",
+      "version": 1,
+      "local_code": "heat-injury",
+      "label": "Heat-linked spikelet fertility injury",
+      "source_ids": [
+        "33000000-0000-4000-8000-000000000701"
+      ],
+      "source_titles": [
+        "Standard Evaluation System for Rice, fifth edition"
+      ],
+      "evidence_locator": "IRRI SES fifth edition, printed page 36",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "days-to-fifty-percent-flowering",
+      "label": "Days from emergence to 50% flowering",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000005",
+      "version": 1,
+      "local_code": "main-stalk-height-at-flowering",
+      "label": "Main-stalk height at 50% flowering",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000009",
+      "version": 1,
+      "local_code": "panicle-compactness-and-shape-1993",
+      "label": "Inflorescence compactness and shape",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000013",
+      "version": 1,
+      "local_code": "grain-maturity-senescence-1993",
+      "label": "Leaf and stalk senescence at grain maturity",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000017",
+      "version": 1,
+      "local_code": "hundred-seed-mass-twelve-percent",
+      "label": "100-seed mass at 12% moisture",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "grain-number-per-panicle-five",
+      "label": "Grains per panicle",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000025",
+      "version": 1,
+      "local_code": "inflorescence-length-five-plants",
+      "label": "Inflorescence length (1993)",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for sorghum [Sorghum bicolor (L.) Moench]"
+      ],
+      "evidence_locator": "1993 edition, printed pp. v, 14-19, 25-26; items 4.1.1, 4.2.1-2, 4.3.3-4, 6.1.3, 6.2.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000029",
+      "version": 1,
+      "local_code": "shootfly-deadheart-incidence-28dae",
+      "label": "Shoot fly deadheart incidence at 28 days",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Techniques to Screen Sorghums for Resistance to Insect Pests"
+      ],
+      "evidence_locator": "printed p. 6, PDF p. 12: shoot-fly 28-day deadheart counts and 21/28-day advanced screening; midge pp. 31-32",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000033",
+      "version": 1,
+      "local_code": "grain-yield-per-plant-ten-2021",
+      "label": "Grain mass per plant (2021 study)",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Development of Sorghum Genotypes for Improved Yield and Resistance to Grain Mold Using Population Breeding Approach"
+      ],
+      "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000037",
+      "version": 1,
+      "local_code": "plant-height-physmaturity-2021",
+      "label": "Plant height at physiological maturity (2021)",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Development of Sorghum Genotypes for Improved Yield and Resistance to Grain Mold Using Population Breeding Approach"
+      ],
+      "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000041",
+      "version": 1,
+      "local_code": "postflowering-green-leaf-area-duration",
+      "label": "Post-flowering green leaf area duration",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Diallel Analysis of the Stay-Green Trait and Its Components in Sorghum"
+      ],
+      "evidence_locator": "Publisher repository abstract: weekly percent green leaf area on 36 leaves per plot, fitted logistic function for GLAD",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000042",
+      "version": 1,
+      "local_code": "sweet-stalk-soluble-solids",
+      "label": "Sweet sorghum stalk soluble solids",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000012"
+      ],
+      "source_titles": [
+        "Effect of harvesting stages on juice quality and ethanol yield in sweet sorghum cultivars during rabi"
+      ],
+      "evidence_locator": "Publisher abstract: juice volume, Brix, available sugar, stalk and biomass yields as different outcomes",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000043",
+      "version": 1,
+      "local_code": "striga-emergence-count",
+      "label": "Emerged Striga count",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "Genotypic Variation in Cultivated and Wild Sorghum Genotypes in Response to Striga hermonthica Infestation"
+      ],
+      "evidence_locator": "Original methods and abstract: Striga emergence times and fortnightly counts; field versus pot water regime",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000044",
+      "version": 1,
+      "local_code": "grain-mould-visual-symptoms",
+      "label": "Grain mould visual symptom severity",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Development of Sorghum Genotypes for Improved Yield and Resistance to Grain Mold Using Population Breeding Approach"
+      ],
+      "evidence_locator": "Field Monitoring and Data Collection: flowering, physiological-maturity height, grain yield per plant, hardness, 1-9 grain-mould endpoints",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "sorghum",
+      "record_id": "90090001-0000-4000-8000-000000000045",
+      "version": 1,
+      "local_code": "spectral-canopy-greenness-index",
+      "label": "Spectral canopy greenness proxy",
+      "source_ids": [
+        "90090000-0000-4000-8000-000000000005"
+      ],
+      "source_titles": [
+        "High-Throughput Phenotyping of Dynamic Canopy Traits Associated with Stay-Green in Grain Sorghum"
+      ],
+      "evidence_locator": "Indexed abstract and publisher summary; canopy multispectral sensor claims; no full reproducible parameter extraction",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "female-flowering-fifty-percent",
+      "label": "Days to 50 percent female flowering",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.17, 4.2.4",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000005",
+      "version": 1,
+      "local_code": "plant-height-at-dough",
+      "label": "Plant height to spike tip at dough",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.13, 4.1.1",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000009",
+      "version": 1,
+      "local_code": "seedling-vigour-18-days",
+      "label": "Early seedling vigour at 18 days after emergence",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.13, 4.1.3",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000013",
+      "version": 1,
+      "local_code": "productive-spikes-at-dough",
+      "label": "Productive seed-bearing spike count at dough",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.14, 4.1.6",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000017",
+      "version": 1,
+      "local_code": "maximum-spike-thickness",
+      "label": "Maximum spike thickness excluding bristles",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.18, 4.3.2",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "spike-density-at-maturity",
+      "label": "Visual spike density at maturity",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.19, 4.3.3",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000025",
+      "version": 1,
+      "local_code": "thousand-seed-weight-twelve-percent",
+      "label": "Thousand-seed mass at 12 percent moisture",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.20, 4.4.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000029",
+      "version": 1,
+      "local_code": "a1-male-sterility-restoration",
+      "label": "A1 cytoplasmic male sterility restoration response",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for pearl millet [Pennisetum glaucum (L.) R. Br.]"
+      ],
+      "evidence_locator": "1993 descriptor, printed p.18, 4.2.8",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000033",
+      "version": 1,
+      "local_code": "panicle-harvest-index",
+      "label": "Panicle harvest index under drought",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Phenotyping pearl millet for adaptation to drought"
+      ],
+      "evidence_locator": "Vadez et al. 2012, section drought resistance index and relationship to panicle harvest index",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000037",
+      "version": 1,
+      "local_code": "grain-iron-by-xray-fluorescence",
+      "label": "Grain iron concentration by energy dispersive X-ray fluorescence",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000011"
+      ],
+      "source_titles": [
+        "Generation Mean Analysis Reveals the Predominant Gene Effects for Grain Iron and Zinc Contents in Pearl Millet"
+      ],
+      "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000041",
+      "version": 1,
+      "local_code": "grain-zinc-by-xray-fluorescence",
+      "label": "Grain zinc concentration by energy dispersive X-ray fluorescence",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000011"
+      ],
+      "source_titles": [
+        "Generation Mean Analysis Reveals the Predominant Gene Effects for Grain Iron and Zinc Contents in Pearl Millet"
+      ],
+      "evidence_locator": "2021 Frontiers in Plant Science, original Materials and Methods: grain Fe and Zn",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000045",
+      "version": 1,
+      "local_code": "first-stigma-emergence",
+      "label": "First visible stigma emergence",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Ergot Disease of Pearl Millet, Information Bulletin 24"
+      ],
+      "evidence_locator": "ICRISAT Ergot Disease of Pearl Millet, printed p.14 Fig.10",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000046",
+      "version": 1,
+      "local_code": "onset-of-pollen-shedding",
+      "label": "Pollen shedding onset",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Ergot Disease of Pearl Millet, Information Bulletin 24"
+      ],
+      "evidence_locator": "ICRISAT Ergot Disease of Pearl Millet, printed p.14 Fig.10",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000047",
+      "version": 1,
+      "local_code": "protogyny-interval",
+      "label": "Source-defined protogyny timing interval",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Ergot Disease of Pearl Millet, Information Bulletin 24"
+      ],
+      "evidence_locator": "ICRISAT Ergot Disease of Pearl Millet, printed p.14 Fig.10",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000048",
+      "version": 1,
+      "local_code": "downy-mildew-incidence",
+      "label": "Downy mildew incidence under defined challenge",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000008"
+      ],
+      "source_titles": [
+        "Greenhouse Screening to Combat Downy Mildew in Pearl Millet: An ICRISAT Success Story"
+      ],
+      "evidence_locator": "Thakur 2003 ICRISAT greenhouse screening leaflet p.1",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000049",
+      "version": 1,
+      "local_code": "infector-row-downy-mildew-response",
+      "label": "Infector-row screened downy mildew response",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "An improved field screening technique for downy mildew resistance in pearl millet"
+      ],
+      "evidence_locator": "Williams et al. 1981 original study abstract, ICRISAT",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000050",
+      "version": 1,
+      "local_code": "stigma-receptivity-assay",
+      "label": "Stigma receptivity biological assay",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000016"
+      ],
+      "source_titles": [
+        "Studies on Stigma Receptivity and Pollen Viability in Parental Lines of Phule Aadishakti Hybrid of pearlmillet as Affected by Different Seasons"
+      ],
+      "evidence_locator": "Jadhav et al. 2025 Seed Research official abstract",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000051",
+      "version": 1,
+      "local_code": "grain-yield-per-area",
+      "label": "Harvested grain mass per net unit area",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Phenotyping pearl millet for adaptation to drought"
+      ],
+      "evidence_locator": "Vadez et al. 2012 drought-phenotyping paper",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pearl-millet",
+      "record_id": "90100001-0000-4000-8000-000000000052",
+      "version": 1,
+      "local_code": "root-system-development",
+      "label": "Root system response to soil-water conditions",
+      "source_ids": [
+        "90100000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Phenotyping pearl millet for adaptation to drought"
+      ],
+      "evidence_locator": "Vadez et al. 2012 discussion of adaptation to drought",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "main-stem-height-1992-trait",
+      "label": "Main-stem height at descriptor window (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Groundnut descriptor list, structured transcription of groundnut descriptors"
+      ],
+      "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "not independently verified"
+      ]
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000005",
+      "version": 1,
+      "local_code": "plant-spread-1992-trait",
+      "label": "Groundnut lateral plant spread (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Groundnut descriptor list, structured transcription of groundnut descriptors"
+      ],
+      "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "not independently verified"
+      ]
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000009",
+      "version": 1,
+      "local_code": "mature-pod-length-1992-trait",
+      "label": "Mature in-shell pod length (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Groundnut descriptor list, structured transcription of groundnut descriptors"
+      ],
+      "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "not independently verified"
+      ]
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000013",
+      "version": 1,
+      "local_code": "hundred-seed-mass-1992-trait",
+      "label": "Mass of 100 mature groundnut seeds (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Groundnut descriptor list, structured transcription of groundnut descriptors"
+      ],
+      "evidence_locator": "descriptor headings, instructions and scales transcribed from historical publication, original printed-page locators not independently verified",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "not independently verified"
+      ]
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000017",
+      "version": 1,
+      "local_code": "late-leaf-spot-modified-1995-trait",
+      "label": "Late leaf spot modified ordinal disease severity (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Screening Methods and Sources of Resistance to Rust and Late Leaf Spot of Groundnut (1995)"
+      ],
+      "evidence_locator": "original bulletin printed pages 7-9, reproductive staging Table 1 and disease scale Tables 2-4",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "tagged-flower-to-peg-2022-trait",
+      "label": "Tagged flower to resultant peg conversion (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000005"
+      ],
+      "source_titles": [
+        "Phenotypic Variation of Component Traits Affecting Maturity in Cultivated Peanut (2022)"
+      ],
+      "evidence_locator": "original article materials and methods: tagging at 22-57 days after transplant, ten-day peg follow-up and tagged harvest categories",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000025",
+      "version": 1,
+      "local_code": "whole-structure-peg-to-pod-2013-trait",
+      "label": "At-harvest whole-structure peg to pod fraction (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Original 2013 groundnut flowering, drought and reproductive accounting study"
+      ],
+      "evidence_locator": "original PDF methods: morning flower counts and source-specific flower-to-peg, peg-to-pod and maturity formulas; final bibliographic title requires verification",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "groundnut",
+      "record_id": "83000000-0000-4000-8000-000000000029",
+      "version": 1,
+      "local_code": "mature-pod-share-2013-trait",
+      "label": "Mature pods among harvested pods (trait)",
+      "source_ids": [
+        "82000000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Original 2013 groundnut flowering, drought and reproductive accounting study"
+      ],
+      "evidence_locator": "original PDF methods: morning flower counts and source-specific flower-to-peg, peg-to-pod and maturity formulas; final bibliographic title requires verification",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "growth-habit-1993-trait",
+      "label": "Growth habit (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 13, descriptor 4.1.1 (1981 descriptor 4.1)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000005",
+      "version": 1,
+      "local_code": "flowering-pattern-1993-trait",
+      "label": "Flowering pattern (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 17, descriptor 4.2.8 (1981 descriptor 4.3.4)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000009",
+      "version": 1,
+      "local_code": "half-flowering-days-1993-trait",
+      "label": "Days to 50 percent flowering (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 15, descriptor 4.2.1 (1981 descriptor 5.1)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000013",
+      "version": 1,
+      "local_code": "maturity-75-days-1993-trait",
+      "label": "Days to 75 percent maturity (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 15, descriptor 4.2.4 (1981 descriptor 5.2)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000017",
+      "version": 1,
+      "local_code": "racemes-1993-trait",
+      "label": "Mean racemes per plant (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 17, descriptor 4.2.9 (1981 descriptor 4.3.5)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "seeds-per-pod-1993-trait",
+      "label": "Mean seeds per pod (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 17, descriptor 4.2.10 (1981 descriptor 5.4)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000025",
+      "version": 1,
+      "local_code": "hundred-seed-mass-1993-trait",
+      "label": "Hundred-seed mass (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000902"
+      ],
+      "source_titles": [
+        "IBPGR and ICRISAT (1993). Descriptors for pigeonpea [Cajanus cajan (L.) Millsp.]."
+      ],
+      "evidence_locator": "1993 original printed p. 19, descriptor 4.3.8 (1981 descriptor 5.5)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000029",
+      "version": 1,
+      "local_code": "dus07-half-flowering-trait",
+      "label": "Historical Indian 2007 DUS 50 percent flowering class (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000903"
+      ],
+      "source_titles": [
+        "PPV&FR Authority (2007). Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability on Pigeonpea; SG/07/2007."
+      ],
+      "evidence_locator": "2007 guideline printed p. 4, characteristic 3; historical as amended 2026",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "pigeonpea",
+      "record_id": "67070000-0000-4000-8000-000000000033",
+      "version": 1,
+      "local_code": "co-plant-vigour-trait",
+      "label": "Crop Ontology CO_341 plant vigour (trait)",
+      "source_ids": [
+        "67070000-0000-4000-8000-000000000905"
+      ],
+      "source_titles": [
+        "Crop Ontology Pigeonpea CO_341; original publisher term pages, live catalogue."
+      ],
+      "evidence_locator": "Original live Crop Ontology pages CO_341:0000132, :0000133, :0000047, :0000241 accessed 2026-12-10",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "heading-gs55-trait",
+      "label": "Wheat 50% half-spike heading date / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping"
+      ],
+      "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "anthesis-gs61-trait",
+      "label": "Wheat onset of anthesis date (GS61) / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping"
+      ],
+      "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000011",
+      "version": 1,
+      "local_code": "maturity-gs87-trait",
+      "label": "Yellow-peduncle wheat physiological maturity field-proxy date / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping"
+      ],
+      "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000016",
+      "version": 1,
+      "local_code": "grain-yield-dry-trait",
+      "label": "Wheat cleaned net-plot dry grain yield / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping"
+      ],
+      "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "canopy-temperature-trait",
+      "label": "Radiometric temperature of sunlit wheat canopy / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping"
+      ],
+      "evidence_locator": "Chapter 1 printed pages 10–12; chapter 14 pages 73–75; chapter 18 pages 95–101.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000026",
+      "version": 1,
+      "local_code": "rust-severity-cobb-trait",
+      "label": "Adult wheat rust severity, modified Cobb visual scale / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000004"
+      ],
+      "source_titles": [
+        "Wheat Crop Ontology method: Modified cobb scale for severity CO_321:0000324"
+      ],
+      "evidence_locator": "Original publisher method identifier CO_321:0000324 and common severity anchors 0,5,10,20,40,60,100.",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000001",
+      "version": 2,
+      "local_code": "heading-gs55-trait",
+      "label": "Wheat 50% half-spike heading date / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001",
+        "6e500000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping",
+        "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Wheat TG/3/12 Rev."
+      ],
+      "evidence_locator": "CIMMYT 'Physiological Breeding II' (2012 original; repository dataset v2.1, 2017) Ch.14 printed pp.72-74,76: p.72 assess every 2-3 days leading to the stage and 10 plants or 50/100 culms per plot, or one whole-plot observation; p.73 stage assigned at 50% of all culms after GS31, DAE presentation (1 DAE = emergence day); p.74 GS55 = half spike emerged on 50% of stems, GS59 = base emerged on 50% of spikes (full heading), whole-plot/same-observer or 50/100 culms; Table 14.1 p.76 GS55/GS59. UPOV TG/3/12 Rev. (2017-04-05 + 2022-10-25) s.8.3 printed p.22: GS55 1/2 inflorescence emerged, GS59 emergence completed (individual-stage descriptors; no population rule there).",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "wheat",
+      "record_id": "6e400000-0000-4000-8000-000000000006",
+      "version": 2,
+      "local_code": "anthesis-gs61-trait",
+      "label": "Wheat onset of anthesis date (GS61) / trait",
+      "source_ids": [
+        "6e500000-0000-4000-8000-000000000001",
+        "6e500000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Physiological Breeding II: A Field Guide to Wheat Phenotyping",
+        "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Wheat TG/3/12 Rev."
+      ],
+      "evidence_locator": "CIMMYT 'Physiological Breeding II' (2012 original; repository dataset v2.1, 2017) Ch.14 printed pp.72-74,76-77: p.72 assess every 2-3 days leading to the stage; p.73 50% plot-assignment rule and DAE presentation; p.74 GS61 = date 50% of spikes extruded >=1 anther (first from mid-spike florets), GS65 = 50% of spikes extruded 50% of anthers, anthesis ~3-5 days per spike; Table 14.1 p.76 GS61 start of flowering, GS65 half complete; p.77 drought/heat troubleshooting. UPOV TG/3/12 Rev. (2017-04-05 + 2022-10-25) s.8.3 printed p.22: GS60 beginning of anthesis [sic], GS65 anthesis half-way (individual-stage descriptors; numbering differs from CIMMYT GS61).",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "anthesis-50-trait",
+      "label": "Days to 50 percent anthesis / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Phenotyping maize for adaptation to drought"
+      ],
+      "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "silking-50-trait",
+      "label": "Days to 50 percent silking / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Phenotyping maize for adaptation to drought"
+      ],
+      "evidence_locator": "Drought manual p.18; heat manual p.13; Frontiers 2012 flowering parameters",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000011",
+      "version": 1,
+      "local_code": "asi-50-trait",
+      "label": "Anthesis-silking interval at 50 percent plot thresholds / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Phenotyping maize for adaptation to drought"
+      ],
+      "evidence_locator": "Drought manual pp.18-19; heat manual pp.13-14; Frontiers 2012 ASI limitations",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000016",
+      "version": 1,
+      "local_code": "plant-height-trait",
+      "label": "Plant height to tassel base / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Genetic and Phenotypic Evaluation of European Maize Landraces as a Tool for Conservation and Valorization of Agrobiodiversity"
+      ],
+      "evidence_locator": "Drought manual p.20; heat manual p.19; Biology 2024 Table 3 alternative 10-plant protocol",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "ear-height-trait",
+      "label": "Height of uppermost ear-bearing node / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Genetic and Phenotypic Evaluation of European Maize Landraces as a Tool for Conservation and Valorization of Agrobiodiversity"
+      ],
+      "evidence_locator": "Drought manual p.20; heat manual p.19; Maize Ontology CO_322:0000017",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000026",
+      "version": 1,
+      "local_code": "grain-mass-plot-trait",
+      "label": "Shelled maize grain mass per harvested plot / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual"
+      ],
+      "evidence_locator": "Drought manual pp.26-28; heat manual pp.23-25",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000031",
+      "version": 1,
+      "local_code": "grain-moisture-trait",
+      "label": "Grain moisture on meter wet-mass basis / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual"
+      ],
+      "evidence_locator": "Drought manual pp.27-29; heat manual pp.24-25",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000036",
+      "version": 1,
+      "local_code": "kernels-per-ear-trait",
+      "label": "Mean counted kernels per sampled ear / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual"
+      ],
+      "evidence_locator": "Drought manual printed p.30, number of kernels per ear",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000041",
+      "version": 1,
+      "local_code": "leaf-senescence-trait",
+      "label": "Plot leaf senescence score 0 to 10 / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual"
+      ],
+      "evidence_locator": "Drought manual printed p.23, leaf senescence scoring",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000046",
+      "version": 1,
+      "local_code": "leaf-firing-trait",
+      "label": "Incidence of heat-induced leaf firing / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual"
+      ],
+      "evidence_locator": "Heat manual printed p.15 (leaf firing)",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000051",
+      "version": 1,
+      "local_code": "tassel-blast-trait",
+      "label": "Incidence of heat-associated tassel blast / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual"
+      ],
+      "evidence_locator": "Heat manual printed pp.16-17, tassel blast",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000001",
+      "version": 2,
+      "local_code": "anthesis-50-trait",
+      "label": "Days to 50 percent anthesis / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Phenotyping maize for adaptation to drought"
+      ],
+      "evidence_locator": "CIMMYT drought manual (Zaman-Allah et al. 2016) printed p.18 trait 1 (PDF p.24) and heat manual (Zaidi et al. 2016) printed p.13 trait 1 (PDF p.19), inspected 2026-12-11: monitored/observed daily from first tassel emergence until all entries complete anthesis+silking; plot basis not a few plants; date at least half of plants extruded first anther (pollen shedding begins) = 50% anthesis; converted to days after planting; GDD alternative if daily Tmax/Tmin from planting day; leaf-whorl opening exception if shedding starts inside whorl. Frontiers 2012: interpretation only.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000006",
+      "version": 2,
+      "local_code": "silking-50-trait",
+      "label": "Days to 50 percent silking / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Phenotyping maize for adaptation to drought"
+      ],
+      "evidence_locator": "CIMMYT drought manual printed p.18 trait 1 (PDF p.24) and heat manual printed p.13 trait 1 (PDF p.19), inspected 2026-12-11: same daily plot-basis monitoring; date first silk visible on at least half the plants = 50% silking; converted to days after planting. Neither manual specifies which ear, barren or missing-ear eligibility. Frontiers 2012: interpretation only.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "maize",
+      "record_id": "7a400000-0000-4000-8000-000000000011",
+      "version": 2,
+      "local_code": "asi-50-trait",
+      "label": "Anthesis-silking interval at 50 percent plot thresholds / trait",
+      "source_ids": [
+        "7a500000-0000-4000-8000-000000000001",
+        "7a500000-0000-4000-8000-000000000002",
+        "7a500000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Phenotyping for abiotic stress tolerance in maize - Drought stress: A field manual",
+        "Phenotyping for abiotic stress tolerance in maize - Heat stress: A field manual",
+        "Phenotyping maize for adaptation to drought"
+      ],
+      "evidence_locator": "CIMMYT drought manual printed pp.18-19 trait 2 (PDF pp.24-25) and heat manual printed pp.13-14 trait 2 (PDF pp.19-20), inspected 2026-12-11: ASI = SD - AD; mostly positive (protandrous), may be negative (protogyny); synchrony indicator, select <5 days in manual context. Frontiers 2012 ASI sections: interpretation (kernel-set/yield associations in literature), not field procedure.",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "half-plants-first-open-boll",
+      "label": "50 percent of plants with an open boll",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "TG/88/7 Cotton Test Guidelines"
+      ],
+      "evidence_locator": "UPOV TG/88/7 characteristic 24, chapter 8.2 Ad.24",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000002",
+      "version": 1,
+      "local_code": "boll-opening-habit-india",
+      "label": "Boll opening habit at first picking",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "Indian cotton DUS characteristic 26, stage 75",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000003",
+      "version": 1,
+      "local_code": "open-bolls-sampled-section",
+      "label": "Proportion of opened bolls in sampled plot section",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "Measuring Maturity in Cotton Cultivar Trials (Bowman, Bourland, Kuraparthy)"
+      ],
+      "evidence_locator": "Journal of Cotton Science 20(1):40-45 abstract; North Carolina practice",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000004",
+      "version": 1,
+      "local_code": "fibre-uhml",
+      "label": "Upper-half-mean fibre length",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Cotton Classing Services"
+      ],
+      "evidence_locator": "USDA cotton classing: fibre length",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000005",
+      "version": 1,
+      "local_code": "fibre-2p5-span-length",
+      "label": "Fibre 2.5-percent span length",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "Indian DUS characteristic 33 and instrument procedure, printed p. 28",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000006",
+      "version": 1,
+      "local_code": "fibre-bundle-strength",
+      "label": "Fibre bundle strength",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000003",
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Cotton Classing Services",
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "USDA classing: fibre strength; Indian DUS characteristic 34",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000007",
+      "version": 1,
+      "local_code": "fibre-micronaire",
+      "label": "Cotton fibre micronaire",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000003",
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Cotton Classing Services",
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "USDA classing: micronaire; Indian DUS characteristic 35",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000008",
+      "version": 1,
+      "local_code": "ginning-lint-content",
+      "label": "Lint proportion of unginned seed cotton",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000001",
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "TG/88/7 Cotton Test Guidelines",
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "UPOV TG/88/7 Ad.29; Indian DUS characteristic 31",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000009",
+      "version": 1,
+      "local_code": "hundred-delinted-seed-mass",
+      "label": "Mass of 100 delinted seeds",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000001",
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "TG/88/7 Cotton Test Guidelines",
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "UPOV Ad.28: delinted seed; Indian DUS characteristic 30",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000010",
+      "version": 1,
+      "local_code": "lint-yield",
+      "label": "Lint yield",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Cotton Ontology CO_358 - selected term pages"
+      ],
+      "evidence_locator": "Cotton Ontology trait CO_358:0000025",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000011",
+      "version": 1,
+      "local_code": "seed-yield",
+      "label": "Cottonseed yield",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Cotton Ontology CO_358 - selected term pages"
+      ],
+      "evidence_locator": "Cotton Ontology trait CO_358:0000541",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000012",
+      "version": 1,
+      "local_code": "seed-cotton-boll-weight",
+      "label": "Seed cotton mass per boll",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000002",
+        "e2000000-0000-4000-8000-000000000006"
+      ],
+      "source_titles": [
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability",
+        "Cotton Ontology CO_358 - selected term pages"
+      ],
+      "evidence_locator": "Indian DUS characteristic 27 and Cotton Ontology variable CO_358:0001144",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000013",
+      "version": 1,
+      "local_code": "fibre-uniformity",
+      "label": "Fibre length uniformity index",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000003",
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Cotton Classing Services",
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "USDA classing fibre length uniformity; Indian DUS characteristic 36",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000014",
+      "version": 1,
+      "local_code": "fibre-maturity",
+      "label": "Fibre maturity measurement",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000002",
+        "e2000000-0000-4000-8000-000000000005"
+      ],
+      "source_titles": [
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability",
+        "Testing Services - Tests on Fibre"
+      ],
+      "evidence_locator": "Indian DUS characteristic 37; CIRCOT maturity testing methods",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000015",
+      "version": 1,
+      "local_code": "half-plants-flowering",
+      "label": "50 percent flowering stage",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Cotton: Guidelines for the Conduct of Test for Distinctiveness, Uniformity and Stability"
+      ],
+      "evidence_locator": "Indian DUS growth-stage code 40",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000016",
+      "version": 1,
+      "local_code": "cotton-trash-fraction",
+      "label": "Non-lint trash area fraction",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Cotton Classing Services"
+      ],
+      "evidence_locator": "USDA classing trash percent area",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000017",
+      "version": 1,
+      "local_code": "first-harvest-earliness",
+      "label": "First-harvest yield fraction",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "Measuring Maturity in Cotton Cultivar Trials (Bowman, Bourland, Kuraparthy)"
+      ],
+      "evidence_locator": "2016 Journal of Cotton Science abstract",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000018",
+      "version": 1,
+      "local_code": "leaf-shape",
+      "label": "Cotton leaf shape",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "TG/88/7 Cotton Test Guidelines"
+      ],
+      "evidence_locator": "UPOV TG/88/7 characteristic 9",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "cotton",
+      "record_id": "c2000000-0000-4000-8000-000000000019",
+      "version": 1,
+      "local_code": "plant-height",
+      "label": "Cotton plant height",
+      "source_ids": [
+        "e2000000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "TG/88/7 Cotton Test Guidelines"
+      ],
+      "evidence_locator": "UPOV TG/88/7 characteristic 23",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000001",
+      "version": 1,
+      "local_code": "fifty-percent-main-ear-emergence",
+      "label": "Days to 50 percent main ear emergence",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.2, parent 4.2.2",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000005",
+      "version": 1,
+      "local_code": "productive-basal-tiller-count",
+      "label": "Productive basal tiller number",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.2, parent 4.2.1",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000009",
+      "version": 1,
+      "local_code": "plant-height-dough-ear-tip",
+      "label": "Plant height to ear tip at dough stage",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000001",
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Descriptors for finger millet (Eleusine coracana (L.) Gaertn.), 1985: publisher-structured transcription",
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "1985 Genesys structured descriptor 4.1.2 and 2010 p.2",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000013",
+      "version": 1,
+      "local_code": "ear-shape-2010",
+      "label": "Ear shape in 2010 prioritized descriptor",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.2, parent 4.2.4",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000017",
+      "version": 1,
+      "local_code": "finger-branching-2010",
+      "label": "Presence of finger branching",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.2, parent 4.2.6",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000021",
+      "version": 1,
+      "local_code": "longest-finger-length",
+      "label": "Length of longest finger on main ear",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000001",
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Descriptors for finger millet (Eleusine coracana (L.) Gaertn.), 1985: publisher-structured transcription",
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.2 parent 4.2.8; 1985 publisher transcription Finger length",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "transcription"
+      ]
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000025",
+      "version": 1,
+      "local_code": "finger-number-main-ear",
+      "label": "Number of fingers on main ear",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000001",
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Descriptors for finger millet (Eleusine coracana (L.) Gaertn.), 1985: publisher-structured transcription",
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.3 parent 6.2.2; 1985 Genesys Finger number",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000029",
+      "version": 1,
+      "local_code": "neck-blast-lesion-class-2012",
+      "label": "Neck blast lesion extent class in 2012 field screening",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000004"
+      ],
+      "source_titles": [
+        "Development of a Field Screening Technique and Identification of Blast Resistance in Finger Millet Core Collection"
+      ],
+      "evidence_locator": "Kiran Babu et al. 2012 Indian J Plant Protection 40(1):45-51, Materials and Methods pp.45-46",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000033",
+      "version": 1,
+      "local_code": "relative-leaf-water-content-2018",
+      "label": "Leaf relative water content in finger millet drought study",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000010"
+      ],
+      "source_titles": [
+        "Evaluation of finger millet genotypes for drought tolerance under moisture stress conditions"
+      ],
+      "evidence_locator": "Pranusha et al. original journal page Materials and Methods, RWC formula",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000037",
+      "version": 1,
+      "local_code": "ear-shape-indian-dus",
+      "label": "Indian DUS regulatory ear shape code",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Guidelines for the Conduct of Test for Distinctness, Uniformity and Stability on Finger Millet"
+      ],
+      "evidence_locator": "Indian finger millet DUS official PDF Section VII, characteristic 10 table on PDF page 6",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000041",
+      "version": 1,
+      "local_code": "finger-width-longest",
+      "label": "Width across centre of longest finger",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for finger millet (Eleusine coracana (L.) Gaertn.), 1985: publisher-structured transcription"
+      ],
+      "evidence_locator": "1985 Genesys Finger width descriptor, parent 4.2.9",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000042",
+      "version": 1,
+      "local_code": "ear-head-length-dus",
+      "label": "Ear-head length in Indian DUS test",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Guidelines for the Conduct of Test for Distinctness, Uniformity and Stability on Finger Millet"
+      ],
+      "evidence_locator": "DUS characteristic 14, Section VII",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000043",
+      "version": 1,
+      "local_code": "thousand-grain-mass",
+      "label": "Thousand-grain mass",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptor p.3, parent 6.3.5",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000044",
+      "version": 1,
+      "local_code": "grain-yield-five-plant-mean",
+      "label": "Mean grain yield per plant in five sampled plants",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.3, parent 6.3.6",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000045",
+      "version": 1,
+      "local_code": "grain-calcium-dry-weight",
+      "label": "Total grain calcium concentration on dry-mass basis",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.3, parent 6.3.13",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000046",
+      "version": 1,
+      "local_code": "grain-iron-concentration",
+      "label": "Total iron concentration in grain",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000007",
+        "91100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Differences in the nutritional quality of improved finger millet genotypes in Ethiopia",
+        "Characterization of finger millet global germplasm diversity panel for grain nutrients content for utilization in biofortification breeding"
+      ],
+      "evidence_locator": "Scientific Reports 2023 and Crop Science 2023 indexed methods",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000047",
+      "version": 1,
+      "local_code": "grain-zinc-concentration",
+      "label": "Total zinc concentration in grain",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000007",
+        "91100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Differences in the nutritional quality of improved finger millet genotypes in Ethiopia",
+        "Characterization of finger millet global germplasm diversity panel for grain nutrients content for utilization in biofortification breeding"
+      ],
+      "evidence_locator": "Scientific Reports 2023 and Crop Science 2023 indexed methods",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000048",
+      "version": 1,
+      "local_code": "grain-phytic-acid",
+      "label": "Grain phytic acid concentration",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000008"
+      ],
+      "source_titles": [
+        "Effect of malting period on physicochemical properties, minerals, and phytic acid of finger millet flour varieties"
+      ],
+      "evidence_locator": "2018 malting study indexed analytical methods",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000049",
+      "version": 1,
+      "local_code": "mineral-bioaccessibility",
+      "label": "Mineral bioaccessibility after simulated digestion",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000007"
+      ],
+      "source_titles": [
+        "Differences in the nutritional quality of improved finger millet genotypes in Ethiopia"
+      ],
+      "evidence_locator": "2023 Ethiopian nutritional paper abstract (molar ratios only; direct assay not verified)",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000050",
+      "version": 1,
+      "local_code": "leaf-blast-response",
+      "label": "Leaf blast disease response",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000004",
+        "91100000-0000-4000-8000-000000000012"
+      ],
+      "source_titles": [
+        "Development of a Field Screening Technique and Identification of Blast Resistance in Finger Millet Core Collection",
+        "Identification of blast resistant finger millet genotype through phenotypic screening and molecular profiling"
+      ],
+      "evidence_locator": "2012 field paper and 2024 natural exposure study indexed records",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000051",
+      "version": 1,
+      "local_code": "finger-blast-percent",
+      "label": "Finger blast percent severity",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000004"
+      ],
+      "source_titles": [
+        "Development of a Field Screening Technique and Identification of Blast Resistance in Finger Millet Core Collection"
+      ],
+      "evidence_locator": "Kiran Babu 2012 ICRISAT field study, Materials and Methods",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000052",
+      "version": 1,
+      "local_code": "grain-protein-dry-weight",
+      "label": "Grain protein content on dry-weight basis",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.3, parent 6.3.9",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000053",
+      "version": 1,
+      "local_code": "days-to-main-ear-maturity",
+      "label": "Days from sowing to majority main-ear maturity",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000002"
+      ],
+      "source_titles": [
+        "Key access and utilization descriptors for finger millet genetic resources"
+      ],
+      "evidence_locator": "2010 key descriptors p.3, parent 6.2.4",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000054",
+      "version": 1,
+      "local_code": "spikelet-density-middle-rachis",
+      "label": "Spikelets per unit length of middle finger rachis",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000001"
+      ],
+      "source_titles": [
+        "Descriptors for finger millet (Eleusine coracana (L.) Gaertn.), 1985: publisher-structured transcription"
+      ],
+      "evidence_locator": "1985 Genesys Spikelet density descriptor, parent 6.2.3",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000055",
+      "version": 1,
+      "local_code": "field-drought-exposure",
+      "label": "Water-deficit exposure during reproductive development",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000010"
+      ],
+      "source_titles": [
+        "Evaluation of finger millet genotypes for drought tolerance under moisture stress conditions"
+      ],
+      "evidence_locator": "Pranusha et al. Materials and Methods, original journal page",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000029",
+      "version": 2,
+      "local_code": "neck-blast-lesion-class-2012",
+      "label": "Neck blast lesion extent class in 2012 field screening",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000004",
+        "91100000-0000-4000-8000-000000000014"
+      ],
+      "source_titles": [
+        "Development of a Field Screening Technique and Identification of Blast Resistance in Finger Millet Core Collection",
+        "Resistance to blast (Magnaporthe grisea) in a mini-core collection of finger millet germplasm"
+      ],
+      "evidence_locator": "2012 original ICRISAT institutional abstract https://oar.icrisat.org/6092/ (physiological maturity); 2013 original author manuscript https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf Methods p.8 and Discussion p.14 (visual ordinal clarification, source-specific)",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000042",
+      "version": 2,
+      "local_code": "ear-head-length-dus",
+      "label": "Ear-head length in Indian DUS test",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000003"
+      ],
+      "source_titles": [
+        "Guidelines for the Conduct of Test for Distinctness, Uniformity and Stability on Finger Millet"
+      ],
+      "evidence_locator": "Original Indian official finger millet DUS guideline Section VIII illustration characteristic 14, Section VII characteristic 14 stage 67; current regulatory edition unverified",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "unverified"
+      ]
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000046",
+      "version": 2,
+      "local_code": "grain-iron-concentration",
+      "label": "Total iron concentration in grain",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000007",
+        "91100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Differences in the nutritional quality of improved finger millet genotypes in Ethiopia",
+        "Characterization of finger millet global germplasm diversity panel for grain nutrients content for utilization in biofortification breeding"
+      ],
+      "evidence_locator": "Scientific Reports volume 14 article 460, published 3 January 2024, original Methods nitric-acid grain digest, inductively coupled plasma–mass spectrometry, reference and blanks; distinct 2023 Crop Science study",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000047",
+      "version": 2,
+      "local_code": "grain-zinc-concentration",
+      "label": "Total zinc concentration in grain",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000007",
+        "91100000-0000-4000-8000-000000000009"
+      ],
+      "source_titles": [
+        "Differences in the nutritional quality of improved finger millet genotypes in Ethiopia",
+        "Characterization of finger millet global germplasm diversity panel for grain nutrients content for utilization in biofortification breeding"
+      ],
+      "evidence_locator": "Scientific Reports volume 14 article 460, published 3 January 2024, original Methods grain acid digestion, inductively coupled plasma–mass spectrometry, certified reference and analytical blanks; distinct 2023 Crop Science study",
+      "audit_status": "partially_supported_locator_partial",
+      "ambiguity_flags_in_locator": []
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000049",
+      "version": 2,
+      "local_code": "mineral-bioaccessibility",
+      "label": "Mineral bioaccessibility after simulated digestion",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000015"
+      ],
+      "source_titles": [
+        "Influence of decortication, popping and malting on bioaccessibility of calcium, iron and zinc in finger millet"
+      ],
+      "evidence_locator": "2012 original CSIR-CFTRI institutional research abstract https://ir.cftri.res.in/10780/; equilibrium dialysis named but full Methods not retrieved",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract"
+      ]
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000051",
+      "version": 2,
+      "local_code": "finger-blast-percent",
+      "label": "Finger blast percent severity",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000004"
+      ],
+      "source_titles": [
+        "Development of a Field Screening Technique and Identification of Blast Resistance in Finger Millet Core Collection"
+      ],
+      "evidence_locator": "Kiran Babu et al. 2012 original institutional abstract https://oar.icrisat.org/6092/; restricted full Methods",
+      "audit_status": "partially_supported_ambiguity_flagged",
+      "ambiguity_flags_in_locator": [
+        "abstract",
+        "restricted"
+      ]
+    },
+    {
+      "pack": "finger-millet",
+      "record_id": "91100001-0000-4000-8000-000000000058",
+      "version": 1,
+      "local_code": "finger-blast-floret-severity-2013",
+      "label": "Visual percent blasted florets (2013 field study)",
+      "source_ids": [
+        "91100000-0000-4000-8000-000000000014"
+      ],
+      "source_titles": [
+        "Resistance to blast (Magnaporthe grisea) in a mini-core collection of finger millet germplasm"
+      ],
+      "evidence_locator": "2013 Kiran Babu et al., European Journal of Plant Pathology 135:299-311, ICRISAT original author postprint Methods manuscript p.8 https://oar.icrisat.org/6144/2/Kiranbabu_etal_2012.pdf",
+      "audit_status": "supported_locator_complete",
+      "ambiguity_flags_in_locator": []
+    }
+  ]
+}

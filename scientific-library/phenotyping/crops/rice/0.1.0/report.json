@@ -3,7 +3,7 @@
   "crop": "Rice",
   "status": "candidate",
   "sources_checked": 5,
-  "records_candidate": 92,
+  "records_candidate": 116,
   "coverage_domains": [
     "Agronomic / reproductive",
     "Diseases",
@@ -11,7 +11,13 @@
     "Abiotic stress / nutrients",
     "Morphology",
     "Grain / postharvest",
-    "Future specialist verification"
+    "Future specialist verification",
+    "physiology",
+    "morphology",
+    "harvestability",
+    "phenology",
+    "reproductive",
+    "abiotic-stress"
   ],
   "unresolved": [
     "Ontology CO_320 pinned release and licence",
@@ -33,6 +39,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "GitHub Actions scientific-library validation workflow run 48492831483 (2026-12-10) succeeded: JSON Schema, local semantic/reference invariants, source attribution, record-lock checks, synthetic fixtures and regression tests. These are engineering checks only; they do not establish biological/scientific correctness, source redistribution rights or permission to publish."
+    "notes": "GitHub Actions scientific-library validation workflow run 48492831483 (2026-12-10) succeeded: JSON Schema, local semantic/reference invariants, source attribution, record-lock checks, synthetic fixtures and regression tests. These are engineering checks only; they do not establish biological/scientific correctness, source redistribution rights or permission to publish. PACK-EXPAND-008 (2026-12-15) added 6 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/."
   }
 }

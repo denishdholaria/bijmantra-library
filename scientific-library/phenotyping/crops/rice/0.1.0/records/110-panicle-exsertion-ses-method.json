@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000110",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "panicle-exsertion-ses-method",
+  "label": "Panicle exsertion (rice, SES) — method",
+  "definition": "Score panicle exsertion into source states 1,3,5,7,9 at stages 7-9 (SES trait 7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, trait 7 Panicle Exsertion (Exs), printed p.14. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stages 7-9 (near maturity)",
+    "anatomy": "panicle"
+  },
+  "details": {
+    "procedure": "Near maturity (stages 7-9), score exsertion from enclosed (1) to well exserted (9) per panicle-base vs flag-leaf-collar definitions as printed.",
+    "sampling_unit": "panicles at growth stages 7-9 (basis per study)",
+    "assumptions": [
+      "Panicle-base position definitions as printed — record basis per study."
+    ]
+  }
+}

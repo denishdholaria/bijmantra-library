@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000106",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "maturity-days-ses-method",
+  "label": "Days to maturity (rice, SES) — method",
+  "definition": "Count days from seeding to 85% mature grains on panicle (SES trait 11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, trait 11 Maturity (Mat), printed p.14. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "grain ripening (85% mature)",
+    "anatomy": "panicle/grain"
+  },
+  "details": {
+    "procedure": "Count days from seeding until 85% of grains on panicle are mature.",
+    "sampling_unit": "plot/panicles (85% criterion), single seeding",
+    "assumptions": [
+      "Origin is seeding as printed (not transplanting/emergence) — declare per study; distinct phenology origin from any other basis.",
+      "Completes phenology arc (no days-to-flowering/maturity trait was packed; SES agronomic list prescribes no flowering-days trait)."
+    ]
+  }
+}

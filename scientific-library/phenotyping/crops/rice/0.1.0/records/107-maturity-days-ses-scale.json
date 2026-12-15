@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000107",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "maturity-days-ses-scale",
+  "label": "Days to maturity (rice, SES) — scale",
+  "definition": "Number of days from seeding to grain ripening when 85% of grains on the panicle are mature (SES trait 11 Mat).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, trait 11 Maturity (Mat), printed p.14. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "grain ripening (85% mature)",
+    "anatomy": "panicle/grain"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Days from seeding to 85% grains mature (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}

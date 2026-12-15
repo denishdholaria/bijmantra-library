@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000095",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "seedling-vigour-ses-scale",
+  "label": "Seedling/vegetative vigour (rice, SES) — scale",
+  "definition": "Seedling or vegetative vigour scored 1-9 at seedling stage (growth stage 2) or vegetative stage (stage 3), integrating tillering, height, leaf number/area/greenness as printed (SES trait 1 Vg).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI Standard Evaluation System for Rice, fifth edition (2013), trait 1 Seedling/Vegetative Vigor (Vg), printed p.12. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "seedling/vegetative (stages 2-3)",
+    "anatomy": "whole plant (seedling/vegetative)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 extra vigorous (5-6 leaf plants with 2+ tillers in majority); 3 vigorous (4-5 leaf, 1-2 tillers); 5 normal (4-leaf); 7 weak (3-4 leaves, no tillers); 9 very weak (stunted, yellowing).",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

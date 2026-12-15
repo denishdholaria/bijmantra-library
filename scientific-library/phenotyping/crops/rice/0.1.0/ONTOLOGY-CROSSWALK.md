@@ -14,3 +14,14 @@
 | CO_320:0000910 | Scale: percent | https://cropontology.org/term/CO_320:0000910 |
 
 These IDs are verified independently one-by-one on Crop Ontology's own pages; no other IDs are claimed. The mapping relationship is **related / candidate**, not proven exact for the local method-and-scale choices. Ontology release and rights are unverified. Original publisher term identities must never be replaced by locally invented identifiers. Species, method, timing and growth stage are necessary to evaluate crosswalk equivalence.
+
+## PACK-EXPAND-008 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Seedling/vegetative vigour (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Tillering ability (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Lodging incidence, % plants lodged (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Days to maturity (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Panicle exsertion (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Salt injury (rice, SES, problem soils)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

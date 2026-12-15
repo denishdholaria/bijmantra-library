@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "lodging-incidence-ses-method",
+  "label": "Lodging incidence, % plants lodged (rice, SES) — method",
+  "definition": "Record percentage of lodged plants at stages 6-9 (SES trait 4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, trait 4 Lodging Incidence (Lg), printed p.13. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stages 6-9",
+    "anatomy": "whole plant (lodging)"
+  },
+  "details": {
+    "procedure": "At growth stages 6-9, count lodged plants and record percentage.",
+    "sampling_unit": "plot plants at growth stages 6-9 (percentage basis per study)",
+    "assumptions": [
+      "SES gives the measure (% plants lodged) with no class bands — record raw percentage and counting rule per study.",
+      "Distinct from packed culm-strength push-test concept (trait 3) — incidence outcome vs stiffness test; never pool."
+    ]
+  }
+}
