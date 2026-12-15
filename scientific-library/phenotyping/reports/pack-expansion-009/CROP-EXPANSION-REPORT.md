@@ -1,0 +1,49 @@
+# PACK-EXPAND-009 crop expansion report (Phase C-1)
+
+Per-crop additions, locators, dropped/deferred candidates and gaps. Phase C rule: every concept has an inspected primary protocol (scale + sampling + conditions). All new records are candidates pending independent review. Pre-existing claims audited in reports/pack-expansion-008/CLAIM-AUDIT-008.json.
+
+## rice (+5 traits: 22 distinct slugs → 27)
+
+- **Brown spot severity % leaf area (rice, SES)** — `brown-spot-ses` · locator: IRRI SES fifth edition (2013), Brown Spot (BS) scale, printed p.20. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002. · domains: disease
+- **Bacterial leaf streak severity (rice, SES)** — `bacterial-leaf-streak-ses` · locator: IRRI SES fifth edition, Bacterial Leaf Streak (BLS) scale, traits printed p.20 (stages 3-6). PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002. · domains: disease
+- **Green leafhopper injury (rice, SES)** — `green-leafhopper-ses` · locator: IRRI SES fifth edition, Green Leafhopper (GLH) scale, printed pp.28-29. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002. · domains: disease
+- **Stem borer deadhearts % (rice, SES)** — `stem-borer-deadhearts-ses` · locator: IRRI SES fifth edition, Stem Borers (SB) deadheart scale, printed p.30. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002. · domains: disease
+- **Cold tolerance, seedling scale (rice, SES stress protocol)** — `cold-tolerance-seedling-ses` · locator: IRRI SES fifth edition, Cold Tolerance (Ctol) seedling scale (Temp 10°C±1), printed pp.34-35, trait 75. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002. · domains: abiotic-stress, physiology
+
+Dropped/deferred: Phase C deferred (no scale+sampling+conditions package encoded): panicle blast (packed leaf-blast trait exists; panicle-blast severity formula in SES not encoded this wave), narrow brown leaf spot/leaf scald/bacterial leaf streak eyespot-leafsmut reuses, virus/MLO set (tungro/grassy stunt/ragged stunt/yellow dwarf/RYMV/hoja blanca — symptom scales exist but vector/inoculation protocols not packaged here), sheath blight/rot, grain discoloration (postharvest-adjacent, deferred), false/kernel smut, udbatta/bakanae/stem rot/ufra, rodent/bird injury, brown planthopper (near-duplicate GLH-type scale — one hopper concept packed this wave), whitebacked planthopper/delphacid (same scale family, deferred), stem-borer whiteheads (separate SES scale/stage, deferred), leaffolder/gall midge/caseworm/whorl maggot/rice bug/thrips, alkali injury (shared Alk/Sal scale — salt packed Wave 8, alkali still deferred), iron toxicity, phosphorus deficiency (relative-tiller % + greenhouse/field equations inspected — deferred to nutrient family), zinc deficiency, vegetative/reproductive cold scales (17-18°C±1, different temps/scales), heat tolerance spikelet-fertility scale (overlaps packed spikelet-fertility basis), drought/submergence (packed injury/recovery/survival traits).
+
+## sorghum (+4 traits: 21 distinct slugs → 25)
+
+- **Spotted stem borer leaf-feeding score (sorghum screening manual)** — `stem-borer-leaf-feeding-1992` · locator: Techniques to Screen Sorghums for Resistance to Insect Pests (ICRISAT manual, 1992), Spotted Stem Borer evaluation + Table 3/Fig. 9, printed p.19. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585. · domains: disease
+- **Sorghum midge chaffy spikelets % counted (screening manual)** — `midge-chaffy-spikelets-pct-1992` · locator: Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Midge damage evaluation (chaffy spikelets), printed pp.31-32. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585. · domains: disease
+- **Sorghum midge visual damage rating 1-9 (screening manual)** — `midge-visual-damage-1992` · locator: Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Visual Damage Rating + Plate 17, printed p.32. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585. · domains: disease
+- **Panicle grain mold rating PGMR, field screening (sorghum IB 72)** — `grain-mold-pgmr-2006` · locator: Sorghum Grain Mold Information Bulletin No. 72 (ICRISAT, 2006), §5.1.1.1 Field screening + 1-9 scale table, printed pp.10-11. PDF sha256 cc9cf45609d0da778806a6783d656f8e9feabd7b0a4cda03557294c21644bee1. · domains: disease
+
+Dropped/deferred: Deferred: shoot-fly deadheart visual 1-9 and cage techniques (packed shootfly deadheart incidence-28dae trait covers field basis; manual visual-scale variant not duplicated), stem-borer deadhearts + chaffy/broken panicle columns of Table 3 (same screening, separate columns/stages — cap-deferred), stem-borer staging/tunneling observations, midge grain-yield-loss % (paired infested/noninfested basis), head-bug (mirid) screening/damage rating (manual describes cage/infester-row methods; damage-rating table not fully extracted this wave — deferred rather than partially encoded), grain-mold TGMR threshed stage + laboratory/greenhouse individual-fungus screens (IB72 §5.1.1.2-3, deferred), per-fungus colonization % (recorded alongside PGMR/TGMR in IB72 — deferred as separate concepts).
+
+## pearl-millet (+1 traits: 25 distinct slugs → 26)
+
+- **Ergot severity % under inoculated screening (pearl millet IB 24)** — `ergot-severity-inoculated-1988` · locator: Ergot Disease of Pearl Millet, Information Bulletin 24 (ICRISAT), Resistance screening technique, printed pp.14-17 (Fig. 15 scale p.18). PDF sha256 63c38461390f6fa43c148763692efa1fb0570e514dca99c82799470929751ad6. · domains: disease
+
+Dropped/deferred: Deferred: ergot Fig. 15 pictorial class scale as ordinal classes (continuous % encoded; figure classes need reviewer plate check), smut screening (IB24/companion sources not packaged here), downy-mildew (packed traits exist; unresolved denominator/infector-row protocol retained from Wave 8 audit), pollen-pigment/ergot pollen-management variants (control measures, not traits).
+
+## pigeonpea (+3 traits: 16 distinct slugs → 19)
+
+- **Wilt reaction rating 1-9 (pigeonpea disease screening)** — `wilt-reaction-1981` · locator: Pigeonpea Diseases: Resistance-Screening Techniques (ICRISAT Information Bulletin 9, 1981), Wilt sick-plot/pot screening + Table 1 Rating Scale, printed pp.1-4 and 14 (scanned PDF read via page images). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312. · domains: disease
+- **Phytophthora blight reaction rating 1-9 (pigeonpea)** — `phytophthora-blight-reaction-1981` · locator: Pigeonpea Diseases: Resistance-Screening Techniques (1981), Phytophthora Blight field/pot screening + Table 1, printed pp.5-8 and 14 (page-image reading). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312. · domains: disease
+- **Sterility mosaic reaction rating 1-9 (pigeonpea)** — `sterility-mosaic-reaction-1981` · locator: Pigeonpea Diseases: Resistance-Screening Techniques (1981), Sterility Mosaic leaf-stapling/spreader screening + Table 1, printed pp.8-14 (page-image reading). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312. · domains: disease
+
+Dropped/deferred: Deferred: wilt pot direct-sowing vs transplanting variants encoded as declared-basis alternatives within the single wilt concept procedure (never pooled) — separate variant traits not created; phytophthora pot soil-drench/spray variants likewise declared-basis within one concept; sterility-mosaic spreader-row field variant declared-basis within one concept; multiple-disease-resistance combined screening (printed p.13) not encoded as a composite trait; rating scale for >50-plant lines (bulletin states scale differs — not printed here, gap recorded).
+
+## groundnut (+1 traits: 16 distinct slugs → 17)
+
+- **Groundnut rosette severity score 1-5 (Waliyar scale as applied 2022)** — `rosette-severity-2022` · locator: Exploration of Alternative Approaches to Phenotyping of Late Leaf Spot and Groundnut Rosette Virus Disease (Frontiers in Plant Science, 2022), Table 3 GRD severity scale (Waliyar et al. 2007) applied at R2/R4/R7/R8. HTML sha256 8b21657205f582a559238adf1802b4d881621bcb487b4fae7ebf362f34b32f25 (as retrieved). · domains: disease
+
+Dropped/deferred: Deferred: GRD incidence % (Equation 1 pathway in 2022 study — different measure from severity, deferred), HTP proxy indices (NDVI/RGB/thermal models predicting visual scores — prediction models, not primary disease scales; recorded as methods context only), LLS visual scores under 2022 study (Subrahmanyam 1-9 as applied there duplicates packed 1995 modified-scale basis — not duplicated).
+
+## wheat (+2 traits: 14 distinct slugs → 16)
+
+- **Spike tipping, proportion of spikes affected (wheat field guide)** — `spike-tipping-proportion-2012` · locator: Physiological Breeding II: A Field Guide to Wheat Phenotyping (CIMMYT, 2012; dataset v2.1 2017), Chapter 20 Spike tipping scoring, printed pp.113-114. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9. · domains: physiology
+- **Lodging, proportion of culms affected (wheat field guide)** — `lodging-proportion-2012` · locator: Physiological Breeding II (CIMMYT 2012), Chapter 20 Lodging scoring + Eq. 20.1, printed p.115. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9. · domains: harvestability
+
+Dropped/deferred: Deferred: within-spike tipping severity proportion (Ch.20 scoring ii, Fig. 20.2), vegetative-damage proportion/severity pair (Ch.20, generic damage scoring with cause recorded — no single disease-specific scale), rust Fig. 20.5 (adapted Cobb image — packed rust-severity-cobb trait already covers; full rust challenge method remains pack unresolved), septoria (guide references measurement literature only, no protocol chapter), frost/heat damage scoring beyond tipping/lodging events.
