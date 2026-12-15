@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000071",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "kernel-rows-number-1991-scale",
+  "label": "Number of kernel rows (maize, IBPGR/CIMMYT descriptors) — scale",
+  "definition": "Number of kernel rows counted in the central part of the uppermost ear (descriptor 4.2.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.2.4 Number of kernel rows, printed p.41. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after harvest (uppermost ear)",
+    "anatomy": "ear (kernel rows)"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Kernel row count, central part of uppermost ear (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "rows per ear"
+  }
+}

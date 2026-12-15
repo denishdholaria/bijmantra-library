@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-maize-mission005",
+  "local_code": "root-lodging-1991-trait",
+  "label": "Root lodging % (maize, IBPGR/CIMMYT descriptors)",
+  "definition": "Percentage of plants root-lodged, two weeks before harvest (descriptor 4.1.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (IBPGR/CIMMYT 1991), descriptor 4.1.10 Root lodging, printed p.38. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e (CGSpace 10568/72886).",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "two weeks before harvest",
+    "anatomy": "whole plant (root lodging)"
+  },
+  "details": {
+    "trait_domains": [
+      "harvestability"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

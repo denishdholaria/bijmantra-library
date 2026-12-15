@@ -1,0 +1,14 @@
+{
+  "id": "7a500000-0000-4000-8000-000000000008",
+  "title": "Descriptors for maize/Descriptores para maiz/Descripteurs pour le mais",
+  "publisher": "IBPGR and CIMMYT",
+  "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/afe74e02-40fb-4643-8960-bbd42c9a07cf/content",
+  "source_type": "original-publication",
+  "accessed_date": "2026-12-15",
+  "evidence_locator": "1991 descriptor book (100 pp., English/Spanish/French); descriptors 4.1.10-4.1.11, 4.2.1, 4.2.4, 6.1.7, 6.2.2 used by PACK-EXPAND-008. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e (CGSpace 10568/72886).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "1991",
+  "sha256": "bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e",
+  "notes": "Retrieved 2026-12-15 for PACK-EXPAND-008 targeted retrieval (Wave 8 roadmap: pack sources + manuals). Pack CIMMYT drought/heat manuals (sources 1-2) were bot-walled on re-fetch and India DUS portal unreachable; no traits encoded from uninspected copies."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "ear-length-1991-method",
+  "label": "Ear length (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "Measure ear length in cm after harvest (descriptor 6.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 6.2.2 Ear length + Fig. 3, printed p.47. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after harvest",
+    "anatomy": "ear"
+  },
+  "details": {
+    "procedure": "After harvest (>=20 representative plants basis), measure ear length (cm) per Fig. 3 on sampled ears.",
+    "sampling_unit": "ears after harvest (section >=20-plant basis; sample per study)",
+    "assumptions": [
+      "Descriptor heading/unit + figure only — endpoints per study must be declared (Fig. 3 basis recorded here, not invented beyond it)."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000070",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "kernel-rows-number-1991-method",
+  "label": "Number of kernel rows (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "Count kernel rows in central part of uppermost ear (descriptor 4.2.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.2.4 Number of kernel rows, printed p.41. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after harvest (uppermost ear)",
+    "anatomy": "ear (kernel rows)"
+  },
+  "details": {
+    "procedure": "On the uppermost ear, count kernel rows in its central part.",
+    "sampling_unit": "uppermost ears (count basis per study; section >=20 representative plants)",
+    "assumptions": [
+      "Ear position/counting zone descriptor-defined — record per study. Distinct from packed kernels-per-ear (a count of kernels, not rows)."
+    ]
+  }
+}

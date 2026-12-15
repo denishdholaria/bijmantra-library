@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-maize-mission005",
+  "local_code": "stalk-lodging-1991-variable",
+  "label": "Stalk lodging % (maize, IBPGR/CIMMYT descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Stalk lodging % (maize, IBPGR/CIMMYT descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.11 Stalk lodging, printed p.39. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "two weeks before harvest",
+    "anatomy": "stalk (lodging)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "7a400000-0000-4000-8000-000000000061",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "7a400000-0000-4000-8000-000000000062",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "7a400000-0000-4000-8000-000000000063",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

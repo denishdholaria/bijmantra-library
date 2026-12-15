@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000079",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "root-volume-1991-scale",
+  "label": "Root volume class (maize, IBPGR/CIMMYT descriptors) — scale",
+  "definition": "Root volume scored small/medium/large after milk stage (further-characterization descriptor 6.1.7, states 3/5/7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 6.1.7 Root volume, printed p.45. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after milk stage",
+    "anatomy": "root system"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 small; 5 medium; 7 large (root volume after milk stage).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

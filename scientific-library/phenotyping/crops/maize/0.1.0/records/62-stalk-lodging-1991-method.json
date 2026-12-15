@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "stalk-lodging-1991-method",
+  "label": "Stalk lodging % (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "Record percentage stalk-lodged plants two weeks before harvest (descriptor 4.1.11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.11 Stalk lodging, printed p.39. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "two weeks before harvest",
+    "anatomy": "stalk (lodging)"
+  },
+  "details": {
+    "procedure": "Two weeks before harvest, count stalk-lodged plants and record percentage.",
+    "sampling_unit": "plot plants two weeks before harvest (percentage basis per study)",
+    "assumptions": [
+      "Timing descriptor-prescribed — declare per study. Distinct from root lodging (4.1.10)."
+    ]
+  }
+}

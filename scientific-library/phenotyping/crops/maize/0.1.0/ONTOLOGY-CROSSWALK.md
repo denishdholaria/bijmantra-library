@@ -16,3 +16,14 @@ The original portal separately exposes traits, methods, scales, and variables; v
 The official term pages were accessed on 10 December 2026, but original frozen release/checksum/licence was not verified; this is a *snapshot of live pages* only. 2024 Table 3 additionally suggests CO_322:0000001 for ASI and CO_322:0000994 for plant height, but these **remain secondary-only proposed mappings** until their original term pages and releases can be checked. Do not invent method/scale IDs from neighbouring numbers.
 
 Mapping relation for the verified four trait terms is at best **related** pending original publisher-issued method-scale combination and scope verification. No machine-readable exact crosswalk claim and no external origin record is promoted.
+
+## PACK-EXPAND-008 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Root lodging % (maize, IBPGR/CIMMYT descriptors)** — no candidate verdict asserted in this wave: local CO_322 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Stalk lodging % (maize, IBPGR/CIMMYT descriptors)** — no candidate verdict asserted in this wave: local CO_322 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Husk cover (maize, IBPGR/CIMMYT descriptors)** — no candidate verdict asserted in this wave: local CO_322 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Number of kernel rows (maize, IBPGR/CIMMYT descriptors)** — no candidate verdict asserted in this wave: local CO_322 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Ear length (maize, IBPGR/CIMMYT descriptors)** — no candidate verdict asserted in this wave: local CO_322 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Root volume class (maize, IBPGR/CIMMYT descriptors)** — no candidate verdict asserted in this wave: local CO_322 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

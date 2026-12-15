@@ -79,7 +79,31 @@
     "records/013-scale-asi-50-v2.json",
     "records/014-variable-asi-50-v2.json",
     "records/015-protocol-asi-50-v2.json",
-    "records/056-derivation-asi-50-v2.json"
+    "records/056-derivation-asi-50-v2.json",
+    "records/57-root-lodging-1991-trait.json",
+    "records/58-root-lodging-1991-method.json",
+    "records/59-root-lodging-1991-scale.json",
+    "records/60-root-lodging-1991-variable.json",
+    "records/61-stalk-lodging-1991-trait.json",
+    "records/62-stalk-lodging-1991-method.json",
+    "records/63-stalk-lodging-1991-scale.json",
+    "records/64-stalk-lodging-1991-variable.json",
+    "records/65-husk-cover-1991-trait.json",
+    "records/66-husk-cover-1991-method.json",
+    "records/67-husk-cover-1991-scale.json",
+    "records/68-husk-cover-1991-variable.json",
+    "records/69-kernel-rows-number-1991-trait.json",
+    "records/70-kernel-rows-number-1991-method.json",
+    "records/71-kernel-rows-number-1991-scale.json",
+    "records/72-kernel-rows-number-1991-variable.json",
+    "records/73-ear-length-1991-trait.json",
+    "records/74-ear-length-1991-method.json",
+    "records/75-ear-length-1991-scale.json",
+    "records/76-ear-length-1991-variable.json",
+    "records/77-root-volume-1991-trait.json",
+    "records/78-root-volume-1991-method.json",
+    "records/79-root-volume-1991-scale.json",
+    "records/80-root-volume-1991-variable.json"
   ],
   "source_files": [
     "sources/01-source.json",
@@ -88,7 +112,8 @@
     "sources/04-source.json",
     "sources/05-source.json",
     "sources/06-source.json",
-    "sources/07-source.json"
+    "sources/07-source.json",
+    "sources/08-source.json"
   ],
   "dependencies": [],
   "report_file": "report.json"
