@@ -1,0 +1,104 @@
+{
+  "mission": "PACK-EXPAND-011",
+  "start_commit": "7d5441f445e87fdc48d6d82b6989120c241ae886",
+  "crops": {
+    "barley": {
+      "before_distinct_trait_slugs": 9,
+      "before_trait_records": 9,
+      "before_domains": [
+        "morphology",
+        "quality",
+        "seed"
+      ],
+      "before_records": 36,
+      "after_distinct_trait_slugs": 16,
+      "after_trait_records": 16,
+      "after_domains": [
+        "morphology",
+        "phenology",
+        "quality",
+        "reproductive",
+        "seed",
+        "yield-components"
+      ],
+      "after_records": 64,
+      "added": [
+        {
+          "trait": "growth-habit-1994",
+          "label": "Growth habit (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (Hordeum vulgare L.) (1994), descriptor 7.1.2 + Fig. 3, printed p.29 (scanned PDF read via page images). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "days-to-flowering-1994",
+          "label": "Days to flowering (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.2 Days to flowering, printed p.30 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "phenology"
+          ]
+        },
+        {
+          "trait": "spike-density-1994",
+          "label": "Spike density (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.4 + Fig. 4, printed p.31 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "spikelet-groups-per-spike-1994",
+          "label": "Number of spikelet groups per spike (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.5, printed p.31 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "yield-components",
+            "reproductive"
+          ]
+        },
+        {
+          "trait": "glume-colour-1994",
+          "label": "Glume colour (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.9, printed p.33 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "morphology",
+            "quality"
+          ]
+        },
+        {
+          "trait": "kernel-plumpness-1994",
+          "label": "Kernel plumpness % (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (1994), descriptor 7.3.2 Kernel plumpness, printed p.36 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "seed",
+            "quality"
+          ]
+        },
+        {
+          "trait": "thousand-kernel-weight-1994",
+          "label": "1000-kernel weight (barley, IPGRI descriptors)",
+          "locator": "IPGRI Descriptors for Barley (1994), descriptor 7.3.6 1000-kernel weight, printed p.37 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+          "source_id": "c3230000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "seed",
+            "yield-components"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred from the 1994 manual: stem pigmentation immature 7.1.4, auricle pigmentation 7.1.5 (very subject to environmental factors as printed), photoperiod sensitivity 7.2.1, glume and glume awn length classes 7.2.8 (Fig. 7, encodable, cap-deferred), lemma type 7.2.10 (Fig. 8), awn colour on fresh seeds 7.2.11, grain (pericarp) colour 7.3.4, protein content 8.1.1 and lysine/protein ratio 8.1.2 (lab assays; protein basis conversion factor N x 6.25 or N x 5.6 must be indicated — deferred lab decision), specific gravity/test weight 8.1.3 (grouped by population sigma classes light/medium/heavy — reference population undefined in manual, deferred rather than encoded ambiguously). Chapters 9 (abiotic) and 10 (biotic) list stresses/organisms under a generic 1-9 susceptibility scale with mostly heading-only entries (e.g. 9.1.1 reproductive susceptibility 'measured as reduction in seed set' with no temperature/duration protocol) — recorded gaps under the Phase C rule, not encoded. Key-booklet source 1 re-verified SHA MATCH this wave; packed 9 traits untouched."
+    }
+  }
+}
