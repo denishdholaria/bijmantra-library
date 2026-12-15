@@ -1,0 +1,42 @@
+{
+  "schema": "gss-013/discrepancy-register/v1",
+  "mission": "GSS-013",
+  "status": "candidate; all preserved open",
+  "discrepancies": [
+    {
+      "id": "D-GSS013-01",
+      "title": "Genetic purity source for hybrid maize: General \u00a7XXIII Certified-hybrids 95% vs hybrid-maize chapter silence (no lot genetic-purity % in pp.48-52 tables)",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS013-02",
+      "title": "Appendix XII para 5 extension runs 6 months 'from expiry of previous validity or date of test, whichever is earlier' vs General \u00a7XXXI 'extended for six months' (anchor unstated there) \u2014 within-document anchor difference preserved",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS013-03",
+      "title": "\u00a7XVII lot-size 'tolerance limit of 5.0%' \u2014 direction/basis as printed is unspecified; represented conditional, not as +/- rule",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS013-04",
+      "title": "Inherited: 2017 Appendix-XII amendment locator/duration conflicts (see GSS-012 D-GSS012-04/09); GSS-013 validity records are the 2013 base version only",
+      "status": "open_cross_ref"
+    },
+    {
+      "id": "D-GSS013-05",
+      "title": "Appendix V maxima in quintals vs \u00a7XVII maxima in kilograms: scope-crop values agree only under 1 quintal = 100 kg conversion, which the manual does not print",
+      "status": "open"
+    },
+    {
+      "id": "D-GSS013-06",
+      "title": "Reader highlight on \u00a7XXIII in source PDF (India transcription note, p.19) \u2014 printed table values are unambiguous; marking intent unknown",
+      "status": "open_minor"
+    },
+    {
+      "id": "D-GSS013-07",
+      "title": "\u00a7XXIII printed row numbering jumps (i)(ii)(iii)(vi) in transcription \u2014 'Hybrid castor 85%' labelled (vi); preserved as printed, possible manual numbering error",
+      "status": "open_minor"
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "schema": "gss-013/applicability-to-gss011-crops/v1",
+  "mission": "GSS-013",
+  "status": "candidate",
+  "precedence_rule": "General provisions apply unless a crop chapter prescribes otherwise ('unless otherwise prescribed' in \u00a7\u00a7XXIII/XXV; crop chapters amplify General Standards per their \u00a7I). Developer: evaluate crop-specific (GSS-011) first, general (GSS-013) where crop chapter is silent or expressly incorporates it; flag conflicts as discrepancies, never silently pick one.",
+  "crop_mapping": [
+    {
+      "crop": "wheat",
+      "production_system": "conventional wheat",
+      "genetic_purity_record": "GSS013-IN-GEN-043",
+      "note": "Certified (varieties 98%) category; Foundation 99% via GEN-GENPUR-FOUND. Wheat chapter field-specific table sets off-types/disease, no genetic-purity % \u2014 general XXIII supplies it (confirming D-GSS013-01)."
+    },
+    {
+      "crop": "hybrid_maize",
+      "production_system": "hybrid maize",
+      "genetic_purity_record": "GSS013-IN-GEN-044",
+      "note": "Certified hybrids 95% general category. Hybrid maize chapter (pp.48-52) sets field pollen/off-type maxima and lab standards but no lot genetic-purity % \u2014 general XXIII is the candidate source (D-GSS013-01)."
+    },
+    {
+      "crop": "cotton_conventional",
+      "production_system": "conventional cotton varieties",
+      "genetic_purity_record": "GSS013-IN-GEN-043",
+      "note": "Certified varieties 98% / Foundation 99%."
+    },
+    {
+      "crop": "cotton_hybrid",
+      "production_system": "hybrid cotton",
+      "genetic_purity_record": "GSS013-IN-GEN-045",
+      "note": "Hybrid-cotton category 90% \u2014 consistent with chapter V(a) grow-out minimum 90% for emasculation-produced Certified lots (GSS011-IN-CTHYB grow-out record). General XXV insect category and XXVII downgrade exclusion apply as marked per record."
+    }
+  ],
+  "per_record_applies_to": {
+    "GEN-PURPOSE": {
+      "requirement_id": "GSS013-IN-GEN-001",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-AGENCY": {
+      "requirement_id": "GSS013-IN-GEN-002",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-PRODUCER": {
+      "requirement_id": "GSS013-IN-GEN-003",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-ELIGIBLE": {
+      "requirement_id": "GSS013-IN-GEN-004",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-BREEDER-DEF": {
+      "requirement_id": "GSS013-IN-GEN-005",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-BREEDER-QUALITY": {
+      "requirement_id": "GSS013-IN-GEN-006",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-CERTIFIED-CLASSES": {
+      "requirement_id": "GSS013-IN-GEN-007",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FOUND-I": {
+      "requirement_id": "GSS013-IN-GEN-008",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FOUND-II": {
+      "requirement_id": "GSS013-IN-GEN-009",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FOUND-SAME-STD": {
+      "requirement_id": "GSS013-IN-GEN-010",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FOUND-TAG": {
+      "requirement_id": "GSS013-IN-GEN-011",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FOUND-II-GROUPS": {
+      "requirement_id": "GSS013-IN-GEN-012",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FOUND-SUPERVISION": {
+      "requirement_id": "GSS013-IN-GEN-013",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-CERTIFIED-SOURCE": {
+      "requirement_id": "GSS013-IN-GEN-014",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-CERT-INCREASE-3GEN": {
+      "requirement_id": "GSS013-IN-GEN-015",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-CERT-TAG": {
+      "requirement_id": "GSS013-IN-GEN-016",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-CERT-NO-FURTHER": {
+      "requirement_id": "GSS013-IN-GEN-017",
+      "applies_to": [
+        "wheat",
+        "cotton_conventional"
+      ],
+      "note": "Downgrading/further-increase bar interacts with hybrid exclusion (see GEN-DOWNGRADE); hybrid chapters restrict classes separately."
+    },
+    "GEN-PHASES": {
+      "requirement_id": "GSS013-IN-GEN-018",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-SOURCE-EVIDENCE": {
+      "requirement_id": "GSS013-IN-GEN-019",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-FIELD-AREA": {
+      "requirement_id": "GSS013-IN-GEN-020",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-UNIT-CONDITIONS": {
+      "requirement_id": "GSS013-IN-GEN-021",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-UNIT-MAXAREA": {
+      "requirement_id": "GSS013-IN-GEN-022",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-UNIT-SEPARATION": {
+      "requirement_id": "GSS013-IN-GEN-023",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-CHA": {
+      "requirement_id": "GSS013-IN-GEN-024",
+      "applies_to": [
+        "hybrid_maize",
+        "cotton_hybrid"
+      ],
+      "note": "Hybrid production only."
+    },
+    "GEN-FIELD-INSPECTION": {
+      "requirement_id": "GSS013-IN-GEN-025",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-REINSPECTION": {
+      "requirement_id": "GSS013-IN-GEN-026",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-HARVEST": {
+      "requirement_id": "GSS013-IN-GEN-027",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-BULKING": {
+      "requirement_id": "GSS013-IN-GEN-028",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-PROCESS-SCHEDULE": {
+      "requirement_id": "GSS013-IN-GEN-029",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-LOT-DEF": {
+      "requirement_id": "GSS013-IN-GEN-030",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-LOTSIZE-STD": {
+      "requirement_id": "GSS013-IN-GEN-031",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-LOTSIZE-EXCEPT": {
+      "requirement_id": "GSS013-IN-GEN-032",
+      "applies_to": [
+        "hybrid_maize"
+      ],
+      "note": "Among GSS-011 crops only maize is in the exception list; wheat/cotton fall under standard 20,000 kg (App V: wheat/cotton 200 quintals)."
+    },
+    "GEN-LOTSIZE-SMALL": {
+      "requirement_id": "GSS013-IN-GEN-033",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-LOTSIZE-TOL": {
+      "requirement_id": "GSS013-IN-GEN-034",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-LOT-EXCESS": {
+      "requirement_id": "GSS013-IN-GEN-035",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-LOT-NUMBER": {
+      "requirement_id": "GSS013-IN-GEN-036",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-PROCESS-SCREENS": {
+      "requirement_id": "GSS013-IN-GEN-037",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-PROCESS-BELOW-SCREEN": {
+      "requirement_id": "GSS013-IN-GEN-038",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-TREATMENT": {
+      "requirement_id": "GSS013-IN-GEN-039",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-SAMPLING": {
+      "requirement_id": "GSS013-IN-GEN-040",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-ANALYSIS-TIME": {
+      "requirement_id": "GSS013-IN-GEN-041",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-GENPUR-FOUND": {
+      "requirement_id": "GSS013-IN-GEN-042",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-GENPUR-CERT-VAR": {
+      "requirement_id": "GSS013-IN-GEN-043",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-GENPUR-CERT-HYB": {
+      "requirement_id": "GSS013-IN-GEN-044",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-GENPUR-CERT-HYB-COTTON": {
+      "requirement_id": "GSS013-IN-GEN-045",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-GENPUR-HYB-CASTOR": {
+      "requirement_id": "GSS013-IN-GEN-046",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-GROWOUT": {
+      "requirement_id": "GSS013-IN-GEN-047",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-RECLEAN": {
+      "requirement_id": "GSS013-IN-GEN-048",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-INSECT-MAIZELEG": {
+      "requirement_id": "GSS013-IN-GEN-049",
+      "applies_to": [
+        "hybrid_maize"
+      ],
+      "note": "Maize explicitly in 1.0% category."
+    },
+    "GEN-INSECT-OTHER": {
+      "requirement_id": "GSS013-IN-GEN-050",
+      "applies_to": [
+        "wheat",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": "Residual category for wheat/cotton among GSS-011 crops."
+    },
+    "GEN-MOISTURE-TIMING": {
+      "requirement_id": "GSS013-IN-GEN-051",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-DOWNGRADE": {
+      "requirement_id": "GSS013-IN-GEN-052",
+      "applies_to": [
+        "wheat",
+        "cotton_conventional"
+      ],
+      "note": "Excluded: hybrid maize, hybrid cotton and parental lines."
+    },
+    "GEN-TAG-SPEC": {
+      "requirement_id": "GSS013-IN-GEN-053",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-PACK-CERT": {
+      "requirement_id": "GSS013-IN-GEN-054",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-ADVANCE-TAG": {
+      "requirement_id": "GSS013-IN-GEN-055",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-REFUSAL": {
+      "requirement_id": "GSS013-IN-GEN-056",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-VALIDITY-INITIAL": {
+      "requirement_id": "GSS013-IN-GEN-057",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-VALIDITY-EXT": {
+      "requirement_id": "GSS013-IN-GEN-058",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-REVOCATION": {
+      "requirement_id": "GSS013-IN-GEN-059",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-RECORDS-GRANTED": {
+      "requirement_id": "GSS013-IN-GEN-060",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-RECORDS-REJECTED": {
+      "requirement_id": "GSS013-IN-GEN-061",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-APPV-WHEAT": {
+      "requirement_id": "GSS013-IN-GEN-062",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-APPV-MAIZE": {
+      "requirement_id": "GSS013-IN-GEN-063",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-APPV-COTTON": {
+      "requirement_id": "GSS013-IN-GEN-064",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-APPX-GROWOUT-SAMPLE-BIGSEED": {
+      "requirement_id": "GSS013-IN-GEN-065",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    },
+    "GEN-APPX-GROWOUT-SAMPLE-SMALLSEED": {
+      "requirement_id": "GSS013-IN-GEN-066",
+      "applies_to": [
+        "wheat",
+        "hybrid_maize",
+        "cotton_conventional",
+        "cotton_hybrid"
+      ],
+      "note": ""
+    }
+  }
+}
