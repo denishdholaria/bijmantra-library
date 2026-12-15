@@ -83,7 +83,11 @@
     "records/73-sterility-mosaic-reaction-1981-trait.json",
     "records/74-sterility-mosaic-reaction-1981-method.json",
     "records/75-sterility-mosaic-reaction-1981-scale.json",
-    "records/76-sterility-mosaic-reaction-1981-variable.json"
+    "records/76-sterility-mosaic-reaction-1981-variable.json",
+    "records/77-sterility-mosaic-spreader-reaction-1981-trait.json",
+    "records/78-sterility-mosaic-spreader-reaction-1981-method.json",
+    "records/79-sterility-mosaic-spreader-reaction-1981-scale.json",
+    "records/80-sterility-mosaic-spreader-reaction-1981-variable.json"
   ],
   "source_files": [
     "sources/ibpgr1981.json",

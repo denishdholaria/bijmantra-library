@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000078",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "sterility-mosaic-spreader-reaction-1981-method",
+  "label": "Sterility mosaic reaction, spreader-row field screening (pigeonpea) — method",
+  "definition": "Rate sterility mosaic 1,3,5,7,9 under spreader-row field screening (Table 1 mosaic column).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000906"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Pigeonpea Diseases: Resistance-Screening Techniques (ICRISAT IB 9, 1981), Sterility Mosaic Spreader Rows + Table 1, printed pp.13-14 (scanned PDF read via page images). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312.",
+    "source_release": "Information Bulletin 9 (1981)"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "seedling (30-45 d) + maturity observations",
+    "anatomy": "leaf/whole plant (mosaic + sterility)"
+  },
+  "details": {
+    "procedure": "Establish spreader/infector rows per bulletin steps (timing/spacing/hedge, leaf-stapling inoculation of 10-15-day spreader seedlings, pruning, no insecticide on infector rows); plant test material between spreaders at normal time with susceptible indicator rows frequent; record incidence at seedling stage (30-45 days after planting) and again at maturity; rate final reaction 1,3,5,7,9 per Table 1 mosaic states.",
+    "sampling_unit": "field test rows between infector rows (indicator-row validation ~100% infection)",
+    "assumptions": [
+      "Field spreader-row basis ONLY — leaf-stapling pot/seedling basis packed in Wave 9 (sterility-mosaic-reaction-1981) is a different transmission setting; never pool the two ratings.",
+      "Rating scale applies to 20-50-plant test lines as printed; interpretation 1 resistant to 9 susceptible as printed. Scanned source read via page images."
+    ]
+  }
+}
