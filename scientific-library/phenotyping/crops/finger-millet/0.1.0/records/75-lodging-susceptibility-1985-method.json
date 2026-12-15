@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000075",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "lodging-susceptibility-1985-method",
+  "label": "Lodging susceptibility (finger millet, IBPGR descriptors) — method",
+  "definition": "Score lodging susceptibility at maturity into states 3,5,7 (descriptor 6.1.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Finger Millet (1985), further-characterization descriptor 6.1.10, printed p.12 (page-image reading; pack source 1 transcription). PDF sha256 9066cc82871ddad0fe457a04dde3d408eeb942dcc536c0df4dccd5f9ac1f512e.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "stage": "maturity",
+    "anatomy": "whole plant (lodging)"
+  },
+  "details": {
+    "procedure": "At maturity, score lodging susceptibility as low (3), intermediate (5) or high (7).",
+    "sampling_unit": "whole stand/plants at maturity (basis per study)",
+    "assumptions": [
+      "Stage descriptor-defined — record per study; harvestability domain was uncovered in pack."
+    ]
+  }
+}

@@ -71,6 +71,22 @@
     "records/058-finger-blast-floret-severity-2013.json": "fb685db0ccd0ccb49a656d65ce18c5441b49c0f1e1bd85d9405b5e6093096b48",
     "records/059-finger-blast-visual-florets-2013-method.json": "140276d26e7f9d5ed0e7268e071dac29667d658db518ef947b6a1a0623f241f2",
     "records/060-finger-blast-visual-florets-2013-scale.json": "4e7884f1cc521dae6f921a9fb8c155cb837e5090e8cb0291cea255a73a38e243",
-    "records/061-finger-blast-visual-florets-2013-variable.json": "11a08042df820ec1964306561cc27f3f1277a05dbda278e5d4b53254f8974a62"
+    "records/061-finger-blast-visual-florets-2013-variable.json": "11a08042df820ec1964306561cc27f3f1277a05dbda278e5d4b53254f8974a62",
+    "records/62-ear-size-1985-trait.json": "c03566a5517c68f630b1f050f04e55dad00572596955ee12cef88931b9d66568",
+    "records/63-ear-size-1985-method.json": "61a7fd22987e3fd992d3b807ad7abccc59185ba7904a45d8aafa64925969b8b4",
+    "records/64-ear-size-1985-scale.json": "6d05f75b1e3bfdc016399ba366a6a97a94e00fd2e6603c2ecf03c0291d69ab52",
+    "records/65-ear-size-1985-variable.json": "8ee65e09b88ac9d4aea598e4bf1b9009b14c7d0d8dc129d3b767c79510a602ac",
+    "records/66-grains-per-spikelet-1985-trait.json": "378ec580854e1c3ae12321360a0df0e48043bf0424cbefb5600cb8794fe0afb0",
+    "records/67-grains-per-spikelet-1985-method.json": "c947569835786569f4070b9e597b44c64e4cdda741aa58f0503669d975388f88",
+    "records/68-grains-per-spikelet-1985-scale.json": "213f5659c2e3bb2979606edd8f97e09e70c8e1db367986fa67c44d00951756a2",
+    "records/69-grains-per-spikelet-1985-variable.json": "ef322d87e76776c1103f66b4c3d0612758d1490fdbada33b0a640ab8d388fc17",
+    "records/70-grain-colour-1985-trait.json": "84558a0d805a3a91cf7f975e7a518c29035a188ebd365b49ba8ad733fc970c4b",
+    "records/71-grain-colour-1985-method.json": "eda702ee9c86d35c2f8c5878dda06f436c5ffd477c3480ad3aab8d7518720b22",
+    "records/72-grain-colour-1985-scale.json": "22806e6299a593a676e101cf9401defe5d91ef10e0060e856227045762416048",
+    "records/73-grain-colour-1985-variable.json": "9c0e08f1984c77e58763b60e4d8a1fae88ff85e6e7de0db5649c3f2b50d80c09",
+    "records/74-lodging-susceptibility-1985-trait.json": "6c2411ca34cd23617a1c4df082d8980511cf6ac5131062ca52fbbd3f16000b7c",
+    "records/75-lodging-susceptibility-1985-method.json": "a0d803498b5e998f5768149a7daf9883f70e029ad3317a503254c65917f9f361",
+    "records/76-lodging-susceptibility-1985-scale.json": "4c2f32602690f88be6e34759370356559541b9de0aac98a19d4d0cba120d7ed1",
+    "records/77-lodging-susceptibility-1985-variable.json": "2a90ba4a9fd2173264d18d360944237e631581a3cff58f9b0c8104ac92649ec1"
   }
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000063",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-size-1985-method",
+  "label": "Ear size (finger millet, IBPGR descriptors) — method",
+  "definition": "Score ear size at dough stage into states 3,5,7 (descriptor 4.2.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Finger Millet (IBPGR 1985), descriptor 4.2.5, printed p.9 (original scan read via page images; pack source 1 Genesys transcription). PDF sha256 9066cc82871ddad0fe457a04dde3d408eeb942dcc536c0df4dccd5f9ac1f512e (CGSpace).",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "stage": "dough stage",
+    "anatomy": "ear (size)"
+  },
+  "details": {
+    "procedure": "At dough stage, score ear size as small (3), intermediate (5) or large (7).",
+    "sampling_unit": "ears (main ears basis per study)",
+    "assumptions": [
+      "Overall size class as printed (no dimensions given) — record basis per study. Distinct from packed ear-shape traits.",
+      "Original book read via page images; pack source 1 is the Genesys transcription of the same 1985 descriptors."
+    ]
+  }
+}

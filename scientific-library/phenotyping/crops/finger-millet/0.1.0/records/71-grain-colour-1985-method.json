@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000071",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "grain-colour-1985-method",
+  "label": "Grain colour (finger millet, IBPGR descriptors) — method",
+  "definition": "Classify grain colour post-harvest into source states 1-5 (descriptor 4.3.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Finger Millet (1985), descriptor 4.3.1, printed p.10 (page-image reading; pack source 1 transcription). PDF sha256 9066cc82871ddad0fe457a04dde3d408eeb942dcc536c0df4dccd5f9ac1f512e.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "stage": "post-harvest",
+    "anatomy": "grain"
+  },
+  "details": {
+    "procedure": "Post-harvest, classify grain colour as white (1), light brown (2), copper-brown (3), purple-brown (4) or other (5 specify in NOTES descriptor 11).",
+    "sampling_unit": "grains post-harvest (sample basis per study)",
+    "assumptions": [
+      "Morphology/quality only — no nutritional inference from colour."
+    ]
+  }
+}

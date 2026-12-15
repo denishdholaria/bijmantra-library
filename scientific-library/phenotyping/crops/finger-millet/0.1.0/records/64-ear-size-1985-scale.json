@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "91100001-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-finger-millet-m011",
+  "local_code": "ear-size-1985-scale",
+  "label": "Ear size (finger millet, IBPGR descriptors) — scale",
+  "definition": "Ear size at dough stage scored small/intermediate/large (descriptor 4.2.5, states 3/5/7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "91100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Finger Millet (IBPGR 1985), descriptor 4.2.5, printed p.9 (original scan read via page images; pack source 1 Genesys transcription). PDF sha256 9066cc82871ddad0fe457a04dde3d408eeb942dcc536c0df4dccd5f9ac1f512e (CGSpace).",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Eleusine coracana (L.) Gaertn.",
+    "stage": "dough stage",
+    "anatomy": "ear (size)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 small; 5 intermediate; 7 large (ear size at dough stage).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}
