@@ -11,3 +11,14 @@
 | Indian Cotton DUS guidelines | characteristic 26 | semi-open vs open visual stage-75 state | boll-opening-habit-india | Original characteristic number verified; release year still needs confirmation |
 
 A verified identifier does not prove licensed redistribution of the term collection. Local record UUIDs are BijMantra identifiers only. Live Crop Ontology term pages have no independently pinned release here; **do not** claim immutable publication-version equivalence. Related traits may have multiple variables, and mappings remain review proposals.
+
+## PACK-EXPAND-008 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Flower petal colour (cotton, UPOV TG/88/7)** — no candidate verdict asserted in this wave: local CO_358 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Leaf pubescence (cotton, UPOV TG/88/7)** — no candidate verdict asserted in this wave: local CO_358 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Leaf nectaries presence (cotton, UPOV TG/88/7)** — no candidate verdict asserted in this wave: local CO_358 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Boll shape in longitudinal section (cotton, UPOV TG/88/7)** — no candidate verdict asserted in this wave: local CO_358 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Boll peduncle length, grouped notes (cotton, UPOV TG/88/7)** — no candidate verdict asserted in this wave: local CO_358 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Seed fuzz density (cotton, UPOV TG/88/7)** — no candidate verdict asserted in this wave: local CO_358 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

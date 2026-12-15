@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cotton-research",
+  "local_code": "leaf-nectaries-upov-scale",
+  "label": "Leaf nectaries presence (cotton, UPOV TG/88/7) — scale",
+  "definition": "Presence of leaf nectaries absent or present at stages 65-69 (UPOV characteristic 12, QL; notes 1/9 as printed).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/88/7, characteristic 12 Leaf: presence of nectaries, printed p.9. PDF sha256 b155585d1326c0d1af8347194510012f63472b0161419d588e34eef34d494c5d.",
+    "source_release": "TG/88/7, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L.",
+    "stage": "stages 65-69",
+    "anatomy": "leaf (nectaries)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 absent; 9 present (leaf nectaries presence, stages 65-69; notes as printed).",
+      "allowed_values": [
+        1,
+        9
+      ]
+    }
+  }
+}

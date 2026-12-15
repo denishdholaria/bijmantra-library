@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-cotton-research",
+  "local_code": "leaf-pubescence-upov-variable",
+  "label": "Leaf pubescence (cotton, UPOV TG/88/7) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Leaf pubescence (cotton, UPOV TG/88/7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/88/7, characteristic 11 Leaf: pubescence, printed p.9. PDF sha256 b155585d1326c0d1af8347194510012f63472b0161419d588e34eef34d494c5d.",
+    "source_release": "TG/88/7, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L.",
+    "stage": "stages 65-69",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c2000000-0000-4000-8000-000000000055",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c2000000-0000-4000-8000-000000000056",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c2000000-0000-4000-8000-000000000057",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

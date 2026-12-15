@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cotton-research",
+  "local_code": "boll-shape-longitudinal-upov-method",
+  "label": "Boll shape in longitudinal section (cotton, UPOV TG/88/7) — method",
+  "definition": "Classify boll longitudinal shape into source notes 1-4 at stages 71-75 (UPOV characteristic 18).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/88/7, characteristic 18 Boll: shape in longitudinal section, printed p.10. PDF sha256 b155585d1326c0d1af8347194510012f63472b0161419d588e34eef34d494c5d.",
+    "source_release": "TG/88/7, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L.",
+    "stage": "stages 71-75",
+    "anatomy": "boll"
+  },
+  "details": {
+    "procedure": "At stages 71-75, classify boll shape in longitudinal section as circular (1), narrow elliptic (2), broad elliptic (3) or ovate (4).",
+    "sampling_unit": "bolls at stages 71-75 (basis per study)",
+    "assumptions": [
+      "Section-plane definition is guideline-prescribed — record basis per study."
+    ]
+  }
+}

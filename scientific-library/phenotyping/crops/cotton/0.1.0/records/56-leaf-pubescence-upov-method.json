@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000056",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cotton-research",
+  "local_code": "leaf-pubescence-upov-method",
+  "label": "Leaf pubescence (cotton, UPOV TG/88/7) — method",
+  "definition": "Score leaf pubescence into source notes 1,3,5,7,9 at stages 65-69 (UPOV characteristic 11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/88/7, characteristic 11 Leaf: pubescence, printed p.9. PDF sha256 b155585d1326c0d1af8347194510012f63472b0161419d588e34eef34d494c5d.",
+    "source_release": "TG/88/7, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L.",
+    "stage": "stages 65-69",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "procedure": "At stages 65-69, score leaf pubescence as absent/very weak (1) to very strong (9).",
+    "sampling_unit": "leaves at stages 65-69 (basis per study)",
+    "assumptions": [
+      "Stem pubescence (char. 13) is a separate deferred concept — never pool across organs."
+    ]
+  }
+}

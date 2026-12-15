@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c2000000-0000-4000-8000-000000000065",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cotton-research",
+  "local_code": "boll-shape-longitudinal-upov-scale",
+  "label": "Boll shape in longitudinal section (cotton, UPOV TG/88/7) — scale",
+  "definition": "Boll shape in longitudinal section: circular, narrow elliptic, broad elliptic or ovate at stages 71-75 (UPOV characteristic 18, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "e2000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "UPOV TG/88/7, characteristic 18 Boll: shape in longitudinal section, printed p.10. PDF sha256 b155585d1326c0d1af8347194510012f63472b0161419d588e34eef34d494c5d.",
+    "source_release": "TG/88/7, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Gossypium hirsutum L.",
+    "stage": "stages 71-75",
+    "anatomy": "boll"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 circular; 2 narrow elliptic; 3 broad elliptic; 4 ovate (boll shape in longitudinal section, stages 71-75).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}
