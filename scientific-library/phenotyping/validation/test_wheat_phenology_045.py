@@ -58,7 +58,11 @@ class TestMission045(unittest.TestCase):
 
     # 1+2: originals byte-identical, original lock entries unchanged
     def test_original_records_byte_identical_to_base(self):
-        for rel in sorted(self.locks):
+        # Enumerate BASE lock entries (additive expansions after BASE must not
+        # turn this check into a skip — PACK-EXPAND-008 fix, 2026-12-15).
+        base_locks = json.loads(git_show(
+            "scientific-library/phenotyping/crops/wheat/0.1.0/record-locks.sha256.json"))["files"]
+        for rel in sorted(base_locks):
             if "-v2" in rel:
                 continue
             base_bytes = git_show(f"scientific-library/phenotyping/crops/wheat/0.1.0/{rel}")

@@ -150,7 +150,18 @@ class TestMission046(unittest.TestCase):
 
     # 14 rights not upgraded
     def test_source_rights_unchanged(self):
+        # Only sources present at BASE are compared byte-identical; sources
+        # added additively after BASE (PACK-EXPAND-008 maize source 8) are
+        # rights-checked below without a base comparison (2026-12-15 fix).
+        base_man = json.loads(git_show(
+            "scientific-library/phenotyping/crops/maize/0.1.0/manifest.json"))
+        base_sources = set(base_man["source_files"])
         for rel in self.man["source_files"]:
+            if rel not in base_sources:
+                src = load(PACK / rel)
+                self.assertEqual(src["licence_status"], "unverified", rel)
+                self.assertFalse(src["redistribution_allowed"], rel)
+                continue
             src = load(PACK / rel)
             self.assertEqual(src["licence_status"], "unverified", rel)
             self.assertFalse(src["redistribution_allowed"], rel)
