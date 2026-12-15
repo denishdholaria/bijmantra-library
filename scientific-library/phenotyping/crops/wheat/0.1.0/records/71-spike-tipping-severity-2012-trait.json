@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000071",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "spike-tipping-severity-2012-trait",
+  "label": "Spike tipping severity within spike (wheat field guide)",
+  "definition": "Proportion of each affected spike showing tipping (premature senescence of the upper spike) scored 0-10 in 10% increments using the Fig. 20.2 guide, around mid grain-filling for stress effects or within a few days of an exceptional event, repeated after 7-10 days (Guide Ch. 20 scoring ii; 10 plants/culms per plot, aim 30 per treatment).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Physiological Breeding II: A Field Guide to Wheat Phenotyping (CIMMYT, 2012), Chapter 20 Spike tipping scoring ii + Fig. 20.2, printed p.114. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9.",
+    "source_release": "2012 original guide; dataset version 2.1 published in repository 2017"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "around mid grain-filling / post-event + 7-10 d",
+    "anatomy": "spike (tipping severity)"
+  },
+  "details": {
+    "trait_domains": [
+      "physiology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

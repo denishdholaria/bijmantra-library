@@ -80,6 +80,10 @@
     "records/67-lodging-proportion-2012-trait.json": "4a2da05f708a67a8c1f17c0ef9ebdda6f0afd518aab4eabb3244e36b9f099add",
     "records/68-lodging-proportion-2012-method.json": "1300b333c3b233941a6aa4a5d2c9cbeecf9897409c32717d3f76822618ccc5b4",
     "records/69-lodging-proportion-2012-scale.json": "6240eacee1335e1053391f7b0b79484b8e6857d2391505d3584c9ca60d853c03",
-    "records/70-lodging-proportion-2012-variable.json": "e44df223f91ebcf619054021b14f61f7ba2b1f43486eff13109b28b714ee9e54"
+    "records/70-lodging-proportion-2012-variable.json": "e44df223f91ebcf619054021b14f61f7ba2b1f43486eff13109b28b714ee9e54",
+    "records/71-spike-tipping-severity-2012-trait.json": "699f2cd41af5b20bf4650e33ccfe52752a70317d2d4d46b2c27abb65ff7c64ba",
+    "records/72-spike-tipping-severity-2012-method.json": "f47139ed7d8825c59916361ca6d62926f8530143938aebed169841452b0317f0",
+    "records/73-spike-tipping-severity-2012-scale.json": "c37ad082d0c57cf564ab6c6d7598cc03364c702c8ff4faf8cd5c6dc84fba2673",
+    "records/74-spike-tipping-severity-2012-variable.json": "dae8e5293cb2068b1f32137c7deb73620d404cac91a3625ef83cdf5ce2e18706"
   }
 }

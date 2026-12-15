@@ -29,3 +29,9 @@ Candidate variable-level references for expansion traits. Relationships are revi
 
 - **Spike tipping, proportion of spikes affected (wheat field guide)** — no candidate verdict asserted in this wave: local CO_321 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Lodging, proportion of culms affected (wheat field guide)** — no candidate verdict asserted in this wave: local CO_321 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+
+## PACK-EXPAND-010 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Spike tipping severity within spike (wheat field guide)** — no candidate verdict asserted in this wave: local CO_321 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

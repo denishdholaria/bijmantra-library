@@ -87,7 +87,11 @@
     "records/67-lodging-proportion-2012-trait.json",
     "records/68-lodging-proportion-2012-method.json",
     "records/69-lodging-proportion-2012-scale.json",
-    "records/70-lodging-proportion-2012-variable.json"
+    "records/70-lodging-proportion-2012-variable.json",
+    "records/71-spike-tipping-severity-2012-trait.json",
+    "records/72-spike-tipping-severity-2012-method.json",
+    "records/73-spike-tipping-severity-2012-scale.json",
+    "records/74-spike-tipping-severity-2012-variable.json"
   ],
   "source_files": [
     "sources/01-source.json",

@@ -3,7 +3,7 @@
   "crop": "Wheat",
   "status": "candidate",
   "sources_checked": 8,
-  "records_candidate": 80,
+  "records_candidate": 84,
   "coverage_domains": [
     "phenology",
     "yield",
@@ -40,6 +40,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "GitHub Actions run 48499463177 on 56ee6c3b2a8d86291eabdb250937ec17b6358615: original foundation structural validation and adversarial unit suite both passed. Semantic flag means local reference and invariant checks, NOT correctness of wheat biology, physical reproducibility, source rights or scientific approval. PACK-EXPAND-008 (2026-12-15) added 8 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/. PACK-EXPAND-009 (2026-12-15) added 2 Phase C candidate traits from inspected screening protocols (pre-existing records unchanged); see reports/pack-expansion-009/."
+    "notes": "GitHub Actions run 48499463177 on 56ee6c3b2a8d86291eabdb250937ec17b6358615: original foundation structural validation and adversarial unit suite both passed. Semantic flag means local reference and invariant checks, NOT correctness of wheat biology, physical reproducibility, source rights or scientific approval. PACK-EXPAND-008 (2026-12-15) added 8 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/. PACK-EXPAND-009 (2026-12-15) added 2 Phase C candidate traits from inspected screening protocols (pre-existing records unchanged); see reports/pack-expansion-009/. PACK-EXPAND-010 (2026-12-15) added 1 Phase C-2 candidate traits from inspected protocols (pre-existing records unchanged); see reports/pack-expansion-010/."
   }
 }

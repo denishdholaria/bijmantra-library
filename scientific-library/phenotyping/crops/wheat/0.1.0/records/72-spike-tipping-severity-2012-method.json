@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "6e400000-0000-4000-8000-000000000072",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-wheat-mission004",
+  "local_code": "spike-tipping-severity-2012-method",
+  "label": "Spike tipping severity within spike (wheat field guide) — method",
+  "definition": "Score within-spike tipping severity 0-10 (10% increments) per Guide Fig. 20.2.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "6e500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Physiological Breeding II: A Field Guide to Wheat Phenotyping (CIMMYT, 2012), Chapter 20 Spike tipping scoring ii + Fig. 20.2, printed p.114. PDF sha256 c7eddc010fb2f8631a45d093cfb01e24d384c0ffa219c2b5b5916205c7dcf8f9.",
+    "source_release": "2012 original guide; dataset version 2.1 published in repository 2017"
+  },
+  "scope": {
+    "taxon": "Triticum aestivum L.",
+    "stage": "around mid grain-filling / post-event + 7-10 d",
+    "anatomy": "spike (tipping severity)"
+  },
+  "details": {
+    "procedure": "For tipped spikes, rate proportion of each spike affected 0 (0%) to 10 (100%) in 10% increments per Fig. 20.2 guide (examples: drought 40% = 4; frost 10% = 1 as printed); time observations around mid grain-filling or within days of event, repeat after 7-10 days, record DAE/stage/cause and calibrate observers.",
+    "sampling_unit": "affected spikes (10 plants/culms per plot sampling; severity per spike)",
+    "assumptions": [
+      "Within-spike severity ONLY — proportion-of-spikes incidence (packed Wave 9, spike-tipping-proportion-2012) is the companion sub-score; never pool incidence with severity.",
+      "Subjective guide-based scoring with observer calibration as printed — record observer(s) per study."
+    ]
+  }
+}
