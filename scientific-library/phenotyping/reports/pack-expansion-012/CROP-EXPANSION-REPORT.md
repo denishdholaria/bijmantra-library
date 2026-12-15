@@ -1,0 +1,11 @@
+# PACK-EXPAND-012 crop expansion report (banana full-manual completion)
+
+Per-crop additions, locators, dropped/deferred candidates and gaps. All new records are candidates pending independent review. Pre-existing claims audited in Wave-4/HARDEN-002 (banana is a Wave-4 matrix pack).
+
+## banana (+3 traits: 13 distinct slugs → 16)
+
+- **Pseudostem colour (banana, IPGRI/INIBAP descriptors)** — `pseudostem-colour-1996` · locator: Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 6.2.3, printed p.24. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c (CGSpace). · domains: morphology
+- **Number of suckers (banana, IPGRI/INIBAP descriptors)** — `number-of-suckers-1996` · locator: Descriptors for Banana (1996), descriptor 6.2.9, printed p.25. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c. · domains: yield-components, morphology
+- **Leaf blade length, grouped (banana, IPGRI/INIBAP descriptors)** — `leaf-blade-length-1996` · locator: Descriptors for Banana (1996), descriptors 6.3 (leaf position) + 6.3.9 Leaf blade length, printed pp.26-28. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c. · domains: morphology
+
+Dropped/deferred: Deferred from the 1996 manual (cap to 16 traits): pseudostem aspect/appearance/underlying colour/pigmentation/sap/wax 6.2.2-6.2.8, sucker development/position 6.2.10-6.2.11, petiole blotches/canal/margins/wings/colour/width 6.3.1-6.3.8, leaf width/ratio/petiole length/leaf colours/appearances/wax/insertion/base shape/corrugation/midrib & cigar-leaf colours 6.3.10-6.3.23 (packed-cousin leaf blade width/ratio available if a future wave wants them), peduncle length/nodes/width/colour 6.4.1-6.4.4, bunch appearance 6.4.8, flower sex 6.4.9, fruit positioning 6.4.10, rachis type/position/appearance 6.4.11-6.4.13, male bud type/shape/size 6.4.14-6.4.16, bract series 6.5.x, fruit position/pedicel/peel/pulp-colour/flesh series 6.7.1/6.7.8-6.7.24 subset not in key booklet, evaluation chapters (yield/quality/stress listing in manual §§7-10 generic scales — deferred). Key-booklet source 1 SHA re-verified MATCH; packed 13 traits untouched. Genus-level Musa scope unresolved retained.
