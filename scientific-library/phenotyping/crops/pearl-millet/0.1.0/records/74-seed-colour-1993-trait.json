@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "seed-colour-1993-trait",
+  "label": "Seed colour (pearl millet, IBPGR descriptors)",
+  "definition": "Seed colour after threshing scored with RHS codes from ivory through a white/grey grain mixture on the same spike (descriptor 4.4.1, states 1-10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pearl Millet (1993), descriptor 4.4.1, printed p.19 (page-image reading). PDF sha256 168954a31e09f04314ff3ae68ea28fd3829776eb2e1bbde38aa2e63fcb59b3a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "after threshing",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "quality"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

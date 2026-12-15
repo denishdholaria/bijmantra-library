@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000060",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "tillering-attitude-1993-scale",
+  "label": "Tillering attitude (pearl millet, IBPGR descriptors) — scale",
+  "definition": "Tillering attitude at head emergence: erect, intermediate or spreading (descriptor 4.1.4, states 3/5/7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pearl Millet (1993), descriptor 4.1.4, printed p.14 (page-image reading). PDF sha256 168954a31e09f04314ff3ae68ea28fd3829776eb2e1bbde38aa2e63fcb59b3a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "head emergence",
+    "anatomy": "tillers (attitude)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 erect; 5 intermediate; 7 spreading (tillering attitude at head emergence).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

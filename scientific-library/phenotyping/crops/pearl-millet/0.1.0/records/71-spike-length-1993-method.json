@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000071",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "spike-length-1993-method",
+  "label": "Spike length (pearl millet, IBPGR descriptors) — method",
+  "definition": "Measure spike length at dough stage in cm (descriptor 4.3.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pearl Millet (1993), descriptor 4.3.1, printed p.18 (page-image reading). PDF sha256 168954a31e09f04314ff3ae68ea28fd3829776eb2e1bbde38aa2e63fcb59b3a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "dough stage",
+    "anatomy": "spike"
+  },
+  "details": {
+    "procedure": "At dough stage, measure spike length (cm) on sampled spikes per study protocol.",
+    "sampling_unit": "spikes at dough stage (sample basis per study)",
+    "assumptions": [
+      "Descriptor heading/unit only — endpoints (bristle inclusion) per study must be declared; do not invent protocol. Distinct from packed spike thickness/density."
+    ]
+  }
+}

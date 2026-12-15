@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000055",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "stem-diameter-1993-method",
+  "label": "Stem diameter (pearl millet, IBPGR descriptors) — method",
+  "definition": "Measure stem diameter (mm) between 3rd-4th nodes from top at dough stage (descriptor 4.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pearl Millet (IBPGR/ICRISAT 1993), descriptor 4.1.2, printed p.13 (scanned PDF read via page images). PDF sha256 168954a31e09f04314ff3ae68ea28fd3829776eb2e1bbde38aa2e63fcb59b3a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "dough stage",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "At dough stage, measure stem diameter between the third and fourth nodes from the top (mm).",
+    "sampling_unit": "stems at dough stage (node-position basis per study)",
+    "assumptions": [
+      "Node position/stage are descriptor-defined — record per study.",
+      "Scanned source read via page images; printed pages cited from book pagination."
+    ]
+  }
+}

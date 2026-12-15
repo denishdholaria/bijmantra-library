@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000073",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "spike-length-1993-variable",
+  "label": "Spike length (pearl millet, IBPGR descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Spike length (pearl millet, IBPGR descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Pearl Millet (1993), descriptor 4.3.1, printed p.18 (page-image reading). PDF sha256 168954a31e09f04314ff3ae68ea28fd3829776eb2e1bbde38aa2e63fcb59b3a9.",
+    "source_release": "1993"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "dough stage",
+    "anatomy": "spike"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90100001-0000-4000-8000-000000000070",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90100001-0000-4000-8000-000000000071",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90100001-0000-4000-8000-000000000072",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
