@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "standard-petal-colour-1992-scale",
+  "label": "Standard petal colour (groundnut, IBPGR/ICRISAT descriptors) — scale",
+  "definition": "Colour of the front face of the standard petal of fresh, fully opened flowers, RHS-coded from white through garnet/brick red or other (descriptor 4.3.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.3.2, printed p.57 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "fresh fully opened flower",
+    "anatomy": "standard petal"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 white (orange-white 159D); 2 lemon yellow (yellow 6C); 3 yellow (yellow 9B); 4 orange-yellow/yellow-orange (orange 25B); 5 orange (orange 24A); 6 dark orange (orange 28A); 7 garnet/brick red (red 53A); 8 other (specify NOTES 4.8).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  }
+}

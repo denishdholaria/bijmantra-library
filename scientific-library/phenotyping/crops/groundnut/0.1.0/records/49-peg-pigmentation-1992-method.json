@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000049",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "peg-pigmentation-1992-method",
+  "label": "Peg pigmentation (groundnut, IBPGR/ICRISAT descriptors) — method",
+  "definition": "Score peg pigmentation absent (0) vs present ('+' encoded as 1 with mapping recorded) (descriptor 4.3.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.3.4, printed p.58 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "peg"
+  },
+  "details": {
+    "procedure": "Score peg pigmentation as absent (0) or present (+ in source).",
+    "sampling_unit": "pegs (basis per study)",
+    "assumptions": [
+      "Source presence coding 0/+ — '+' encoded as 1 in allowed_values with mapping stated here; do not silently recode in pooling."
+    ]
+  }
+}

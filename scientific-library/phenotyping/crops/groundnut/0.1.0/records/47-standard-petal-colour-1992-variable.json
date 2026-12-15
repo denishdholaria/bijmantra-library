@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "standard-petal-colour-1992-variable",
+  "label": "Standard petal colour (groundnut, IBPGR/ICRISAT descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Standard petal colour (groundnut, IBPGR/ICRISAT descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.3.2, printed p.57 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "fresh fully opened flower",
+    "anatomy": "standard petal"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "83000000-0000-4000-8000-000000000044",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "83000000-0000-4000-8000-000000000045",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "83000000-0000-4000-8000-000000000046",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

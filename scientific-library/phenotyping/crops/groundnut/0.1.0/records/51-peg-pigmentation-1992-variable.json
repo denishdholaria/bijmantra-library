@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000051",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "peg-pigmentation-1992-variable",
+  "label": "Peg pigmentation (groundnut, IBPGR/ICRISAT descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Peg pigmentation (groundnut, IBPGR/ICRISAT descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.3.4, printed p.58 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "peg"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "83000000-0000-4000-8000-000000000048",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "83000000-0000-4000-8000-000000000049",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "83000000-0000-4000-8000-000000000050",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

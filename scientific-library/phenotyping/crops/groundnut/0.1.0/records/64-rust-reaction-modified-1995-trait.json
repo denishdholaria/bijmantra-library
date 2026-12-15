@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "rust-reaction-modified-1995-trait",
+  "label": "Rust reaction, modified 9-point scale (groundnut screening bulletin)",
+  "definition": "Groundnut rust field-screening reaction on the modified 9-point scale (score 1 no disease to 9 almost all leaves withered; severity % bands 0 to 81-100) (1995 bulletin Table 3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Screening Methods and Sources of Resistance to Rust and Late Leaf Spot of Groundnut (ICRISAT bulletin, 1995), Table 3 modified 9-point rust scale, printed p.8. PDF sha256 7abf0719e7f7ce11bd68a038433debdabf689b7db76ead9df6a025380270e8fb.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "field screening (pod-filling/harvest scorings)",
+    "anatomy": "leaf (rust pustules)"
+  },
+  "details": {
+    "trait_domains": [
+      "disease"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

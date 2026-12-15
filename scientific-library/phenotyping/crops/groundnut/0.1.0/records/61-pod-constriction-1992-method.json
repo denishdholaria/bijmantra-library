@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "pod-constriction-1992-method",
+  "label": "Pod constriction (groundnut, IBPGR/ICRISAT descriptors) — method",
+  "definition": "Score pod constriction into states 0,3,5,7,9 per Fig. 5 (descriptor 4.5.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.5.3 + Fig. 5, printed p.62 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "mature pod",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Score constriction as none (0), slight (3), moderate (5), deep (7) or very deep (9) per Fig. 5.",
+    "sampling_unit": "mature pods (figure basis per study)",
+    "assumptions": [
+      "Figure-based (Fig. 5) — record basis/stage per study."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000041",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "branching-pattern-1992-method",
+  "label": "Branching pattern (groundnut, IBPGR/ICRISAT descriptors) — method",
+  "definition": "Classify branching pattern on (n+1) cotyledonary laterals into source states 1-5 per Fig. 2 (descriptor 4.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.2.1 + Fig. 2, printed pp.55-56 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "anatomy": "branches (cotyledonary laterals)"
+  },
+  "details": {
+    "procedure": "On (n+1) cotyledonary lateral branches, classify as alternate (1), sequential (2), irregular with flowers on main stem (3), irregular without flowers on main stem (4) or other (5 specify in NOTES) per Fig. 2.",
+    "sampling_unit": "(n+1) cotyledonary lateral branches (figure basis per study)",
+    "assumptions": [
+      "Figure-based (Fig. 2, reproductive branch = 0 in figure legend) — record basis per study."
+    ]
+  }
+}

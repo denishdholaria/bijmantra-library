@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000037",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "growth-habit-1992-method",
+  "label": "Growth habit (groundnut, IBPGR/ICRISAT descriptors) — method",
+  "definition": "Classify growth habit at podding into source states 1-7 per Fig. 1 (descriptor 4.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (IBPGR/ICRISAT 1992), descriptor 4.1.2 + Fig. 1, printed pp.53-54 (original scan read via page images; pack source 2 Genesys transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9 (CGSpace 10568/72881).",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "podding stage",
+    "anatomy": "whole plant (habit)"
+  },
+  "details": {
+    "procedure": "At podding stage (10-15 cm spacing), classify habit as procumbent-1 (1), procumbent-2 (2), decumbent-1 (3), decumbent-2 (4), decumbent-3 (5), erect (6) or other (7 specify in NOTES 4.8) per Fig. 1.",
+    "sampling_unit": "plants at podding stage, 10-15 cm spacing (figure basis per study)",
+    "assumptions": [
+      "Spacing is descriptor-prescribed — declare actual spacing per study.",
+      "Original book read via page images (printed pp.53-54); pack source 2 is the Genesys transcription of the same 1992 descriptors."
+    ]
+  }
+}

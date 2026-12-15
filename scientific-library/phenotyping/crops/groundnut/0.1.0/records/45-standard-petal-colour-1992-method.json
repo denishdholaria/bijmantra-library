@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000045",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "standard-petal-colour-1992-method",
+  "label": "Standard petal colour (groundnut, IBPGR/ICRISAT descriptors) — method",
+  "definition": "Classify standard petal front-face colour into source states 1-8 with RHS codes on fresh fully opened flowers (descriptor 4.3.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.3.2, printed p.57 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "fresh fully opened flower",
+    "anatomy": "standard petal"
+  },
+  "details": {
+    "procedure": "On fresh fully opened flowers, classify front-face standard petal colour (white 1 to garnet/brick red 7, other 8 specify in NOTES) per RHS groups as printed.",
+    "sampling_unit": "fresh fully opened flowers (basis per study)",
+    "assumptions": [
+      "Fresh-flower condition is descriptor-prescribed — record per study; RHS edition declared per study."
+    ]
+  }
+}

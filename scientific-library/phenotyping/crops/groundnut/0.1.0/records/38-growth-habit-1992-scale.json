@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "growth-habit-1992-scale",
+  "label": "Growth habit (groundnut, IBPGR/ICRISAT descriptors) — scale",
+  "definition": "Growth habit recorded at podding stage for plants at 10-15 cm interplant spacing: procumbent-1, procumbent-2, decumbent-1/2/3, erect or other (descriptor 4.1.2, Fig. 1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (IBPGR/ICRISAT 1992), descriptor 4.1.2 + Fig. 1, printed pp.53-54 (original scan read via page images; pack source 2 Genesys transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9 (CGSpace 10568/72881).",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "podding stage",
+    "anatomy": "whole plant (habit)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 procumbent-1; 2 procumbent-2; 3 decumbent-1; 4 decumbent-2; 5 decumbent-3; 6 erect; 7 other (specify NOTES 4.8) — growth habit at podding, Fig. 1.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

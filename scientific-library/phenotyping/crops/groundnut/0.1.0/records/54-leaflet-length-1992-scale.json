@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "83000000-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-groundnut-m008",
+  "local_code": "leaflet-length-1992-scale",
+  "label": "Leaflet length (groundnut, IBPGR/ICRISAT descriptors) — scale",
+  "definition": "Length in mm of the apical leaflet of the third leaf of the main stem when fully expanded, mean of 10 leaflets from different plants (descriptor 4.4.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "82000000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-008 Phase B deep-packs expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Groundnut (1992), descriptor 4.4.2, printed p.58 (page-image reading; pack source 2 transcription). PDF sha256 725b8d421bc0779d93dd05d7f098f0bc4de348763498095f6828f20a145628f9.",
+    "source_release": ""
+  },
+  "scope": {
+    "taxon": "Arachis hypogaea L.",
+    "stage": "third leaf fully expanded",
+    "anatomy": "leaflet (apical)"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Apical leaflet length in mm, third leaf of main stem fully expanded, mean of 10 leaflets (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}
