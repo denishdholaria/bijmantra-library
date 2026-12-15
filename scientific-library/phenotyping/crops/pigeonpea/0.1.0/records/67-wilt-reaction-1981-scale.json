@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000067",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "wilt-reaction-1981-scale",
+  "label": "Wilt reaction rating 1-9 (pigeonpea disease screening) — scale",
+  "definition": "Wilt (Fusarium udum) reaction on the bulletin 9-point rating scale (Table 1 wilt column: mortality bands) under sick-plot (multi-season inoculum build-up, susceptible checks 90-100% wilt) or sick-soil pot screening (200 g infested sand-pigeonpea-flour medium per pot, susceptible check per 10 pots).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000906"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Pigeonpea Diseases: Resistance-Screening Techniques (ICRISAT Information Bulletin 9, 1981), Wilt sick-plot/pot screening + Table 1 Rating Scale, printed pp.1-4 and 14 (scanned PDF read via page images). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312.",
+    "source_release": "Information Bulletin 9 (1981)"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "anatomy": "whole plant (wilt mortality)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (Table 1 wilt): 1 no symptoms on any plant; 3 10% or less mortality; 5 11-20% mortality; 7 20-50% mortality (as printed); 9 51% or more mortality. Interpretation: 1 resistant, 3 moderately resistant, 5 tolerant, 7 moderately susceptible, 9 susceptible.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

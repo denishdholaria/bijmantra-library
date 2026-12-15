@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000071",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "phytophthora-blight-reaction-1981-scale",
+  "label": "Phytophthora blight reaction rating 1-9 (pigeonpea) — scale",
+  "definition": "Phytophthora blight (Phytophthora drechsleri f. sp. cajani) reaction on Table 1 blight column (% plants with symptoms) under field stem inoculation (1-month plants, mycelial mash + carborundum, flood irrigation, symptoms ~10 days, reinoculate symptomless at 1 month) or pot soil-drench/spray variants as printed.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000906"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Pigeonpea Diseases: Resistance-Screening Techniques (1981), Phytophthora Blight field/pot screening + Table 1, printed pp.5-8 and 14 (page-image reading). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312.",
+    "source_release": "Information Bulletin 9 (1981)"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "anatomy": "stem/whole plant (blight symptoms)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (Table 1 blight): 1 no symptoms on any plant; 3 symptoms on 10% or fewer plants; 5 symptoms on 11-20% of plants; 7 symptoms on 20-50% of plants (as printed); 9 symptoms on 51% or more plants.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

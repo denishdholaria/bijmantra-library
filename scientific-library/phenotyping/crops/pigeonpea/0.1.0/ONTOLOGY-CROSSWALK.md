@@ -27,3 +27,11 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Pod colour (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Base seed colour (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Seed shape (pigeonpea, IBPGR/ICRISAT descriptors)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+
+## PACK-EXPAND-009 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Wilt reaction rating 1-9 (pigeonpea disease screening)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Phytophthora blight reaction rating 1-9 (pigeonpea)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Sterility mosaic reaction rating 1-9 (pigeonpea)** — no candidate verdict asserted in this wave: local CO_341 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

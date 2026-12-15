@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000075",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "sterility-mosaic-reaction-1981-scale",
+  "label": "Sterility mosaic reaction rating 1-9 (pigeonpea) — scale",
+  "definition": "Sterility mosaic reaction on Table 1 mosaic column (symptom % plus sterility outcome) under leaf-stapling mite transmission (10-15-day seedlings, diseased leaflet stapled to primary leaves, symptoms from 5 days on new trifoliates, final observations at flowering/podding) or spreader-row field screening as printed.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000906"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Pigeonpea Diseases: Resistance-Screening Techniques (1981), Sterility Mosaic leaf-stapling/spreader screening + Table 1, printed pp.8-14 (page-image reading). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312.",
+    "source_release": "Information Bulletin 9 (1981)"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "final observations at flowering/podding",
+    "anatomy": "leaf/whole plant (mosaic + sterility)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (Table 1 sterility mosaic): 1 no symptoms on any plant; 3 symptoms on 10% or fewer plants; 5 ring spot symptoms on most plants but disappearing with age, no sterility; 7 mild mosaic symptoms on most plants causing partial sterility; 9 severe mosaic on most plants, almost complete sterility.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

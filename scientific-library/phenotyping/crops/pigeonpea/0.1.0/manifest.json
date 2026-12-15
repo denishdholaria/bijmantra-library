@@ -71,7 +71,19 @@
     "records/61-seed-shape-1993-trait.json",
     "records/62-seed-shape-1993-method.json",
     "records/63-seed-shape-1993-scale.json",
-    "records/64-seed-shape-1993-variable.json"
+    "records/64-seed-shape-1993-variable.json",
+    "records/65-wilt-reaction-1981-trait.json",
+    "records/66-wilt-reaction-1981-method.json",
+    "records/67-wilt-reaction-1981-scale.json",
+    "records/68-wilt-reaction-1981-variable.json",
+    "records/69-phytophthora-blight-reaction-1981-trait.json",
+    "records/70-phytophthora-blight-reaction-1981-method.json",
+    "records/71-phytophthora-blight-reaction-1981-scale.json",
+    "records/72-phytophthora-blight-reaction-1981-variable.json",
+    "records/73-sterility-mosaic-reaction-1981-trait.json",
+    "records/74-sterility-mosaic-reaction-1981-method.json",
+    "records/75-sterility-mosaic-reaction-1981-scale.json",
+    "records/76-sterility-mosaic-reaction-1981-variable.json"
   ],
   "source_files": [
     "sources/ibpgr1981.json",

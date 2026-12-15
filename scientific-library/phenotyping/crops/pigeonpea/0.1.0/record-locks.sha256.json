@@ -64,6 +64,18 @@
     "records/61-seed-shape-1993-trait.json": "45fa2a731d838ceb24f64f49d65b0c733ee87e6f87781662fd0adad601dfb973",
     "records/62-seed-shape-1993-method.json": "7167874f3d96a83c125891edf2611f10017f96a14fe7300d39b1d1f41f3eb9c1",
     "records/63-seed-shape-1993-scale.json": "873a837795ac8f39711b0670fa536ce075a5d8e0ac21788def401972dd3569ce",
-    "records/64-seed-shape-1993-variable.json": "376e2312473e98bbd7005d745270aa70ed515a315d981e354254c11cd88aa60e"
+    "records/64-seed-shape-1993-variable.json": "376e2312473e98bbd7005d745270aa70ed515a315d981e354254c11cd88aa60e",
+    "records/65-wilt-reaction-1981-trait.json": "55b3fe5eecc58c1f6786e5f18e14168c55f18873dbaaff978e9994d5196772b4",
+    "records/66-wilt-reaction-1981-method.json": "f247e53dbf901932b1dbad9bf5e43b71086e9ff0f390c25a9e7684d888997237",
+    "records/67-wilt-reaction-1981-scale.json": "5f58955e05cb5a31fd8e6f8f2efd9babd886de9b3a8a220e2edcb3044bda2a44",
+    "records/68-wilt-reaction-1981-variable.json": "e641b5f1a68bffee3a5742a4b16acadeb4abffd8f40c571b56638e5521583ab4",
+    "records/69-phytophthora-blight-reaction-1981-trait.json": "369cb35f2a65c8e84cc974a6175c3750a6f6e7e9f39dd22f8a4edb39d3111ff7",
+    "records/70-phytophthora-blight-reaction-1981-method.json": "8bc94885f49b054804c0412807858e0dedca3426cb0dc770a9ffe433788a0085",
+    "records/71-phytophthora-blight-reaction-1981-scale.json": "d3ddac63906c87f5d96da964618252269f6f73bb2e984bb82122c559072fedf4",
+    "records/72-phytophthora-blight-reaction-1981-variable.json": "0d1d5b80b9dbfb27938291040fe15c5804e4125b32bc619d46d7e6b231aa8c73",
+    "records/73-sterility-mosaic-reaction-1981-trait.json": "9fcd71f31ef980a2199f9a86a112e77e3a7a7903a1cb56ba4ac26e50f5906714",
+    "records/74-sterility-mosaic-reaction-1981-method.json": "307418dcbc18ab19c264e66d74339cc3f3dfebdd5b2cea91ef90862f98f412e4",
+    "records/75-sterility-mosaic-reaction-1981-scale.json": "adae192f77933b6665533cd17324b7e11128bbc5b9fdc51f97c2b665cf6e3cf5",
+    "records/76-sterility-mosaic-reaction-1981-variable.json": "af20c7794892a16cc5e72ce2b1ca42bdcde095e72149f11a14d673bd9a236b76"
   }
 }

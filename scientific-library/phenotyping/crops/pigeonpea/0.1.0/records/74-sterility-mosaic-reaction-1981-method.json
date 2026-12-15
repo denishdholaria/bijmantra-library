@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "67070000-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-pigeonpea-research-007",
+  "local_code": "sterility-mosaic-reaction-1981-method",
+  "label": "Sterility mosaic reaction rating 1-9 (pigeonpea) — method",
+  "definition": "Rate sterility mosaic 1,3,5,7,9 per Table 1 mosaic column (bulletin protocol).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "67070000-0000-4000-8000-000000000906"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Pigeonpea Diseases: Resistance-Screening Techniques (1981), Sterility Mosaic leaf-stapling/spreader screening + Table 1, printed pp.8-14 (page-image reading). PDF sha256 f24d77eb704a433f545cec4e2d4f22ea6434c63d9c2381e1cf12ec76ad34e312.",
+    "source_release": "Information Bulletin 9 (1981)"
+  },
+  "scope": {
+    "taxon": "Cajanus cajan (L.) Millsp.",
+    "stage": "final observations at flowering/podding",
+    "anatomy": "leaf/whole plant (mosaic + sterility)"
+  },
+  "details": {
+    "procedure": "Inoculate 10-15-day seedlings by folded-leaf stapling (one diseased leaflet per primary leaf, lower surfaces in contact; two-leaflet variant for small leaflets as printed) or declared spreader-row method; record incubation period, infected-plant counts and symptom type; final rating at flowering/podding: 1 none, 3 symptoms <=10% plants, 5 ring spots on most plants disappearing with age and no sterility, 7 mild mosaic on most plants with partial sterility, 9 severe mosaic on most plants with almost complete sterility.",
+    "sampling_unit": "test lines of 20-50 plants (scale precondition); final rating at flowering/podding",
+    "assumptions": [
+      "Mosaic column mixes symptom incidence with sterility outcome by design — encode exactly as printed; never convert to a pure % incidence.",
+      "Transmission basis (leaf stapling vs spreader rows) MUST be declared; mite-vector availability checks as printed. Scale precondition/interpretation as in wilt/blight records."
+    ]
+  }
+}
