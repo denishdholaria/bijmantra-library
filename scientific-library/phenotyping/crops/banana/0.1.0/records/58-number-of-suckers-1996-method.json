@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "number-of-suckers-1996-method",
+  "label": "Number of suckers (banana, IPGRI/INIBAP descriptors) — method",
+  "definition": "Count suckers (soil level to last-leaf emergence, >30 cm) if no desuckering (descriptor 6.2.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-012 banana full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Banana (1996), descriptor 6.2.9, printed p.25. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "suckers"
+  },
+  "details": {
+    "procedure": "Count suckers from soil level to the point of emergence of the last leaf (>30 cm height); record only where no desuckering has taken place and declare desuckering history per study.",
+    "sampling_unit": "stools/plants (count basis; no-desuckering condition)",
+    "assumptions": [
+      "No-desuckering precondition is descriptor-prescribed — record desuckering history per study; counts after desuckering are a different (non-encoded) basis.",
+      "Sucker development/position descriptors (6.2.10-6.2.11) deferred separately."
+    ]
+  }
+}

@@ -36,3 +36,11 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Remains of flower relicts at fruit apex (banana, key descriptors)** — `CO_325:0000491` FrtApxFlwRlt_Est_1to4 (trait CO_325:0000490 Remains of flower relicts at fruit apex) — candidate; 1to3 variant CO_325:0000492 is a coarser scale — prefer 1to4 alignment check
 - **Predominant taste (banana, key descriptors)** — no candidate asserted: CO_325 pulp-taste variables (smashed/unsmashed acceptability scores, sweetness/sourness scales) measure acceptability/chemistry-style attributes, not the key predominant-taste classes — related only (2026-12-14)
 - **Number of hands (banana, key descriptors)** — `CO_325:0000170` BnchHndNum_Ct_Hnd (trait CO_325:0000036 Number of hands in bunch; count) and CO_325:0000479 whole-bunch variant — candidates; confirm hand-counting rule (incl. incomplete hands) in CO method text
+
+## PACK-EXPAND-012 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Pseudostem colour (banana, IPGRI/INIBAP descriptors)** — no candidate verdict asserted in this wave: local CO_325 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Number of suckers (banana, IPGRI/INIBAP descriptors)** — no candidate verdict asserted in this wave: local CO_325 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Leaf blade length, grouped (banana, IPGRI/INIBAP descriptors)** — no candidate verdict asserted in this wave: local CO_325 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

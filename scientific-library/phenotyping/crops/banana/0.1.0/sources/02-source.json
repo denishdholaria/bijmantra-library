@@ -1,0 +1,14 @@
+{
+  "id": "c3250000-0000-4000-8000-000000000002",
+  "title": "Descriptors for banana (Musa spp.)",
+  "publisher": "IPGRI/INIBAP/CIRAD",
+  "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/e46b1ce8-504d-43be-bc56-26e1395ff2a2/content",
+  "source_type": "original-publication",
+  "accessed_date": "2026-12-15",
+  "evidence_locator": "Descriptors for banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), 55 pp. Descriptors 6.2.3, 6.2.9, 6.3.9 used by PACK-EXPAND-012. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c (CGSpace).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "1996",
+  "sha256": "ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c",
+  "notes": "Retrieved 2026-12-15 for PACK-EXPAND-012 full-manual completion. Upstream full manual for the key booklet (pack source 1, 2010 key descriptors based on 1996); key booklet SHA re-verified MATCH this wave."
+}

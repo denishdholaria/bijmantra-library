@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "pseudostem-colour-1996-method",
+  "label": "Pseudostem colour (banana, IPGRI/INIBAP descriptors) — method",
+  "definition": "Classify pseudostem colour into source states 1-10 per Chart A without sheath removal (descriptor 6.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-012 banana full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 6.2.3, printed p.24. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c (CGSpace).",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "anatomy": "pseudostem"
+  },
+  "details": {
+    "procedure": "Without removing external sheaths (ignoring oldest dry sheaths), classify colour as green-yellow (1), medium green (2), green (3), dark green (4), green-red (5), red (6), red-purple (7), blue (8), chimerical (9) or other (10 specify in Notes 6.8) per Chart A.",
+    "sampling_unit": "pseudostems with sheaths on (basis per study)",
+    "assumptions": [
+      "Chart A edition must be declared per study.",
+      "Genus-level Musa scope as in source (pack unresolved retained); underlying-sheath colour/pigmentation descriptors (6.2.5-6.2.6) deferred separately — never pool outer vs underlying colour."
+    ]
+  }
+}

@@ -52,6 +52,18 @@
     "records/49-number-of-hands-2010-trait.json": "e5da720e814b33e007f8f5940eb530a8cd164284aa2cc450ac0a2d897d4193ae",
     "records/50-number-of-hands-2010-method.json": "cba70c60d08114f7a5c6307f5d018678fb4e855ed94b3aaaca48988e49e942d8",
     "records/51-number-of-hands-2010-scale.json": "cc000edd8e36a7d9e3b677cbbe3b7510e05e14a391f3dd567536b88566c86cfa",
-    "records/52-number-of-hands-2010-variable.json": "70504f89f0cff1a69469c8f77a136501c5c4926ff558f7536569244b248a4f27"
+    "records/52-number-of-hands-2010-variable.json": "70504f89f0cff1a69469c8f77a136501c5c4926ff558f7536569244b248a4f27",
+    "records/53-pseudostem-colour-1996-trait.json": "f2d4b362f34c5de2371555957c69738a7888650d22825bbb315084001369bad4",
+    "records/54-pseudostem-colour-1996-method.json": "2ab8ed37e3dc3ea17ec60234a0e9432c8276d6e8849f4115cbf4d49e876fa1a3",
+    "records/55-pseudostem-colour-1996-scale.json": "c63ef21ca87c4d293f39b09a03487c9ec99c678fbb2f98be9399b344f823845a",
+    "records/56-pseudostem-colour-1996-variable.json": "aeb823b6bcb8376f79ed83f62f10a12b1349670fea1562a9beba6473ee0356eb",
+    "records/57-number-of-suckers-1996-trait.json": "ab4c4a5cdc709b94ca509939f1bdf5315f9bf7f0971c1ed6c8261182f7d51b82",
+    "records/58-number-of-suckers-1996-method.json": "31d0f56cf0af41950ef23e672636bb703f2ea05f0b78dd9588a3468b4e7d2a06",
+    "records/59-number-of-suckers-1996-scale.json": "f1b8588653c297789c3a680402f24ab4457c258dd91f7840bf21094a38232d69",
+    "records/60-number-of-suckers-1996-variable.json": "72dfc815bb40cfb31cb3a34dfec44caaf8dab4bc39a3180b798f05dbb1796443",
+    "records/61-leaf-blade-length-1996-trait.json": "76746dd85909124e60a13ea6c8ae411756eecf90607acb0c27d3701f34176ee7",
+    "records/62-leaf-blade-length-1996-method.json": "619cbeee573aaee764abeeb5ccc499cf58ef326cf02ff9b799ce589977a4170f",
+    "records/63-leaf-blade-length-1996-scale.json": "f18bedc44fa336aeffbf3d00f25bb088e9d2cb8a8a2881186479c4e85b54bcd7",
+    "records/64-leaf-blade-length-1996-variable.json": "dd1402a77d50f75443642e9510e00e3447991ab675e23a3f1d24d84fa3509105"
   }
 }

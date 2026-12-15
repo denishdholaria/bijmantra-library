@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-banana-wave3",
+  "local_code": "leaf-blade-length-1996-trait",
+  "label": "Leaf blade length, grouped (banana, IPGRI/INIBAP descriptors)",
+  "definition": "Leaf blade length grouped at its maximum point: <=170 cm, 171-220 cm, 221-260 cm or >=261 cm, recorded on the third fully unfolded leaf counting down from the top (descriptors 6.3 intro + 6.3.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-012 banana full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Descriptors for Banana (1996), descriptors 6.3 (leaf position) + 6.3.9 Leaf blade length, printed pp.26-28. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "third fully unfolded leaf",
+    "anatomy": "leaf blade"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

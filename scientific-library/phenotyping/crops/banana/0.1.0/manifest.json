@@ -59,10 +59,23 @@
     "records/49-number-of-hands-2010-trait.json",
     "records/50-number-of-hands-2010-method.json",
     "records/51-number-of-hands-2010-scale.json",
-    "records/52-number-of-hands-2010-variable.json"
+    "records/52-number-of-hands-2010-variable.json",
+    "records/53-pseudostem-colour-1996-trait.json",
+    "records/54-pseudostem-colour-1996-method.json",
+    "records/55-pseudostem-colour-1996-scale.json",
+    "records/56-pseudostem-colour-1996-variable.json",
+    "records/57-number-of-suckers-1996-trait.json",
+    "records/58-number-of-suckers-1996-method.json",
+    "records/59-number-of-suckers-1996-scale.json",
+    "records/60-number-of-suckers-1996-variable.json",
+    "records/61-leaf-blade-length-1996-trait.json",
+    "records/62-leaf-blade-length-1996-method.json",
+    "records/63-leaf-blade-length-1996-scale.json",
+    "records/64-leaf-blade-length-1996-variable.json"
   ],
   "source_files": [
-    "sources/01-source.json"
+    "sources/01-source.json",
+    "sources/02-source.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

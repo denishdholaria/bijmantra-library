@@ -173,16 +173,19 @@ class Expand004Tests(unittest.TestCase):
         for pack, (n_new, n_records, n_traits) in EXPECTED.items():
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
-            self.assertEqual(len(man["record_files"]), n_records, pack)
             recs = [load(base / rel) for rel in man["record_files"]]
-            suffixes = sorted(int(r["id"].split("-")[-1]) for r in recs)
+            # Wave-12 scoping (2026-12-15): banana later gained full-manual
+            # traits (suffix >52); era-004 assertions scope to suffix <=52.
+            era = [r for r in recs if pack != "banana" or int(r["id"].split("-")[-1]) <= 52]
+            self.assertEqual(len(era), n_records, pack)
+            suffixes = sorted(int(r["id"].split("-")[-1]) for r in era)
             self.assertEqual(suffixes, list(range(1, n_records + 1)), pack)
-            slugs = {r["local_code"][:-len("-trait")] for r in recs if r["kind"] == "trait"}
+            slugs = {r["local_code"][:-len("-trait")] for r in era if r["kind"] == "trait"}
             self.assertEqual(len(slugs), n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_traits"], n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_records"], n_records, pack)
             rep = load(base / "report.json")
-            self.assertEqual(rep["records_candidate"], n_records, pack)
+            self.assertEqual(rep["records_candidate"], len(man["record_files"]), pack)
             locks = load(base / "record-locks.sha256.json")["files"]
             for rel in man["record_files"]:
                 expect = hashlib.sha256((base / rel).read_bytes()).hexdigest()
@@ -223,6 +226,8 @@ class Expand004Tests(unittest.TestCase):
             for r in recs:
                 if int(r["id"].split("-")[-1]) <= 16:
                     continue
+                if pack == "banana" and int(r["id"].split("-")[-1]) > 52:
+                    continue  # Wave-12 manual records; covered by test_pack_expand_012
                 self.assertEqual(r["status"], "candidate", r["local_code"])
                 self.assertNotIn("review", r, r["local_code"])
                 self.assertNotIn("approval", json.dumps(r).lower(), r["local_code"])
@@ -255,19 +260,20 @@ class Expand004Tests(unittest.TestCase):
                     if d["scale_type"] in ("integer", "continuous"):
                         self.assertTrue(d.get("unit"), r["local_code"])
 
-    def test_banana_bounded_by_booklet(self):
+    def test_banana_booklet_slugs_retained(self):
+        # Superseded bound (PACK-EXPAND-012, 2026-12-15): booklet's 13 slugs
+        # must be retained; full-manual additions are covered by test 012.
         base = PHENO / "crops" / "banana" / "0.1.0"
         man = load(base / "manifest.json")
         recs = [load(base / rel) for rel in man["record_files"]]
         slugs = {r["local_code"][:-len("-trait")] for r in recs if r["kind"] == "trait"}
-        self.assertEqual(
-            slugs,
-            {"pseudostem-height-2010", "fruit-length-2010", "plant-crop-cycle-2010",
-             "bunch-weight-2010", "peduncle-hairiness-2010", "bunch-position-2010",
-             "bunch-shape-2010", "fruits-on-second-hand-2010", "general-fruit-shape-2010",
-             "fruit-apex-2010", "floral-relicts-at-apex-2010", "predominant-taste-2010",
-             "number-of-hands-2010"},
-        )
+        booklet = {"pseudostem-height-2010", "fruit-length-2010", "plant-crop-cycle-2010",
+                   "bunch-weight-2010", "peduncle-hairiness-2010", "bunch-position-2010",
+                   "bunch-shape-2010", "fruits-on-second-hand-2010", "general-fruit-shape-2010",
+                   "fruit-apex-2010", "floral-relicts-at-apex-2010", "predominant-taste-2010",
+                   "number-of-hands-2010"}
+        self.assertTrue(booklet.issubset(slugs))
+        self.assertIn("pseudostem-colour-1996", slugs)
 
     def test_upov_grouped_scales_not_numeric(self):
         # New apple/strawberry UPOV characteristics stay grouped
