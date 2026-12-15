@@ -3,7 +3,7 @@
   "crop": "Pearl millet",
   "status": "candidate",
   "sources_checked": 16,
-  "records_candidate": 77,
+  "records_candidate": 81,
   "coverage_domains": [
     "reproductive-phenology",
     "plant-morphology",
@@ -20,7 +20,8 @@
     "morphology",
     "harvestability",
     "seed",
-    "quality"
+    "quality",
+    "disease"
   ],
   "unresolved": [
     "1981 edition primary descriptor crosswalk, 2009 key descriptors",
@@ -46,6 +47,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "GitHub Actions Scientific library validation passed on complete candidate commit 0c8a6a0613e663629c6c57579917c696dd8948fa (push run 48521846389, validate job 149066324418). This evaluates JSON schema, internal references, candidate status, SHA-256 locks and test suite; no independent original scientific reproducibility, field/laboratory validation or rights approval. Final report-only update is subject to a further workflow run. PACK-EXPAND-008 (2026-12-15) added 6 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/."
+    "notes": "GitHub Actions Scientific library validation passed on complete candidate commit 0c8a6a0613e663629c6c57579917c696dd8948fa (push run 48521846389, validate job 149066324418). This evaluates JSON schema, internal references, candidate status, SHA-256 locks and test suite; no independent original scientific reproducibility, field/laboratory validation or rights approval. Final report-only update is subject to a further workflow run. PACK-EXPAND-008 (2026-12-15) added 6 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/. PACK-EXPAND-009 (2026-12-15) added 1 Phase C candidate traits from inspected screening protocols (pre-existing records unchanged); see reports/pack-expansion-009/."
   }
 }

@@ -84,7 +84,11 @@
     "records/74-seed-colour-1993-trait.json",
     "records/75-seed-colour-1993-method.json",
     "records/76-seed-colour-1993-scale.json",
-    "records/77-seed-colour-1993-variable.json"
+    "records/77-seed-colour-1993-variable.json",
+    "records/78-ergot-severity-inoculated-1988-trait.json",
+    "records/79-ergot-severity-inoculated-1988-method.json",
+    "records/80-ergot-severity-inoculated-1988-scale.json",
+    "records/81-ergot-severity-inoculated-1988-variable.json"
   ],
   "source_files": [
     "sources/s01.json",

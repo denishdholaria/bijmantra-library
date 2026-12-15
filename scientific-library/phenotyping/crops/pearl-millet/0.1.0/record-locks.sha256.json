@@ -77,6 +77,10 @@
     "records/74-seed-colour-1993-trait.json": "ef60328442743c69df5a5df50b41c39f9c47044a73a60f98327656bce0d904a6",
     "records/75-seed-colour-1993-method.json": "ffc17995bd301cacdb3148361233978ca4bd7ef8c7864c7fd893a984acda37db",
     "records/76-seed-colour-1993-scale.json": "e561cb95c0f0f685647faf528f7885e0d59675e98bcfb6af2fe669515b0691c0",
-    "records/77-seed-colour-1993-variable.json": "f69af25382272e9eb19a7ec77d0c460c8815326e232d752e3a906fea2592d953"
+    "records/77-seed-colour-1993-variable.json": "f69af25382272e9eb19a7ec77d0c460c8815326e232d752e3a906fea2592d953",
+    "records/78-ergot-severity-inoculated-1988-trait.json": "dc63873d2c15a70e0d110c5e6ea2d3faf95da8e50720e73b46d89687590aed62",
+    "records/79-ergot-severity-inoculated-1988-method.json": "68c0e72d44ffafbd41d0b9cf2c461703c4bca030795bcd7b60aed58fdaa673ff",
+    "records/80-ergot-severity-inoculated-1988-scale.json": "dcd591255698cc1e31a08e4e730c49770181b9a06e07455dc895c03526ee11bf",
+    "records/81-ergot-severity-inoculated-1988-variable.json": "d860c6e48e084637504269adb7d076dc6bb7a0d53b3d8a2d3ef1665882e0f09d"
   }
 }

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000078",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "ergot-severity-inoculated-1988-trait",
+  "label": "Ergot severity % under inoculated screening (pearl millet IB 24)",
+  "definition": "Mean % florets infected with ergot (Claviceps fusiformis) per genotype under bagged-panicle conidial inoculation at maximum fresh-stigma stage, sprinkler-maintained humidity, scored 15-20 days after inoculation with the Fig. 15 standard scale (IB 24 Resistance screening technique).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000009"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Ergot Disease of Pearl Millet, Information Bulletin 24 (ICRISAT), Resistance screening technique, printed pp.14-17 (Fig. 15 scale p.18). PDF sha256 63c38461390f6fa43c148763692efa1fb0570e514dca99c82799470929751ad6.",
+    "source_release": "Information Bulletin 24"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "15-20 days after inoculation",
+    "anatomy": "floret/panicle (ergot severity)"
+  },
+  "details": {
+    "trait_domains": [
+      "disease"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

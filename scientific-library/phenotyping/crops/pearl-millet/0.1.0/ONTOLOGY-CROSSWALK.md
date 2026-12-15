@@ -16,3 +16,9 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Spike shape (pearl millet, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_327 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Spike length (pearl millet, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_327 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Seed colour (pearl millet, IBPGR descriptors)** — no candidate verdict asserted in this wave: local CO_327 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+
+## PACK-EXPAND-009 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Ergot severity % under inoculated screening (pearl millet IB 24)** — no candidate verdict asserted in this wave: local CO_327 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

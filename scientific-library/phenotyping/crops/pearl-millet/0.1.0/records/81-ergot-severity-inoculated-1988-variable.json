@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90100001-0000-4000-8000-000000000081",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-pearl-millet-m010",
+  "local_code": "ergot-severity-inoculated-1988-variable",
+  "label": "Ergot severity % under inoculated screening (pearl millet IB 24) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Ergot severity % under inoculated screening (pearl millet IB 24).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90100000-0000-4000-8000-000000000009"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Ergot Disease of Pearl Millet, Information Bulletin 24 (ICRISAT), Resistance screening technique, printed pp.14-17 (Fig. 15 scale p.18). PDF sha256 63c38461390f6fa43c148763692efa1fb0570e514dca99c82799470929751ad6.",
+    "source_release": "Information Bulletin 24"
+  },
+  "scope": {
+    "taxon": "Cenchrus americanus (L.) Morrone",
+    "stage": "15-20 days after inoculation",
+    "anatomy": "floret/panicle (ergot severity)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90100001-0000-4000-8000-000000000078",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90100001-0000-4000-8000-000000000079",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90100001-0000-4000-8000-000000000080",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
