@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-barley-wave3",
+  "local_code": "thousand-kernel-weight-1994-trait",
+  "label": "1000-kernel weight (barley, IPGRI descriptors)",
+  "definition": "1000-kernel weight in g, converted from weighing a lot of 250 kernels or more (descriptor 7.3.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-011 barley full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IPGRI Descriptors for Barley (1994), descriptor 7.3.6 1000-kernel weight, printed p.37 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+    "source_release": "1994"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "kernel"
+  },
+  "details": {
+    "trait_domains": [
+      "seed",
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

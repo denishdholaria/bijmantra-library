@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000038",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "growth-habit-1994-method",
+  "label": "Growth habit (barley, IPGRI descriptors) — method",
+  "definition": "Score growth habit into source states 3,5,7 per Fig. 3 (descriptor 7.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-011 barley full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IPGRI Descriptors for Barley (Hordeum vulgare L.) (1994), descriptor 7.1.2 + Fig. 3, printed p.29 (scanned PDF read via page images). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+    "source_release": "1994"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "whole plant (habit)"
+  },
+  "details": {
+    "procedure": "Score habit as prostrate (3), intermediate (5) or erect (7) per Fig. 3; record environmental context per study.",
+    "sampling_unit": "plants (figure basis per study)",
+    "assumptions": [
+      "Manual warns trait is subject to environmental factors — declare environment per study.",
+      "Distinct from packed growth-class/seasonality (7.1.1). Scanned manual read via page images."
+    ]
+  }
+}

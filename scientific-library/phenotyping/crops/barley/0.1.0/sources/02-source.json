@@ -1,0 +1,14 @@
+{
+  "id": "c3230000-0000-4000-8000-000000000002",
+  "title": "Descriptors for barley (Hordeum vulgare L.)",
+  "publisher": "IPGRI",
+  "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/606e9449-6bd9-4d69-b82b-d8225e028aec/content",
+  "source_type": "original-publication",
+  "accessed_date": "2026-12-15",
+  "evidence_locator": "IPGRI Descriptors for Barley (1994), 46 pp. Characterization descriptors 7.1.2, 7.2.2, 7.2.4, 7.2.5, 7.2.9, 7.3.2, 7.3.6 used by PACK-EXPAND-011. PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65 (CGSpace, scanned; read via page images).",
+  "licence_status": "unverified",
+  "redistribution_allowed": false,
+  "release": "1994",
+  "sha256": "c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65",
+  "notes": "Retrieved 2026-12-15 for PACK-EXPAND-011 full-manual completion. Upstream full manual for the key booklet (pack source 1, based on IPGRI 1994 numbering); key booklet SHA re-verified MATCH this wave."
+}

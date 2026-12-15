@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-barley-wave3",
+  "local_code": "spikelet-groups-per-spike-1994-method",
+  "label": "Number of spikelet groups per spike (barley, IPGRI descriptors) — method",
+  "definition": "Average spikelet-group count over five typical spikes (descriptor 7.2.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-011 barley full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.5, printed p.31 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+    "source_release": "1994"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "spike (spikelet groups)"
+  },
+  "details": {
+    "procedure": "From a growing accession, select five typical spikes and average their spikelet-group (triplet) counts.",
+    "sampling_unit": "5 typical spikes from a growing accession (mean basis)",
+    "assumptions": [
+      "Five-typical-spike sampling is descriptor-prescribed — 'typical' selection per study must be declared.",
+      "Fertility/photoperiod dependence caveat as printed. Distinct from packed row-number concept (7.2.3 lateral floret fertility classes)."
+    ]
+  }
+}

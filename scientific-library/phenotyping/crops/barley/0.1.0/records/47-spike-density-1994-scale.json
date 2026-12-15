@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000047",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-barley-wave3",
+  "local_code": "spike-density-1994-scale",
+  "label": "Spike density (barley, IPGRI descriptors) — scale",
+  "definition": "Spike density subjectively observed as lax/intermediate/dense (descriptor 7.2.4, Fig. 4, states 3/5/7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-011 barley full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.4 + Fig. 4, printed p.31 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+    "source_release": "1994"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "anatomy": "spike"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 lax; 5 intermediate; 7 dense (spike density, Fig. 4).",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

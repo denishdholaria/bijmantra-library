@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3230001-0000-4000-8000-000000000041",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-barley-wave3",
+  "local_code": "days-to-flowering-1994-trait",
+  "label": "Days to flowering (barley, IPGRI descriptors)",
+  "definition": "Days from sowing to when 50% of plants have started flowering; in dryland areas when planting in dry soils, counted from the first day of rainfall or irrigation sufficient for germination (descriptor 7.2.2). Resolves the pack unresolved item that heading time was absent from the key booklet.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3230000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-011 barley full-manual completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IPGRI Descriptors for Barley (1994), descriptor 7.2.2 Days to flowering, printed p.30 (page-image reading). PDF sha256 c921fa2d25e4d1be3f98d8afd4aff40b1e6530427ba89619b7cfc24d68fa9b65.",
+    "source_release": "1994"
+  },
+  "scope": {
+    "taxon": "Hordeum vulgare L.",
+    "stage": "50% plants started flowering",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

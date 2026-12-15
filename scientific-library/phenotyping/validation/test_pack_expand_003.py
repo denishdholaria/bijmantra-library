@@ -96,16 +96,19 @@ class Expand003Tests(unittest.TestCase):
         for pack, (n_new, n_records, n_traits) in EXPECTED.items():
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
-            self.assertEqual(len(man["record_files"]), n_records, pack)
             recs = [load(base / rel) for rel in man["record_files"]]
-            suffixes = sorted(int(r["id"].split("-")[-1]) for r in recs)
+            # Wave-11 scoping (2026-12-15): barley later gained full-manual
+            # traits (suffix >36); era-003 assertions scope to suffix <=36.
+            era = [r for r in recs if pack != "barley" or int(r["id"].split("-")[-1]) <= 36]
+            self.assertEqual(len(era), n_records, pack)
+            suffixes = sorted(int(r["id"].split("-")[-1]) for r in era)
             self.assertEqual(suffixes, list(range(1, n_records + 1)), pack)
-            slugs = {r["local_code"][:-len("-trait")] for r in recs if r["kind"] == "trait"}
+            slugs = {r["local_code"][:-len("-trait")] for r in era if r["kind"] == "trait"}
             self.assertEqual(len(slugs), n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_traits"], n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_records"], n_records, pack)
             rep = load(base / "report.json")
-            self.assertEqual(rep["records_candidate"], n_records, pack)
+            self.assertEqual(rep["records_candidate"], len(man["record_files"]), pack)
             locks = load(base / "record-locks.sha256.json")["files"]
             for rel in man["record_files"]:
                 expect = hashlib.sha256((base / rel).read_bytes()).hexdigest()
@@ -146,6 +149,8 @@ class Expand003Tests(unittest.TestCase):
             for r in recs:
                 if int(r["id"].split("-")[-1]) <= 16:
                     continue
+                if pack == "barley" and int(r["id"].split("-")[-1]) > 36:
+                    continue  # Wave-11 manual records; covered by test_pack_expand_011
                 self.assertEqual(r["status"], "candidate", r["local_code"])
                 self.assertNotIn("review", r, r["local_code"])
                 self.assertNotIn("approval", json.dumps(r).lower(), r["local_code"])
@@ -172,19 +177,19 @@ class Expand003Tests(unittest.TestCase):
                     if d["scale_type"] in ("integer", "continuous"):
                         self.assertTrue(d.get("unit"), r["local_code"])
 
-    def test_barley_bounded_by_booklet(self):
-        # Key booklet carries exactly 9 state-bearing descriptors; the pack
-        # must contain those 9 trait slugs and no invented heading-time trait.
+    def test_barley_booklet_slugs_retained(self):
+        # Superseded bound (PACK-EXPAND-011, 2026-12-15): the key booklet's
+        # 9 slugs must be retained, and heading time is now sourced from the
+        # full IPGRI 1994 manual (descriptor 7.2.2) — no invented trait.
         base = PHENO / "crops" / "barley" / "0.1.0"
         man = load(base / "manifest.json")
         recs = [load(base / rel) for rel in man["record_files"]]
         slugs = {r["local_code"][:-len("-trait")] for r in recs if r["kind"] == "trait"}
-        self.assertEqual(
-            slugs,
-            {"growth-class-2009", "plant-height-2009", "row-number-2009",
-             "kernel-covering-2009", "lemma-awn-hood-2009", "lemma-awn-barbs-2009",
-             "rachilla-hair-length-2009", "lemma-colour-2009", "aleurone-colour-2009"},
-        )
+        booklet = {"growth-class-2009", "plant-height-2009", "row-number-2009",
+                   "kernel-covering-2009", "lemma-awn-hood-2009", "lemma-awn-barbs-2009",
+                   "rachilla-hair-length-2009", "lemma-colour-2009", "aleurone-colour-2009"}
+        self.assertTrue(booklet.issubset(slugs))
+        self.assertIn("days-to-flowering-1994", slugs)
 
     def test_oat_grouped_scales_not_numeric(self):
         # UPOV grouped characteristics must stay grouped (ordinal/nominal

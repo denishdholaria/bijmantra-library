@@ -24,3 +24,15 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Length of rachilla hairs (barley, key descriptors)** — `CO_323:0000509` RacllHrLng_E_0to1 (trait CO_323:0000129 Rachilla hair length) — candidate related; CO coding 0-1 vs key states 1-2 — verify code alignment before any verdict
 - **Lemma colour (barley, key descriptors)** — `CO_323:0000439` LemmCol_E_1to5 (trait CO_323:0000111 Lemma colour) — candidate related; CO 1to5 name vs key 1-4+99 states must be compared; CO_323:0000441 lemma pigmentation 1to3 is a different scale
 - **Aleurone colour (barley, key descriptors)** — no candidate found in local CO_323 workbook by 'aleurone' search (2026-12-14) — none-found (recorded, not invented)
+
+## PACK-EXPAND-011 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Growth habit (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Days to flowering (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Spike density (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Number of spikelet groups per spike (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Glume colour (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Kernel plumpness % (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **1000-kernel weight (barley, IPGRI descriptors)** — no candidate verdict asserted in this wave: local CO_323 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
