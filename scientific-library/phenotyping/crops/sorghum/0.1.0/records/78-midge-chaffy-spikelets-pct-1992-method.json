@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000078",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "midge-chaffy-spikelets-pct-1992-method",
+  "label": "Sorghum midge chaffy spikelets % counted (screening manual) — method",
+  "definition": "Count chaffy/midge-damaged spikelet % in 500-spikelet sample (manual protocol).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Midge damage evaluation (chaffy spikelets), printed pp.31-32. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "15 days after flowering",
+    "anatomy": "spikelets (midge damage)"
+  },
+  "details": {
+    "procedure": "Tag 5 panicles/genotype at half-anthesis; at 15 days after flowering collect 5 primary branches each from top/middle/bottom, bulk across tagged panicles, remove secondaries, mix, count chaffy spikelets in random 500-spikelet sample (squeeze test: red ooze = midge-damaged); express as %.",
+    "sampling_unit": "500 spikelets from 5 tagged panicles (15 days after flowering; harvest timing variant as printed)",
+    "assumptions": [
+      "Counted-% basis ONLY — visual 1-9 rating at maturity (separate concept below) never pooled with counted %.",
+      "Manual warns natural sterility/head-bug chaffiness mimics midge chaffiness — pupal-case/exit-hole checks as printed must be recorded per study."
+    ]
+  }
+}

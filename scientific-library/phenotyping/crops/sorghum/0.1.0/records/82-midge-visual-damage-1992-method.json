@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000082",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "midge-visual-damage-1992-method",
+  "label": "Sorghum midge visual damage rating 1-9 (screening manual) — method",
+  "definition": "Rate midge damage visually 1-9 at maturity (manual scale).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Visual Damage Rating + Plate 17, printed p.32. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "crop maturity",
+    "anatomy": "spikelets (midge damage)"
+  },
+  "details": {
+    "procedure": "At maturity, visually rate midge-damaged spikelets 1 (<10%) through 9 (>80%) per manual bands with Plate 17 guide.",
+    "sampling_unit": "panicles at maturity (visual rating basis per study)",
+    "assumptions": [
+      "Visual-rating basis ONLY — counted 500-spikelet % (separate concept) never pooled; natural-sterility mimicry caveat as printed."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "stem-borer-leaf-feeding-1992-method",
+  "label": "Spotted stem borer leaf-feeding score (sorghum screening manual) — method",
+  "definition": "Score leaf feeding 1-9 per Table 3 (manual evaluation protocol).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (ICRISAT manual, 1992), Spotted Stem Borer evaluation + Table 3/Fig. 9, printed p.19. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "1 wk after artificial infestation / 3+6 wk natural",
+    "anatomy": "leaf (borer feeding)"
+  },
+  "details": {
+    "procedure": "After artificial infestation of 15-20-day plants (5-7 larvae/plant whorl, morning) record at 1 week; under natural infestation record at 3 and 6 weeks after emergence: total plants, plants with feeding symptoms, and 1-9 score per Table 3/Fig. 9; compute leaf-feeding index (% symptomatic x score) where the index is reported.",
+    "sampling_unit": "field screening entries (artificial 15-20-day infestation or natural 3/6-week scoring; totals recorded)",
+    "assumptions": [
+      "Leaf-feeding basis ONLY — deadhearts and chaffy/broken panicle columns of the same Table 3 are separate deferred concepts from the same screening; never pool across columns/stages.",
+      "Shoot-fly control interference note and infestation schedule in manual — declare actual screening conditions per study."
+    ]
+  }
+}

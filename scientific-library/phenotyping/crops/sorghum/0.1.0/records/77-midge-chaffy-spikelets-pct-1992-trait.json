@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000077",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "midge-chaffy-spikelets-pct-1992-trait",
+  "label": "Sorghum midge chaffy spikelets % counted (screening manual)",
+  "definition": "Midge-damaged chaffy spikelets % counted in a 500-spikelet sample: five panicles tagged at half-anthesis per genotype, primary branches from top/middle/bottom bulked, secondary branches mixed, red-ooze spikelets counted at 15 days after flowering (manual Midge damage evaluation).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Midge damage evaluation (chaffy spikelets), printed pp.31-32. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "15 days after flowering",
+    "anatomy": "spikelets (midge damage)"
+  },
+  "details": {
+    "trait_domains": [
+      "disease"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

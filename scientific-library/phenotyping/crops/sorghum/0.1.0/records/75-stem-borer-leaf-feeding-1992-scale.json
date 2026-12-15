@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000075",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "stem-borer-leaf-feeding-1992-scale",
+  "label": "Spotted stem borer leaf-feeding score (sorghum screening manual) — scale",
+  "definition": "Spotted stem borer (Chilo partellus) leaf feeding scored 1-9 (Table 3 leaf-feeding columns: leaves with feeding symptoms and leaf area eaten mm2) 1 week after artificial infestation (5-7 first-instar larvae per whorl, 15-20-day plants) or at 3 and 6 weeks after emergence under natural infestation; leaf-feeding index = % plants showing symptoms x score (manual § Spotted Stem Borer, Evaluation).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (ICRISAT manual, 1992), Spotted Stem Borer evaluation + Table 3/Fig. 9, printed p.19. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "1 wk after artificial infestation / 3+6 wk natural",
+    "anatomy": "leaf (borer feeding)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (Table 3 leaf feeding): score 1: 1-2 leaves, <150 mm2; 2: 1-2 leaves, 150-300; 3: 2-3, 300-450; 4: 2-3, 450-600; 5: 3-4, 600-750; 6: 3-4, 750-900; 7: 4-5, 900-1050; 8: 4-5, 1050-1200; 9: 5-6, >1200 mm2 eaten (Fig. 9).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

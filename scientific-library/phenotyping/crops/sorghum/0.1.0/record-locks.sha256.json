@@ -72,6 +72,22 @@
     "records/69-lodging-susceptibility-1993-trait.json": "22a643a65a6f74131e90c932ad4826a17bfe89684995ecdfe5d0e9a07bd99f83",
     "records/70-lodging-susceptibility-1993-method.json": "66f5484ba965da8f5f0e5f53c29949e72b197ff3cb837dcfee832dd959ab0951",
     "records/71-lodging-susceptibility-1993-scale.json": "dc3e61f99a80740ae570af42b78ed4713bba17029e2f50f5c77a97e0e7b4db48",
-    "records/72-lodging-susceptibility-1993-variable.json": "d79e60ffc1e2b25671e6cd4aa60905e1035c2c25ab25c4c4ee8904f8349fe63d"
+    "records/72-lodging-susceptibility-1993-variable.json": "d79e60ffc1e2b25671e6cd4aa60905e1035c2c25ab25c4c4ee8904f8349fe63d",
+    "records/73-stem-borer-leaf-feeding-1992-trait.json": "97210f73e2b6e51bf806827e64ee0c7e34067fbe4d191f7d30ab7a3e8f7916b3",
+    "records/74-stem-borer-leaf-feeding-1992-method.json": "e2cd4c0571a942094137c836727535bdf31c86b7533b1b5fcdde8e2b76dfac6c",
+    "records/75-stem-borer-leaf-feeding-1992-scale.json": "001222203f32cb3d412bd569bb13b1926386a383048c308cde912119f33a2d53",
+    "records/76-stem-borer-leaf-feeding-1992-variable.json": "6cc85644294cb572a0beced80e1b7b9732c24f3603d9a3e5b4bdade953a924b7",
+    "records/77-midge-chaffy-spikelets-pct-1992-trait.json": "9697fe45a9f95883c84d727fbfc8afe1b81b829862fd4492ff669d652196118b",
+    "records/78-midge-chaffy-spikelets-pct-1992-method.json": "e687f270d356b741830731667df57f31eff7a5f23d35216fdb8a8d0cce5f4799",
+    "records/79-midge-chaffy-spikelets-pct-1992-scale.json": "0e981efaad28691e7b101c928faac81b3f07acfaa61818e71e78bb14731d03b7",
+    "records/80-midge-chaffy-spikelets-pct-1992-variable.json": "9459b06376d6eee42d3c213c1888926ee60f63ce05e5ea5a64b5758775e2475b",
+    "records/81-midge-visual-damage-1992-trait.json": "96582d9924495e000b63ae16091474a673c2f6cd9246a7d9eb550d6ac5e0cf8a",
+    "records/82-midge-visual-damage-1992-method.json": "768a8b253ad66718d9d365e5eb82028c9e0a65657087e12088b4a6aa65105f5d",
+    "records/83-midge-visual-damage-1992-scale.json": "ac1d946598fa217a31b60be6cc47d0e8a80c11e5f0e9c063db1cb7054a4022b8",
+    "records/84-midge-visual-damage-1992-variable.json": "8161a54dc0ce3d500fa0b6ca4f86fb315eb77f9db03579a12035dd1f1342f173",
+    "records/85-grain-mold-pgmr-2006-trait.json": "0bdc711b76e92129bbcec1cd27cd8073fb14f5e8e57e185c36e7cc278f9bec7f",
+    "records/86-grain-mold-pgmr-2006-method.json": "e7c0d8dbf9a643a66fc4508fcfc06201d9443c0146f5c268bb1b023181174cbc",
+    "records/87-grain-mold-pgmr-2006-scale.json": "e191f1eb91e5499cea1086d911fc8795c407b896a798ed6aa9a577b960e8fb28",
+    "records/88-grain-mold-pgmr-2006-variable.json": "367dabf5ec4c71ea55292fca2d236a2edd986a4653defb2b9e0f01f4cabf52f8"
   }
 }

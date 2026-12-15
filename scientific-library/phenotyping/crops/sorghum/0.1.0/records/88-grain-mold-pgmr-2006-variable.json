@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000088",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "grain-mold-pgmr-2006-variable",
+  "label": "Panicle grain mold rating PGMR, field screening (sorghum IB 72) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Panicle grain mold rating PGMR, field screening (sorghum IB 72).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000010"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Sorghum Grain Mold Information Bulletin No. 72 (ICRISAT, 2006), §5.1.1.1 Field screening + 1-9 scale table, printed pp.10-11. PDF sha256 cc9cf45609d0da778806a6783d656f8e9feabd7b0a4cda03557294c21644bee1.",
+    "source_release": "2006"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "physiological maturity",
+    "anatomy": "panicle grain (mold)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90090001-0000-4000-8000-000000000085",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90090001-0000-4000-8000-000000000086",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90090001-0000-4000-8000-000000000087",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
