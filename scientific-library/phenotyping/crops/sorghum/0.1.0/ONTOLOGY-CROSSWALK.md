@@ -27,3 +27,12 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Sorghum midge chaffy spikelets % counted (screening manual)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Sorghum midge visual damage rating 1-9 (screening manual)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Panicle grain mold rating PGMR, field screening (sorghum IB 72)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+
+## PACK-EXPAND-010 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Spotted stem borer deadhearts % rating (sorghum screening manual)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Spotted stem borer chaffy/broken panicles rating (sorghum manual)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Head bug grain damage rating 1-9 (sorghum manual)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Head bug counts per panicle (sorghum manual)** — no candidate verdict asserted in this wave: local CO_324 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

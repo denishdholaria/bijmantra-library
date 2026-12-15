@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000104",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "head-bug-counts-1992-variable",
+  "label": "Head bug counts per panicle (sorghum manual) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Head bug counts per panicle (sorghum manual).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Head Bug Counts, printed p.41. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "20 days after flowering/infestation",
+    "anatomy": "panicle (mirid bugs)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "90090001-0000-4000-8000-000000000101",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "90090001-0000-4000-8000-000000000102",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "90090001-0000-4000-8000-000000000103",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

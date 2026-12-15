@@ -88,6 +88,22 @@
     "records/85-grain-mold-pgmr-2006-trait.json": "0bdc711b76e92129bbcec1cd27cd8073fb14f5e8e57e185c36e7cc278f9bec7f",
     "records/86-grain-mold-pgmr-2006-method.json": "e7c0d8dbf9a643a66fc4508fcfc06201d9443c0146f5c268bb1b023181174cbc",
     "records/87-grain-mold-pgmr-2006-scale.json": "e191f1eb91e5499cea1086d911fc8795c407b896a798ed6aa9a577b960e8fb28",
-    "records/88-grain-mold-pgmr-2006-variable.json": "367dabf5ec4c71ea55292fca2d236a2edd986a4653defb2b9e0f01f4cabf52f8"
+    "records/88-grain-mold-pgmr-2006-variable.json": "367dabf5ec4c71ea55292fca2d236a2edd986a4653defb2b9e0f01f4cabf52f8",
+    "records/89-stem-borer-deadhearts-1992-trait.json": "fb7b948e7956634b926f05e2bbb07dcb91ec58dade6f801c3c9ae409721cdd6b",
+    "records/90-stem-borer-deadhearts-1992-method.json": "df56082e114d700fb6586f1b50b29cef22561e9eae7f5d085e39eea71d5e036f",
+    "records/91-stem-borer-deadhearts-1992-scale.json": "161b901c763cd731ae42fff39592ed47af886ee6761223ec55b224c748a048af",
+    "records/92-stem-borer-deadhearts-1992-variable.json": "5b29867bc2290115bc4fbbe06f40e6767a349ba0cb5a64f31d69ba80ca1557c7",
+    "records/93-stem-borer-chaffy-panicles-1992-trait.json": "c6d50aa2b8685f351ae2abda33b8ecbbad82649fc406928e8139b98bb1af1ca3",
+    "records/94-stem-borer-chaffy-panicles-1992-method.json": "f6d02049324857aaaeae00a10309a1a664a9948f09134d60e533dea6d26fa249",
+    "records/95-stem-borer-chaffy-panicles-1992-scale.json": "e61762b8c8a3c8d08427c9f6cb6105fce6d7fe67b3c339c5ee4c701783f19813",
+    "records/96-stem-borer-chaffy-panicles-1992-variable.json": "b21825c8b4e2e8b790dba8dd4075eef35a12dc9be5e90b69ffec4bf4fbec0914",
+    "records/97-head-bug-grain-damage-1992-trait.json": "795a0e9f7aa740e91d8a61c6a67ad204bf2d1593b87cdc99634360a071b5dd8c",
+    "records/98-head-bug-grain-damage-1992-method.json": "7712e92253465dce8c3dfb754905b1a16bb53b2d08c0ed186edffd74bddb57c5",
+    "records/99-head-bug-grain-damage-1992-scale.json": "1ab780393b675e594e9d58e6bb1ea19775ab7ad76ec2e5becd9dd6b3b394815b",
+    "records/100-head-bug-grain-damage-1992-variable.json": "28810d1c9b355a08d6c20ddbb4b2c2ef45ac0e3c3aee95f4cfba0c947f0be350",
+    "records/101-head-bug-counts-1992-trait.json": "11e04a63166118c4720a2042e529dcc3e9cddde29d46d533cc7889496ce2f9dd",
+    "records/102-head-bug-counts-1992-method.json": "9bb2348bcaa0996ea8713410738c4bdac3465a50a1837171a720709c3d99e76b",
+    "records/103-head-bug-counts-1992-scale.json": "7514f965ee07df5bf15bc975b11a240c73139ecc21a92308d4042b70351a0223",
+    "records/104-head-bug-counts-1992-variable.json": "b6167fdb50116fb6d8ed84f7f717d3202062d2b02ea5e6aa1d591cdee0d400e8"
   }
 }

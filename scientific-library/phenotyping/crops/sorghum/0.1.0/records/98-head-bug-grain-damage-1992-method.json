@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000098",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "head-bug-grain-damage-1992-method",
+  "label": "Head bug grain damage rating 1-9 (sorghum manual) — method",
+  "definition": "Rate head-bug grain damage 1-9 at maturity (manual scale).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Grain Damage Rating + Plate 23, printed pp.41-42. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "maturity",
+    "anatomy": "grain (head-bug damage)"
+  },
+  "details": {
+    "procedure": "At maturity, rate grain damage 1 (all grains fully developed, few feeding punctures) through 9 (most grains highly shriveled, slightly visible outside glumes) per manual state definitions (Plate 23); note damage is generally higher inside the panicle as printed.",
+    "sampling_unit": "panicles/grain at maturity (visual rating basis per study)",
+    "assumptions": [
+      "Visual grain-damage basis ONLY — head-bug counts (packed below) are a separate exposure measure, never pooled with damage rating.",
+      "Mirid species (Calocoris/Eurystylus complex) and infestation method (headcage/infester row, 10 pairs/panicle half-anthesis optimum as printed) must be declared per study."
+    ]
+  }
+}

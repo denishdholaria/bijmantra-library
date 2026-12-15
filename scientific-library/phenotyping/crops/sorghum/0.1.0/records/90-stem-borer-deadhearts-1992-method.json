@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000090",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "stem-borer-deadhearts-1992-method",
+  "label": "Spotted stem borer deadhearts % rating (sorghum screening manual) — method",
+  "definition": "Score deadhearts 1-9 by % (Table 3 deadheart column) per manual timings.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (ICRISAT manual, 1992), Deadhearts evaluation + Table 3, printed pp.19-20. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "3 wk after artificial infestation / 4+6 wk natural",
+    "anatomy": "growing point (deadheart)"
+  },
+  "details": {
+    "procedure": "Record total plants and borer-deadheart plants 3 weeks after artificial infestation (or 4 and 6 weeks after emergence naturally); classify % deadhearts into Table 3 bands 1 (<10%) to 9 (>80%) and retain raw % alongside.",
+    "sampling_unit": "plants (artificial 3-wk / natural 4+6-wk timings as printed)",
+    "assumptions": [
+      "Deadheart column ONLY — leaf-feeding (packed Wave 9) and chaffy/broken panicle (packed below) are separate Table 3 columns/stages, never pooled.",
+      "Shoot-fly deadheart interference caveat in manual — declare screening conditions per study."
+    ]
+  }
+}

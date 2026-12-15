@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "head-bug-counts-1992-method",
+  "label": "Head bug counts per panicle (sorghum manual) — method",
+  "definition": "Count head bugs (adults+nymphs) per tagged panicle at 20 days (manual protocol).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Head Bug Counts, printed p.41. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "20 days after flowering/infestation",
+    "anatomy": "panicle (mirid bugs)"
+  },
+  "details": {
+    "procedure": "Tag 5 random panicles/genotype at half-anthesis; 20 days after flowering/infestation sample each panicle in a bag with cotton swab soaked in 2 ml ethyl acetate or benzene and count total adults and nymphs.",
+    "sampling_unit": "5 tagged panicles per genotype at 20 days after flowering/infestation",
+    "assumptions": [
+      "Exposure/count basis ONLY — grain damage rating (packed above) is the outcome measure; counts depend on infestation method/stage as printed (half-anthesis optimum, headcage 10 pairs) — declare per study.",
+      "Chemical swab agents as printed in manual (historical protocol) — record actuals per study safety rules."
+    ]
+  }
+}

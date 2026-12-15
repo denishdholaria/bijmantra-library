@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000103",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "head-bug-counts-1992-scale",
+  "label": "Head bug counts per panicle (sorghum manual) — scale",
+  "definition": "Head bugs counted per panicle: five panicles tagged at random at half-anthesis per genotype, sampled 20 days after flowering/infestation in ethyl-acetate/benzene swab bag, total adults + nymphs counted (manual Head Bug Counts).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Head Bug Counts, printed p.41. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "20 days after flowering/infestation",
+    "anatomy": "panicle (mirid bugs)"
+  },
+  "details": {
+    "scale_type": "integer",
+    "value_domain": {
+      "description": "Head bugs (adults+nymphs) per panicle, 20 days after flowering/infestation, 5 tagged panicles (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "bugs per panicle"
+  }
+}

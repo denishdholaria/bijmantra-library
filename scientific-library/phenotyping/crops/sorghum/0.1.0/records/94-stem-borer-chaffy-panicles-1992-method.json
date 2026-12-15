@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "90090001-0000-4000-8000-000000000094",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sorghum-m009",
+  "local_code": "stem-borer-chaffy-panicles-1992-method",
+  "label": "Spotted stem borer chaffy/broken panicles rating (sorghum manual) — method",
+  "definition": "Score chaffy/broken panicles 1-9 at harvest (Table 3 percent column).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "90090000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-010 Phase C-2 advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Techniques to Screen Sorghums for Resistance to Insect Pests (1992), Chaffy Panicles evaluation + Table 3, printed pp.19-20. PDF sha256 b0a65facddd5cd86109a27a8cce0dc89a314eb9e64386f11eb9e1895e991f585.",
+    "source_release": "1992"
+  },
+  "scope": {
+    "taxon": "Sorghum bicolor (L.) Moench",
+    "stage": "crop harvest",
+    "anatomy": "panicle (chaffy/broken)"
+  },
+  "details": {
+    "procedure": "At crop harvest, count partial/complete chaffy and broken panicles and score 1-9 by Table 3 % bands (same band set as deadheart column), recording grain mass observations as printed.",
+    "sampling_unit": "panicles at harvest (basis per study)",
+    "assumptions": [
+      "Harvest-stage panicle-outcome basis ONLY — never pool with leaf-feeding (Wave 9) or deadheart (above) scores from the same Table 3."
+    ]
+  }
+}
