@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000134",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "cold-tolerance-seedling-ses-method",
+  "label": "Cold tolerance, seedling scale (rice, SES stress protocol) — method",
+  "definition": "Score seedling cold damage 0-9 after 10°C±1 exposure (SES Cold Tolerance, seedling scale).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) seedling scale (Temp 10°C±1), printed pp.34-35, trait 75. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "seedling (10°C±1 exposure)",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "procedure": "Expose seedlings at 10°C±1 (duration per study protocol declared) and score 0-1 no damage (strongly tolerant) through 8-9 most seedlings dead/dying (highly sensitive) per SES grouped states; retain exact score alongside group.",
+    "sampling_unit": "seedlings at 10°C±1 (exposure duration per study)",
+    "assumptions": [
+      "SEEDLING scale only (10°C±1, states 0-1/2-3/4-5/6-7/8-9 grouped ranges) — vegetative (17-18°C±1) and reproductive/booting scales printed separately are deferred; never pool stages/temperatures.",
+      "SES stage note lists seeding (1), vegetative (3-4) and reproductive (5-9) observation stages for the trait family — this record is the seedling-temperature protocol as printed; declare exposure/stage per study."
+    ]
+  }
+}

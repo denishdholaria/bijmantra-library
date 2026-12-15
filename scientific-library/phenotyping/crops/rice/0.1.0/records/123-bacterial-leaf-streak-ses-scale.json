@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000123",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "bacterial-leaf-streak-ses-scale",
+  "label": "Bacterial leaf streak severity (rice, SES) — scale",
+  "definition": "Bacterial leaf streak (Xanthomonas oryzae pv. oryzicola) severity scored on the SES affected-leaf-area scale at growth stages 3-6 (states 0,1,3,5,7,9 as printed).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Bacterial Leaf Streak (BLS) scale, traits printed p.20 (stages 3-6). PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stages 3-6",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states as printed: 0 no lesions; 1 pin-point/small brown specks without sporulating center; 3 same lesion type as scale 2 but significant number on upper leaves; 5 'typical blast lesions infecting 4-10% of leaf area' (wording as printed); 7 'typical blast lesions 26-50%'; 9 >75% leaf area affected.",
+      "allowed_values": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000135",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "cold-tolerance-seedling-ses-scale",
+  "label": "Cold tolerance, seedling scale (rice, SES stress protocol) — scale",
+  "definition": "Seedling cold tolerance scored 0-9 under 10°C±1 exposure (SES Cold Tolerance seedling scale; vegetative/reproductive 17-18°C±1 scales are separate deferred concepts).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Cold Tolerance (Ctol) seedling scale (Temp 10°C±1), printed pp.34-35, trait 75. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "seedling (10°C±1 exposure)",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (grouped as printed): 0-1 no damage, normal leaf color (strongly tolerant); 2-3 leaf tips slightly dried/folded, light green (tolerant); 4-5 some seedlings moderately folded/wilted, 30-50% dried, pale green-yellowish (moderately tolerant); 6-7 severely rolled/dried, reddish-brown leaves (sensitive); 8-9 most seedlings dead/dying (highly sensitive) — seedling scale at 10°C±1.",
+      "allowed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

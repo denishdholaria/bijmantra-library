@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000118",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "brown-spot-ses-method",
+  "label": "Brown spot severity % leaf area (rice, SES) — method",
+  "definition": "Score brown spot severity (% leaf area) on SES scale 0,1,2,...,9 (SES Brown Spot).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition (2013), Brown Spot (BS) scale, printed p.20. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "procedure": "Score % leaf area diseased into SES bands (0 none; 1 <1%; 2 1-3%; 3 4-5%; 4 6-10%; 5 11-15%; 6 16-25%; 7 26-50%; 8 51-75%; 9 76-100%), recording the raw % basis per study.",
+    "sampling_unit": "leaf area (severity basis per study; stage per study)",
+    "assumptions": [
+      "SES note states this scale may also be used for eyespot (Drechslera gigantea) — that reuse is a different disease basis and is NOT encoded here; never pool brown spot with eyespot scores.",
+      "Distinct pathogen/scale from packed leaf blast and bacterial blight traits."
+    ]
+  }
+}

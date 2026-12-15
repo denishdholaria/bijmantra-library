@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000131",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "stem-borer-deadhearts-ses-scale",
+  "label": "Stem borer deadhearts % (rice, SES) — scale",
+  "definition": "Stem borer injury as % deadhearts (tiller basis) at growth stages 3-5 on the SES deadheart scale, with susceptible-check validity thresholds as printed (SES Stem Borers).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition, Stem Borers (SB) deadheart scale, printed p.30. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "stage": "growth stages 3-5 (deadhearts)",
+    "anatomy": "tiller (deadheart)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states (% deadhearts): 0 no injury; 1 1-10%; 3 11-20%; 5 21-30%; 7 31-60%; 9 61% and above (tiller-count basis; susceptible check must average >20% deadhearts for a valid test as printed).",
+      "allowed_values": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

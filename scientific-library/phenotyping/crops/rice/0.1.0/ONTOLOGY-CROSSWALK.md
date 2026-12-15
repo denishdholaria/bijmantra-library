@@ -25,3 +25,13 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Days to maturity (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Panicle exsertion (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
 - **Salt injury (rice, SES, problem soils)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+
+## PACK-EXPAND-009 candidate additions (2026-12-15)
+
+Candidate variable-level references for expansion traits. Relationships are reviewer candidates only; no exact equivalence is claimed. Scale/state alignment must be verified in CO method text before any verdict.
+
+- **Brown spot severity % leaf area (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Bacterial leaf streak severity (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Green leafhopper injury (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Stem borer deadhearts % (rice, SES)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review
+- **Cold tolerance, seedling scale (rice, SES stress protocol)** — no candidate verdict asserted in this wave: local CO_320 index carries IDs/classes (and packed-trait reconciliation names) without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review

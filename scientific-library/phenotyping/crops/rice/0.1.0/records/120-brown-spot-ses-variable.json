@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "33000000-0000-4000-8000-000000000120",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-rice-m003-trait",
+  "local_code": "brown-spot-ses-variable",
+  "label": "Brown spot severity % leaf area (rice, SES) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Brown spot severity % leaf area (rice, SES).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "33000000-0000-4000-8000-000000000701"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-009 Phase C advanced screening expansion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "IRRI SES fifth edition (2013), Brown Spot (BS) scale, printed p.20. PDF sha256 1c5889a79e6fc085bc2948c25d0c0cc00e45b12e1d12c297fdaf98b003c82002.",
+    "source_release": "Fifth edition (imprint June 2013, cataloged 2014)"
+  },
+  "scope": {
+    "taxon": "Oryza sativa L.",
+    "anatomy": "leaf"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "33000000-0000-4000-8000-000000000117",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "33000000-0000-4000-8000-000000000118",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "33000000-0000-4000-8000-000000000119",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

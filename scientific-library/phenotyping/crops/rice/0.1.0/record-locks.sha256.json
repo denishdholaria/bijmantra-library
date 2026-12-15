@@ -116,6 +116,26 @@
     "records/113-salt-injury-ses-trait.json": "9a59e213d62c51a1fde96b34cc993ab91ac3fb71219cf739ce15a1a21680f514",
     "records/114-salt-injury-ses-method.json": "4c540197773f688115f5341e6539da2d8e99ed1b7ab4491b2e85b5e4c42a2445",
     "records/115-salt-injury-ses-scale.json": "5c0e7666e113875d6bbe609c527683a77fcdc52835087721c6f512b702b137e9",
-    "records/116-salt-injury-ses-variable.json": "903162cbe0f53c47ba80c36ad7ed9689bbb55e8c07ab0e47e525d15fb789e741"
+    "records/116-salt-injury-ses-variable.json": "903162cbe0f53c47ba80c36ad7ed9689bbb55e8c07ab0e47e525d15fb789e741",
+    "records/117-brown-spot-ses-trait.json": "bc82f81839cbbc82e1732da177514aef44b31ad66adf893f925bf07897836bb8",
+    "records/118-brown-spot-ses-method.json": "d5b5e8cd3c2c97699e7eee5579ddb06e1736175b5a6db2115d7862014ba6e5c4",
+    "records/119-brown-spot-ses-scale.json": "53fa190859dd73d8c6c043779838ccaf4f8f12385d30203bc3ded63bcbe1e4aa",
+    "records/120-brown-spot-ses-variable.json": "0f56dd306c0c80da053173754c35d104ea97670188cce042a8cfb86312bdc1da",
+    "records/121-bacterial-leaf-streak-ses-trait.json": "597a04098548cd3b8b8807de524cb2ea29a2ab7eab8889eb4c3b220131d235d6",
+    "records/122-bacterial-leaf-streak-ses-method.json": "9b4120b4de59d5efb648ac57697a2a01ac45770fb4db908c431bf25fb68dde41",
+    "records/123-bacterial-leaf-streak-ses-scale.json": "943ce42c7f9840c1c722c8c30d68a6da34d0da83d6943e3d0069d56ccfd66757",
+    "records/124-bacterial-leaf-streak-ses-variable.json": "8f9622bcd65fed05a63cdd0c49e7e8f4583e0f2c9692a53e356ca4d51101feb5",
+    "records/125-green-leafhopper-ses-trait.json": "7d53d61d54c8c482e11be619d377dbf698a6df2111b282b4d842e790a0ed080c",
+    "records/126-green-leafhopper-ses-method.json": "0a2a932e5bea7f4ba13b1e0ae7b26a814a5b648071f9db118b136e6c6e0ee17c",
+    "records/127-green-leafhopper-ses-scale.json": "fd2d7eba9e0bb416b7fd06c8bb680f7d3601b1d288b50645cbf31e7056a975d4",
+    "records/128-green-leafhopper-ses-variable.json": "ab2d1f019b42f27846532df3a9feb42fb6293cba61479504e003082dfca6889a",
+    "records/129-stem-borer-deadhearts-ses-trait.json": "fa4cb89d7b409681de0c6bb253dee13a3f0f54b4ab56e8834203b91d81e9800d",
+    "records/130-stem-borer-deadhearts-ses-method.json": "c0708d787fa8916612db26af3bb3e6edb7e915fc6ba80b51160a444d686a5d90",
+    "records/131-stem-borer-deadhearts-ses-scale.json": "bbd39020e8b7ff3df53f950419fd5268c95d514e1fe8df75efc5285445c98e9a",
+    "records/132-stem-borer-deadhearts-ses-variable.json": "b7a5939f4fa7e152525f3a048845b01f98e5d0befaf9996f10b6f1a8f7495e23",
+    "records/133-cold-tolerance-seedling-ses-trait.json": "50682baa82b8841f890beeccc555e248f44f0afb2839a906dc72a62379a548e4",
+    "records/134-cold-tolerance-seedling-ses-method.json": "6722bef33e695810dce3875abc81772c70c269621c4056175b0c3269d851a4f1",
+    "records/135-cold-tolerance-seedling-ses-scale.json": "cb1c025b53db629a40769df5d5916e674dac4ffde3bdb23aa6140bdf52c79005",
+    "records/136-cold-tolerance-seedling-ses-variable.json": "c93172ea4d58b43b63b5408297dd450fc097b32d9dce9ab15b7c62810c02b3ee"
   }
 }
