@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "boiled-storage-root-undesirable-colour-1991-method",
+  "label": "Undesirable colour of boiled storage root (sweetpotato, IBPGR 1991 descriptor 6.2.9.2) — method",
+  "definition": "Boil commercial-size storage roots of approximately the same dimensions, totally immersed, for approximately the same time for all accessions compared; classify undesirable colour on the source's 0-9 scale. The source asks for the average score of at least three people, but these are nominal categories; record the individual classes and a declared aggregate such as the modal class instead of treating the codes as ordered intensities.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-017 sweetpotato boiled-root sensory completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.9.2, printed p.77 (PDF p.41). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "boiled storage root",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "Select commercial-size roots of similar dimensions, boil them fully immersed for a declared duration, and have at least three assessors classify undesirable colour independently; record all classes and a declared nominal aggregate.",
+    "sampling_unit": "commercial-size storage roots; at least 3 assessors (root count not stated by source)",
+    "assumptions": [
+      "The source states no root count, dimension tolerance, boiling duration, water temperature/altitude, cooling time or panel training; declare all of them.",
+      "The 0-9 codes are nominal colour classes, not an ordered intensity scale. Do not compute a mean code as if it were continuous; report the modal class or the full assessor distribution and declare the rule."
+    ]
+  }
+}
