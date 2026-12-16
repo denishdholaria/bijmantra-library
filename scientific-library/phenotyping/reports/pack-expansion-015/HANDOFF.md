@@ -5,8 +5,8 @@ unused at preflight; distinct from the historical phenotyping "Mission 015"
 integration rehearsal).
 **Branch:** `research/pack-expand-015-legume-completions`.
 **Base:** `a6b1fac8704ad619ba211b6d6c3da6b376df7766` (`main`, PACK-EXPAND-014).
-**Draft PR:** opened against `main` from the branch above; see the GitHub PR for
-this branch (not merged).
+**Draft PR:** https://github.com/denishdholaria/bijmantra-library/pull/68
+(against `main`, not merged).
 **Approvals/merges:** none. Candidate research only.
 
 ## What was done
@@ -87,8 +87,8 @@ candidate, single-source, locator-bearing and lock-covered.
 1. Independent scientist review of the three expansions, especially the
    unit/origin/stage caveats above.
 2. A rights review of the three IBPGR manuals (`licence_status: unverified`).
-3. Optional Phase C-4: maize CIMMYT manual retrieval (previously bot-walled),
-   then nutrient/postharvest protocol missions where the coverage audit still
-   shows programme-level gaps.
+3. Optional next retrieval mission: maize CIMMYT manual retrieval (previously
+   bot-walled), then nutrient/postharvest protocol missions where the coverage
+   audit still shows programme-level gaps.
 4. No further strict-16 pack completions are required; all 45 packs now pass
    that threshold.
