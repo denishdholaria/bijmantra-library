@@ -11,7 +11,20 @@
     "records/08-ground-cover-2010-variable.json": "8609dac42f0a8dd51444b7ac22fd410fd629ebc2ceac6b2e81151428af3849ee",
     "records/09-vine-internode-length-2010-trait.json": "4bf51925cea331fd9359e89bdc61f749700ae9345fe11f9ece4107e0a1b4a988",
     "records/10-vine-internode-length-2010-method.json": "6c3cf1e4d00365c36e8c9b20c1634a84ed16137f60cdf134ce9f5e117a14db55",
+    "records/100-boiled-storage-root-consistency-1991-variable.json": "525c4e5b2ee3e4d0731933851aacbb9c304a21ff9f9bf49e85da8d523b07fd40",
+    "records/101-boiled-storage-root-undesirable-colour-1991-trait.json": "6369c579d5fb15905b81c20ae0ee86115fb606ce5729faa351c7705cf1fcf90e",
+    "records/102-boiled-storage-root-undesirable-colour-1991-method.json": "fdd4e46a21b5f76e9895a4f05b058d7e0f2d3336c649cc9307526a3bf15b183a",
+    "records/103-boiled-storage-root-undesirable-colour-1991-scale.json": "baa25a04e56adc5c75d484a525124bf6b6ec49eaff1d3ca2e94b7f02c779fa10",
+    "records/104-boiled-storage-root-undesirable-colour-1991-variable.json": "b9f3a6b03364ad0b9bc389b0d695654cb552582a5f7e728f8ae30b62f4eae016",
+    "records/105-boiled-storage-root-flesh-texture-1991-trait.json": "54026292f703356bfde16885ca19785802e3a8c74067c47b0bc9197d41fe52b5",
+    "records/106-boiled-storage-root-flesh-texture-1991-method.json": "7533ea6940e5a4bf9c057393c0feab48f4854ddfb194dfbf16d577304149ae53",
+    "records/107-boiled-storage-root-flesh-texture-1991-scale.json": "ab64d441f5323fb090743d1526ef26e0146c1fb2c375ecb6da621fc348a2ec14",
+    "records/108-boiled-storage-root-flesh-texture-1991-variable.json": "a6d5329cdef336189966cc0dfe2ff61d2da6dd471534a4612c1e043d2b6121c2",
+    "records/109-boiled-storage-root-flesh-sweetness-1991-trait.json": "7bbad971785a94410bfeaa4db478bb9b201fe38dd4b8b334d81a753e4d944b2a",
     "records/11-vine-internode-length-2010-scale.json": "7628631b8e6e0a1709d3870226d0a94e3fa46fd620dbdc22ee70f28dfea5b1d5",
+    "records/110-boiled-storage-root-flesh-sweetness-1991-method.json": "fd0930fc6d59a6c48ab22755e35105258e5b7ae217e3b016b8d71d6d54eb4396",
+    "records/111-boiled-storage-root-flesh-sweetness-1991-scale.json": "ddc8dce61a7466a969c4ecb6a616011c42bef3ddaa6cd96ae1a67b76a966b8de",
+    "records/112-boiled-storage-root-flesh-sweetness-1991-variable.json": "c2b110ebf938b44d492de8bd0883e8c35c5a76fecc3668d8bcc6dad34503031a",
     "records/12-vine-internode-length-2010-variable.json": "5c937bb909f111b9475ad56864cedbaf62ab685d63c25f892a31583b61ea9c66",
     "records/13-storage-root-shape-2010-trait.json": "2b65646cb25b77645bcabcf6d3391cb1504d5600383cdb0f14bebcd36e687c81",
     "records/14-storage-root-shape-2010-method.json": "1bb2dd64d8f28d858ac3052503c4c88b53c09f590d5b0c15e53982a253cdc23f",
@@ -96,6 +109,9 @@
     "records/93-storage-root-sprouting-ability-1991-trait.json": "842fe718c131db437415b4a069fc0bac250734ae651efd02be122e299e667164",
     "records/94-storage-root-sprouting-ability-1991-method.json": "44ffc9dc509ceff3a56d0c86cbc516b23e16b5d4da7beb53aebae98910bab471",
     "records/95-storage-root-sprouting-ability-1991-scale.json": "7d8c5f1e76f60a66d5f7fd1c32d140106ca20bf81e37b83008481f33118d443e",
-    "records/96-storage-root-sprouting-ability-1991-variable.json": "c76ff6b2d9cd83bf769463fa404b0c3a199bd53a8d395364bf84def34f8c0671"
+    "records/96-storage-root-sprouting-ability-1991-variable.json": "c76ff6b2d9cd83bf769463fa404b0c3a199bd53a8d395364bf84def34f8c0671",
+    "records/97-boiled-storage-root-consistency-1991-trait.json": "6d56cedb6cb6d24899345fa26366bcc581af9d877dabbfbc69606d3c2c7e2a0a",
+    "records/98-boiled-storage-root-consistency-1991-method.json": "96da370af66e85bcaebd39d136fbadd5fa7d3a9190488152eb1ef92cf8317bd0",
+    "records/99-boiled-storage-root-consistency-1991-scale.json": "ff40a344d0d60f759193047f3805a2b78c17363c6b484f44395e37d7fe989c49"
   }
 }
