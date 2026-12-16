@@ -4,7 +4,8 @@
 **Status:** candidate research complete; stopped at the independent review
 gate. No merge, approval or publication has occurred.
 **Date:** 2026-12-16.
-**Draft PR:** pending (this line is updated in the handoff follow-up commit).
+**Draft PR:** https://github.com/denishdholaria/bijmantra-library/pull/70
+(base: `research/pack-expand-016-sweetpotato-quality`; draft, unmerged).
 
 ## Mission identity and collision check
 
@@ -199,7 +200,8 @@ structural validation is not scientific correctness or legal clearance.
 - Main at fork: `a6b1fac8704ad619ba211b6d6c3da6b376df7766`
 - Commits: recorded in the branch history; the handoff follow-up records the
   draft PR link
-- Draft PR: pending (see top of file)
+- Draft PR: https://github.com/denishdholaria/bijmantra-library/pull/70
+  (base: `research/pack-expand-016-sweetpotato-quality`; draft, unmerged)
 - Touched paths: sweetpotato pack, 017 report directory, one new validation
   test file
 - Merges or approvals performed: **none**
