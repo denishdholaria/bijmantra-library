@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000061",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "root-shape-fukuda2010-method",
+  "label": "Root shape (cassava, Fukuda descriptors) — method",
+  "definition": "Classify root shape into source states 1-4 (descriptor 38).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010) descriptor 38 Root shape, printed p.9 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "harvest measurement",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "At harvest measurement, record most frequent root shape as conical (1), conical-cylindrical (2), cylindrical (3) or irregular (4).",
+    "sampling_unit": "storage roots at harvest (most-frequent basis per study)",
+    "assumptions": [
+      "Most-frequent-occurrence rule is descriptor-prescribed — record sampling per study."
+    ]
+  }
+}

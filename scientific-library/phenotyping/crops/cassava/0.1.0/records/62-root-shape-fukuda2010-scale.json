@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "root-shape-fukuda2010-scale",
+  "label": "Root shape (cassava, Fukuda descriptors) — scale",
+  "definition": "Storage root shape by most frequent occurrence: conical, conical-cylindrical, cylindrical or irregular (descriptor 38, harvest measurement).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010) descriptor 38 Root shape, printed p.9 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "harvest measurement",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 conical; 2 conical-cylindrical; 3 cylindrical; 4 irregular (root shape).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

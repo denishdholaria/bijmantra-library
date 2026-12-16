@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000049",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "central-leaflet-shape-fukuda2010-method",
+  "label": "Shape of central leaflet (cassava, Fukuda descriptors) — method",
+  "definition": "Classify central leaflet shape into source states 1-10 (descriptor 4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010) descriptor 4 Shape of central leaflet, printed p.2 (CassavaBase open copy; CGSpace Limited Access). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "central leaflet"
+  },
+  "details": {
+    "procedure": "On a mid-height leaf, record most frequent central-leaflet shape (ovoid 1, elliptic-lanceolate 2, obovate-lanceolate 3, oblong-lanceolate 4, lanceolate 5, straight or linear 6, pandurate 7, linear-piramidal 8 [sic], linear-pandurate 9, linear-hostatilobalate 10 [sic]) per descriptor figure.",
+    "sampling_unit": "mid-height leaves at six months after planting (most-frequent basis)",
+    "assumptions": [
+      "Figure-based states as printed including source spellings for states 8/10 retained verbatim — flag for reviewer, do not silently correct.",
+      "Leaf-lobe number/length/width/ratio descriptors (7-10) deferred separately."
+    ]
+  }
+}

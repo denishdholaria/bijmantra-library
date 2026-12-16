@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000065",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "postharvest-deterioration-fukuda2010-method",
+  "label": "Postharvest deterioration score (cassava, Fukuda annex protocol) — method",
+  "definition": "Score deterioration 1-10 per slice after 7-day ambient storage; record mean of seven slices (annex protocol).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010) descriptor 50 Postharvest deterioration + annex Methodology, printed p.16 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "7 days after harvest (ambient storage)",
+    "anatomy": "storage root (deterioration)"
+  },
+  "details": {
+    "procedure": "Select 5 roots/clone >=18 cm; cut ~1 cm off proximal/distal ends, cover distal end with cling film, store ambient; after 7 days make seven 2-cm transversal slices from proximal end, score each 1-10 (= % cut surface discolored / 10), and average the seven slices per root.",
+    "sampling_unit": "5 roots per clone; 7 slices per root after 7 days ambient storage",
+    "assumptions": [
+      "Physiological + microbial deterioration combined as printed — ambient conditions/storage duration are protocol-prescribed, declare actuals per study.",
+      "Encode mean slice score (continuous 1-10); per-slice scores retained in raw records per study. Postharvest domain was uncovered in pack."
+    ]
+  }
+}

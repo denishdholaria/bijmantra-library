@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000064",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "postharvest-deterioration-fukuda2010-trait",
+  "label": "Postharvest deterioration score (cassava, Fukuda annex protocol)",
+  "definition": "Mean postharvest deterioration score: five commercially sized roots (>=18 cm) per clone, ends trimmed 1 cm (distal end film-covered), stored ambient 7 days, seven 2-cm transversal slices scored 1-10 by % cut surface discolored (1 = 10% to 10 = 100%), mean of seven slices per root (descriptor 50 annex methodology, printed p.16).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010) descriptor 50 Postharvest deterioration + annex Methodology, printed p.16 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "7 days after harvest (ambient storage)",
+    "anatomy": "storage root (deterioration)"
+  },
+  "details": {
+    "trait_domains": [
+      "postharvest"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

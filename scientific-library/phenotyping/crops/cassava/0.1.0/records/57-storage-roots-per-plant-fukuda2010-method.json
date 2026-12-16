@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "storage-roots-per-plant-fukuda2010-method",
+  "label": "Number of storage roots per plant, grouped (cassava, Fukuda descriptors) — method",
+  "definition": "Count storage roots on three plants and classify into grouped states (descriptor 34).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010) descriptor 34 Number of storage roots/plant, printed p.8 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "stage": "harvest",
+    "anatomy": "storage roots"
+  },
+  "details": {
+    "procedure": "At harvest, count storage roots on each of three plants; classify grouped as few to none (1, <=3), some (2, 4-6) or many (3, >6); retain raw counts alongside groups.",
+    "sampling_unit": "3 plants at harvest (grouped count basis)",
+    "assumptions": [
+      "GROUPED bands as printed with raw-count retention instruction — commercial-roots count (descriptor 35, >20 cm length criterion) is a separate deferred concept, never pooled."
+    ]
+  }
+}

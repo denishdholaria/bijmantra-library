@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3340001-0000-4000-8000-000000000046",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cassava-wave3",
+  "local_code": "petiole-color-fukuda2010-scale",
+  "label": "Petiole colour (cassava, Fukuda descriptors) — scale",
+  "definition": "Petiole colour scored on a mid-height leaf, most frequent occurrence, intermediate states allowed: yellowish-green, green, reddish-green, greenish-red, red or purple (descriptor 5, six months after planting).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3340000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-013 cassava Fukuda completion (agent)",
+    "accessed_date": "2026-12-15",
+    "evidence_locator": "Fukuda et al. (2010, IITA) Selected morphological and agronomic descriptors for the characterization of cassava, descriptor 5 Petiole color, printed p.2 (CGSpace 10568/88053 Limited Access; identical PDF via CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+    "source_release": "2010 (IITA)"
+  },
+  "scope": {
+    "taxon": "Manihot esculenta Crantz",
+    "anatomy": "petiole"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 yellowish-green; 2 green; 3 reddish-green; 5 greenish-red; 7 red; 9 purple (petiole colour, intermediates allowed).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

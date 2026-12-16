@@ -135,15 +135,18 @@ class Expand002Tests(unittest.TestCase):
         self.assertEqual(set(baseline["crops"]), set(EXPECTED))
         for pack, (n_new, n_files, max_suffix, n_traits) in EXPECTED.items():
             base, man, recs = pack_records(pack)
-            self.assertEqual(len(man["record_files"]), n_files, pack)
-            suffixes = sorted({int(r["id"].split("-")[-1]) for r in recs})
+            # Wave-13 scoping (2026-12-16): cassava later gained Fukuda-2010
+            # completion traits (suffix >43); era-002 asserts suffix <=43.
+            era = [r for r in recs if pack != "cassava" or int(r["id"].split("-")[-1]) <= 43]
+            self.assertEqual(len(era), n_files, pack)
+            suffixes = sorted({int(r["id"].split("-")[-1]) for r in era})
             self.assertEqual(suffixes, list(range(1, max_suffix + 1)), pack)
-            slugs = {r["local_code"][: -len("-trait")] for r in recs if r["kind"] == "trait"}
+            slugs = {r["local_code"][: -len("-trait")] for r in era if r["kind"] == "trait"}
             self.assertEqual(len(slugs), n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_traits"], n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_records"], n_files, pack)
             rep = load(base / "report.json")
-            self.assertEqual(rep["records_candidate"], n_files, pack)
+            self.assertEqual(rep["records_candidate"], len(man["record_files"]), pack)
             locks = load(base / "record-locks.sha256.json")["files"]
             for rel in man["record_files"]:
                 expect = hashlib.sha256((base / rel).read_bytes()).hexdigest()
@@ -186,6 +189,8 @@ class Expand002Tests(unittest.TestCase):
                 suffix = int(r["id"].split("-")[-1])
                 is_new = suffix > 16 or r["version"] == 2
                 if pack == "cassava":
+                    if suffix > 43:
+                        is_new = False  # Wave-13 records; covered by test_pack_expand_013
                     # Batch-M records (HI v2 suffixes 9-12 v2, aboveground
                     # 17-20, derivation 21) are pre-existing, not new here.
                     if r["local_code"].startswith("harvest-index-2010") and r["version"] == 2:
