@@ -1,0 +1,92 @@
+{
+  "mission": "PACK-EXPAND-013",
+  "start_commit": "38153b6b1757af4f9bb68ab20fd8336aa8e65f85",
+  "crops": {
+    "cassava": {
+      "before_distinct_trait_slugs": 10,
+      "before_trait_records": 12,
+      "before_domains": [
+        "morphology",
+        "quality",
+        "root-crop",
+        "yield-components"
+      ],
+      "before_records": 51,
+      "after_distinct_trait_slugs": 16,
+      "after_trait_records": 18,
+      "after_domains": [
+        "morphology",
+        "postharvest",
+        "quality",
+        "root-crop",
+        "yield-components"
+      ],
+      "after_records": 75,
+      "added": [
+        {
+          "trait": "petiole-color-fukuda2010",
+          "label": "Petiole colour (cassava, Fukuda descriptors)",
+          "locator": "Fukuda et al. (2010, IITA) Selected morphological and agronomic descriptors for the characterization of cassava, descriptor 5 Petiole color, printed p.2 (CGSpace 10568/88053 Limited Access; identical PDF via CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_334 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "central-leaflet-shape-fukuda2010",
+          "label": "Shape of central leaflet (cassava, Fukuda descriptors)",
+          "locator": "Fukuda et al. (2010) descriptor 4 Shape of central leaflet, printed p.2 (CassavaBase open copy; CGSpace Limited Access). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_334 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "stem-growth-habit-fukuda2010",
+          "label": "Growth habit of stem (cassava, Fukuda descriptors)",
+          "locator": "Fukuda et al. (2010) descriptor 22 Growth habit of stem, printed p.6 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_334 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "morphology"
+          ]
+        },
+        {
+          "trait": "storage-roots-per-plant-fukuda2010",
+          "label": "Number of storage roots per plant, grouped (cassava, Fukuda descriptors)",
+          "locator": "Fukuda et al. (2010) descriptor 34 Number of storage roots/plant, printed p.8 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_334 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "yield-components",
+            "root-crop"
+          ]
+        },
+        {
+          "trait": "root-shape-fukuda2010",
+          "label": "Root shape (cassava, Fukuda descriptors)",
+          "locator": "Fukuda et al. (2010) descriptor 38 Root shape, printed p.9 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_334 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "root-crop",
+            "morphology"
+          ]
+        },
+        {
+          "trait": "postharvest-deterioration-fukuda2010",
+          "label": "Postharvest deterioration score (cassava, Fukuda annex protocol)",
+          "locator": "Fukuda et al. (2010) descriptor 50 Postharvest deterioration + annex Methodology, printed p.16 (CassavaBase open copy). PDF sha256 314c5aecdf71c8261afde3adfb83ecd2b0d4b775430de9e6d8159a49ef67ffe1.",
+          "source_id": "c3340000-0000-4000-8000-000000000002",
+          "co_candidate": "no candidate verdict asserted in this wave: local CO_334 index carries IDs/classes without trait-name resolution for this new concept (checked 2026-12-15) — candidate check required at review",
+          "domains": [
+            "postharvest"
+          ]
+        }
+      ],
+      "dropped_or_deferred": "Deferred Fukuda descriptors (cap to 16 distinct slugs): apical leaf colour/pubescence 1-2 (3-month), leaf colour 6, lobe number/length/width/ratio/margins 7-11, petiole length 12, leaf-vein colour 13, petiole orientation 14, flowering 15, pollen 16, stem cortex/epidermis/exterior colours 18-20, foliar-scar prominence/distance 17/21, end-branch colour 23, stipule length/margin 24-25, fruit 26, seed 27, branching levels/habit/angle 30-32, plant shape 33, commercial roots >20 cm 35 (separate from packed storage-roots group), root peduncle extent 36, root constrictions 37, external/pulp/cortex colours 39-41, cortex peeling 42, epidermis texture 43, root taste 44 (raw-root tasting — deferred on safety/consent grounds, not encoded), cortex thickness 45 (calipers, cap-deferred), cyanogenic potential Annex V picric-acid assay (lab/chemical protocol, deferred). Retrieval route disclosed in every locator: CGSpace 10568/88053 remains Limited Access (no accessible bitstreams, verified 2026-12-16); identical PDF (SHA MATCH with pack locators) via CassavaBase open copy."
+    }
+  }
+}
