@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000095",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-sprouting-ability-1991-scale",
+  "label": "Sprouting ability of stored storage roots (sweetpotato, IBPGR 1991 descriptors) — scale",
+  "definition": "Number of sprouts per storage root after 30 days of storage, averaged over ten medium-sized roots.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-016 sweetpotato quality completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.8, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "30 days after storage",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean number of sprouts per root after 30 days (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "sprouts per root"
+  }
+}

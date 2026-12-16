@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000091",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-keeping-quality-1991-scale",
+  "label": "Keeping quality of stored storage roots (sweetpotato, IBPGR 1991 descriptors) — scale",
+  "definition": "Keeping quality of stored storage roots, scored 3 poor, 5 medium or 7 good.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-016 sweetpotato quality completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.7, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "stored storage root",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 poor; 5 medium; 7 good.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

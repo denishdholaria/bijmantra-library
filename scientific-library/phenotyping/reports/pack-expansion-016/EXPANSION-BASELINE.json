@@ -1,0 +1,163 @@
+{
+  "mission": "PACK-EXPAND-016",
+  "start_commit": "a6b1fac8704ad619ba211b6d6c3da6b376df7766",
+  "crop": "sweetpotato",
+  "before_records": 64,
+  "before_distinct_trait_slugs": 16,
+  "after_records": 96,
+  "after_distinct_trait_slugs": 24,
+  "before_hashes": {
+    "records/01-plant-growth-habit-2010-trait.json": "960ed66919adc08b6cba12170e2df639009d20e023bd4814d8d778b13f114ee4",
+    "records/02-plant-growth-habit-2010-method.json": "815d9e81633bfa272da20781f48f3e6704e51f091db2b5df3d997135c17e8246",
+    "records/03-plant-growth-habit-2010-scale.json": "d52efed2892f841c431c9fa7b4810a087b97fee590f0a8cb17b224b0fcab7962",
+    "records/04-plant-growth-habit-2010-variable.json": "128ee7bbf3a90a6606c4517b99a1876aed33ef8c73b0e3e0b837baeeabd3434e",
+    "records/05-ground-cover-2010-trait.json": "67b76d26be6896559243b80cbded02747a88a1c9c9cb5cf23fb9f901a0833f06",
+    "records/06-ground-cover-2010-method.json": "fe57aade2db7c0f77c5853189869e6b5a569b3c8bf52bcc4e2089be2fdc40f36",
+    "records/07-ground-cover-2010-scale.json": "8560b6c321bbc419d38064dba7ab3a81e8182268f10575a245a98cf487a6f5f5",
+    "records/08-ground-cover-2010-variable.json": "8609dac42f0a8dd51444b7ac22fd410fd629ebc2ceac6b2e81151428af3849ee",
+    "records/09-vine-internode-length-2010-trait.json": "4bf51925cea331fd9359e89bdc61f749700ae9345fe11f9ece4107e0a1b4a988",
+    "records/10-vine-internode-length-2010-method.json": "6c3cf1e4d00365c36e8c9b20c1634a84ed16137f60cdf134ce9f5e117a14db55",
+    "records/11-vine-internode-length-2010-scale.json": "7628631b8e6e0a1709d3870226d0a94e3fa46fd620dbdc22ee70f28dfea5b1d5",
+    "records/12-vine-internode-length-2010-variable.json": "5c937bb909f111b9475ad56864cedbaf62ab685d63c25f892a31583b61ea9c66",
+    "records/13-storage-root-shape-2010-trait.json": "2b65646cb25b77645bcabcf6d3391cb1504d5600383cdb0f14bebcd36e687c81",
+    "records/14-storage-root-shape-2010-method.json": "1bb2dd64d8f28d858ac3052503c4c88b53c09f590d5b0c15e53982a253cdc23f",
+    "records/15-storage-root-shape-2010-scale.json": "25cb079b4f7875be6b3a4ce922505105cc124d16822ea2c11c44a9f8159d409f",
+    "records/16-storage-root-shape-2010-variable.json": "0712c9305a6fdaa4deec16291729cca72503ffa50bb0ba68e9cf0663b7678517",
+    "records/17-twining-ability-2010-trait.json": "26c98c524e946867fe4fb0f0c8a7073595035f19e449e6a1cd0a1d4a095dc7f3",
+    "records/18-twining-ability-2010-method.json": "eaa8908a00b4ad47d2c13bd3d108d462502a29e0957bfdaa6454331db0f5e0e1",
+    "records/19-twining-ability-2010-scale.json": "4184e7aa582947ef21464a1ca5643d99659ce39909f003adb11a55d5e70260f5",
+    "records/20-twining-ability-2010-variable.json": "fd6f6b052c1417e94f574242199ad280185ebfd745d9b06a6207d473e5b25a3e",
+    "records/21-vine-internode-diameter-2010-trait.json": "5579487d0becc9b25dab9468a893e79748f1b2a6c9ce116ca9b653c4eb1af10a",
+    "records/22-vine-internode-diameter-2010-method.json": "cff3fa7b30824a751cd3ef6d15d26d392cffc416721534a1fd6bfaf17d4a0e36",
+    "records/23-vine-internode-diameter-2010-scale.json": "af5eb3ae9a7988300c96187921761b34e993e9a38993b337353ee880a3c35fef",
+    "records/24-vine-internode-diameter-2010-variable.json": "20b32c0874fdf78205696106b4711f047ae4c4eeb87f53f1087df52b723cd9dc",
+    "records/25-predominant-vine-colour-2010-trait.json": "b9f76bdc3126ec725c945122ef2daabcba6256fdd5cc5c0d8f383f274e0fb91b",
+    "records/26-predominant-vine-colour-2010-method.json": "bd76796bafd0d629a6fe4fb06a37744d3c5d5ae24d3b8d7796932f345784175f",
+    "records/27-predominant-vine-colour-2010-scale.json": "4d7eb667c4b0c72a4396977bdc8c95af715a58057787d0966d9409e1c0b880f1",
+    "records/28-predominant-vine-colour-2010-variable.json": "98955dfdca75001a46f4a80ec7d7b108a083f9c77a31b947d33c632d004c61b5",
+    "records/29-vine-tip-pubescence-2010-trait.json": "393eb6c3641163290f1f838915c3cedf5814cb5924235f8c09c2b02c1e341c8e",
+    "records/30-vine-tip-pubescence-2010-method.json": "232052b5a025ab1fea5f2f11c9dcb515fee6a3499eb986932f8240664ccb6a96",
+    "records/31-vine-tip-pubescence-2010-scale.json": "d34a0b40065340e5249cd7eae8e159b9a209df9539da7c5d7c73def84463cf81",
+    "records/32-vine-tip-pubescence-2010-variable.json": "7450d7b060d2f2b17414ba5dc378671ff98a6e256802a50a58060563136d1a84",
+    "records/33-general-leaf-outline-2010-trait.json": "76e89de4fd19f3e44ef559c2c79f74503464337f8db39513ea1572a8839d6e8b",
+    "records/34-general-leaf-outline-2010-method.json": "e60b943dbf4588a99759452b5a9e33e85411d1cf48fd77f0914ce7b7f9fc341c",
+    "records/35-general-leaf-outline-2010-scale.json": "b5f620418725841c77e6c4cd648d0212d44de0776024c5a753173ffc2d02cb42",
+    "records/36-general-leaf-outline-2010-variable.json": "14450f1f78b06c8dbb7d43bf5c01261c41a1cac67d5720db8da4dc0f2a91496d",
+    "records/37-mature-leaf-size-2010-trait.json": "b38aae585aef6f57bfb0d23ecd467733cc59e5f4baa82ac4a3d6b9a89e08153b",
+    "records/38-mature-leaf-size-2010-method.json": "8942979c4706ea16ccd8f8bb4a23ce93d2381783a2fa6d345ab7d7ad3c2a7c88",
+    "records/39-mature-leaf-size-2010-scale.json": "57487398d5a2c60dbcfdbf7b7d21188d0b6d3ebd2ff6a7ca69647762dbb859d5",
+    "records/40-mature-leaf-size-2010-variable.json": "5e3f5f0f8e5e2dcf1c0b0c33cac32c724f21b9e91baa9f242c45ce7b46b0d0c6",
+    "records/41-abaxial-leaf-vein-pigmentation-2010-trait.json": "d6dcdd4f82611b07f3faf9f192444a26c47b4caa9cff0103caefdd8c39ba0500",
+    "records/42-abaxial-leaf-vein-pigmentation-2010-method.json": "1eab7573ed0a37b49a61e2516ed3d85bc94698880488ae981618b7f1b934b299",
+    "records/43-abaxial-leaf-vein-pigmentation-2010-scale.json": "bf61918941f4d322a71c556ae3a431e46f9f8f0cb1a2060d937766f6f6012227",
+    "records/44-abaxial-leaf-vein-pigmentation-2010-variable.json": "2c9ed0ae33ad3a378de6a94f422405f2c8ac74922464f448eb525f75440e229a",
+    "records/45-petiole-pigmentation-2010-trait.json": "8c569cf901d9dd547551983d0fe43311211523c5e2f3175fff52196969bd4b83",
+    "records/46-petiole-pigmentation-2010-method.json": "b0842ad9333f9cf54e24e3d5546abe9e36ddc6b2a118745dd0f2fb52ad2aca64",
+    "records/47-petiole-pigmentation-2010-scale.json": "b1dee757b81d9accfedb61289ed18e7853667cbf4976752d84ea85eb3ed79be1",
+    "records/48-petiole-pigmentation-2010-variable.json": "5dc9c83e26d0db4eed1e9e53d20c6bae7d8cc149e81f0983efd87bedcd62842e",
+    "records/49-storage-root-surface-defects-2010-trait.json": "c7df7c504721af54ff8dc61a0f494014a3d1955887733bb100d8c2cc162ddf98",
+    "records/50-storage-root-surface-defects-2010-method.json": "8cf28c47f832e05233668f4d930dea7eb07fd2842f3e4ce8bf2359b3d6d2804b",
+    "records/51-storage-root-surface-defects-2010-scale.json": "cbc24480e4fd8c04d32ef2af5b9aa236ca3a0d4da336393001f5274a660219ae",
+    "records/52-storage-root-surface-defects-2010-variable.json": "1a71ca3c36b702d9257dda59519e782544d66c974a0574553c2b42883f21ffac",
+    "records/53-storage-root-cortex-thickness-2010-trait.json": "88b3c8e4a02192ec5d58aefb5fa973cc46e9e04188941099a540e7d029bb17e5",
+    "records/54-storage-root-cortex-thickness-2010-method.json": "6193e233299a82bd44800c502594e92be63724db6a929db25f465649b9ce4730",
+    "records/55-storage-root-cortex-thickness-2010-scale.json": "2c668442391a8f685ee45664a122258a1019bee925d35acfc158c7a8732031b6",
+    "records/56-storage-root-cortex-thickness-2010-variable.json": "297b59bcf9307a0d151562b71b93dd5489fbc9e920c0514900231d811d917ee4",
+    "records/57-predominant-storage-root-skin-colour-2010-trait.json": "b469c7a10c2a004e182d0475572601583e655c3d002a9f405b7509160a68081e",
+    "records/58-predominant-storage-root-skin-colour-2010-method.json": "96e823cd7c9cdc7b124244aae10bbf4d9a31a5bf1eb53622337491b48c422371",
+    "records/59-predominant-storage-root-skin-colour-2010-scale.json": "f8cd3042ff0be49944d46d8b6e4a90dedb90f7e3f4a8de7e8aec625a03f5ff71",
+    "records/60-predominant-storage-root-skin-colour-2010-variable.json": "b6866aa58d41f0605aea2e2e656beecd01391df137b412e3abe5a5e4b371aded",
+    "records/61-predominant-storage-root-flesh-colour-2010-trait.json": "118449292a1f9fec41470bf47181b20814e915af45d3b8c90238eb8e1611c3da",
+    "records/62-predominant-storage-root-flesh-colour-2010-method.json": "dc2155c24c4df340a14d3a84c8c01b1707b7c22c03c2e1827f974be9de58e256",
+    "records/63-predominant-storage-root-flesh-colour-2010-scale.json": "740b863bcec8d245afb826515df5fe17b89af0ceb92c68cc7f053e02ca9dc1c1",
+    "records/64-predominant-storage-root-flesh-colour-2010-variable.json": "b298c54a1743ffc662dd11ba58a62b61468dfbaa7413952224da570b7d5fe15d"
+  },
+  "added": [
+    {
+      "trait": "storage-root-dry-matter-content-1991",
+      "label": "Storage root dry matter content (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.1",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.1, printed p.75 (PDF p.39). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality"
+      ]
+    },
+    {
+      "trait": "storage-root-nitrogen-content-1991",
+      "label": "Storage root nitrogen content (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.2",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.2, printed p.75 (PDF p.39). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality",
+        "nutrient"
+      ]
+    },
+    {
+      "trait": "storage-root-crude-fibre-1991",
+      "label": "Storage root crude fibre (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.3",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.3, printed p.75 (PDF p.39). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality",
+        "nutrient"
+      ]
+    },
+    {
+      "trait": "storage-root-starch-content-1991",
+      "label": "Storage root starch content (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.4",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.4, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality",
+        "nutrient"
+      ]
+    },
+    {
+      "trait": "storage-root-total-alcohol-soluble-sugar-1991",
+      "label": "Storage root total alcohol-soluble sugar (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.5",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.5, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality",
+        "nutrient"
+      ]
+    },
+    {
+      "trait": "storage-root-carotene-content-1991",
+      "label": "Storage root carotene content (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.6",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.6, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality",
+        "nutrient"
+      ]
+    },
+    {
+      "trait": "storage-root-keeping-quality-1991",
+      "label": "Keeping quality of stored storage roots (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.7",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.7, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "quality",
+        "postharvest"
+      ]
+    },
+    {
+      "trait": "storage-root-sprouting-ability-1991",
+      "label": "Sprouting ability of stored storage roots (sweetpotato, IBPGR 1991 descriptors)",
+      "descriptor": "6.2.8",
+      "locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.8, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+      "source_id": "c3310000-0000-4000-8000-000000000002",
+      "domains": [
+        "postharvest"
+      ]
+    }
+  ]
+}
