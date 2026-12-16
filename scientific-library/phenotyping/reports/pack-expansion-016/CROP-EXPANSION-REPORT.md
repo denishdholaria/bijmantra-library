@@ -1,10 +1,25 @@
-# PACK-EXPAND-016 crop expansion report — sweetpotato quality completion
+# PACK-EXPAND-016 crop expansion report — sweetpotato quality chemistry and storage completion
 
 **Mission:** PACK-EXPAND-016 (add the 1991 sweetpotato quality-characteristic
 descriptors that the 2010 key booklet does not carry).
-**Starting commit:** `a6b1fac8704ad619ba211b6d6c3da6b376df7766`.
+**Starting commit (main fork):** `a6b1fac8704ad619ba211b6d6c3da6b376df7766`;
+**foundation commit:** `e1006ee13232a230736f4e84dc3583e1f6ec6fe3`.
 **Scope:** candidate research records only. No scientific, licence, regulatory
 or publication approval is claimed or implied.
+
+## Foundation and stacking
+
+This branch is stacked on **PACK-EXPAND-015** (commit
+`e1006ee13232a230736f4e84dc3583e1f6ec6fe3`, draft PR #68, unmerged at the time
+of writing). The stacking is a validation-contract dependency, not a scientific
+one: 015's programme snapshot test asserts exact record/trait counts for every
+pack, so 016 must extend that test when it adds sweetpotato records. The 016
+commit also carries the one-line union of the `test_pack_expand_014.py` growth
+allowance, which both missions touch.
+
+If PR #68 is rejected or substantially rewritten, rebase 016 onto `main`,
+drop the 015 commits, and keep only the 016 pack/report/test changes plus the
+same append-only growth allowances. No 015 record is modified by 016.
 
 ## Result
 
@@ -13,14 +28,22 @@ or publication approval is claimed or implied.
 | sweetpotato | 16 trait slugs / 64 records | 8 | 24 trait slugs / 96 records |
 
 The pack intentionally exceeds the 16-slug minimum. The additions are the
-complete **6.2 Quality characteristics** section of the full manual, which
-addresses the programme's nutrient, quality and postharvest coverage gaps
-rather than restating morphology.
+eight **6.2.1–6.2.8** descriptors from the manual's **6.2 Quality
+characteristics** section, which address the programme's nutrient, quality and
+postharvest coverage gaps rather than restating morphology.
+
+**Deliberately out of scope:** the manual continues with **6.2.9 Boiled
+storage root** (consistency, undesirable colour, texture, sweetness). Those
+four sensory descriptors require a standardised cooking and panel protocol
+and are left for a separately scoped follow-up; this mission does not claim to
+have completed all of section 6.2.
 
 Every pre-existing record is byte-unchanged; the 32 new records form
 trait–method–scale–variable chains appended after file/ID suffix 64, and the
 record locks cover the new files. Programme totals on this branch: 45 packs,
-3,158 records; no pack is below 16 distinct trait slugs.
+3,186 records; no pack is below 16 distinct trait slugs (the three legume
+packs are completed by the unmerged PACK-EXPAND-015 foundation described
+above).
 
 ## Source
 
@@ -62,11 +85,14 @@ copied and no mapping is approved. Detail is in the pack's
 
 - **Crude fibre** and **keeping quality** are the strongest candidates: the CO
   variables carry `Huaman1991:Def_6.2.3` and `Huaman1991:Def_6.2.7`
-  respectively, and keeping quality uses the same 3/5/7 states.
+  respectively. Both CO variables are marked Legacy. The keeping-quality
+  workbook row names a 3-point ordinal scale but does not list its state
+  labels, so the 3/5/7 match is not yet verified.
 - **Dry matter**, **starch**, **total sugar**, **carotene** and **sprouting
   ability** each have a related CO variable, but the CO method (computation,
-  NIRS, HPLC) or scale (ordinal 1-9) differs from the 1991 source. They are
-  reviewer candidates, not equivalences.
+  NIRS, HPLC) or scale (ordinal 1-9) differs from the 1991 source. The CO
+  carotene metadata is internally inconsistent about fresh- versus dry-weight
+  basis. They are reviewer candidates, not equivalences.
 - **Nitrogen** has no elemental-nitrogen candidate in the local CO_331
   workbook; CO protein variables are a different measurand. No nitrogen-to-
   protein conversion is encoded.

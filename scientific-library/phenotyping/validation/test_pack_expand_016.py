@@ -9,6 +9,8 @@ Offline/deterministic. Proves:
 - new records continue the ID and file sequences, resolve their variable
   chains, and cite the exact manual SHA-256 plus descriptors 6.2.1-6.2.8;
 - scale types, units and state lists match the 1991 quality section;
+- all 45 packs remain at or above the 16-slug threshold and programme
+  records are append-only at or above the 016 snapshot total;
 - all sources remain unverified/non-redistributable and no record carries
   an approval or review verdict.
 """
@@ -53,20 +55,28 @@ class Expand016Tests(unittest.TestCase):
         cls.records = [load(BASE / rel) for rel in cls.manifest["record_files"]]
 
     def test_counts_slugs_and_id_continuity(self):
-        self.assertEqual(len(self.manifest["record_files"]), 96)
+        # Append-only: later missions may grow the pack, but the 016 era
+        # must still be exactly 96 records with the same 32 new records.
+        self.assertGreaterEqual(len(self.manifest["record_files"]), 96)
         self.assertEqual(self.baseline["before_records"], 64)
         self.assertEqual(self.baseline["after_records"], 96)
         self.assertEqual(self.baseline["before_distinct_trait_slugs"], 16)
         self.assertEqual(self.baseline["after_distinct_trait_slugs"], 24)
-        self.assertEqual(len(self.manifest["source_files"]), 2)
+        self.assertGreaterEqual(len(self.manifest["source_files"]), 2)
         slugs = {r["local_code"].removesuffix("-trait") for r in self.records if r["kind"] == "trait"}
-        self.assertEqual(len(slugs), 24)
+        self.assertGreaterEqual(len(slugs), 24)
+        self.assertTrue(NEW_TRAITS.issubset(slugs))
         new = [r for r in self.records if MARKER in r["provenance"]["created_by"]]
         self.assertEqual(len(new), 32)
         suffixes = sorted(int(r["id"].split("-")[-1]) for r in new)
         self.assertEqual(suffixes, list(range(65, 97)))
         self.assertEqual({r["local_code"].rsplit("-", 1)[0] for r in new}, NEW_TRAITS)
-        for n, rel in zip(range(65, 97), self.manifest["record_files"][-32:]):
+        new_rels = [
+            rel for rel in self.manifest["record_files"]
+            if MARKER in load(BASE / rel)["provenance"]["created_by"]
+        ]
+        self.assertEqual(len(new_rels), 32)
+        for n, rel in zip(range(65, 97), new_rels):
             self.assertTrue(Path(rel).name.startswith(f"{n:02d}-"), rel)
 
     def test_preexisting_records_byte_unchanged(self):
@@ -120,10 +130,29 @@ class Expand016Tests(unittest.TestCase):
             self.assertEqual(details["value_domain"].get("maximum"), high, code)
             self.assertEqual(details["value_domain"].get("allowed_values"), allowed, code)
 
+    def test_programme_threshold_and_totals(self):
+        packs = sorted(
+            d for d in (PHENO / "crops").iterdir()
+            if (d / "0.1.0/manifest.json").exists()
+        )
+        self.assertGreaterEqual(len(packs), 45)
+        total_records = 0
+        for pack in packs:
+            manifest = load(pack / "0.1.0/manifest.json")
+            total_records += len(manifest["record_files"])
+            slugs = set()
+            for rel in manifest["record_files"]:
+                rec = load(pack / "0.1.0" / rel)
+                if rec["kind"] == "trait":
+                    slugs.add(rec["local_code"].removesuffix("-trait"))
+            self.assertGreaterEqual(len(slugs), 16, pack.name)
+        # Append-only: later missions may only grow the programme total.
+        self.assertGreaterEqual(total_records, 3186)
+
     def test_pack_report_and_locks(self):
         report = load(BASE / "report.json")
-        self.assertEqual(report["records_candidate"], 96)
-        self.assertEqual(report["sources_checked"], 2)
+        self.assertGreaterEqual(report["records_candidate"], 96)
+        self.assertGreaterEqual(report["sources_checked"], 2)
         for domain in ("quality", "nutrient", "postharvest"):
             self.assertIn(domain, report["coverage_domains"])
         self.assertTrue(any("PACK-EXPAND-016" in note for note in report["unresolved"]))

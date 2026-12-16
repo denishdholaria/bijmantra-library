@@ -1,6 +1,12 @@
 {
   "mission": "PACK-EXPAND-016",
-  "start_commit": "a6b1fac8704ad619ba211b6d6c3da6b376df7766",
+  "start_commit": "e1006ee13232a230736f4e84dc3583e1f6ec6fe3",
+  "foundation": {
+    "branch": "research/pack-expand-015-legume-completions",
+    "commit": "e1006ee13232a230736f4e84dc3583e1f6ec6fe3",
+    "pull_request": 68,
+    "review_status": "draft, unmerged"
+  },
   "crop": "sweetpotato",
   "before_records": 64,
   "before_distinct_trait_slugs": 16,

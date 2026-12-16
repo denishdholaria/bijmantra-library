@@ -45,10 +45,10 @@ SOURCE = {
     "release": "1991",
     "sha256": SHA,
     "notes": (
-        "Access depth: full_original read as page images (no text layer). "
-        "Paraphrases only; no tables or figures reproduced. CGSpace item "
-        "10568/72951. The 52-page scan covers the descriptor sections; the "
-        "contents list's later appendix page numbers are outside this scan."
+        "Access depth: full_original read as page images (no text layer) for "
+        "printed pp.75-76. Paraphrases only; no tables or figures reproduced. "
+        "CGSpace item 10568/72951. The 52-page PDF also contains 6.2.9 and "
+        "sections 7-8, which were not used for this mission."
     ),
 }
 
@@ -448,9 +448,10 @@ def main():
         "PACK-EXPAND-016 1991 quality descriptors: several methods are cited only by reference (crude fibre, starch, carotene) or are unspecified (dry matter); studies must declare and cite the exact assay.",
         "1991 nitrogen content is elemental nitrogen, not protein; the source gives no fresh/dry basis for nitrogen, sugar or dry matter. Declare the basis and do not pool methods.",
         "1991 keeping quality and sprouting ability state no storage duration/conditions (sprouting fixes 30 days only); declare the storage environment and sample size.",
+        "1991 section 6.2 continues with 6.2.9 boiled-storage-root sensory descriptors (consistency, undesirable colour, texture, sweetness); those are out of scope for PACK-EXPAND-016 and require a declared cooking/panel protocol.",
     ])
     report["validation"]["notes"] = (
-        "Generated candidate pack; validate.py run on main. Structural pass "
+        "Generated candidate pack; validate.py run on the mission branch. Structural pass "
         "only — NOT scientific approval. PACK-EXPAND-002 (2026-12-14) added "
         "12 candidate traits from pack sources and PACK-EXPAND-016 "
         "(2026-12-16) added 8 quality/nutrition/postharvest traits from the "
@@ -461,7 +462,13 @@ def main():
 
     baseline = {
         "mission": MARKER,
-        "start_commit": "a6b1fac8704ad619ba211b6d6c3da6b376df7766",
+        "start_commit": "e1006ee13232a230736f4e84dc3583e1f6ec6fe3",
+        "foundation": {
+            "branch": "research/pack-expand-015-legume-completions",
+            "commit": "e1006ee13232a230736f4e84dc3583e1f6ec6fe3",
+            "pull_request": 68,
+            "review_status": "draft, unmerged",
+        },
         "crop": "sweetpotato",
         "before_records": len(before_hashes),
         "before_distinct_trait_slugs": 16,
