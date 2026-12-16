@@ -5,9 +5,10 @@
  "url": "https://oar.icrisat.org/12945/1/Crop%20Science_61_4_2658-2679_2021.pdf",
  "source_type": "original-publication",
  "accessed_date": "2026-12-10",
- "evidence_locator": "Full text read: \u00a72.2.1 Data collection (descriptor following IBPGR 1985; plot vs five-plant bases; 100-seed weight from bulked seeds). DOI 10.1002/csc2.20527.",
+ "evidence_locator": "Full text read: §2.2.1 Data collection (descriptor following IBPGR 1985; plot vs five-plant bases; 100-seed weight from bulked seeds). DOI 10.1002/csc2.20527. PDF sha256 4677c8c379512453a92743b3e8fab5fba38deef19c8198a8b4a06011c34fb71b (re-fetched and §2.2.1 re-verified 2026-12-16, PACK-EXPAND-014).",
  "licence_status": "unverified",
  "redistribution_allowed": false,
  "release": "2021",
- "notes": "Access depth: full_original (publisher PDF via ICRISAT repository). Application of IBPGR 1985 descriptors to P. sumatrense specifically."
+ "notes": "Access depth: full_original (publisher PDF via ICRISAT repository). Application of IBPGR 1985 descriptors to P. sumatrense specifically. Re-fetched 2026-12-16 (PACK-EXPAND-014): §2.2.1 verified against packed 2021 locators; day-zero/height-endpoint/seed-moisture bases still not restated in paper, pack unresolved retained.",
+ "sha256": "4677c8c379512453a92743b3e8fab5fba38deef19c8198a8b4a06011c34fb71b"
 }
