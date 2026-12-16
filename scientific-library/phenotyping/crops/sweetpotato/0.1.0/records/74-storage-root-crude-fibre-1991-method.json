@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-crude-fibre-1991-method",
+  "label": "Storage root crude fibre (sweetpotato, IBPGR 1991 descriptors) — method",
+  "definition": "Determine crude fibre content as a percentage of fresh weight; the source cites Hammett, Hernandez and Miller (1966) for suggested methodology.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-016 sweetpotato quality completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.3, printed p.75 (PDF p.39). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "postharvest (storage root sample)",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "Apply the cited crude-fibre method to storage root samples and report the result as percentage fresh weight.",
+    "sampling_unit": "storage root samples (sample size not stated by source)",
+    "assumptions": [
+      "The cited methodology was not inspected; studies must declare the exact crude-fibre protocol.",
+      "The source fixes the fresh-weight basis; do not substitute dry-weight values."
+    ]
+  }
+}

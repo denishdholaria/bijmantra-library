@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000077",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-starch-content-1991-trait",
+  "label": "Storage root starch content (sweetpotato, IBPGR 1991 descriptors)",
+  "definition": "Starch content of the storage root, expressed as a percentage of dry weight.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-016 sweetpotato quality completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.4, printed p.76 (PDF p.40). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "postharvest (storage root sample)",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "trait_domains": [
+      "quality",
+      "nutrient"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

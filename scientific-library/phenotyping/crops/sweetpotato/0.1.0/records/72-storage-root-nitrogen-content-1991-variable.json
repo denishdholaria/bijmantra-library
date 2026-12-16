@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000072",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "storage-root-nitrogen-content-1991-variable",
+  "label": "Storage root nitrogen content (sweetpotato, IBPGR 1991 descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Storage root nitrogen content (sweetpotato, IBPGR 1991 descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-016 sweetpotato quality completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.2, printed p.75 (PDF p.39). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "postharvest (storage root sample)",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3310001-0000-4000-8000-000000000069",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3310001-0000-4000-8000-000000000070",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3310001-0000-4000-8000-000000000071",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
