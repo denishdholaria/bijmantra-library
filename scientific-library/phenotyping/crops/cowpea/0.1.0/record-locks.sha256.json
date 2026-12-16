@@ -56,6 +56,14 @@
     "records/53-pods-per-plant-dus2019-trait.json": "4f449f365784a1a2f1541fbf5abaa9240d432efa4fae3ac147d2ef2efe284b83",
     "records/54-pods-per-plant-dus2019-method.json": "4ac632b38230cd2d9b76aed32ab5308cfb0109200ed08fac809aacfab25ca46a",
     "records/55-pods-per-plant-dus2019-scale.json": "4146ae4019b44bf7ba3b5c07b4762cd87184af58058ee0d69915d146bf14754b",
-    "records/56-pods-per-plant-dus2019-variable.json": "705beada3083aded77ed60cf6fa742ff5ab935ede20ce85355b1e36f40159e98"
+    "records/56-pods-per-plant-dus2019-variable.json": "705beada3083aded77ed60cf6fa742ff5ab935ede20ce85355b1e36f40159e98",
+    "records/57-seed-shape-1983-trait.json": "ddb8027a1ec97daf9cb4489f3965128915b4ab4e7dca0fba0dab3dde4c77011a",
+    "records/58-seed-shape-1983-method.json": "6636d9f5fea67eaf677a7a076e28bc682f07031fb77cb5cf5c13894bb1f10d05",
+    "records/59-seed-shape-1983-scale.json": "eabd49ec0e7f3e5d81320445070b7c03ad1610cddeeb003a184362e96ea9d1f8",
+    "records/60-seed-shape-1983-variable.json": "9e01b13bcf8a8654c79d2988138c1f1ceaee2291b24fbf588dd1bbb453519d1a",
+    "records/61-pod-width-1983-trait.json": "c678ef70851f4d3548b885f5a5a198364bcc51657d46733a715d7a60b4c57e95",
+    "records/62-pod-width-1983-method.json": "d39522da37f16ed749fa37b4091a1d0d18b953c24fd1821d95a52a0df9620513",
+    "records/63-pod-width-1983-scale.json": "e31801b0d1b057f2356b0068638c7a5e9dc862b8a9bc7fbd554743546bdcbc05",
+    "records/64-pod-width-1983-variable.json": "84c0adbaf33d0e571264d0eb0ee1934f584ecc134abe0b0f0f927b7ec6fe0dbb"
   }
 }

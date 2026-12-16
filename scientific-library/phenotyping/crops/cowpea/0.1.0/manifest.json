@@ -63,11 +63,20 @@
     "records/53-pods-per-plant-dus2019-trait.json",
     "records/54-pods-per-plant-dus2019-method.json",
     "records/55-pods-per-plant-dus2019-scale.json",
-    "records/56-pods-per-plant-dus2019-variable.json"
+    "records/56-pods-per-plant-dus2019-variable.json",
+    "records/57-seed-shape-1983-trait.json",
+    "records/58-seed-shape-1983-method.json",
+    "records/59-seed-shape-1983-scale.json",
+    "records/60-seed-shape-1983-variable.json",
+    "records/61-pod-width-1983-trait.json",
+    "records/62-pod-width-1983-method.json",
+    "records/63-pod-width-1983-scale.json",
+    "records/64-pod-width-1983-variable.json"
   ],
   "source_files": [
     "sources/01-source.json",
-    "sources/02-source.json"
+    "sources/02-source.json",
+    "sources/03-source.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

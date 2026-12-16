@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000057",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "flower-buds-per-inflorescence-1982-trait",
+  "label": "Flower buds per inflorescence (common bean, IBPGR 1982 descriptors)",
+  "definition": "Average number of flower buds counted on one inflorescence from each of ten plants; terminal inflorescence for determinate types, lateral inflorescence third from the apex for indeterminate types.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Phaseolus vulgaris descriptors (1982), descriptor 4.2.3 and footnote 1, printed p.10. PDF sha256 3eb78298f72ba764ef18eb6a01d6d72a84949cae542e6505d0eaf772e0a72781.",
+    "source_release": "1982"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "flowering",
+    "anatomy": "inflorescence"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "yield-components"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

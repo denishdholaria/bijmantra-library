@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "pod-width-1983-method",
+  "label": "Pod width (cowpea, IBPGR 1983 descriptors) — method",
+  "definition": "Measure the width of each of the ten pods already selected for pod length (descriptor 4.2.7) and report the mean in centimetres.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Descriptors for cowpea (1983), descriptor 6.2.10, printed p.22. PDF sha256 652f8e7154b3b67af895c560cc8281aabba63e0bebb0bf64a18a221ff589f5a8.",
+    "source_release": "1983 (AGPG: IBPGR/82/80)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "mature pod",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Using the 10 mature pods measured for length under 4.2.7, measure the width of each pod and calculate the arithmetic mean.",
+    "sampling_unit": "10 mature pods from 10 randomly selected plants (as specified for 4.2.7)",
+    "assumptions": [
+      "Descriptor 6.2.10 cross-references '4.2.10' for the length sample, but the 1983 list has no descriptor 4.2.10; 4.2.7 is the pod-length descriptor. The cross-reference is read as 4.2.7 and preserved here.",
+      "The source does not define the measurement axis beyond 'width'; record the axis and orientation used."
+    ]
+  }
+}

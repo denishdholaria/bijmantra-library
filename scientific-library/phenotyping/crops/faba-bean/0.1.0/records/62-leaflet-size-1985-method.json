@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3650001-0000-4000-8000-000000000062",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-faba-wave3",
+  "local_code": "leaflet-size-1985-method",
+  "label": "Leaflet size (faba bean, IBPGR 1985 descriptors) — method",
+  "definition": "Observe fully expanded leaves at the intermediate flowering nodes and assign leaflet size as 3 small, 5 medium or 7 large.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3650000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Faba bean descriptors (1985), descriptor 4.1.3, printed p.8. PDF sha256 93f706c410eee3b99689be87bf6c522b30c5b0848059ed2ffdeb9494146fc958.",
+    "source_release": "1985"
+  },
+  "scope": {
+    "taxon": "Vicia faba L.",
+    "stage": "intermediate flowering nodes",
+    "anatomy": "leaflet"
+  },
+  "details": {
+    "procedure": "At the intermediate flowering nodes, select fully expanded leaves and assign the leaflet size class.",
+    "sampling_unit": "fully expanded leaves at intermediate flowering nodes (sample size not stated by source)",
+    "assumptions": [
+      "Size classes are relative; the source gives no dimension thresholds.",
+      "Leaf position is fixed to fully expanded leaves at intermediate flowering nodes."
+    ]
+  }
+}

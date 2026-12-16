@@ -1,0 +1,1488 @@
+{
+  "mission": "PACK-EXPAND-015",
+  "method": "Distinct trait slugs from live manifests; heuristic 15-domain keyword mapping over first trait record per slug (label+definition+slug), indicative per roadmap §1 method. Raw trait_domains vocabulary recorded verbatim.",
+  "pack_count": 45,
+  "packs_below_16_slugs": [],
+  "domain_pack_counts": {
+    "ABI abiotic stress": 9,
+    "BIO biomass/vegetative": 4,
+    "BIOt biotic stress": 10,
+    "GER germination/vigour": 12,
+    "HAR harvestability/lodging": 14,
+    "MOR morphology/architecture": 44,
+    "NUT nutrient": 4,
+    "PHE phenology": 42,
+    "PHY physiology": 11,
+    "POST postharvest/storage": 3,
+    "QUA quality": 13,
+    "REP reproductive": 24,
+    "ROT roots/belowground": 16,
+    "SPE specialized": 3,
+    "YLD yield/components": 28
+  },
+  "packs": {
+    "apple": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "PHE phenology"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 11,
+        "phenology": 2,
+        "quality": 5,
+        "reproductive": 1
+      }
+    },
+    "bambara-groundnut": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 7,
+        "nutrient": 1,
+        "phenology": 2,
+        "quality": 5,
+        "roots": 1,
+        "seed": 3,
+        "yield-components": 1
+      }
+    },
+    "banana": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "QUA quality",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 11,
+        "phenology": 1,
+        "quality": 3,
+        "yield-components": 4
+      }
+    },
+    "barley": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "NUT nutrient",
+        "PHE phenology",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 11,
+        "phenology": 1,
+        "quality": 4,
+        "reproductive": 1,
+        "seed": 4,
+        "yield-components": 2
+      }
+    },
+    "barnyard-millet": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive",
+        "ROT roots/belowground"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "harvestability": 1,
+        "morphology": 13,
+        "phenology": 2
+      }
+    },
+    "blueberry": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "QUA quality",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "REP reproductive",
+        "ROT roots/belowground"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 7,
+        "phenology": 2,
+        "quality": 7,
+        "reproductive": 1,
+        "yield-components": 1
+      }
+    },
+    "brachiaria": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "BIO biomass/vegetative",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "biomass": 3,
+        "morphology": 6,
+        "physiology": 1,
+        "quality": 4,
+        "roots": 2,
+        "yield-components": 3
+      }
+    },
+    "cassava": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 18,
+      "total_records": 75,
+      "heuristic_domains_present": [
+        "BIO biomass/vegetative",
+        "MOR morphology/architecture",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHE phenology",
+        "PHY physiology",
+        "REP reproductive",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 7,
+        "postharvest": 1,
+        "quality": 5,
+        "root-crop": 6,
+        "yield-components": 5
+      }
+    },
+    "castor": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "QUA quality",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 6,
+        "phenology": 2,
+        "quality": 3,
+        "seed": 4,
+        "yield-components": 4
+      }
+    },
+    "chickpea": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "germplasm-characterization": 2,
+        "morphology": 5,
+        "phenology": 2,
+        "postharvest-quality": 1,
+        "quality": 3,
+        "reproductive": 1,
+        "reproductive-phenology": 1,
+        "seed": 3,
+        "seed-morphology": 2,
+        "yield-components": 2
+      }
+    },
+    "coconut": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 7,
+        "quality": 9,
+        "reproductive": 1,
+        "yield-components": 2
+      }
+    },
+    "common-bean": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 8,
+        "phenology": 2,
+        "quality": 6,
+        "seed": 5,
+        "yield-components": 1
+      }
+    },
+    "cotton": {
+      "distinct_trait_slugs": 25,
+      "trait_records": 25,
+      "total_records": 74,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "boll-development": 4,
+        "earliness": 1,
+        "fibre-quality": 7,
+        "flowering": 1,
+        "ginning": 1,
+        "harvest-quality": 1,
+        "harvestability": 1,
+        "maturity": 1,
+        "morphology": 8,
+        "phenology": 2,
+        "reproductive": 1,
+        "seed": 2,
+        "yield": 4,
+        "yield-components": 2
+      }
+    },
+    "cowpea": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "BIOt biotic stress",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 8,
+        "phenology": 2,
+        "quality": 4,
+        "seed": 5,
+        "yield-components": 5
+      }
+    },
+    "faba-bean": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "harvestability": 2,
+        "morphology": 9,
+        "phenology": 2,
+        "quality": 2,
+        "seed": 2,
+        "yield-components": 2
+      }
+    },
+    "finger-millet": {
+      "distinct_trait_slugs": 30,
+      "trait_records": 36,
+      "total_records": 87,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "NUT nutrient",
+        "PHE phenology",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "GER germination/vigour",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "abiotic-stress": 2,
+        "grain-nutrition": 9,
+        "grain-productivity": 2,
+        "harvestability": 1,
+        "morphology": 1,
+        "panicle-architecture": 11,
+        "plant-pathology": 6,
+        "quality": 1,
+        "reproductive-phenology": 2,
+        "seed": 1,
+        "yield-components": 1
+      }
+    },
+    "foxtail-millet": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "harvestability": 1,
+        "morphology": 9,
+        "phenology": 2,
+        "quality": 2,
+        "seed": 3,
+        "yield-components": 2
+      }
+    },
+    "grape": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "QUA quality"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 11,
+        "phenology": 2,
+        "quality": 4,
+        "yield-components": 1
+      }
+    },
+    "groundnut": {
+      "distinct_trait_slugs": 17,
+      "trait_records": 17,
+      "total_records": 71,
+      "heuristic_domains_present": [
+        "BIOt biotic stress",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "architecture": 2,
+        "disease": 3,
+        "geocarpy": 2,
+        "morphology": 6,
+        "pod-maturity": 1,
+        "pod-morphology": 1,
+        "reproductive": 1,
+        "seed": 1,
+        "seed-physical-quality": 1,
+        "yield-components": 1
+      }
+    },
+    "indian-mustard": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 11,
+        "phenology": 2,
+        "quality": 1,
+        "reproductive": 1,
+        "seed": 1,
+        "yield-components": 2
+      }
+    },
+    "kodo-millet": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "POST postharvest/storage",
+        "REP reproductive",
+        "ROT roots/belowground"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "PHY physiology",
+        "QUA quality",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "harvestability": 1,
+        "morphology": 13,
+        "phenology": 2,
+        "seed": 1
+      }
+    },
+    "lentil": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "biomass": 1,
+        "harvestability": 4,
+        "morphology": 4,
+        "phenology": 2,
+        "quality": 3,
+        "seed": 4,
+        "yield-components": 5
+      }
+    },
+    "little-millet": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "harvestability": 2,
+        "morphology": 12,
+        "phenology": 2
+      }
+    },
+    "maize": {
+      "distinct_trait_slugs": 17,
+      "trait_records": 20,
+      "total_records": 96,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "architecture": 2,
+        "drought-response": 1,
+        "grain-quality": 1,
+        "harvestability": 2,
+        "heat-response": 2,
+        "morphology": 1,
+        "physiology": 1,
+        "reproductive-phenology": 6,
+        "yield-components": 4
+      }
+    },
+    "mungbean": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 12,
+        "phenology": 1,
+        "quality": 3,
+        "seed": 3,
+        "seedling": 1,
+        "yield-components": 1
+      }
+    },
+    "oat": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 13,
+        "phenology": 2,
+        "quality": 1,
+        "seed": 1
+      }
+    },
+    "pearl-millet": {
+      "distinct_trait_slugs": 26,
+      "trait_records": 26,
+      "total_records": 81,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "NUT nutrient",
+        "PHE phenology",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "disease": 1,
+        "disease-response": 2,
+        "drought-adaptation": 1,
+        "early-vigour": 1,
+        "grain-micronutrients": 2,
+        "grain-morphology": 1,
+        "grain-productivity": 1,
+        "harvestability": 1,
+        "hybrid-reproductive-biology": 2,
+        "morphology": 4,
+        "panicle-architecture": 2,
+        "plant-morphology": 1,
+        "quality": 1,
+        "reproductive-phenology": 3,
+        "reproductive-physiology": 1,
+        "seed": 1,
+        "stress-physiology": 1,
+        "tillering": 1
+      }
+    },
+    "pigeonpea": {
+      "distinct_trait_slugs": 20,
+      "trait_records": 20,
+      "total_records": 80,
+      "heuristic_domains_present": [
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "agronomic-vigour": 1,
+        "disease": 4,
+        "germplasm-morphology": 1,
+        "historical-regulatory-phenology": 1,
+        "morphology": 6,
+        "quality": 1,
+        "reproductive": 1,
+        "reproductive-architecture": 1,
+        "reproductive-morphology": 1,
+        "reproductive-phenology": 2,
+        "seed": 2,
+        "seed-development": 1,
+        "seed-quality": 1
+      }
+    },
+    "potato": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 17,
+      "total_records": 68,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "ROT roots/belowground"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 16,
+        "phenology": 1,
+        "quality": 6,
+        "reproductive": 2
+      }
+    },
+    "proso-millet": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 13,
+        "phenology": 2,
+        "yield-components": 1
+      }
+    },
+    "quinoa": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "harvestability": 1,
+        "morphology": 7,
+        "phenology": 3,
+        "quality": 3,
+        "seed": 5,
+        "yield-components": 1
+      }
+    },
+    "red-clover": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 14,
+        "phenology": 2,
+        "seedling": 1
+      }
+    },
+    "rice": {
+      "distinct_trait_slugs": 32,
+      "trait_records": 32,
+      "total_records": 156,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "NUT nutrient",
+        "PHE phenology",
+        "PHY physiology",
+        "QUA quality",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "POST postharvest/storage",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "abiotic-stress": 11,
+        "agronomy": 1,
+        "architecture": 1,
+        "disease": 6,
+        "grain-quality": 5,
+        "harvestability": 1,
+        "morphology": 2,
+        "phenology": 1,
+        "physiology": 7,
+        "reproduction": 1,
+        "reproductive": 1,
+        "yield": 1
+      }
+    },
+    "sainfoin": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 66,
+      "heuristic_domains_present": [
+        "BIO biomass/vegetative",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "QUA quality",
+        "REP reproductive",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 8,
+        "physiology": 1,
+        "quality": 4,
+        "reproductive": 2,
+        "seed": 1,
+        "yield-components": 3
+      }
+    },
+    "sesame": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 10,
+        "phenology": 2,
+        "quality": 2,
+        "reproductive": 3,
+        "seed": 1,
+        "yield-components": 1
+      }
+    },
+    "sorghum": {
+      "distinct_trait_slugs": 29,
+      "trait_records": 29,
+      "total_records": 104,
+      "heuristic_domains_present": [
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "NUT nutrient",
+        "POST postharvest/storage"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "canopy-physiology": 1,
+        "disease": 8,
+        "disease-response": 1,
+        "drought-physiology": 1,
+        "grain-productivity": 1,
+        "grain-quality": 1,
+        "harvestability": 2,
+        "insect-response": 1,
+        "morphology": 5,
+        "panicle-architecture": 2,
+        "parasitic-weed-response": 1,
+        "physiology": 1,
+        "remote-sensing": 1,
+        "reproductive-phenology": 1,
+        "seed": 1,
+        "senescence": 2,
+        "sweet-sorghum-juice-quality": 1,
+        "yield-components": 1
+      }
+    },
+    "soybean": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 7,
+        "phenology": 3,
+        "quality": 5,
+        "reproductive": 1,
+        "seed": 3,
+        "seedling": 1,
+        "yield-components": 1
+      }
+    },
+    "strawberry": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 11,
+        "phenology": 2,
+        "quality": 5,
+        "reproductive": 2
+      }
+    },
+    "sugar-beet": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "QUA quality",
+        "ROT roots/belowground"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHE phenology",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "REP reproductive",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 15,
+        "quality": 1,
+        "roots": 1,
+        "seed": 1,
+        "seedling": 1
+      }
+    },
+    "sugar-kelp": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "PHE phenology",
+        "QUA quality",
+        "SPE specialized"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 8,
+        "phenology": 2,
+        "quality": 2,
+        "reproductive": 1,
+        "yield-components": 5
+      }
+    },
+    "sunflower": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "REP reproductive"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 13,
+        "phenology": 1,
+        "quality": 2,
+        "reproductive": 1,
+        "seed": 4,
+        "seedling": 1
+      }
+    },
+    "sweetpotato": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "ROT roots/belowground"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 13,
+        "quality": 3,
+        "root-crop": 4
+      }
+    },
+    "wheat": {
+      "distinct_trait_slugs": 17,
+      "trait_records": 19,
+      "total_records": 84,
+      "heuristic_domains_present": [
+        "ABI abiotic stress",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "YLD yield/components"
+      ],
+      "heuristic_domains_missing": [
+        "BIO biomass/vegetative",
+        "GER germination/vigour",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "SPE specialized"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "disease": 1,
+        "harvestability": 1,
+        "morphology": 6,
+        "phenology": 6,
+        "physiology": 3,
+        "quality": 1,
+        "reproductive": 2,
+        "seed": 1,
+        "yield": 1
+      }
+    },
+    "woody-plant": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "MOR morphology/architecture"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "GER germination/vigour",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "PHE phenology",
+        "PHY physiology",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "ROT roots/belowground",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 16,
+        "quality": 1
+      }
+    },
+    "yam": {
+      "distinct_trait_slugs": 16,
+      "trait_records": 16,
+      "total_records": 64,
+      "heuristic_domains_present": [
+        "GER germination/vigour",
+        "MOR morphology/architecture",
+        "PHE phenology",
+        "PHY physiology",
+        "ROT roots/belowground"
+      ],
+      "heuristic_domains_missing": [
+        "ABI abiotic stress",
+        "BIO biomass/vegetative",
+        "BIOt biotic stress",
+        "HAR harvestability/lodging",
+        "NUT nutrient",
+        "POST postharvest/storage",
+        "QUA quality",
+        "REP reproductive",
+        "SPE specialized",
+        "YLD yield/components"
+      ],
+      "raw_trait_domain_vocabulary": {
+        "morphology": 14,
+        "phenology": 1,
+        "root-crop": 3,
+        "yield-components": 1
+      }
+    }
+  }
+}
