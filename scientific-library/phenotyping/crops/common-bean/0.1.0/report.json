@@ -2,8 +2,8 @@
   "mission_id": "bm-commonbean-wave3",
   "crop": "Common bean",
   "status": "candidate",
-  "sources_checked": 1,
-  "records_candidate": 48,
+  "sources_checked": 2,
+  "records_candidate": 64,
   "coverage_domains": [
     "CO_335 major upstream drift -- workbook snapshot frozen; see crosswalk",
     "quality",
@@ -12,15 +12,20 @@
   ],
   "unresolved": [
     "Flowering uses sowing origin while maturity uses emergence origin in the same booklet -- origins must not be pooled.",
-    "No field replication evidence."
+    "No field replication evidence.",
+    "PACK-EXPAND-015 IBPGR 1982 additions: terminal leaflet length and pod cross-section state no sample size; node number uses 5 plants and flower buds 10 plants.",
+    "1982 node-count start (cotyledonary node included?) and flower-bud size threshold are undefined; declare per study.",
+    "PACK-EXPAND-015 IBPGR 1982 descriptor 4.1.1 prints no measurement unit; the leaflet-length scale therefore carries no unit and studies must declare mm/cm."
   ],
   "licence_blocks": [
     "Original sources not cleared for redistribution; licence_status=unverified, redistribution_allowed=false. Paraphrases only."
   ],
-  "method_conflicts": [],
+  "method_conflicts": [
+    "Node-to-first-inflorescence endpoint is growth-habit dependent (terminal vs first axillary); declared habit must match the counting rule."
+  ],
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval. PACK-EXPAND-001 (2026-12-14) added 8 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-001/."
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval. PACK-EXPAND-001 (2026-12-14) and PACK-EXPAND-015 (2026-12-16) added candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-001/ and reports/pack-expansion-015/."
   }
 }

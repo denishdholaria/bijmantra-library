@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000063",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "pod-cross-section-1982-scale",
+  "label": "Pod cross-section (common bean, IBPGR 1982 descriptors) — scale",
+  "definition": "Cross-section shape class of fully expanded immature common bean pods: very flat, pear shaped, round elliptic, figure of eight, or other, as illustrated in IBPGR 1982 Figure 1.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Phaseolus vulgaris descriptors (1982), descriptor 4.2.8 and Figure 1, printed pp.11-12. PDF sha256 3eb78298f72ba764ef18eb6a01d6d72a84949cae542e6505d0eaf772e0a72781.",
+    "source_release": "1982"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "fully expanded immature pod",
+    "anatomy": "pod"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 very flat; 2 pear shaped; 3 round elliptic; 4 figure of eight; 5 other (specify in notes).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}
