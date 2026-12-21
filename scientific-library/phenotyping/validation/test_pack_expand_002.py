@@ -138,6 +138,9 @@ class Expand002Tests(unittest.TestCase):
             # Wave-13 scoping (2026-12-16): cassava later gained Fukuda-2010
             # completion traits (suffix >43); era-002 asserts suffix <=43.
             era = [r for r in recs if pack != "cassava" or int(r["id"].split("-")[-1]) <= 43]
+            # PACK-EXPAND-016 later grew sweetpotato; era-002 asserts suffix <=64.
+            if pack == "sweetpotato":
+                era = [r for r in era if int(r["id"].split("-")[-1]) <= 64]
             self.assertEqual(len(era), n_files, pack)
             suffixes = sorted({int(r["id"].split("-")[-1]) for r in era})
             self.assertEqual(suffixes, list(range(1, max_suffix + 1)), pack)
@@ -188,6 +191,8 @@ class Expand002Tests(unittest.TestCase):
             for r in recs:
                 suffix = int(r["id"].split("-")[-1])
                 is_new = suffix > 16 or r["version"] == 2
+                if pack == "sweetpotato" and suffix > 64:
+                    is_new = False  # PACK-EXPAND-016 records; covered by test_pack_expand_016
                 if pack == "cassava":
                     if suffix > 43:
                         is_new = False  # Wave-13 records; covered by test_pack_expand_013

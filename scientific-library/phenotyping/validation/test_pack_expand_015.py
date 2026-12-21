@@ -144,6 +144,10 @@ class Expand015Tests(unittest.TestCase):
 
 
     def test_coverage_audit_015_matches_live(self):
+        # The audit is a PACK-EXPAND-015 snapshot. PACK-EXPAND-016 later
+        # completed sweetpotato quality, so that pack may only grow; every
+        # other pack must still match the snapshot exactly.
+        post_015_growth = {"sweetpotato"}
         audit = load(REPORT / "COVERAGE-AUDIT-015.json")
         self.assertEqual(audit["mission"], "PACK-EXPAND-015")
         self.assertEqual(audit["pack_count"], 45)
@@ -156,9 +160,14 @@ class Expand015Tests(unittest.TestCase):
             recs = [load(folder / rel) for rel in man["record_files"]]
             slugs = {r["local_code"].removesuffix("-trait") for r in recs if r["kind"] == "trait"}
             traits = [r for r in recs if r["kind"] == "trait"]
-            self.assertEqual(len(slugs), info["distinct_trait_slugs"], pack)
-            self.assertEqual(len(traits), info["trait_records"], pack)
-            self.assertEqual(len(recs), info["total_records"], pack)
+            if pack in post_015_growth:
+                self.assertGreaterEqual(len(slugs), info["distinct_trait_slugs"], pack)
+                self.assertGreaterEqual(len(traits), info["trait_records"], pack)
+                self.assertGreaterEqual(len(recs), info["total_records"], pack)
+            else:
+                self.assertEqual(len(slugs), info["distinct_trait_slugs"], pack)
+                self.assertEqual(len(traits), info["trait_records"], pack)
+                self.assertEqual(len(recs), info["total_records"], pack)
 
 
 if __name__ == "__main__":

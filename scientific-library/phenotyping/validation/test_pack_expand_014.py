@@ -117,10 +117,10 @@ class Expand014Tests(unittest.TestCase):
             self.assertEqual(locks[rel], expect, rel)
 
     def test_coverage_audit_matches_live(self):
-        # The audit is a PACK-EXPAND-014 snapshot. PACK-EXPAND-015 later
-        # completed three legume packs; those may only grow. All other packs
-        # must still match the snapshot exactly.
-        post_014_growth = {"common-bean", "cowpea", "faba-bean"}
+        # The audit is a PACK-EXPAND-014 snapshot. Later append-only missions
+        # may grow a listed pack (015 completed three legumes; 016 completed
+        # sweetpotato quality); all other packs must match the snapshot.
+        post_014_growth = {"common-bean", "cowpea", "faba-bean", "sweetpotato"}
         audit = load(R2 / "COVERAGE-AUDIT-014.json")
         self.assertEqual(audit["pack_count"], 45)
         self.assertEqual(set(audit["packs"]), {d.name for d in (PHENO / "crops").iterdir() if (d / "0.1.0/manifest.json").exists()})
