@@ -3,7 +3,7 @@
   "crop": "Sweetpotato",
   "status": "candidate",
   "sources_checked": 2,
-  "records_candidate": 96,
+  "records_candidate": 112,
   "coverage_domains": [
     "morphology",
     "root-crop",
@@ -17,7 +17,10 @@
     "PACK-EXPAND-016 1991 quality descriptors: several methods are cited only by reference (crude fibre, starch, carotene) or are unspecified (dry matter); studies must declare and cite the exact assay.",
     "1991 nitrogen content is elemental nitrogen, not protein; the source gives no fresh/dry basis for nitrogen, sugar or dry matter. Declare the basis and do not pool methods.",
     "1991 keeping quality and sprouting ability state no storage duration/conditions (sprouting fixes 30 days only); declare the storage environment and sample size.",
-    "1991 section 6.2 continues with 6.2.9 boiled-storage-root sensory descriptors (consistency, undesirable colour, texture, sweetness); those are out of scope for PACK-EXPAND-016 and require a declared cooking/panel protocol."
+    "PACK-EXPAND-016 did not include 6.2.9 boiled-storage-root sensory descriptors (consistency, undesirable colour, texture, sweetness); PACK-EXPAND-017 later added them from the same source with a declared cooking/panel protocol.",
+    "PACK-EXPAND-017 6.2.9 sensory descriptors: the source prescribes no root count, boiling duration, water temperature/altitude, cooling time or panel training; studies must declare all of them.",
+    "6.2.9.2 undesirable colour is nominal; the source's instruction to average at least three assessors is not meaningful for nominal classes. Record the modal class or full distribution and do not compute a mean code.",
+    "6.2.9.1, 6.2.9.3 and 6.2.9.4 are ordinal sensory scores; do not treat them as continuous measurements, Brix values or chemical sugar/starch values."
   ],
   "licence_blocks": [
     "Original sources not cleared for redistribution; licence_status=unverified, redistribution_allowed=false. Paraphrases only."
@@ -26,6 +29,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Generated candidate pack; validate.py run on this branch. Structural pass only — NOT scientific approval. PACK-EXPAND-002 (2026-12-14) added 12 candidate traits from pack sources and PACK-EXPAND-016 (2026-12-16) added 8 quality/nutrition/postharvest traits from the 1991 full manual (v1 records unchanged); see reports/pack-expansion-002/ and reports/pack-expansion-016/."
+    "notes": "Generated candidate pack; validate.py run on the mission branch. Structural pass only — NOT scientific approval. PACK-EXPAND-002 (2026-12-14) added 12 candidate traits from pack sources, PACK-EXPAND-016 (2026-12-16) added 8 quality/nutrition/postharvest traits from the 1991 full manual, and PACK-EXPAND-017 (2026-12-16) added 4 boiled-root sensory traits from the same manual (earlier records unchanged); see reports/pack-expansion-002/, reports/pack-expansion-016/ and reports/pack-expansion-017/."
   }
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3310001-0000-4000-8000-000000000110",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sweetpotato-wave3",
+  "local_code": "boiled-storage-root-flesh-sweetness-1991-method",
+  "label": "Sweetness of boiled storage root flesh (sweetpotato, IBPGR 1991 descriptor 6.2.9.4) — method",
+  "definition": "Boil commercial-size storage roots of approximately the same dimensions, totally immersed, for approximately the same time for all accessions compared; score sweetness on the source's 1/3/5/7 scale and record the average score of at least three people.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3310000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-017 sweetpotato boiled-root sensory completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "CIP, AVRDC and IBPGR (1991) Descriptors for Sweet Potato, Huamán (ed.), descriptor 6.2.9.4, printed p.78 (PDF p.42). PDF sha256 c03a5edf03c0bec726b82ce591af00c1f8daa761685b6c9adf23d4f8de3bd28f.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Ipomoea batatas (L.) Lam.",
+    "stage": "boiled storage root",
+    "anatomy": "storage root"
+  },
+  "details": {
+    "procedure": "Select commercial-size roots of similar dimensions, boil them fully immersed for a declared duration, and have at least three assessors score sweetness independently; record the average score and the individual scores.",
+    "sampling_unit": "commercial-size storage roots; at least 3 assessors (root count not stated by source)",
+    "assumptions": [
+      "The source states no root count, dimension tolerance, boiling duration, water temperature/altitude, cooling time or panel training; declare all of them.",
+      "The 1/3/5/7 codes are ordinal sensory scores, not Brix or a chemical sugar measurement; do not convert them to a percentage or a 9-point scale."
+    ]
+  }
+}
