@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000098",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tassel-type-1991-method",
+  "label": "Tassel type (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "At milk stage, classify tassel type using 1 primary, 2 primary-secondary or 3 primary-secondary-tertiary (descriptor 4.1.13, Fig. 1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.13 Tassel type, printed p.39. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "milk stage",
+    "anatomy": "tassel"
+  },
+  "details": {
+    "procedure": "At milk stage, compare the tassel branching pattern with the source's Fig. 1 and record state 1, 2 or 3.",
+    "sampling_unit": "tassel (basis per study; sample size unstated)",
+    "assumptions": [
+      "Source classification relies on Fig. 1 tassel ramification illustrations, which are not reproduced; studies must use the original figure and legend.",
+      "Source does not specify the number of plants or tassels sampled; declare sample size and selection.",
+      "Nominal states 1/2/3 are categories, not quantities; do not average."
+    ]
+  }
+}

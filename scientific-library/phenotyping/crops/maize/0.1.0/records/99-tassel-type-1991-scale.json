@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000099",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tassel-type-1991-scale",
+  "label": "Tassel type (maize, IBPGR/CIMMYT descriptors) — scale",
+  "definition": "Tassel branching type at milk stage: 1 primary, 2 primary-secondary, 3 primary-secondary-tertiary (descriptor 4.1.13, Fig. 1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.13 Tassel type, printed p.39. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "milk stage",
+    "anatomy": "tassel"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 primary; 2 primary-secondary; 3 primary-secondary-tertiary (tassel type at milk stage, Fig. 1).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

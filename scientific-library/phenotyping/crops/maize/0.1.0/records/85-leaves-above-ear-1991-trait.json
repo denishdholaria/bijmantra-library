@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000085",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaves-above-ear-1991-trait",
+  "label": "Number of leaves above the uppermost ear including ear leaf (maize, IBPGR/CIMMYT descriptors)",
+  "definition": "Number of leaves above the uppermost ear including the ear leaf, counted on at least 20 representative plants after milk stage (descriptor 4.1.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.7 Number of leaves above the uppermost ear including ear leaf, printed p.38. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after milk stage",
+    "anatomy": "leaves above uppermost ear (including ear leaf)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

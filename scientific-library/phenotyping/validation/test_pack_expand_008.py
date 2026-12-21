@@ -563,6 +563,7 @@ PREEXISTING_LOCKS = {
 MARKER = "PACK-EXPAND-008"
 MARKER9 = "PACK-EXPAND-009"
 MARKER10 = "PACK-EXPAND-010"
+MARKER19 = "PACK-EXPAND-019"
 
 
 def load(p):
@@ -581,6 +582,14 @@ def is_wave10(r):
     return MARKER10 in r.get("provenance", {}).get("created_by", "")
 
 
+def is_wave19(r):
+    return MARKER19 in r.get("provenance", {}).get("created_by", "")
+
+
+def is_post008(r):
+    return is_wave9(r) or is_wave10(r) or is_wave19(r)
+
+
 class Expand008Tests(unittest.TestCase):
     def test_counts_and_id_continuity(self):
         baseline = load(R2 / "EXPANSION-BASELINE.json")
@@ -591,7 +600,7 @@ class Expand008Tests(unittest.TestCase):
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
-            era008 = [r for r in recs if not is_wave9(r) and not is_wave10(r)]
+            era008 = [r for r in recs if not is_post008(r)]
             self.assertEqual(len(era008), n_files, pack)
             slugs = {r["local_code"].removesuffix("-trait") for r in era008 if r["kind"] == "trait"}
             self.assertEqual(len(slugs), n_slugs, pack)
@@ -599,7 +608,7 @@ class Expand008Tests(unittest.TestCase):
             self.assertEqual(baseline["crops"][pack]["after_records"], n_files, pack)
             self.assertEqual(baseline["crops"][pack]["before_records"], n_before, pack)
             new_recs = [r for r in recs if is_new(r)]
-            old_recs = [r for r in recs if not is_new(r) and not is_wave9(r) and not is_wave10(r)]
+            old_recs = [r for r in recs if not is_new(r) and not is_post008(r)]
             self.assertEqual(len(old_recs), n_before, pack)
             self.assertEqual(len([r for r in new_recs if r["kind"] == "trait"]), n_new, pack)
             prev_max = max(int(r["id"].split("-")[-1]) for r in old_recs)
@@ -623,10 +632,10 @@ class Expand008Tests(unittest.TestCase):
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
             for r in recs:
-                if r["kind"] == "trait" and not is_new(r) and not is_wave9(r) and not is_wave10(r):
+                if r["kind"] == "trait" and not is_new(r) and not is_post008(r):
                     self.assertIn((pack, r["id"], r["version"]), audited, (pack, r["local_code"]))
             self.assertEqual(audit["packs"][pack]["trait_records"],
-                             sum(1 for r in recs if r["kind"] == "trait" and not is_new(r) and not is_wave9(r) and not is_wave10(r)), pack)
+                             sum(1 for r in recs if r["kind"] == "trait" and not is_new(r) and not is_post008(r)), pack)
 
     def test_preexisting_content_unchanged(self):
         for pack, files in PREEXISTING_LOCKS.items():

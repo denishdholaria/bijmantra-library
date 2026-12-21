@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000093",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-maize-mission005",
+  "local_code": "sheath-pubescence-1991-trait",
+  "label": "Sheath pubescence (maize, IBPGR/CIMMYT descriptors)",
+  "definition": "Sheath pubescence scored sparse, intermediate or dense at flowering (descriptor 4.1.12, states 3/5/7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.12 Sheath pubescence, printed p.39. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "flowering",
+    "anatomy": "leaf sheath"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

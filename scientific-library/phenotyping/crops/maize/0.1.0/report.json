@@ -2,8 +2,8 @@
   "mission_id": "005-maize-scientific-acquisition",
   "crop": "Maize",
   "status": "candidate",
-  "sources_checked": 7,
-  "records_candidate": 96,
+  "sources_checked": 8,
+  "records_candidate": 136,
   "coverage_domains": [
     "reproductive phenology",
     "architecture",
@@ -27,7 +27,11 @@
     "Kernel fertilization and kernel abortion denominators; pollen viability versus pollen germination",
     "Independent quantification of heat/drought exposure and genotype-by-environment replicability",
     "Site-specific plant eligibility, calibration, border, negative event and missingness policies",
-    "Mission 046: v2 anthesis/silking/ASI clarifications are candidates; day-zero convention, barren/missing-ear eligibility and censored-plot handling need reviewer/study ruling"
+    "Mission 046: v2 anthesis/silking/ASI clarifications are candidates; day-zero convention, barren/missing-ear eligibility and censored-plot handling need reviewer/study ruling",
+    "PACK-EXPAND-019 1991 descriptors: rankings/measurements 4.1.6 foliage, 4.1.7 leaves above ear, 4.1.8 tillering index, 4.1.12 sheath pubescence, 4.1.13 tassel type and 4.2.3 kernel row arrangement leave sample-size, landmark, leaf-counting or figure-detail rules unstated; studies must declare them. 4.1.7/6.1.1 leaf counts remain distinct from 4.1.8 tillering index.",
+    "PACK-EXPAND-019 1991 descriptor 4.3.3 1000-kernel weight states only adjustment to 10% moisture; sample selection, replication, drying/measurement method and adjustment formula are unstated. Preserve the moisture basis; do not pool with unadjusted mass or 12.5% moisture-adjusted ontology candidates.",
+    "PACK-EXPAND-019 1991 descriptors 6.1.1-6.1.3 require at least 20 representative plants per accession when applicable; leaf-counting rule, ligule/apex and mid-width landmarks and measuring device are unstated. Leaf width 6.1.3 must be measured on the same leaf as 6.1.2 length.",
+    "report.json sources_checked corrected from 7 to 8 to match the manifest's eight source files (source 8 was added by PACK-EXPAND-008); no source file changed."
   ],
   "licence_blocks": [
     "CIMMYT original figures and large manual extracts not redistributed",
@@ -46,6 +50,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "GitHub Actions run 48501679352 on commit e806e5d0b8a8ebb169f19332d3001967bfc97838 passed the existing foundation structural validator and adversarial unit suite. These flags indicate only schema, reference and software-invariant validation: NOT maize biological accuracy, independent experimental reproducibility, regulatory interpretation, source-rights clearance or scientific publication approval. Any later head must pass its own workflow. PACK-EXPAND-008 (2026-12-15) added 6 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/."
+    "notes": "GitHub Actions run 48501679352 on commit e806e5d0b8a8ebb169f19332d3001967bfc97838 passed the existing foundation structural validator and adversarial unit suite. These flags indicate only schema, reference and software-invariant validation: NOT maize biological accuracy, independent experimental reproducibility, regulatory interpretation, source-rights clearance or scientific publication approval. Any later head must pass its own workflow. PACK-EXPAND-008 (2026-12-15) added 6 candidate traits from pack sources (pre-existing records unchanged); see reports/pack-expansion-008/. PACK-EXPAND-019 (2026-12-21) added 10 candidate descriptors from the 1991 IBPGR/CIMMYT manual (descriptors 4.1.6, 4.1.7, 4.1.8, 4.1.12, 4.1.13, 4.2.3, 4.3.3, 6.1.1, 6.1.2 and 6.1.3); pre-existing records unchanged; sources_checked corrected to 8 to match the manifest; see reports/pack-expansion-019/."
   }
 }

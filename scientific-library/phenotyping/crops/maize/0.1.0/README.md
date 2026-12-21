@@ -6,7 +6,11 @@
 
 **Core observation rule:** each data value needs a biological event or anatomical endpoints, a stated sampling population, time zero, calendar/thermal basis, raw numerator/denominator if applicable, observer and equipment, environmental exposure, and treatment/control context. A valid JSON candidate is not an approved or experimentally reproducible biological definition.
 
-**Research acquisition:** 101 provisional concept mentions across 28 domains; these are *not* 101 validated distinct trait identifiers or protocols. Formal machine pack: **11 traits, 11 methods, 11 scales, 11 observation variables, 11 candidate procedural records and 1 derived formula** (56 records). No approved or published terms.
+**Research acquisition:** 101 provisional concept mentions across 28 domains; these are *not* 101 validated distinct trait identifiers or protocols. Formal machine pack: **27 distinct trait slugs, represented by 30 trait, 30 method, 30 scale and 30 observation-variable records, 14 candidate procedural records and 2 derived formula records** (136 records). No approved or published terms.
+
+## Expansion history
+- **PACK-EXPAND-008 (2026-12-15):** added six 1991 IBPGR/CIMMYT descriptors (root lodging, stalk lodging, husk cover, number of kernel rows, ear length, root volume) and the 1991 manual as source 08. Pack became 17 trait slugs / 96 records. See `reports/pack-expansion-008/`.
+- **PACK-EXPAND-019 (2026-12-21):** added ten further 1991 IBPGR/CIMMYT descriptors (4.1.6, 4.1.7, 4.1.8, 4.1.12, 4.1.13, 4.2.3, 4.3.3, 6.1.1, 6.1.2, 6.1.3). Pack now 27 trait slugs / 136 records. See `reports/pack-expansion-019/`.
 
 ## Priority findings
 - Source-defined field phenology is plot-level 50% *first visible extruded anther* and *first visible silk*, recorded daily from first tassel emergence, expressed as days after planting. ASI = SD - AD; a negative result is possible and absent events are not zero.

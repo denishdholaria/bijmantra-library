@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000094",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "sheath-pubescence-1991-method",
+  "label": "Sheath pubescence (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "At flowering, score sheath pubescence as 3 sparse, 5 intermediate or 7 dense (descriptor 4.1.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.12 Sheath pubescence, printed p.39. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "flowering",
+    "anatomy": "leaf sheath"
+  },
+  "details": {
+    "procedure": "At flowering, observe the leaf sheath and score pubescence using the source states 3 sparse, 5 intermediate, 7 dense.",
+    "sampling_unit": "leaf sheath (basis per study; sample size unstated)",
+    "assumptions": [
+      "Source does not specify which leaf sheath or level is observed, the number of plants sampled, or lighting/hand-lens conditions; declare these.",
+      "Ordinal states 3/5/7 are density ranks, not linear quantities; do not treat as interval measures without a stated scale use."
+    ]
+  }
+}

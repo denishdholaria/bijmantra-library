@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000108",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-maize-mission005",
+  "local_code": "thousand-kernel-weight-1991-variable",
+  "label": "1000 kernel weight (maize, IBPGR/CIMMYT descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: 1000 kernel weight (maize, IBPGR/CIMMYT descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.3.3 1000 kernel weight [g], printed p.42. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after harvest",
+    "anatomy": "kernels"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "7a400000-0000-4000-8000-000000000105",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "7a400000-0000-4000-8000-000000000106",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "7a400000-0000-4000-8000-000000000107",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

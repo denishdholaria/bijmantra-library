@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000086",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "leaves-above-ear-1991-method",
+  "label": "Number of leaves above the uppermost ear including ear leaf (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "After milk stage, count leaves above the uppermost ear including the ear leaf on at least 20 representative plants (descriptor 4.1.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.7 Number of leaves above the uppermost ear including ear leaf, printed p.38. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after milk stage",
+    "anatomy": "leaves above uppermost ear (including ear leaf)"
+  },
+  "details": {
+    "procedure": "After milk stage, on at least 20 representative plants count leaves above the uppermost ear, including the ear leaf, and record the count.",
+    "sampling_unit": "at least 20 representative plants",
+    "assumptions": [
+      "Source does not define how the uppermost ear is identified or whether senescent or damaged leaves are included; declare the counting rule.",
+      "Descriptor 4.1.7 is a per-plant count of leaves above the uppermost ear including the ear leaf; do not pool it with 6.1.1 total leaves per plant."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "kernel-row-arrangement-1991-method",
+  "label": "Kernel row arrangement (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "After harvest, classify kernel row arrangement of the uppermost ear using states 1 regular, 2 irregular, 3 straight and 4 spiral (descriptor 4.2.3, Fig. 2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.2.3 Kernel row arrangement + Fig. 2, printed p.40. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "after harvest (uppermost ear)",
+    "anatomy": "ear (kernel rows)"
+  },
+  "details": {
+    "procedure": "After harvest, on the uppermost ear compare kernel row arrangement with the source's Fig. 2 and record state 1, 2, 3 or 4.",
+    "sampling_unit": "uppermost ear (basis per study; section 4.2 ear data uses at least 20 representative plants)",
+    "assumptions": [
+      "Source category interpretation depends on Fig. 2 diagrams, which are not reproduced; use the original figure to distinguish regular/irregular, straight and spiral.",
+      "Nominal states 1-4 are categories, not a quantity; distinct from number of kernel rows (4.2.4).",
+      "Section 4.2 intro states after harvest using all ears on at least 20 representative plants for 4.2.1-4.2.2 while 4.2.3 says use the uppermost ear; declare sample size and which ear is used."
+    ]
+  }
+}

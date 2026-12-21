@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "7a400000-0000-4000-8000-000000000090",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-maize-mission005",
+  "local_code": "tillering-index-1991-method",
+  "label": "Tillering index (maize, IBPGR/CIMMYT descriptors) — method",
+  "definition": "At flowering, count tillers per plant on more than 20 representative plants and average to give the tillering index (descriptor 4.1.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "7a500000-0000-4000-8000-000000000008"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-019 maize deferred descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Maize (1991), descriptor 4.1.8 Tillering index, printed p.38. PDF sha256 bc82372cef2eb9c5660ac72460a8d159e1b6da4608a3e564f38e309cd0004d8e.",
+    "source_release": "1991"
+  },
+  "scope": {
+    "taxon": "Zea mays L.",
+    "stage": "flowering",
+    "anatomy": "tillers"
+  },
+  "details": {
+    "procedure": "At flowering, count tillers on each of more than 20 representative plants and record the mean number of tillers per plant.",
+    "sampling_unit": "more than 20 representative plants (mean basis)",
+    "assumptions": [
+      "Source says more than 20 representative plants (unlike descriptors specifying at least 20); declare the actual sample size and averaging rule.",
+      "Source does not define a tiller (for example basal shoots versus all side shoots) or whether ear-bearing tillers are counted; declare the counting rule.",
+      "Tillering index is a mean count per plant and is distinct from total leaves (6.1.1) and leaf senescence scores."
+    ]
+  }
+}
