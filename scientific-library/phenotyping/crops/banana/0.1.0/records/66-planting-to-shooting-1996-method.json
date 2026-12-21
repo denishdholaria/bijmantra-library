@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000066",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "planting-to-shooting-1996-method",
+  "label": "Planting to shooting (banana, IPGRI/INIBAP descriptors) — method",
+  "definition": "Record the interval from planting until the first bract emerges and express it in days (descriptor 7.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-018 banana evaluation descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 7.3, printed p.49. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "planting to shooting"
+  },
+  "details": {
+    "procedure": "Record the planting date and the date the first bract emerges; compute the elapsed days. Make observations per section 7 at harvest when the first ripe fruit develops on the bunch, and record mean and standard deviation.",
+    "sampling_unit": "plant (basis per study)",
+    "assumptions": [
+      "The source states only the start (planting) and end (emergence of the first bract) events; declare the date source, planting-material type and whether only the plant crop is followed.",
+      "Section 7 requires the cycle under evaluation (7.1) and the number of plants evaluated (7.2) as context, and records mean and standard deviation; declare all three."
+    ]
+  }
+}

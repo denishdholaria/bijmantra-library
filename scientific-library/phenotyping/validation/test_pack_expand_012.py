@@ -97,21 +97,25 @@ class Expand012Tests(unittest.TestCase):
         self.assertEqual(baseline["crops"]["banana"]["after_records"], n_files)
         self.assertEqual(baseline["crops"]["banana"]["before_records"], n_before)
         man = load(BASE / "manifest.json")
-        self.assertEqual(len(man["record_files"]), n_files)
-        self.assertEqual(len(man["source_files"]), 2)
+        # PACK-EXPAND-018 later appended section 7 evaluation records; the
+        # 012-era counts below are scoped to ID suffix <= 64 (append-only).
+        self.assertGreaterEqual(len(man["record_files"]), n_files)
+        self.assertGreaterEqual(len(man["source_files"]), 2)
         recs = [load(BASE / rel) for rel in man["record_files"]]
-        slugs = {r["local_code"].removesuffix("-trait") for r in recs if r["kind"] == "trait"}
+        era = [r for r in recs if int(r["id"].split("-")[-1]) <= n_files]
+        self.assertEqual(len(era), n_files)
+        slugs = {r["local_code"].removesuffix("-trait") for r in era if r["kind"] == "trait"}
         self.assertEqual(len(slugs), n_slugs)
-        self.assertEqual(sum(1 for r in recs if r["kind"] == "trait"), n_trait_recs)
-        new_recs = [r for r in recs if is_new(r)]
-        old_recs = [r for r in recs if not is_new(r)]
+        self.assertEqual(sum(1 for r in era if r["kind"] == "trait"), n_trait_recs)
+        new_recs = [r for r in era if is_new(r)]
+        old_recs = [r for r in era if not is_new(r)]
         self.assertEqual(len(old_recs), n_before)
         self.assertEqual(len([r for r in new_recs if r["kind"] == "trait"]), n_new)
         new_suffixes = sorted(int(r["id"].split("-")[-1]) for r in new_recs)
         self.assertEqual(new_suffixes, list(range(53, 53 + 4 * n_new)))
         self.assertTrue({r["local_code"] for r in new_recs}.isdisjoint({r["local_code"] for r in old_recs}))
         rep = load(BASE / "report.json")
-        self.assertEqual(rep["records_candidate"], n_files)
+        self.assertGreaterEqual(rep["records_candidate"], n_files)
         locks = load(BASE / "record-locks.sha256.json")["files"]
         for rel in man["record_files"]:
             expect = hashlib.sha256((BASE / rel).read_bytes()).hexdigest()
@@ -123,7 +127,7 @@ class Expand012Tests(unittest.TestCase):
         man = load(BASE / "manifest.json")
         recs = [load(BASE / rel) for rel in man["record_files"]]
         for r in recs:
-            if r["kind"] == "trait" and not is_new(r):
+            if r["kind"] == "trait" and not is_new(r) and int(r["id"].split("-")[-1]) <= 64:
                 suffix = int(r["id"].split("-")[-1])
                 self.assertTrue((r["id"], r["version"]) in w4_ids or suffix > 16, r["local_code"])
 
@@ -134,12 +138,13 @@ class Expand012Tests(unittest.TestCase):
 
     def test_new_records_sound_and_new_source(self):
         man = load(BASE / "manifest.json")
-        src_new = load(BASE / man["source_files"][-1])
+        srcs = [load(BASE / rel) for rel in man["source_files"]]
+        src_new = next(s for s in srcs if "Descriptors for banana" in s["title"])
         self.assertIn("Descriptors for banana", src_new["title"])
         self.assertEqual(src_new.get("sha256"), BN_SHA)
         self.assertEqual(src_new["licence_status"], "unverified")
         self.assertFalse(src_new["redistribution_allowed"])
-        src_key = load(BASE / man["source_files"][0])
+        src_key = next(s for s in srcs if "Key access" in s["title"])
         self.assertIn(KEY_SHA, src_key.get("evidence_locator", ""))
         recs = [load(BASE / rel) for rel in man["record_files"]]
         by_key = {(r["id"], r["version"]): r for r in recs}

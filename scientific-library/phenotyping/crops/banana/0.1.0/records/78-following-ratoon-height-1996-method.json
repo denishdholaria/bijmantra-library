@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000078",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "following-ratoon-height-1996-method",
+  "label": "Height of following ratoon (banana, IPGRI/INIBAP descriptors) — method",
+  "definition": "Measure the height of the following ratoon in cm from the base of the pseudostem to the last leaf axil (descriptor 7.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-018 banana evaluation descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 7.8, printed p.49. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "evaluation at harvest",
+    "anatomy": "pseudostem"
+  },
+  "details": {
+    "procedure": "On the following ratoon, measure from the base of the pseudostem to the last leaf axil and record the value in cm; record mean and standard deviation per section 7.",
+    "sampling_unit": "following ratoon (basis per study)",
+    "assumptions": [
+      "The source does not define how the last leaf axil is identified or which ratoon sequence 'following' refers to; declare both.",
+      "Section 7 requires the cycle under evaluation (7.1) and the number of plants evaluated (7.2) as context, and records mean and standard deviation; declare all three."
+    ]
+  }
+}

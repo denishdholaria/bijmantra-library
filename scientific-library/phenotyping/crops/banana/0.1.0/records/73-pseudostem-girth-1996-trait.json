@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000073",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-banana-wave3",
+  "local_code": "pseudostem-girth-1996-trait",
+  "label": "Pseudostem girth (banana, IPGRI/INIBAP descriptors)",
+  "definition": "Pseudostem girth in cm measured 1 m from the base of the pseudostem (descriptor 7.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-018 banana evaluation descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 7.7, printed p.49. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "evaluation at harvest",
+    "anatomy": "pseudostem"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

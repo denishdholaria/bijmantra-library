@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000086",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-banana-wave3",
+  "local_code": "fruit-diameter-1996-method",
+  "label": "Fruit diameter (banana, IPGRI/INIBAP descriptors) — method",
+  "definition": "Measure fruit diameter in mm on the central external fruit of the middle hand (descriptor 7.13).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-018 banana evaluation descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 7.13, printed p.49. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "harvest",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "procedure": "Select the central external fruit of the middle hand, measure its diameter in mm and record mean and standard deviation per section 7.",
+    "sampling_unit": "central external fruit of the middle hand",
+    "assumptions": [
+      "The source does not state the measurement axis (for example lateral versus ventral-dorsal) or the position along the fruit; declare both.",
+      "Section 7 requires the cycle under evaluation (7.1) and the number of plants evaluated (7.2) as context, and records mean and standard deviation; declare all three."
+    ]
+  }
+}

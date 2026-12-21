@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000080",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-banana-wave3",
+  "local_code": "following-ratoon-height-1996-variable",
+  "label": "Height of following ratoon (banana, IPGRI/INIBAP descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Height of following ratoon (banana, IPGRI/INIBAP descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-018 banana evaluation descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 7.8, printed p.49. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "evaluation at harvest",
+    "anatomy": "pseudostem"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3250001-0000-4000-8000-000000000077",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3250001-0000-4000-8000-000000000078",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3250001-0000-4000-8000-000000000079",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

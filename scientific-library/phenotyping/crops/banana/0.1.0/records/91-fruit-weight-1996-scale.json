@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3250001-0000-4000-8000-000000000091",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-banana-wave3",
+  "local_code": "fruit-weight-1996-scale",
+  "label": "Fruit weight (banana, IPGRI/INIBAP descriptors) — scale",
+  "definition": "Average fruit weight in g, calculated by dividing the collective weight of the hands (cut from the peduncle) by the number of fruits (descriptor 7.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3250000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-018 banana evaluation descriptors (agent)",
+    "accessed_date": "2026-12-21",
+    "evidence_locator": "Descriptors for Banana (Musa spp.) (IPGRI/INIBAP/CIRAD 1996), descriptor 7.14, printed p.50. PDF sha256 ddf54efc27a3945a7e2900b60c0b32e581c56837b080aadeac7bce2e25cb1f1c.",
+    "source_release": "1996"
+  },
+  "scope": {
+    "taxon": "Musa spp.",
+    "stage": "harvest",
+    "anatomy": "fruit"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Average fruit weight from collective hand weight divided by fruit number, in g (minimum 0).",
+      "minimum": 0
+    },
+    "unit": "g"
+  }
+}
