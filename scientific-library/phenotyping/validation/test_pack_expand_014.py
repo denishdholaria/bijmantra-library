@@ -117,6 +117,10 @@ class Expand014Tests(unittest.TestCase):
             self.assertEqual(locks[rel], expect, rel)
 
     def test_coverage_audit_matches_live(self):
+        # The audit is a PACK-EXPAND-014 snapshot. PACK-EXPAND-015 later
+        # completed three legume packs; those may only grow. All other packs
+        # must still match the snapshot exactly.
+        post_014_growth = {"common-bean", "cowpea", "faba-bean"}
         audit = load(R2 / "COVERAGE-AUDIT-014.json")
         self.assertEqual(audit["pack_count"], 45)
         self.assertEqual(set(audit["packs"]), {d.name for d in (PHENO / "crops").iterdir() if (d / "0.1.0/manifest.json").exists()})
@@ -129,9 +133,14 @@ class Expand014Tests(unittest.TestCase):
                 if r["kind"] == "trait":
                     trait_recs += 1
                     slugs.add(r["local_code"].removesuffix("-trait"))
-            self.assertEqual(len(slugs), info["distinct_trait_slugs"], pack)
-            self.assertEqual(trait_recs, info["trait_records"], pack)
-            self.assertEqual(len(man["record_files"]), info["total_records"], pack)
+            if pack in post_014_growth:
+                self.assertGreaterEqual(len(slugs), info["distinct_trait_slugs"], pack)
+                self.assertGreaterEqual(trait_recs, info["trait_records"], pack)
+                self.assertGreaterEqual(len(man["record_files"]), info["total_records"], pack)
+            else:
+                self.assertEqual(len(slugs), info["distinct_trait_slugs"], pack)
+                self.assertEqual(trait_recs, info["trait_records"], pack)
+                self.assertEqual(len(man["record_files"]), info["total_records"], pack)
         below = sorted(p for p, v in audit["packs"].items() if v["distinct_trait_slugs"] < 16)
         self.assertEqual(below, ["common-bean", "cowpea", "faba-bean"])
 

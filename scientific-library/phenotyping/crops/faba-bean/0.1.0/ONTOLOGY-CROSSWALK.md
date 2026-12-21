@@ -34,3 +34,7 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Resistance to lodging (faba bean, key descriptors)** — `CO_365:0000274` LodgRes_E_1to9 (trait CO_365:0000024 Lodging resistance) — candidate related; CO incidence variables CO_365:0000264/0000272 are the opposite direction and must not be merged
 - **Pods per node (faba bean, key descriptors)** — no candidate found in local CO_365 index by name/entity search (2026-12-14)
 - **Pod shattering (faba bean, key descriptors)** — `CO_365:0000130` PdShatt_E_0to1 (trait CO_365:0000011 Pod shattering; ordinal 0-1) — candidate; seed-shattering CO_365:0000132 is a different organ/process
+
+## PACK-EXPAND-015 candidate additions (2026-12-16)
+
+- **Leaflet size (faba bean, IBPGR 1985 descriptor 4.1.3)** — no candidate found in the local CO_365 workbook by name search (2026-12-16); leaf chlorophyll/water-index variables are different measurands.

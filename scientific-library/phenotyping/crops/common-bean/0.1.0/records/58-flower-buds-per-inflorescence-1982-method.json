@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000058",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "flower-buds-per-inflorescence-1982-method",
+  "label": "Flower buds per inflorescence (common bean, IBPGR 1982 descriptors) — method",
+  "definition": "Count flower buds on one inflorescence from each of 10 plants and report the average; for determinate types count the terminal inflorescence, for indeterminate types the lateral inflorescence third from the apex (source footnote 1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Phaseolus vulgaris descriptors (1982), descriptor 4.2.3 and footnote 1, printed p.10. PDF sha256 3eb78298f72ba764ef18eb6a01d6d72a84949cae542e6505d0eaf772e0a72781.",
+    "source_release": "1982"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "flowering",
+    "anatomy": "inflorescence"
+  },
+  "details": {
+    "procedure": "For each of 10 plants, select the type-specific inflorescence, count its flower buds, and report the arithmetic mean.",
+    "sampling_unit": "10 plants, one inflorescence per plant",
+    "assumptions": [
+      "The source footnote fixes inflorescence position by growth habit; record the position used.",
+      "A flower bud is not morphologically defined (size/stage); declare the counting rule."
+    ]
+  }
+}

@@ -11,3 +11,8 @@ only — no CO text copied, no mapping approved. The 95 eight-digit CO_340 varia
 authoritative upstream numbering (Wave 2 Batch C) and are preserved verbatim in the crosswalk.
 
 No field trials or reviewer approval. Passing structural validation is NOT scientific correctness or redistribution rights.
+
+## Expansion history
+
+- **PACK-EXPAND-001 (2026-12-14):** +10 candidate traits from the pack sources (v1 records unchanged).
+- **PACK-EXPAND-015 (2026-12-16):** +2 candidate traits from the original IBPGR *Descriptors for cowpea* (1983): seed shape (4.3.1) and pod width (6.2.10). The manual also supplies the 2010 key-descriptor wording; only the two not already represented were added. Pack now 64 records / 16 trait slugs. See `reports/pack-expansion-015/`.

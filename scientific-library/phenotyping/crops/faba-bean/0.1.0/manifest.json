@@ -67,10 +67,15 @@
     "records/57-pod-shattering-2010-trait.json",
     "records/58-pod-shattering-2010-method.json",
     "records/59-pod-shattering-2010-scale.json",
-    "records/60-pod-shattering-2010-variable.json"
+    "records/60-pod-shattering-2010-variable.json",
+    "records/61-leaflet-size-1985-trait.json",
+    "records/62-leaflet-size-1985-method.json",
+    "records/63-leaflet-size-1985-scale.json",
+    "records/64-leaflet-size-1985-variable.json"
   ],
   "source_files": [
-    "sources/01-source.json"
+    "sources/01-source.json",
+    "sources/02-source.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

@@ -48,6 +48,22 @@
     "records/45-seed-shape-2009-trait.json": "e06bd5cbfaba55b714373a3b7016a112c8183aa2ef45186cad0ab17ccc64e3b0",
     "records/46-seed-shape-2009-method.json": "29007c0f520dff574533049434e25f092239c7e4bf89fd55dfc68cb1ee69b3da",
     "records/47-seed-shape-2009-scale.json": "0f359cd5b095e2e248061e9528be2789fb65fe119619663a655f784809e00559",
-    "records/48-seed-shape-2009-variable.json": "539dcf840986a2544482d62a7f3dfceb5e99b0f7b2ffc5c68add48a5f84d2547"
+    "records/48-seed-shape-2009-variable.json": "539dcf840986a2544482d62a7f3dfceb5e99b0f7b2ffc5c68add48a5f84d2547",
+    "records/49-terminal-leaflet-length-1982-trait.json": "adc59e8f3f24ad963595893629ff19e411992fd40624966693f966e1555d2aa7",
+    "records/50-terminal-leaflet-length-1982-method.json": "19784a5e2bd993f1cc887488975b8632c1f1ac52bfd2cc04a71ea3a8261ef723",
+    "records/51-terminal-leaflet-length-1982-scale.json": "297907c93b73a79060be09f0d64a2bf6aca51c3ffe2243fad9b87f6a2a08977e",
+    "records/52-terminal-leaflet-length-1982-variable.json": "d6fbc0bd6cb86cb575d6996f0637915deefb248342c7c664b728b4f44d4c78d8",
+    "records/53-nodes-to-first-inflorescence-1982-trait.json": "e55de53c1c49858b5b9f8ec0198b332af169f1d1f64e777e765c14c6238545d3",
+    "records/54-nodes-to-first-inflorescence-1982-method.json": "528e6ebf496702afdf6aa93e06d28695cd2702a575b4018eb42c38e1e18f06fa",
+    "records/55-nodes-to-first-inflorescence-1982-scale.json": "79112774bdec4152d3ac5827e6e0f43d8eadb551c97749ec22fd5f1e4e84d5b8",
+    "records/56-nodes-to-first-inflorescence-1982-variable.json": "f424fa613ec9d7c1fabd552957f2fd20e809a150623a719a36faaba005872a4a",
+    "records/57-flower-buds-per-inflorescence-1982-trait.json": "68e60e3e468308ea76f35c26cbb5ffbc63ef856e1fa1fd8ebb0ee292ed8c74c1",
+    "records/58-flower-buds-per-inflorescence-1982-method.json": "8c72c2fa4db8f0bce25838c713b6cba38f4f4daf8b793725097954ea8f39f484",
+    "records/59-flower-buds-per-inflorescence-1982-scale.json": "d62c8f4250d13990f9bc504ccd5ee5d6eba7e1a37ca8844ec74122c684c0b929",
+    "records/60-flower-buds-per-inflorescence-1982-variable.json": "461e3b67c798dc753fbcaa65f3551fb19525b48751f92e341b9d784751b251c9",
+    "records/61-pod-cross-section-1982-trait.json": "ab6b81fec8b06de60e58ae502641917b1507de731be37b8f564c47a67c12745f",
+    "records/62-pod-cross-section-1982-method.json": "430f80aa752108c90cb3a805a86588826c5cef60036d88c5b0d651ac60819a4f",
+    "records/63-pod-cross-section-1982-scale.json": "c86f6317e84d4979449c71924702e68852e26f4099dc4ec6e8a9e2ece8eefe32",
+    "records/64-pod-cross-section-1982-variable.json": "0685633e488484121fa8d17ce79cb3ffda1ba0e87b8a0714969be9dcfea53771"
   }
 }

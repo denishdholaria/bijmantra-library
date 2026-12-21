@@ -33,3 +33,12 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Seed coat colour (common bean, key descriptors 2009)** — no candidate found in local CO_335 workbook/snapshot index by name/entity search (2026-12-14)
 - **Brilliance of seed (common bean, key descriptors 2009)** — `CO_335:0000058` SDBR (trait CO_335:0001014 Seed brilliance; CIAT scale) — candidate; confirm state alignment (dull/medium/shiny)
 - **Seed shape (common bean, key descriptors 2009)** — `CO_335:0000557` SS (trait CO_335:0001020 Seed shape; CIAT scale) — candidate; confirm middle-of-pod basis and states
+
+## PACK-EXPAND-015 candidate additions (2026-12-16)
+
+Candidate references read from the CO_335 workbook (name/state lookup only; workbook content not copied). Relationships are reviewer candidates only; no exact equivalence is claimed.
+
+- **Pod cross-section (common bean, IBPGR 1982 descriptor 4.2.8)** — `CO_335:0000515` PCS (trait CO_335:0001010 Pod cross section; nominal) — candidate only: CIAT scale has four states (1 flat, 2 ovate, 3 rounded, 4 figure of eight) while the packed 1982 source has five (very flat, pear shaped, round elliptic, figure of eight, other). State lists are not merged and no exact verdict is asserted.
+- **Terminal leaflet length (common bean, IBPGR 1982 descriptor 4.1.1)** — no candidate found in the local CO_335 workbook by name search (2026-12-16).
+- **Node number to first inflorescence (common bean, IBPGR 1982 descriptor 4.2.1)** — no candidate found in the local CO_335 workbook by name search (2026-12-16); generic node-count traits (if any) are a different endpoint.
+- **Flower buds per inflorescence (common bean, IBPGR 1982 descriptor 4.2.3)** — no candidate found in the local CO_335 workbook by name search (2026-12-16).

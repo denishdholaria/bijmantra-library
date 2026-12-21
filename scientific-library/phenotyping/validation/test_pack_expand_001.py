@@ -16,8 +16,12 @@ HERE = Path(__file__).resolve().parent
 PHENO = HERE.parent
 W4 = PHENO / "reports/pack-hardening-wave4"
 R2 = PHENO / "reports/pack-expansion-001"
+# Counts as produced by PACK-EXPAND-001. Later append-only missions may grow a
+# pack (PACK-EXPAND-015 completed cowpea/faba-bean/common-bean to 64); this test
+# therefore asserts the 001 output is present and counts only ever increase.
 EXPECTED = {"cowpea": (10, 56), "lentil": (12, 64), "mungbean": (12, 64),
             "faba-bean": (11, 60), "bambara-groundnut": (12, 64), "common-bean": (8, 48)}
+MARKER = "PACK-EXPAND-001"
 
 
 def load(p):
@@ -31,15 +35,17 @@ class Expand001Tests(unittest.TestCase):
         for pack, (n_new, n_records) in EXPECTED.items():
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
-            self.assertEqual(len(man["record_files"]), n_records, pack)
+            self.assertGreaterEqual(len(man["record_files"]), n_records, pack)
             recs = [load(base / rel) for rel in man["record_files"]]
             suffixes = sorted(int(r["id"].split("-")[-1]) for r in recs)
-            self.assertEqual(suffixes, list(range(1, n_records + 1)), pack)
+            self.assertEqual(suffixes, list(range(1, len(recs) + 1)), pack)
             traits = [r for r in recs if r["kind"] == "trait"]
-            self.assertEqual(len(traits), 4 + n_new, pack)
+            self.assertGreaterEqual(len(traits), 4 + n_new, pack)
             self.assertEqual(baseline["crops"][pack]["after_traits"], 4 + n_new, pack)
+            marked = [r for r in recs if MARKER in r["provenance"]["created_by"]]
+            self.assertEqual(len(marked), 4 * n_new, pack)
             rep = load(base / "report.json")
-            self.assertEqual(rep["records_candidate"], n_records, pack)
+            self.assertEqual(rep["records_candidate"], len(man["record_files"]), pack)
             # locks cover every record file with correct sha256
             locks = load(base / "record-locks.sha256.json")["files"]
             for rel in man["record_files"]:
@@ -86,7 +92,7 @@ class Expand001Tests(unittest.TestCase):
                     d = r["details"]
                     if d["scale_type"] in ("ordinal", "nominal"):
                         self.assertTrue((d.get("value_domain") or {}).get("allowed_values"), r["local_code"])
-                    if d["scale_type"] in ("integer", "continuous"):
+                    if d["scale_type"] in ("integer", "continuous") and MARKER in r["provenance"]["created_by"]:
                         self.assertTrue(d.get("unit"), r["local_code"])
 
 

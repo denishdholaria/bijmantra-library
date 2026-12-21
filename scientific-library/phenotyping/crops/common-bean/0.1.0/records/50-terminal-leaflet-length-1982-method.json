@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000050",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "terminal-leaflet-length-1982-method",
+  "label": "Terminal leaflet length (common bean, IBPGR 1982 descriptors) — method",
+  "definition": "Measure the terminal leaflet of the third trifoliate leaf from the pulvinus to the leaf tip on plants grown under field conditions.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Phaseolus vulgaris descriptors (1982), descriptor 4.1.1, printed p.9. PDF sha256 3eb78298f72ba764ef18eb6a01d6d72a84949cae542e6505d0eaf772e0a72781.",
+    "source_release": "1982"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "third trifoliate leaf",
+    "anatomy": "terminal leaflet"
+  },
+  "details": {
+    "procedure": "Select the third trifoliate leaf on field-grown plants and measure its terminal leaflet from pulvinus to tip.",
+    "sampling_unit": "terminal leaflet of the third trifoliate leaf (sample size not stated by source)",
+    "assumptions": [
+      "The source does not state sample size, replication or which plants are sampled.",
+      "Third-trifoliate position and field-grown conditions are part of the definition; other leaf positions or protected environments are different variables.",
+      "The source gives no measurement unit; studies must declare the unit used (e.g. mm or cm) and never pool unit systems."
+    ]
+  }
+}

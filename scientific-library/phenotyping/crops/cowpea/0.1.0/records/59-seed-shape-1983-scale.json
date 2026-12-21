@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3400001-0000-4000-8000-000000000059",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-cowpea-wave3",
+  "local_code": "seed-shape-1983-scale",
+  "label": "Seed shape (cowpea, IBPGR 1983 descriptors) — scale",
+  "definition": "Shape class of mature dry cowpea seeds, assigned from the five states illustrated in IBPGR 1983 Figure 1: kidney, ovoid, crowder, globose or rhomboid.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3400000-0000-4000-8000-000000000003"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Descriptors for cowpea (1983), descriptor 4.3.1 and Figure 1, printed p.17. PDF sha256 652f8e7154b3b67af895c560cc8281aabba63e0bebb0bf64a18a221ff589f5a8.",
+    "source_release": "1983 (AGPG: IBPGR/82/80)"
+  },
+  "scope": {
+    "taxon": "Vigna unguiculata (L.) Walp.",
+    "stage": "mature dry seed",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 kidney; 2 ovoid; 3 crowder; 4 globose; 5 rhomboid (Figure 1).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

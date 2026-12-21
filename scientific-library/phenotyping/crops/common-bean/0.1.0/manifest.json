@@ -55,10 +55,27 @@
     "records/45-seed-shape-2009-trait.json",
     "records/46-seed-shape-2009-method.json",
     "records/47-seed-shape-2009-scale.json",
-    "records/48-seed-shape-2009-variable.json"
+    "records/48-seed-shape-2009-variable.json",
+    "records/49-terminal-leaflet-length-1982-trait.json",
+    "records/50-terminal-leaflet-length-1982-method.json",
+    "records/51-terminal-leaflet-length-1982-scale.json",
+    "records/52-terminal-leaflet-length-1982-variable.json",
+    "records/53-nodes-to-first-inflorescence-1982-trait.json",
+    "records/54-nodes-to-first-inflorescence-1982-method.json",
+    "records/55-nodes-to-first-inflorescence-1982-scale.json",
+    "records/56-nodes-to-first-inflorescence-1982-variable.json",
+    "records/57-flower-buds-per-inflorescence-1982-trait.json",
+    "records/58-flower-buds-per-inflorescence-1982-method.json",
+    "records/59-flower-buds-per-inflorescence-1982-scale.json",
+    "records/60-flower-buds-per-inflorescence-1982-variable.json",
+    "records/61-pod-cross-section-1982-trait.json",
+    "records/62-pod-cross-section-1982-method.json",
+    "records/63-pod-cross-section-1982-scale.json",
+    "records/64-pod-cross-section-1982-variable.json"
   ],
   "source_files": [
-    "sources/01-source.json"
+    "sources/01-source.json",
+    "sources/02-source.json"
   ],
   "dependencies": [],
   "report_file": "report.json"

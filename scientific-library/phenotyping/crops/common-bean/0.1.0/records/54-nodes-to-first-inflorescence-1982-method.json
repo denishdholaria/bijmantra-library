@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3350001-0000-4000-8000-000000000054",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-commonbean-wave3",
+  "local_code": "nodes-to-first-inflorescence-1982-method",
+  "label": "Node number on main stem to first inflorescence (common bean, IBPGR 1982 descriptors) — method",
+  "definition": "Count main-stem nodes from the base to the first inflorescence on five plants and report the average; use the first axillary inflorescence for indeterminate types and the terminal inflorescence for determinate types.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3350000-0000-4000-8000-000000000002"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-015 legume completion (agent)",
+    "accessed_date": "2026-12-16",
+    "evidence_locator": "IBPGR Phaseolus vulgaris descriptors (1982), descriptor 4.2.1, printed p.9. PDF sha256 3eb78298f72ba764ef18eb6a01d6d72a84949cae542e6505d0eaf772e0a72781.",
+    "source_release": "1982"
+  },
+  "scope": {
+    "taxon": "Phaseolus vulgaris L.",
+    "stage": "first inflorescence",
+    "anatomy": "main stem"
+  },
+  "details": {
+    "procedure": "On each of five plants, count main-stem nodes from the base to the type-specific first inflorescence and report the mean.",
+    "sampling_unit": "5 plants",
+    "assumptions": [
+      "The source does not define whether the cotyledonary node is counted; declare the starting node.",
+      "The endpoint depends on the declared growth habit (terminal vs first axillary inflorescence)."
+    ]
+  }
+}
