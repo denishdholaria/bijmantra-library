@@ -148,10 +148,11 @@ class Expand015Tests(unittest.TestCase):
         # completed sweetpotato quality, PACK-EXPAND-018 banana evaluation,
         # PACK-EXPAND-019 maize deferred descriptors, PACK-EXPAND-020 grape
         # evaluation descriptors, PACK-EXPAND-021 quinoa evaluation/stress
-        # descriptors and PACK-EXPAND-022 bambara-groundnut vegetative
-        # evaluation descriptors, so those packs may only grow; every other
+        # descriptors, PACK-EXPAND-022 bambara-groundnut vegetative
+        # evaluation descriptors and PACK-EXPAND-023 sesame evaluation and
+        # seed-quality descriptors, so those packs may only grow; every other
         # pack must still match the snapshot exactly.
-        post_015_growth = {"sweetpotato", "banana", "maize", "grape", "quinoa", "bambara-groundnut"}
+        post_015_growth = {"sweetpotato", "banana", "maize", "grape", "quinoa", "bambara-groundnut", "sesame"}
         audit = load(REPORT / "COVERAGE-AUDIT-015.json")
         self.assertEqual(audit["mission"], "PACK-EXPAND-015")
         self.assertEqual(audit["pack_count"], 45)

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000065",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sesame-m030",
+  "local_code": "days-to-emergence-2004-trait",
+  "label": "Days to emergence (sesame, IPGRI descriptors)",
+  "definition": "Number of days from planting or first irrigation until 50% seedling emergence (evaluation descriptor 8.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-023 sesame evaluation and seed-quality descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.1 Days to emergence [d], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "seedling emergence",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

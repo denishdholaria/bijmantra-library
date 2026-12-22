@@ -1,0 +1,232 @@
+{
+  "mission": "PACK-EXPAND-023",
+  "start_commit": "a96667f3c47db78907072ccf18fedbbfec82ace2",
+  "foundation": {
+    "branch": "main",
+    "commit": "a96667f3c47db78907072ccf18fedbbfec82ace2",
+    "pull_request": null,
+    "review_status": "direct-to-main workflow authorized by repository owner on 2026-12-21; no independent review claimed"
+  },
+  "crop": "sesame",
+  "before_records": 64,
+  "before_distinct_trait_slugs": 16,
+  "before_trait_records": 16,
+  "after_records": 104,
+  "after_distinct_trait_slugs": 26,
+  "after_trait_records": 26,
+  "before_hashes": {
+    "records/01-days-to-fifty-percent-flowering-2004-trait.json": "5c26f043375288dc4f9b918c626aaddbf111cfd0b0333e51f21bd72c2804c114",
+    "records/02-days-to-fifty-percent-flowering-2004-method.json": "81d5793043c24688435dcb8b0b2d58847758182c21526c6750a4b487adf78c1c",
+    "records/03-days-to-fifty-percent-flowering-2004-scale.json": "4d2422668c9f30d683387e96a6bb2ae76b9ac80ce4fca5529a49df098a3a95fd",
+    "records/04-days-to-fifty-percent-flowering-2004-variable.json": "8041963e516519e50c6b8f4132bda1fc60affd34d9fdb7e7e3f7d5f949ece7bd",
+    "records/05-plant-height-at-flower-initiation-2004-trait.json": "09de2589abd49b4fc104631c8c49203935e18e472b0d482e06f8118d1e5d62ea",
+    "records/06-plant-height-at-flower-initiation-2004-method.json": "a34624b07184a5ee0dd385e518c84336d07b5a27c68e8d0ba245ae11dddfeb6d",
+    "records/07-plant-height-at-flower-initiation-2004-scale.json": "14f2f1aa9d4d173c9812b7bc3c7ad2955902f096c19c6addba0ddcc749732963",
+    "records/08-plant-height-at-flower-initiation-2004-variable.json": "c12e16fb303f22769daf03aeb5f688397f5873ca32dc2e012f3b3f52ffc763b4",
+    "records/09-capsule-dehiscence-2004-trait.json": "5b722046e346457774f9106d619ac6f319e2f2d338fd50659d2e86b4f945af1e",
+    "records/10-capsule-dehiscence-2004-method.json": "8fc831c3f1cf679f81311322a88e77c041822e5e16608ac7403dc6981538c223",
+    "records/11-capsule-dehiscence-2004-scale.json": "a1ffca4c6ee5c1bc31c059722dce344491721e40dfd00526e63f2cbefa2e71c2",
+    "records/12-capsule-dehiscence-2004-variable.json": "422baf6983fd4ff72623e602669b395fdbc74f12eb76407ab916566341356ed5",
+    "records/13-days-to-physiological-maturity-2004-trait.json": "0202dea3f59d8cd4536b2c752dda05028b089c557b9062fefb12adf339b79b97",
+    "records/14-days-to-physiological-maturity-2004-method.json": "bcced2eb01f5a1e2b6eccc1ee61348134400c5b653f99f67e7e9dc390f1e2011",
+    "records/15-days-to-physiological-maturity-2004-scale.json": "17d2290c8c2542fdbc1033fcea73f1ed1675bcbfab9df98a81143cff13369c3b",
+    "records/16-days-to-physiological-maturity-2004-variable.json": "d6147162a43d73adba090c1a11b51da25f0ee4c5f0949a1724bdaac10459add2",
+    "records/17-plant-growth-type-2004-trait.json": "946b43239eca249c59a8020df0a5e9cca63d790538ab49eb85c887216a345937",
+    "records/18-plant-growth-type-2004-method.json": "4f7516280d0000d313cc9cffb4626649ba9cb83b8cefe2da61e7abdce4b002d7",
+    "records/19-plant-growth-type-2004-scale.json": "bde0aa9564d1711875838cdb8eb891a246811c09cd50593accb06f2988b2000a",
+    "records/20-plant-growth-type-2004-variable.json": "5a051380c0605073037f2ea25766fed35342e50d983cd5be9f84806a8e942fa2",
+    "records/21-plant-growth-habit-2004-trait.json": "4891d55c062cf09ebbd7df937c9e888fd904cc700ee3ff9d6580a9fab1f875dd",
+    "records/22-plant-growth-habit-2004-method.json": "df95b138d95d8893865e2e2762001cc92a9ce9a9e1f4b41a764d5b9e6ecb2962",
+    "records/23-plant-growth-habit-2004-scale.json": "5b8fedb24924a129c0ca21e3e67ed6854ed861572d507113c59f641451ced42e",
+    "records/24-plant-growth-habit-2004-variable.json": "80d1625c9aeb7f66f8721abcc7f8e4acc49e7c2c40bb842a43795f0f4fc16e8d",
+    "records/25-main-stem-colour-2004-trait.json": "596321507041ea12fa12edd17e274fa15f8190fd474593f395a5b5ab552c7117",
+    "records/26-main-stem-colour-2004-method.json": "690afdcafcf423c7b2faafe6f7a30b714753dbd669cde9382ee139ed40f1a6e3",
+    "records/27-main-stem-colour-2004-scale.json": "bc91cf0f7153b84381e4d6c7ea21f6ae94aca8ccec78135b1e6d1b5d975399d7",
+    "records/28-main-stem-colour-2004-variable.json": "2be1e7c8cae87d07a072ac53f0b48f86d0c316402d30157c3381b472db949480",
+    "records/29-branching-pattern-2004-trait.json": "e4ab9d31133988d1049bff762c4f48b655eacda1eb96b99789c57fa4c5ae4518",
+    "records/30-branching-pattern-2004-method.json": "601853e82971cd3b90f8d2c5eb9178b2e03d3a25690095ccad1fc09db712e788",
+    "records/31-branching-pattern-2004-scale.json": "1d681b25de3d70ec042c8a74391d0befc9ef2637810ad1c7cecfe462706e0605",
+    "records/32-branching-pattern-2004-variable.json": "b137c0822dba67a6dfc35c4ad85a979e0399c0720d3f6bc8cfa84099d0be244b",
+    "records/33-primary-branch-number-2004-trait.json": "0f4eac090df537f8d1010a826c4ba28ea0413413b17f89267aacb7c79fe0f4a4",
+    "records/34-primary-branch-number-2004-method.json": "99547f8b5b787496e9c2eb67c4341658fdde51f51ae40605a99808b8dbafe4be",
+    "records/35-primary-branch-number-2004-scale.json": "a269a08ab3ed77885e6f4cde7c4b027cef79eada2ccba9f1523c49835e6aca3e",
+    "records/36-primary-branch-number-2004-variable.json": "f85b334e67feaa59bbba04420670f8fbfc05c6c598bdd85c2858ea0abdd0f22a",
+    "records/37-leaf-shape-2004-trait.json": "467e3c503ce13aac961d001331a00ea704855d84ca2b07201c0ce8af6ab59ff9",
+    "records/38-leaf-shape-2004-method.json": "24fa580088b461f12ffda567c3aa324a17a3abc8e6e0b63fa73e07d932d95703",
+    "records/39-leaf-shape-2004-scale.json": "1d0878eddd7da40d868ec00d3341764ef9d5f9decd3d76a4325eabc650e8c243",
+    "records/40-leaf-shape-2004-variable.json": "c68518971a6e32ae87fa063d9e99984a796602d1cf6cb9ab13c57fb017fd8bd1",
+    "records/41-flowers-per-leaf-axil-2004-trait.json": "59b3ad102b09e3f9ce417e49e7782cec8b6bb83023cb55586f90ab34b677589f",
+    "records/42-flowers-per-leaf-axil-2004-method.json": "0abe97d38269ec7e2ae22dd8cc833ca038e6280da31029f387c6e2f0f5824086",
+    "records/43-flowers-per-leaf-axil-2004-scale.json": "974d62fd4e16d5675abc07d4888c3c45060105a59784825a0e908a02218edad6",
+    "records/44-flowers-per-leaf-axil-2004-variable.json": "19df17990f4cba2a423ac9f037d9d2f679ece222c5d22655b6460839b43c4b2e",
+    "records/45-exterior-corolla-colour-2004-trait.json": "bce6b0435cdae53afe6d7c002cc335c2f63ecc9f364fc16f0a3de5d2b933b949",
+    "records/46-exterior-corolla-colour-2004-method.json": "43df9bf6cba471b0767a67085ba4de9ecef98a871c0db3b7406aa718c269420e",
+    "records/47-exterior-corolla-colour-2004-scale.json": "7840535bcfbf53d3a5d595a27e4f64018cec8c8c846ae91b3691cfe554da2aac",
+    "records/48-exterior-corolla-colour-2004-variable.json": "ddd7a031cdcf621654887eadf78ed6cfb60696aebf24d054d3cfd5b5ddc9a1b9",
+    "records/49-capsules-per-plant-2004-trait.json": "521d5945c421f3451c277abff35377003279002e8a736c4cafc99f32756acb5b",
+    "records/50-capsules-per-plant-2004-method.json": "d4780bde38808f46e195a5c3ba0e2bff069ca4c440dea05f03aaa65b7befbaee",
+    "records/51-capsules-per-plant-2004-scale.json": "1cbab504757746f5cdef6c547efacdc5abcbe82dd0db27a726777ee9c31b9a73",
+    "records/52-capsules-per-plant-2004-variable.json": "f63eaa307648c3eb86f1bfe97944f1e7adba42290f090755079346bc4924ce68",
+    "records/53-locules-per-capsule-2004-trait.json": "1d699a0fed3f34882278751a3eded361b2170d173cbb610705e541aeb427a234",
+    "records/54-locules-per-capsule-2004-method.json": "6257d2f55579c35df8357b40544405e6e14788f1dcd536115ead315be6a742d6",
+    "records/55-locules-per-capsule-2004-scale.json": "7edbf015f7a9afc090d520b122c562c823c4148b7299a2e6d6fbc1d6fe90bcfd",
+    "records/56-locules-per-capsule-2004-variable.json": "68bccbce9cfbc277df602321d38eb259087aff925db324f7018f1b018cb34108",
+    "records/57-capsule-length-2004-trait.json": "c69501884f6cb098cbd884fab30342aba850ae94bd27a3540f2190ffe0d5626b",
+    "records/58-capsule-length-2004-method.json": "61847ade6b1ef50827d58fa083d0861bc76c124905af2d0af3585f126e8ce184",
+    "records/59-capsule-length-2004-scale.json": "d2b306b00f6b1200628b1679ef24da6d5d0de3bd9bcb90b5e4819b0501020501",
+    "records/60-capsule-length-2004-variable.json": "5694eb7cd88a8079d544ab7db8350b0174821a7c93737493f707cfd0d66ab3bb",
+    "records/61-seed-coat-colour-2004-trait.json": "8aa6c30ad86cf46d322ffa7c1ddad7878d7fe5b34e306db7bcdaaceb63d77d8c",
+    "records/62-seed-coat-colour-2004-method.json": "6e9963885ac90de3d6d1132c4437a95673e56e9d935f64f2b8aafe79e814433b",
+    "records/63-seed-coat-colour-2004-scale.json": "f6d2c12a27f11024fc93b73bcbab8c6f965d90669d699841c6c6a26bde2d81c7",
+    "records/64-seed-coat-colour-2004-variable.json": "fd9f880f933532ed72ea75ee57fb1cbddd9bf504e234734fdadb4435f7779bd6"
+  },
+  "source_file_sha256": "4959e87dce17e3afc120249ecf249c10e45a4777ad27f982af71e55ec0a969cd",
+  "added": [
+    {
+      "trait": "days-to-emergence-2004",
+      "label": "Days to emergence (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.1",
+      "name": "Days to emergence [d]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.1 Days to emergence [d], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "phenology"
+      ],
+      "scale_type": "continuous",
+      "unit": "days"
+    },
+    {
+      "trait": "stem-height-to-first-branch-2004",
+      "label": "Stem height from base to first branch (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.3",
+      "name": "Stem height from base to first branch [cm]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.3 Stem height from base to first branch [cm], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "continuous",
+      "unit": "cm"
+    },
+    {
+      "trait": "lowest-branch-to-first-capsule-2004",
+      "label": "Distance from base of lowest branch to first capsule (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.4",
+      "name": "Distance from base of lowest branch to first capsule [cm]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.4 Distance from base of lowest branch to first capsule [cm], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "continuous",
+      "unit": "cm"
+    },
+    {
+      "trait": "lodging-susceptibility-2004",
+      "label": "Lodging susceptibility (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.5",
+      "name": "Lodging susceptibility [%]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.5 Lodging susceptibility [%], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "harvestability"
+      ],
+      "scale_type": "ordinal",
+      "unit": null
+    },
+    {
+      "trait": "biomass-yield-per-plant-2004",
+      "label": "Biomass yield per plant (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.6",
+      "name": "Biomass yield per plant [g]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.6 Biomass yield per plant [g], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "yield-components",
+        "biomass"
+      ],
+      "scale_type": "continuous",
+      "unit": "g"
+    },
+    {
+      "trait": "seed-yield-per-plant-2004",
+      "label": "Seed yield per plant (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.7",
+      "name": "Seed yield per plant [g]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.7 Seed yield per plant [g], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "yield-components"
+      ],
+      "scale_type": "continuous",
+      "unit": "g"
+    },
+    {
+      "trait": "harvest-index-2004",
+      "label": "Harvest index (sesame, IPGRI descriptors)",
+      "descriptor": "8.1.8",
+      "name": "Harvest index [%]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.8 Harvest index [%], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "yield-components"
+      ],
+      "scale_type": "continuous",
+      "unit": "%"
+    },
+    {
+      "trait": "seed-crude-protein-content-2004",
+      "label": "Seed crude protein content (sesame, IPGRI descriptors)",
+      "descriptor": "8.2.1",
+      "name": "Seed crude protein content [g/100g DW]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.2.1 Seed crude protein content [g/100g DW], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality",
+        "seed"
+      ],
+      "scale_type": "continuous",
+      "unit": "g/100g DW"
+    },
+    {
+      "trait": "seed-oil-content-2004",
+      "label": "Oil content (sesame, IPGRI descriptors)",
+      "descriptor": "8.2.3",
+      "name": "Oil content [% DW]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.2.3 Oil content [% DW], printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality",
+        "seed"
+      ],
+      "scale_type": "continuous",
+      "unit": "% DW"
+    },
+    {
+      "trait": "seed-dry-matter-content-2004",
+      "label": "Dry matter content (sesame, IPGRI descriptors)",
+      "descriptor": "8.3.1",
+      "name": "Dry matter content [g/100g DW]",
+      "locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.3.1 Dry matter content [g/100g DW], printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+      "source_id": "f0300000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality",
+        "seed"
+      ],
+      "scale_type": "continuous",
+      "unit": "g/100g DW"
+    }
+  ],
+  "source": {
+    "id": "f0300000-0000-4000-8000-000000000001",
+    "title": "Descriptors for sesame (Sesamum spp.) (2004)",
+    "publisher": "International Board for Plant Genetic Resources (IPGRI)",
+    "release": "2004",
+    "sha256": "b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9",
+    "retrieved_via": "source hash re-verified against local copy (CGSPACE item 10568/72609)",
+    "sha_match": true
+  },
+  "pre_existing_metadata_note": "Records 01-16 (Mission 030) have short descriptor locators without a PDF SHA; records 17-64 (PACK-EXPAND-007) include the full PDF SHA-256 and locators. All 64 remain byte-unchanged. PACK-EXPAND-023 records use full SHA-256 locators, local_code token '-2004-' and source_release '2004'."
+}

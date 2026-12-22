@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000066",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "days-to-emergence-2004-method",
+  "label": "Days to emergence (sesame, IPGRI descriptors) — method",
+  "definition": "Count days from planting or first irrigation until 50% of seedlings have emerged (evaluation descriptor 8.1.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-023 sesame evaluation and seed-quality descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.1 Days to emergence [d], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "seedling emergence",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "procedure": "Starting from planting or first irrigation, count days until 50% seedling emergence and record the day count.",
+    "sampling_unit": "plot or row observation until 50% seedling emergence (sample denominator unstated)",
+    "assumptions": [
+      "Descriptor 8.1.1 states days from planting or first irrigation until 50% seedling emergence; declare whether day zero is planting or first irrigation, what constitutes an emerged seedling, and the observation date and interval.",
+      "The source gives no plot sample size, row or plant denominator for the 50% threshold, or census versus subsample rule; declare them and whether border plants are excluded.",
+      "Record a continuous non-negative day count; declare rounding and precision, and do not convert to a class without a declared rule."
+    ]
+  }
+}

@@ -25,6 +25,10 @@ EXPECTED = {"chickpea": (12, 64, 64, 16), "sesame": (12, 64, 64, 16),
             "foxtail-millet": (11, 64, 64, 16), "soybean": (12, 64, 64, 16),
             "kodo-millet": (12, 64, 64, 16), "little-millet": (12, 64, 64, 16),
             "proso-millet": (12, 64, 64, 16)}
+# PACK-EXPAND-007 snapshot. Later append-only missions may grow a listed pack
+# without rewriting the 007-era records (PACK-EXPAND-023 added sesame
+# evaluation/quality records from suffix 65); only listed packs may grow.
+POST_007_GROWTH = {"sesame"}
 EXPECTED_SHA = {
     "chickpea": "ecedfcf9f0978ba8abd1bcca2d540a21b0f3f0e37093234f2752317923d044d3",
     "sesame": "b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9",
@@ -222,18 +226,31 @@ class Expand007Tests(unittest.TestCase):
         for pack, (n_new, n_files, max_suffix, n_traits) in EXPECTED.items():
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
-            self.assertEqual(len(man["record_files"]), n_files, pack)
+            if pack in POST_007_GROWTH:
+                self.assertGreaterEqual(len(man["record_files"]), n_files, pack)
+            else:
+                self.assertEqual(len(man["record_files"]), n_files, pack)
             recs = [load(base / rel) for rel in man["record_files"]]
             suffixes = sorted(int(r["id"].split("-")[-1]) for r in recs)
-            self.assertEqual(suffixes, list(range(1, max_suffix + 1)), pack)
+            if pack in POST_007_GROWTH:
+                self.assertGreaterEqual(suffixes[-1], max_suffix, pack)
+                self.assertEqual(suffixes, list(range(1, suffixes[-1] + 1)), pack)
+            else:
+                self.assertEqual(suffixes, list(range(1, max_suffix + 1)), pack)
             slugs = {r["local_code"][:-len("-trait")] for r in recs if r["kind"] == "trait"}
-            self.assertEqual(len(slugs), n_traits, pack)
+            if pack in POST_007_GROWTH:
+                self.assertGreaterEqual(len(slugs), n_traits, pack)
+            else:
+                self.assertEqual(len(slugs), n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_traits"], n_traits, pack)
             self.assertEqual(baseline["crops"][pack]["after_records"], n_files, pack)
             new_traits = [r for r in recs if is_new(r) and r["kind"] == "trait"]
             self.assertEqual(len(new_traits), n_new, pack)
             rep = load(base / "report.json")
-            self.assertEqual(rep["records_candidate"], n_files, pack)
+            if pack in POST_007_GROWTH:
+                self.assertGreaterEqual(rep["records_candidate"], n_files, pack)
+            else:
+                self.assertEqual(rep["records_candidate"], n_files, pack)
             locks = load(base / "record-locks.sha256.json")["files"]
             for rel in man["record_files"]:
                 expect = hashlib.sha256((base / rel).read_bytes()).hexdigest()
@@ -256,6 +273,12 @@ class Expand007Tests(unittest.TestCase):
                 # lock hashes. Assert the pre-existing record count here.
                 baseline = load(R2 / "EXPANSION-BASELINE.json")
                 preexisting = [r for r in recs if not is_new(r)]
+                if pack in POST_007_GROWTH:
+                    # Ignore append-only growth after 007 (suffix above the
+                    # mission-era boundary for that pack).
+                    boundary = 20 if pack == "foxtail-millet" else 16
+                    preexisting = [r for r in preexisting
+                                   if int(r["id"].split("-")[-1]) <= boundary]
                 self.assertEqual(len(preexisting), baseline["crops"][pack]["before_records"], pack)
             pairs = [(r["id"], r["version"]) for r in recs]
             self.assertEqual(len(pairs), len(set(pairs)), pack)

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000079",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "lodging-susceptibility-2004-scale",
+  "label": "Lodging susceptibility (sesame, IPGRI descriptors) — scale",
+  "definition": "Lodging susceptibility at seed maturity scored on source states 0 none (all plants standing), 3 low, 5 medium or 7 high (evaluation descriptor 8.1.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-023 sesame evaluation and seed-quality descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.5 Lodging susceptibility [%], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "seed maturity",
+    "anatomy": "whole plant (lodging)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source ordinal states at seed maturity: 0 none (all plants standing); 3 low; 5 medium; 7 high. Descriptor heading prints '[%]' but no percentage cut-offs or intermediate states are printed.",
+      "allowed_values": [
+        0,
+        3,
+        5,
+        7
+      ],
+      "value_meanings": [
+        "0 = None (all plants standing)",
+        "3 = Low",
+        "5 = Medium",
+        "7 = High"
+      ]
+    }
+  }
+}

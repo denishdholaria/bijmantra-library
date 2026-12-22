@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000090",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "harvest-index-2004-method",
+  "label": "Harvest index (sesame, IPGRI descriptors) — method",
+  "definition": "Determine total grain and total biological yield from randomly selected plants in a row and calculate harvest index as their ratio in percent (evaluation descriptor 8.1.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-023 sesame evaluation and seed-quality descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.8 Harvest index [%], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "whole plant (grain and biological yield)"
+  },
+  "details": {
+    "procedure": "Select random plants in a row, determine total grain yield and total biological yield, calculate the ratio of total grain to total biological yield in percent and record it.",
+    "sampling_unit": "randomly selected plants in a row (number of plants and pooling unit unstated)",
+    "assumptions": [
+      "Descriptor 8.1.8 gives the ratio of total grain to total biological yield from randomly selected plants in a row but does not state the number of plants, how a row or plants are selected, or whether values are per plant, per row or pooled; declare the sampling and calculation unit.",
+      "The source does not define grain versus biological yield (which organs are included), fresh or dry weight, moisture basis, or whether total grain and total biological yield are measured on the same plants; declare each.",
+      "Record a continuous percentage with minimum 0 and no printed maximum; declare whether a 0-100 constraint is assumed and declare precision and rounding. Keep distinct from seed yield per plant (8.1.7) and biomass yield per plant (8.1.6)."
+    ]
+  }
+}

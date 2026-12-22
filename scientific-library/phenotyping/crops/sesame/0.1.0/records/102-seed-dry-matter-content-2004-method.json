@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-dry-matter-content-2004-method",
+  "label": "Dry matter content (sesame, IPGRI descriptors) — method",
+  "definition": "Determine seed dry matter content in g/100g DW using a declared drying or moisture method; no method is printed in evaluation descriptor 8.3.1.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-023 sesame evaluation and seed-quality descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.3.1 Dry matter content [g/100g DW], printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Determine seed dry matter content in g/100g DW by a declared method and record the result and formula.",
+    "sampling_unit": "seed sample (sampling and laboratory protocol unstated)",
+    "assumptions": [
+      "Descriptor 8.3.1 prints only the trait name and unit '[g/100g DW]' with no drying or analytical method; declare the sample preparation, drying temperature and duration or other moisture determination, replication and calculation.",
+      "The printed unit '[g/100g DW]' and the name dry matter content leave the reference basis (dry weight versus fresh weight and whether a value can approach 100) unspecified in the descriptor; record the unit exactly and declare the formula and denominator rather than reinterpreting it.",
+      "The source does not define the seed sample, laboratory protocol or reporting precision; declare them. Record as continuous with minimum 0 and no maximum printed, and do not reconcile with oil content % DW (8.2.3) or other quality values without a declared moisture basis."
+    ]
+  }
+}

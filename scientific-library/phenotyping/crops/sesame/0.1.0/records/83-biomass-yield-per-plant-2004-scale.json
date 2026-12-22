@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000083",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "biomass-yield-per-plant-2004-scale",
+  "label": "Biomass yield per plant (sesame, IPGRI descriptors) — scale",
+  "definition": "Mean biomass yield per plant in g from five randomly selected plants at physiological maturity (evaluation descriptor 8.1.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-023 sesame evaluation and seed-quality descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.1.6 Biomass yield per plant [g], printed p.46. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "physiological maturity",
+    "anatomy": "whole plant (biomass)"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean biomass yield per plant in g from five randomly selected plants at physiological maturity (minimum 0; no maximum printed).",
+      "minimum": 0
+    },
+    "unit": "g"
+  }
+}
