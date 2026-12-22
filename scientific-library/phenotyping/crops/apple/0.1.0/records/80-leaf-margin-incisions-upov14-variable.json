@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000080",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-margin-incisions-upov14-variable",
+  "label": "Leaf blade margin incisions (apple, UPOV TG/14 char. 12) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Leaf blade margin incisions (apple, UPOV TG/14 char. 12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 12 (QN, VG, key (c), stages 71-77), printed p.11; key (c) printed p.26; Ad. 12 printed p.28. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade margin (distal half)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3700001-0000-4000-8000-000000000077",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3700001-0000-4000-8000-000000000078",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3700001-0000-4000-8000-000000000079",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

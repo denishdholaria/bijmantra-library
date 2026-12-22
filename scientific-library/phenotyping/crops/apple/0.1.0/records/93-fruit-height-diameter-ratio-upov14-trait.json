@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000093",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-height-diameter-ratio-upov14-trait",
+  "label": "Fruit height/diameter ratio (apple, UPOV TG/14 char. 25)",
+  "definition": "Fruit ratio of height to diameter in grouped UPOV states from very low to very high (UPOV characteristic 25, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 25 (QN, MG/VG, key (e), stage 89), printed p.16; key (e) printed p.26; no Ad. 25 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit (height/diameter ratio)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

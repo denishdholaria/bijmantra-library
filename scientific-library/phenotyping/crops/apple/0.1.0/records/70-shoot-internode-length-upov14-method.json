@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000070",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "shoot-internode-length-upov14-method",
+  "label": "One-year-old shoot internode length (apple, UPOV TG/14 char. 4) — method",
+  "definition": "At stage 00 in the middle third of lateral dormant one-year-old shoots in winter, after at least one satisfactory crop (key (b)), measure internode length with a vernier caliper gauge (Ad. 4) and assign grouped UPOV states 1-9 (TG characteristic 4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 4 (QN, MG/VG, key (b), stage 00), printed p.9; key (b) printed p.26; Ad. 4 printed p.27. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "00 (middle third of dormant lateral shoots, after at least one satisfactory crop)",
+    "anatomy": "one-year-old shoot (internode)"
+  },
+  "details": {
+    "procedure": "At stage 00 in winter after at least one satisfactory crop, observe the middle third of lateral dormant one-year-old shoots (key (b)), measure internode length with a vernier caliper gauge (Ad. 4), and assign grouped state 1 very short to 9 very long.",
+    "sampling_unit": "middle third of lateral dormant one-year-old shoots (MG/VG)",
+    "assumptions": [
+      "Grouped ordinal states 1-9; do not convert states to mm without study measurement.",
+      "Ad. 4 specifies a vernier caliper gauge for observations; retain measured internode length and caliper precision alongside the state where taken.",
+      "Key (b) restricts observations to the middle third of lateral dormant shoots in winter after at least one satisfactory crop; declare shoot selection, number of shoots and tree age."
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000083",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-cross-section-upov14-scale",
+  "label": "Leaf blade shape in cross-section (apple, UPOV TG/14 char. 13) — scale",
+  "definition": "Leaf blade shape in cross-section: v-shaped, concave, flat with reflexed margins, flat or convex (UPOV characteristic 13, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 13 (PQ, VG, key (c), stages 71-77), printed p.12; key (c) printed p.26; Ad. 13 printed p.29. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade (cross-section)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "UPOV states: 1 v-shaped; 2 concave; 3 flat with reflexed margins; 4 flat; 5 convex.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

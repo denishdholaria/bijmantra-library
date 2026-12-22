@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000098",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-over-colour-hue-upov14-method",
+  "label": "Fruit hue of over colour (apple, UPOV TG/14 char. 30) — method",
+  "definition": "On ripe-for-eating fruits (key (e)) at stage 89, remove bloom (Ad. 30) and classify hue of over colour (second/flush colour, key (f)) into UPOV states 1-5 (TG characteristic 30).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 30 (PQ, VG, keys (e)/(f), stage 89), printed p.17; keys (e)/(f) printed p.26; Ad. 30 printed p.32. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit (over colour hue)"
+  },
+  "details": {
+    "procedure": "On ripe-for-eating fruits (key (e)) at stage 89, remove bloom (Ad. 30), then classify over-colour hue as state 1 orange red, 2 pink red, 3 red, 4 purple red or 5 brown red; over colour is the second colour flush over ground colour (key (f)).",
+    "sampling_unit": "ripe fruits, bloom removed (VG)",
+    "assumptions": [
+      "Key (f) defines over colour as a second colour flush developing over ground colour; do not confuse with ground colour (characteristic 29).",
+      "Ad. 30 requires observations after removing bloom; declare bloom removal method, lighting and sample number.",
+      "The source prints no 'absent' or 'not visible' state for hue of over colour; declare how fruits lacking over colour are handled and do not invent an extra state."
+    ]
+  }
+}

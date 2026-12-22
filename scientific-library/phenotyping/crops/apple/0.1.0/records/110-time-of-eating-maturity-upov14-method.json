@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000110",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "time-of-eating-maturity-upov14-method",
+  "label": "Time of eating maturity (apple, UPOV TG/14 char. 51) — method",
+  "definition": "Assign time of eating maturity into grouped UPOV states 1-13 from extremely early to extremely late (TG characteristic 51, MG/VG); maturity is reached when the fruit is ripe for eating with optimum flavour and aroma and can be reached on trees or in cold chambers (Ad. 51).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 51 (QN, MG/VG, no stage printed), printed p.25; Ad. 51 printed p.35. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "anatomy": "fruit (eating maturity)"
+  },
+  "details": {
+    "procedure": "Assign eating-maturity state 1 extremely early to 13 extremely late; evaluate when fruit is ripe for eating with optimum flavour and aroma, whether on trees or in cold chambers, and may assess starch degradation as described in Ad. 51; record actual dates and basis alongside where taken.",
+    "sampling_unit": "fruits, on trees or in cold chambers (MG/VG timing basis)",
+    "assumptions": [
+      "13-state grouped ordinal timing scale as printed (notes 1-13); encode verbatim and do not convert states to days.",
+      "Ad. 51 states eating maturity can be reached on trees or in cold chambers and can be determined by assessing starch degradation; declare the location, storage conditions and criterion used.",
+      "The Table of Characteristics prints no BBCH stage code for characteristic 51; declare the observation timing. Keep distinct from time for harvest (characteristic 50) and time of beginning of flowering (characteristic 49)."
+    ]
+  }
+}

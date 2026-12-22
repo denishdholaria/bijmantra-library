@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000082",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-cross-section-upov14-method",
+  "label": "Leaf blade shape in cross-section (apple, UPOV TG/14 char. 13) — method",
+  "definition": "At stages 71-77 on fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)), classify leaf blade cross-section into UPOV states 1-5 (TG characteristic 13, Ad. 13).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-024 apple characterization descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 13 (PQ, VG, key (c), stages 71-77), printed p.12; key (c) printed p.26; Ad. 13 printed p.29. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade (cross-section)"
+  },
+  "details": {
+    "procedure": "On fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)) at stages 71-77, examine the blade cross-section and assign state 1 v-shaped, 2 concave, 3 flat with reflexed margins, 4 flat or 5 convex (Ad. 13).",
+    "sampling_unit": "fully developed leaves, blade cross-section (VG)",
+    "assumptions": [
+      "PQ pseudo-qualitative states are encoded nominal as printed; do not impose numerical angles, curvature scores or dimensions.",
+      "State 3 ('flat with reflexed margins') is distinct from state 4 ('flat'); preserve the printed distinction and Ad. 13 diagram definitions.",
+      "Key (c) restricts observations to fully developed leaves from the middle third of vigorous vegetative current-season shoots at stages 71-77; declare leaf sectioning method and sample size."
+    ]
+  }
+}

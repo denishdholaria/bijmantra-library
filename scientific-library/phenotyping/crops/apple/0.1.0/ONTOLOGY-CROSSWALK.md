@@ -39,3 +39,22 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Fruit flesh main colour (apple, UPOV TG/14 char. 45)** — no candidate found in local CO_370 workbook by flesh-colour search (2026-12-14) — none-found
 - **Time of beginning of flowering (apple, UPOV TG/14 char. 49)** — no candidate found in local CO_370 workbook by flowering-time search (2026-12-14) — none-found
 - **Time for harvest (apple, UPOV TG/14 char. 50)** — no candidate found in local CO_370 workbook by harvest-time search (2026-12-14) — none-found
+
+## PACK-EXPAND-024 candidate additions (2026-12-22)
+
+Full local CO_370 workbook (53 variables) inspected on 2026-12-22 for all
+twelve new apple characteristics. No exact or compatible candidate found; no
+mapping accepted. Candidate variable-level observations only:
+
+- **Tree habit (apple, UPOV TG/14 char. 3, `tree-habit-upov14`)** — no tree-habit or tree-architecture trait in CO_370 — none-found. CO_370 has no tree-habit variable; tree type/habit are absent.
+- **One-year-old shoot internode length (apple, UPOV TG/14 char. 4, `shoot-internode-length-upov14`)** — no shoot, internode or vegetative-dimension trait in CO_370 — none-found.
+- **Leaf blade width (apple, UPOV TG/14 char. 8, `leaf-blade-width-upov14`)** — no leaf-dimension trait in CO_370 — none-found.
+- **Leaf blade margin incisions (apple, UPOV TG/14 char. 12, `leaf-margin-incisions-upov14`)** — no leaf margin, serration or incision trait in CO_370 — none-found.
+- **Leaf blade shape in cross-section (apple, UPOV TG/14 char. 13, `leaf-blade-cross-section-upov14`)** — no leaf blade cross-section trait in CO_370 — none-found.
+- **Petiole length (apple, UPOV TG/14 char. 14, `petiole-length-upov14`)** — no petiole trait in CO_370 — none-found.
+- **Flower petal arrangement (apple, UPOV TG/14 char. 18, `flower-petal-arrangement-upov14`)** — no petal-arrangement trait in CO_370 — none-found. CO_370 has flowering dates only (CO_370:0000924, CO_370:0000928 and CO_370:0000931), which are phenology dates and not flower morphology.
+- **Fruit height/diameter ratio (apple, UPOV TG/14 char. 25, `fruit-height-diameter-ratio-upov14`)** — no fruit height/diameter ratio trait in CO_370 — none-found. CO_370 has fruit size-class count variables (CO_370:0000899–0000918, number of fruit in size classes 65− to 90+), which are distribution counts and incompatible with grouped ratio states; fruit weight/yield per tree are also different traits.
+- **Fruit hue of over colour (apple, UPOV TG/14 char. 30, `fruit-over-colour-hue-upov14`)** — nearest CO_370 terms are sorter red-colour class variables CO_370:0000868–0000896 (ten percent classes from 0–10% to 90–100% red-colour component, measured as percentage counts by sorting machine plus fruit russeting percentage CO_370:0000921) — explicitly incompatible in scale and concept with the five nominal UPOV hue states; none-found for hue.
+- **Fruit pattern of over colour (apple, UPOV TG/14 char. 33, `fruit-over-colour-pattern-upov14`)** — same CO_370 sorter red-colour distribution counts (CO_370:0000868–0000896) are percentage class counts, not flush/stripe/mottle patterns; no colour-pattern variable exists — none-found.
+- **Fruit flesh firmness (apple, UPOV TG/14 char. 44, `fruit-flesh-firmness-upov14`)** — nearest CO_370 variables are quantitative flesh-firmness measurements CO_370:0000984 (`FirmnessAv_Measu_kg/cm2`, firmness average) and CO_370:0001005 (`Firmness_Obser_count`, pimprenelle firmness in kg/cm2). Different scale and method (kg/cm2 instrument readings versus UPOV grouped states 1–5) — incompatible, not a candidate.
+- **Time of eating maturity (apple, UPOV TG/14 char. 51, `time-of-eating-maturity-upov14`)** — nearest CO_370 variables are harvest date CO_370:0000992, GDD time to fruit maternity CO_370:0000934, fruit starch average/content CO_370:0000980 and CO_370:0001002, and eating-quality 1–8 sensory score CO_370:0000998 — each differs in scale and/or concept (dates, GDD index, starch instrument values, sensory quality score vs 13-state UPOV eating-maturity timing); none compatible. No mapping accepted.
