@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000084",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "days-to-50pct-physiological-maturity-2013-variable",
+  "label": "Number of days to 50% physiological maturity (quinoa, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Number of days to 50% physiological maturity (quinoa, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.9 Number of days to 50% physiological maturity [d], printed p.37. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "50% physiological maturity",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3670001-0000-4000-8000-000000000081",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3670001-0000-4000-8000-000000000082",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3670001-0000-4000-8000-000000000083",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

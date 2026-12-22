@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000082",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "days-to-50pct-physiological-maturity-2013-method",
+  "label": "Number of days to 50% physiological maturity (quinoa, IPGRI descriptors) — method",
+  "definition": "Count days from sowing until 50% of plants reach physiological maturity (evaluation descriptor 8.9, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.9 Number of days to 50% physiological maturity [d], printed p.37. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "50% physiological maturity",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "From the sowing date, count days until 50% of plants reach physiological maturity and record the integer day count; declare the operational maturity criterion used.",
+    "sampling_unit": "plot plants (50% threshold), single sowing date",
+    "assumptions": [
+      "Descriptor 8.9 prints only the name and no operational physiological-maturity criterion (for example seed moisture, hardness or colour); declare the criterion, sample size, observation frequency and rounding rule.",
+      "Origin is sowing date; do not substitute flowering or harvest dates.",
+      "Distinct from days to soft dough stage (8.8) and days to 50% flowering (8.5); do not merge phenological events or pool counts across criteria."
+    ]
+  }
+}

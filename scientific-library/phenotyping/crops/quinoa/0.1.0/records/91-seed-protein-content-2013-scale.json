@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000091",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "seed-protein-content-2013-scale",
+  "label": "Seed protein content (quinoa, IPGRI descriptors) — scale",
+  "definition": "Seed protein content expressed as a percentage of dry seed weight (% DW), per 100 g dry seed weight (evaluation descriptor 8.13, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.13 Seed protein content [% DW], printed p.38. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Seed protein content as a percentage of 100 g dry seed weight (% DW; percentage bounds minimum 0, maximum 100).",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "unit": "% DW"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000070",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "days-to-end-of-flowering-2013-method",
+  "label": "Number of days to end of flowering (quinoa, IPGRI descriptors) — method",
+  "definition": "Count days from sowing until 100% of plants have opened flowers (evaluation descriptor 8.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.6 Number of days to end of flowering [d], printed p.37. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "end of flowering (100% of plants with opened flowers)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "From the sowing date, count days until 100% of plants have opened flowers and record the integer day count.",
+    "sampling_unit": "plot plants (100% threshold), single sowing date",
+    "assumptions": [
+      "Origin is the sowing date and the event is 100% of plants with opened flowers; declare the plant population scored, observation frequency and how opened flowers are identified.",
+      "Distinct from days to start of flowering (8.4) and days to 50% flowering (8.5); do not merge thresholds or pool counts.",
+      "Source defines no fixed observation interval; declare the scoring interval and rounding convention for day counts."
+    ]
+  }
+}

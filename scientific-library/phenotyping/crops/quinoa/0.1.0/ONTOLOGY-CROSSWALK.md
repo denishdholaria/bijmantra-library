@@ -35,3 +35,19 @@ Candidate variable-level references for expansion traits. Relationships are revi
 - **Days to start of flowering (quinoa, IPGRI descriptors)** — no candidate found in local CO_367 workbook by start-of-flowering search (2026-12-14) — none-found
 - **Days to 50% flowering (quinoa, IPGRI descriptors)** — no candidate found in local CO_367 workbook by 50%-flowering search (2026-12-14) — none-found
 - **Saponin presence (quinoa, IPGRI descriptors)** — no candidate found in local CO_367 workbook by saponin/foam search (2026-12-14) — none-found
+
+
+## PACK-EXPAND-021 candidate additions (2026-12-22)
+
+Candidate variable-level lookups for the ten 2013 evaluation/stress descriptors added by PACK-EXPAND-021 (8.2, 8.6-8.9, 8.11, 8.13, 9.1, 9.3, 9.5). Searches were made against the tracked local CO_367 workbook (`scientific-library/resources/CO_367.xlsx`, sha256 `a5d941bcc3b88b5b2d85de26a8b81a4391d3201452e4750ce4b0512e498c6b2c`) by variable/trait/method/scale names, descriptions and scale classes only; no CO text was copied and no mapping or equivalence is approved. Every entry is a candidate check requiring human review.
+
+- **Emergence vigour (8.2)** - no candidate found in local CO_367 workbook by emergence/vigour search (2026-12-22; only Plot coverage and Plot population homogeneity are stand-establishment-related but measure different traits) - none-found (recorded, not invented).
+- **Number of days to end of flowering (8.6)** - no candidate found in local CO_367 workbook by flowering/end-of-flowering search (2026-12-22) - none-found.
+- **Number of days to milk stage (8.7)** - no candidate found in local CO_367 workbook by milk-stage search (2026-12-22; CO_367:0000095 Growth stage BBCH is a stage score, not a days-from-sowing measure) - none-found.
+- **Number of days to soft dough stage (8.8)** - no candidate found in local CO_367 workbook by soft-dough search (2026-12-22; CO_367:0000095 Growth stage BBCH is a stage score, not a days-from-sowing measure) - none-found.
+- **Number of days to 50% physiological maturity (8.9)** - no direct candidate found in local CO_367 workbook by physiological-maturity/days-to-maturity search (2026-12-22); `CO_367:0000055` SdSht_E_1to7 (Seed shattering) and `CO_367:0000095` GrStg_E_BBCH (Growth stage, BBCH) are related maturity-stage measurements only, not days from sowing to 50% physiological maturity - none-found.
+- **Effusion of saponin (8.11)** - no candidate found in local CO_367 workbook by saponin/foam search (2026-12-22) - none-found.
+- **Seed protein content (8.13)** - no candidate found in local CO_367 workbook by protein search (2026-12-22) - none-found.
+- **Reaction to frost (9.1)** - no candidate found in local CO_367 workbook by frost/abiotic-stress search (2026-12-22) - none-found.
+- **Reaction to drought (9.3)** - no candidate found in local CO_367 workbook by drought/abiotic-stress search (2026-12-22) - none-found.
+- **Reaction to hail (9.5)** - no candidate found in local CO_367 workbook by hail/abiotic-stress search (2026-12-22) - none-found.

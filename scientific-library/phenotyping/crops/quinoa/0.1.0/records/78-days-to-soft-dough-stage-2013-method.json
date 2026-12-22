@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000078",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "days-to-soft-dough-stage-2013-method",
+  "label": "Number of days to soft dough stage (quinoa, IPGRI descriptors) — method",
+  "definition": "Count days from sowing until 50% of plants have reached a soft dough appearance (evaluation descriptor 8.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.8 Number of days to soft dough stage [d], printed p.37. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "soft dough stage (50% of plants with soft dough appearance)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "From the sowing date, count days until 50% of plants have reached a soft dough appearance and record the integer day count.",
+    "sampling_unit": "plot plants (50% threshold), single sowing date",
+    "assumptions": [
+      "Descriptor 8.8 gives no operational definition of soft dough (grain or liquid assessment), sample size, observation frequency or rounding rule; declare them.",
+      "Distinct from days to milk stage (8.7) and days to 50% physiological maturity (8.9); do not merge phenological events.",
+      "Origin is sowing date; declare the sowing date and whether delayed or staggered sowings were scored."
+    ]
+  }
+}

@@ -97,9 +97,15 @@ class Expand003Tests(unittest.TestCase):
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
-            # Wave-11 scoping (2026-12-15): barley later gained full-manual
-            # traits (suffix >36); era-003 assertions scope to suffix <=36.
-            era = [r for r in recs if pack != "barley" or int(r["id"].split("-")[-1]) <= 36]
+            # Wave-11/021 scoping: barley later gained full-manual traits
+            # (suffix >36) and quinoa later gained evaluation/stress
+            # descriptors (suffix >64); era-003 assertions scope to those
+            # cutoffs.
+            cutoff = {"barley": 36, "quinoa": 64}.get(pack)
+            era = [
+                r for r in recs
+                if cutoff is None or int(r["id"].split("-")[-1]) <= cutoff
+            ]
             self.assertEqual(len(era), n_records, pack)
             suffixes = sorted(int(r["id"].split("-")[-1]) for r in era)
             self.assertEqual(suffixes, list(range(1, n_records + 1)), pack)

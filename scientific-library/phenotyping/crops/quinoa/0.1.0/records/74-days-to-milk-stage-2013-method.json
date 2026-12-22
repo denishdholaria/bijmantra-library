@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "days-to-milk-stage-2013-method",
+  "label": "Number of days to milk stage (quinoa, IPGRI descriptors) — method",
+  "definition": "Count days from sowing until 50% of plants release whitish liquid if pressed (evaluation descriptor 8.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.7 Number of days to milk stage [d], printed p.37. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "milk stage (50% of plants release whitish liquid if pressed)",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "From the sowing date, count days until 50% of plants release whitish liquid when pressed and record the integer day count.",
+    "sampling_unit": "plot plants (50% threshold), single sowing date",
+    "assumptions": [
+      "Descriptor 8.7 does not state which grain or tissue is pressed, the sampling procedure, sample size, observation frequency or rounding rule; declare them.",
+      "The event is 50% of plants releasing whitish liquid; do not substitute a single-plant observation or a fixed calendar date.",
+      "Distinct from days to soft dough stage (8.8) and days to 50% physiological maturity (8.9); do not pool event counts."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000066",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "emergence-vigour-2013-method",
+  "label": "Emergence vigour (quinoa, IPGRI descriptors) — method",
+  "definition": "Score emergence vigour of the seedling stand at emergence as 1 low, 2 regular or 3 high (evaluation descriptor 8.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.2 Emergence vigour, printed p.37. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "emergence",
+    "anatomy": "seedling"
+  },
+  "details": {
+    "procedure": "At emergence, observe the seedling stand and record 1 low, 2 regular or 3 high for emergence vigour.",
+    "sampling_unit": "seedling stand (plot basis unstated)",
+    "assumptions": [
+      "Descriptor 8.2 gives no sample size, plot area, number of replicates or observation timing; declare them alongside the score.",
+      "Emergence vigour is an ordinal 1/2/3 class scale, not a germination percentage or seedling count; do not average codes as linear measurements.",
+      "Descriptor wording covers seed capability during germination and emergence; declare whether germination and emergence were scored together or separately."
+    ]
+  }
+}

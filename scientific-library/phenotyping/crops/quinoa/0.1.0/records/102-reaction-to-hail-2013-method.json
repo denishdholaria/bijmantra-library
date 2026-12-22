@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "reaction-to-hail-2013-method",
+  "label": "Reaction to hail (quinoa, IPGRI descriptors) — method",
+  "definition": "Under natural conditions, score reaction to hail on the susceptibility scale 1 very low or no visible sign of susceptibility, 3 low, 5 intermediate, 7 high or 9 very high (evaluation descriptor 9.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 9.5 Reaction to hail, printed p.39 (section 9 susceptibility scale printed p.38). PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Observe plants after natural hail exposure and record susceptibility 1 very low or no visible sign, 3 low, 5 intermediate, 7 high or 9 very high.",
+    "sampling_unit": "plants under natural conditions (sample size and scoring timing unstated)",
+    "assumptions": [
+      "Descriptor 9.5 gives no additional procedure beyond the section 9 rule: scored under natural conditions, which should be clearly specified. Declare hail event/date, intensity or duration if known, location, scoring timing and sample size.",
+      "Lower scores mean lower susceptibility (greater hail tolerance): 1 = very low or no visible sign of susceptibility; 9 = very high. Do not invert or rescale without a declared transformation.",
+      "No plant part or damage-symptom definition is printed; declare it and do not pool with simulated-hail treatments."
+    ]
+  }
+}

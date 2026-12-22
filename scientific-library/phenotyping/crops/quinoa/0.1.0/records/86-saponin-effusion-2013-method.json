@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000086",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "saponin-effusion-2013-method",
+  "label": "Effusion of saponin (quinoa, IPGRI descriptors) — method",
+  "definition": "Stir 0.5 g of sample in 5 ml distilled water in a test tube, observe the foam produced and score saponin effusion as 0 none, 3 few, 5 intermediate or 7 many (evaluation descriptor 8.11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.11 Effusion of saponin, printed p.38. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Place 0.5 g of the sample in a test tube with 5 ml distilled water, stir, observe foam production and record 0 none, 3 few, 5 intermediate or 7 many.",
+    "sampling_unit": "0.5 g sample (sample preparation, replication and particle size unstated)",
+    "assumptions": [
+      "Descriptor 8.11 prints 'Eflusion of saponin'; it is treated as saponin effusion (foam test) with the source spelling retained in the descriptor locator.",
+      "Source states 0.5 g sample in 5 ml distilled water but gives no stirring time or speed, water temperature, tube dimensions, reading/settling time, sample particle size or replication; declare them.",
+      "Distinct from binary saponin presence (8.10) and from saponin content quantification; do not convert the 0/3/5/7 foam grades into a concentration or presence call without a declared crosswalk.",
+      "Ordinal grades 0/3/5/7 are ranks, not linear foam volumes; do not average codes as measurements."
+    ]
+  }
+}

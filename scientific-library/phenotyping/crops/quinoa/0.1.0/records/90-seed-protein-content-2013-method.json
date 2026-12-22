@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000090",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "seed-protein-content-2013-method",
+  "label": "Seed protein content (quinoa, IPGRI descriptors) — method",
+  "definition": "Determine seed protein content as a percentage of dry seed weight (% DW) (evaluation descriptor 8.13, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-021 quinoa evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 8.13 Seed protein content [% DW], printed p.38. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Assay the seed sample, express protein content as a percentage of dry seed weight against 100 g dry seed and record in % DW with the assay method and conversion factor.",
+    "sampling_unit": "dry seed sample (mass, grinding, replication and assay method unstated)",
+    "assumptions": [
+      "Source says 'Percentage of 100 g of dry seed weight' and gives no assay method (for example Kjeldahl or Dumas), nitrogen-to-protein conversion factor, replication, grinding or subsampling protocol; declare them.",
+      "Express as % dry weight (% DW); do not pool with fresh-weight protein percentages or g/kg forage crude protein without a declared basis conversion.",
+      "Distinct from seed protein composition by amino acid (8.14); content percentage is not amino-acid composition.",
+      "Continuous 0-100% bounds are percentage definition bounds, not source-printed calibration limits."
+    ]
+  }
+}

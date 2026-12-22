@@ -146,10 +146,11 @@ class Expand015Tests(unittest.TestCase):
     def test_coverage_audit_015_matches_live(self):
         # The audit is a PACK-EXPAND-015 snapshot. PACK-EXPAND-016 later
         # completed sweetpotato quality, PACK-EXPAND-018 banana evaluation,
-        # PACK-EXPAND-019 maize deferred descriptors and PACK-EXPAND-020 grape
-        # evaluation descriptors, so those packs may only grow; every other
-        # pack must still match the snapshot exactly.
-        post_015_growth = {"sweetpotato", "banana", "maize", "grape"}
+        # PACK-EXPAND-019 maize deferred descriptors, PACK-EXPAND-020 grape
+        # evaluation descriptors and PACK-EXPAND-021 quinoa evaluation/stress
+        # descriptors, so those packs may only grow; every other pack must
+        # still match the snapshot exactly.
+        post_015_growth = {"sweetpotato", "banana", "maize", "grape", "quinoa"}
         audit = load(REPORT / "COVERAGE-AUDIT-015.json")
         self.assertEqual(audit["mission"], "PACK-EXPAND-015")
         self.assertEqual(audit["pack_count"], 45)
