@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000069",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-grape-wave3",
+  "local_code": "berry-skin-thickness-1997-trait",
+  "label": "Berry thickness of skin (grapevine, IPGRI descriptors)",
+  "definition": "Thickness of berry skin (epidermis plus hypodermis) at stage 89, grouped as 3 thin (about 100 µm), 5 medium (about 175 µm) or 7 thick (about 250 µm); see Fig. 21 (evaluation descriptor 7.1.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.6 Berry: thickness of skin [O-228, U-45], printed p.40. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry skin (epidermis plus hypodermis)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000086",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "berry-full-maturity-stage-1997-method",
+  "label": "Physiological stage of full maturity of the berry (grapevine, IPGRI descriptors) — method",
+  "definition": "At stage 89, record the physiological stage of full maturity of the berry (maximum sugar content) using source states 1 very early, 3 early, 5 medium, 7 late and 9 very late (evaluation descriptor 7.1.10).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.10 Physiological stage of full maturity of the berry [O-304], printed p.41. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry"
+  },
+  "details": {
+    "procedure": "At stage 89, determine the point of maximum sugar content of the berry per the study's measurement plan and assign relative maturity state 1 very early, 3 early, 5 medium, 7 late or 9 very late.",
+    "sampling_unit": "berry (manual general rule: 10 plants or parts of plants)",
+    "assumptions": [
+      "Source defines full maturity by maximum sugar content but does not state the measurement method, sampling interval or reference varieties; declare them.",
+      "This is a relative phenology class, not a sugar concentration; do not pool with must sugar content (7.1.17) or berry ripening time (7.1.4).",
+      "The manual's general rule requires observations on 10 plants or parts of plants; declare the actual sample."
+    ]
+  }
+}

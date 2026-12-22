@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000070",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "berry-skin-thickness-1997-method",
+  "label": "Berry thickness of skin (grapevine, IPGRI descriptors) — method",
+  "definition": "At stage 89, assess berry skin thickness including epidermis and hypodermis using source states 3 thin, 5 medium and 7 thick and Fig. 21 (evaluation descriptor 7.1.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.6 Berry: thickness of skin [O-228, U-45], printed p.40. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry skin (epidermis plus hypodermis)"
+  },
+  "details": {
+    "procedure": "At stage 89, prepare berry skin sections as illustrated in the source's Fig. 21, include epidermis and hypodermis, and record 3 thin (about 100 µm), 5 medium (about 175 µm) or 7 thick (about 250 µm).",
+    "sampling_unit": "berry (manual general rule: 10 plants or parts of plants)",
+    "assumptions": [
+      "Approximate µm values are source class descriptors, not measured limits; Fig. 21 is not reproduced. Sectioning, measuring device, number of berries and sampling position are unstated; declare them.",
+      "The manual's general rule requires observations on 10 plants or parts of plants; declare the actual sample.",
+      "Skin thickness includes both epidermis and hypodermis; declare any different preparation or layer definition."
+    ]
+  }
+}

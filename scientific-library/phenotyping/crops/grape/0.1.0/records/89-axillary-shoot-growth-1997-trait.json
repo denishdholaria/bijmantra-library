@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000089",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-grape-wave3",
+  "local_code": "axillary-shoot-growth-1997-trait",
+  "label": "Growth of axillary shoots (grapevine, IPGRI descriptors)",
+  "definition": "Growth of axillary shoots at stage 89, based on number and length of axillary shoots more than 2 cm long and averaged within the middle third of shoots close to the trunk, scored very weak (1) to very strong (9) (evaluation descriptor 7.1.11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.11 Growth of axillary shoots [O-352], printed p.41. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "axillary shoots"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

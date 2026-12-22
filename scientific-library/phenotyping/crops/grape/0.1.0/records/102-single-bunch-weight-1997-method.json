@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000102",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "single-bunch-weight-1997-method",
+  "label": "Single bunch weight (grapevine, IPGRI descriptors) — method",
+  "definition": "At stage 89, weigh all bunches per shoot across 10 shoots, compute mean bunch weight and score 1 very low (<100 g) through 9 very high (>1200 g) (evaluation descriptor 7.1.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.14 Single bunch weight [O-502], printed p.41. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "bunch"
+  },
+  "details": {
+    "procedure": "At stage 89, weigh all bunches per shoot on 10 shoots, average and record 1 very low (<100 g), 3 low (150-250 g), 5 medium (350-450 g), 7 high (650-950 g) or 9 very high (>1200 g).",
+    "sampling_unit": "all bunches per shoot of 10 shoots (mean basis)",
+    "assumptions": [
+      "Source requires mean of all bunches per shoot across 10 shoots; do not substitute a single bunch or a per-hectare yield.",
+      "Printed class ranges have gaps (for example 100-150 g and 250-350 g); record the class without interpolation and record the measured mean in g alongside.",
+      "Source does not state whether bunches are weighed with or without pedicels, the weighing device or the moisture basis; declare these.",
+      "Distinct from single berry weight (7.1.15) and bunch weight per hectare (7.1.16)."
+    ]
+  }
+}

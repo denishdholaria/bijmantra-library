@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000082",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "berry-must-yield-1997-method",
+  "label": "Berry must yield (grapevine, IPGRI descriptors) — method",
+  "definition": "At stage 89, remove pedicels, crush berries, centrifuge at 3000 rpm and score must yield in ml juice/100 g berries using source states 1 very little (<50) to 5 very high (>90) (evaluation descriptor 7.1.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.9 Berry: must yield [O-233], printed p.40. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "berry must"
+  },
+  "details": {
+    "procedure": "At stage 89, take berries without pedicels, crush them, centrifuge at 3000 rpm, determine juice yield per 100 g berries and record 1 very little (<50 ml), 2 little (50-65 ml), 3 medium (66-75 ml), 4 high (76-90 ml) or 5 very high (>90 ml).",
+    "sampling_unit": "berries without pedicels (manual general rule: 10 plants or parts of plants)",
+    "assumptions": [
+      "The 3000 rpm centrifugation step is part of the source method; do not pool with uncentrifuged, pressed or otherwise extracted juice yields.",
+      "Printed class ranges have gaps (for example 65-66 ml and 75-76 ml); record the class without interpolation.",
+      "Number of berries, replicate extractions and temperature are unstated; declare them."
+    ]
+  }
+}

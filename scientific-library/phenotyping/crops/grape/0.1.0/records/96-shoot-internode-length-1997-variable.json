@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000096",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-grape-wave3",
+  "local_code": "shoot-internode-length-1997-variable",
+  "label": "Shoot length of internodes (grapevine, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Shoot length of internodes (grapevine, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-020 grape evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.12 Shoot: length of internodes [O-353], printed p.41. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "stage": "89",
+    "anatomy": "shoot internodes"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3560001-0000-4000-8000-000000000093",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3560001-0000-4000-8000-000000000094",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3560001-0000-4000-8000-000000000095",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
