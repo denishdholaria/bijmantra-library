@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000194",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-flesh-secondary-colour-upov14-method",
+  "label": "Fruit flesh secondary colour (apple, UPOV TG/14 char. 46) — method",
+  "definition": "On ripe-for-eating fruits (key (e)) at stage 89, classify the secondary colour of the flesh into UPOV states 1 none, 2 white, 3 greenish, 4 yellowish white, 5 yellowish, 6 orangish, 7 pinkish or 8 reddish (TG characteristic 46; Ad. 46 printed p.35 refers to Ad. 45).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-026 remaining apple fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 46 (PQ, VG, key (e), stage 89), printed p.22; key (e) printed p.26; Ad. 46 printed p.35 (refers to Ad. 45). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit flesh (secondary colour)"
+  },
+  "details": {
+    "procedure": "On ripe-for-eating fruits (key (e)) at stage 89, determine main and secondary flesh colours using Ad. 45 (main colour has the largest surface area; secondary colour has the second largest; if the areas are too similar to decide reliably, the darker colour is treated as main) and assign secondary colour state 1 none, 2 white, 3 greenish, 4 yellowish white, 5 yellowish, 6 orangish, 7 pinkish or 8 reddish.",
+    "sampling_unit": "ripe fruits (VG)",
+    "assumptions": [
+      "PQ pseudo-qualitative states are encoded nominal 1-8 as printed; do not convert them to colour-chart codes, wavelengths or pigment concentrations.",
+      "Ad. 46 refers to Ad. 45, which defines main colour as the largest surface area, secondary colour as the second largest, and treats the darker colour as main where the two areas are too similar to decide reliably. Declare lighting, colour reference/chart if any, sample number and how secondary colour is identified.",
+      "Key (e) requires ripe-for-eating fruits at stage 89; keep distinct from main colour of flesh (characteristic 45), extent of secondary colour (characteristic 47) and distribution of pinkish or reddish coloration (characteristic 48)."
+    ]
+  }
+}

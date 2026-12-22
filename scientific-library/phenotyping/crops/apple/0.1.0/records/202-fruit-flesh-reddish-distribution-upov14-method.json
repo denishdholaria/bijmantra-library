@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000202",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-flesh-reddish-distribution-upov14-method",
+  "label": "Fruit flesh distribution of pinkish or reddish coloration (apple, UPOV TG/14 char. 48) — method",
+  "definition": "On ripe-for-eating fruits (key (e)) at stage 89, observe a fruit cross section as directed in Ad. 48 and classify the distribution of pinkish or reddish coloration into UPOV states 1 none, 2 under skin only, 3 around core only, 4 under skin and around core or 5 throughout (TG characteristic 48; Ad. 48 printed p.35).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-026 remaining apple fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 48 (PQ, VG, key (e), stage 89), printed p.23; key (e) printed p.26; Ad. 48 printed p.35. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit flesh (distribution of pinkish or reddish coloration)"
+  },
+  "details": {
+    "procedure": "On ripe-for-eating fruits (key (e)) at stage 89, observe the flesh in cross section as directed in Ad. 48 and assign distribution of pinkish or reddish coloration state 1 none, 2 under skin only, 3 around core only, 4 under skin and around core or 5 throughout.",
+    "sampling_unit": "ripe fruits (VG)",
+    "assumptions": [
+      "PQ pseudo-qualitative states are encoded nominal 1-5 as printed; do not invent colour-chart codes, pigment concentrations or additional distribution states.",
+      "Ad. 48 states observations should be made in cross section; declare lighting, section orientation, sample number and how pinkish or reddish coloration is distinguished.",
+      "Key (e) requires ripe-for-eating fruits at stage 89; keep distinct from main flesh colour (characteristic 45), secondary flesh colour (characteristic 46), extent of secondary colour (characteristic 47) and post-harvest flesh browning."
+    ]
+  }
+}

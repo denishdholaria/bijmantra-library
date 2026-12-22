@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000198",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-flesh-secondary-colour-extent-upov14-method",
+  "label": "Fruit flesh secondary colour extent (apple, UPOV TG/14 char. 47) — method",
+  "definition": "On ripe-for-eating fruits (key (e)) at stage 89, classify the extent of secondary colour of the flesh into UPOV states 1 very small, 2 small, 3 medium, 4 large or 5 very large (TG characteristic 47; Ad. 47 printed p.35 refers to Ad. 45).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-026 remaining apple fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 47 (QN, VG, key (e), stage 89), printed p.22; key (e) printed p.26; Ad. 47 printed p.35 (refers to Ad. 45). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit flesh (extent of secondary colour)"
+  },
+  "details": {
+    "procedure": "On ripe-for-eating fruits (key (e)) at stage 89, determine main and secondary flesh colours using Ad. 45 and assign the extent of secondary colour state 1 very small, 2 small, 3 medium, 4 large or 5 very large; record the estimated area basis alongside where taken.",
+    "sampling_unit": "ripe fruits (VG)",
+    "assumptions": [
+      "Grouped ordinal states 1-5; do not convert states to percentage area without study measurement.",
+      "Ad. 47 refers to Ad. 45 for main and secondary colour determination; declare lighting, cross-section or viewing basis, sample number and how the extent of secondary colour is estimated.",
+      "The source prints no explicit exclusion for fruits lacking secondary flesh colour; declare how such fruits are handled and do not invent an extra state. Key (e) requires ripe-for-eating fruits at stage 89; keep distinct from secondary colour itself (characteristic 46) and pinkish or reddish distribution (characteristic 48)."
+    ]
+  }
+}
