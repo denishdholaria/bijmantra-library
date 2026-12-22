@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000082",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "terminal-leaflet-length-width-ratio-upov22-method",
+  "label": "Terminal leaflet length in relation to width (strawberry, UPOV TG/22 char. 11) — method",
+  "definition": "Shortly before the beginning of fruit ripening (key (a)), on fully developed leaves, classify terminal leaflet length in relation to width into UPOV states 1 shorter than broad, 2 as short as broad, 3 slightly longer than broad or 4 much longer than broad (TG characteristic 11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-027 strawberry stolon, leaf, petiole, stipule and flower descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 11 (QN, MG/VG, key (a)), printed p.10; key (a) in Explanations 8.1 printed p.20; no Ad. 11 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "shortly before beginning of fruit ripening",
+    "anatomy": "terminal leaflet (length and width)"
+  },
+  "details": {
+    "procedure": "Shortly before the beginning of fruit ripening (key (a)), on fully developed leaves, compare terminal leaflet length with width and assign state 1 shorter than broad, 2 as short as broad, 3 slightly longer than broad or 4 much longer than broad; record measured length and width alongside where taken.",
+    "sampling_unit": "fully developed terminal leaflets (MG/VG, key (a))",
+    "assumptions": [
+      "Grouped ordinal states 1-4; the source prints no numeric ratio cut-offs; do not convert states to a numeric length/width ratio without a declared measurement.",
+      "Key (a) printed in Explanations 8.1 p.20 directs observations shortly before the beginning of fruit ripening on fully developed leaves; char. 11 is asterisked (*) in the Table of Characteristics and no individual explanation Ad. 11 is printed. Declare sample number, leaf position, whether length and width were measured or visually compared and the measurement basis where taken.",
+      "Keep distinct from terminal leaflet shape of base (characteristic 12), leaf size (characteristic 7) and fruit length/width ratio (characteristic 26)."
+    ]
+  }
+}

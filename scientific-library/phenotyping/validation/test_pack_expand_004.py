@@ -174,12 +174,13 @@ class Expand004Tests(unittest.TestCase):
             base = PHENO / "crops" / pack / "0.1.0"
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
-            # Wave-12/020/024 scoping: apple gained characterization records
+            # Wave-12/020/024/027 scoping: apple gained characterization records
             # after suffix 64 (PACK-EXPAND-024), banana later gained
-            # full-manual traits (suffix >52) and grape later gained evaluation
-            # descriptors (suffix >64); era-004 assertions scope to those
-            # cutoffs.
-            cutoff = {"apple": 64, "banana": 52, "grape": 64}.get(pack)
+            # full-manual traits (suffix >52), grape later gained evaluation
+            # descriptors (suffix >64) and strawberry later gained stolon/leaf
+            # descriptors (suffix >64, PACK-EXPAND-027); era-004 assertions
+            # scope to those cutoffs.
+            cutoff = {"apple": 64, "banana": 52, "grape": 64, "strawberry": 64}.get(pack)
             era = [
                 r for r in recs
                 if cutoff is None or int(r["id"].split("-")[-1]) <= cutoff

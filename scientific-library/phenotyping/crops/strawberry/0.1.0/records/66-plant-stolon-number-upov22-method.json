@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000066",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "plant-stolon-number-upov22-method",
+  "label": "Plant number of stolons (strawberry, UPOV TG/22 char. 5) — method",
+  "definition": "At the end of bearing of non-remontant varieties (key (c)), classify the number of stolons per plant into UPOV states 1 absent or very few through 9 very many (TG characteristic 5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-027 strawberry stolon, leaf, petiole, stipule and flower descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 5 (QN, VG, key (c)), printed p.9; key (c) in Explanations 8.1 printed p.20; no Ad. 5 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "end of bearing (non-remontant varieties)",
+    "anatomy": "stolons (whole plant)"
+  },
+  "details": {
+    "procedure": "At the end of bearing of non-remontant varieties (key (c)), assess the number of stolons per plant and assign state 1 absent or very few, 2 very few to few, 3 few, 4 few to medium, 5 medium, 6 medium to many, 7 many, 8 many to very many or 9 very many; record counts alongside where taken.",
+    "sampling_unit": "whole plants at end of bearing (VG, key (c))",
+    "assumptions": [
+      "Grouped ordinal states 1-9; do not convert states to stolon counts without a declared measurement.",
+      "Key (c) printed in Explanations 8.1 p.20 directs observations at the end of bearing of non-remontant varieties; the source prints no key timing for remontant varieties, so declare how those are handled. Declare plant age, sample number, counting or rating basis and whether stolons were counted directly.",
+      "No individual explanation Ad. 5 is printed; keep distinct from stolon anthocyanin coloration (characteristic 6) and from stolon-derived daughter plant counts."
+    ]
+  }
+}

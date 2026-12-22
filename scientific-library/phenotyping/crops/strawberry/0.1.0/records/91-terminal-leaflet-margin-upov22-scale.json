@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000091",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "terminal-leaflet-margin-upov22-scale",
+  "label": "Terminal leaflet margin (strawberry, UPOV TG/22 char. 13) — scale",
+  "definition": "Terminal leaflet margin type in UPOV states serrate, serrate to crenate or crenate (UPOV characteristic 13, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-027 strawberry stolon, leaf, petiole, stipule and flower descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 13 (QN, VG, (+), key (a)), printed p.11; key (a) in Explanations 8.1 printed p.20; Ad. 13 printed p.22. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "shortly before beginning of fruit ripening",
+    "anatomy": "terminal leaflet (margin)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 serrate; 2 serrate to crenate; 3 crenate.",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}
