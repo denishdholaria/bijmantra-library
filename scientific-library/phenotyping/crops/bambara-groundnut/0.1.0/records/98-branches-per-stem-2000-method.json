@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000098",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "branches-per-stem-2000-method",
+  "label": "Number of branches per stem (bambara groundnut, descriptors 2000) — method",
+  "definition": "At harvest, count branches on three stems of five healthy plants and record the average number of branches per stem (evaluation descriptor 8.1.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-022 bambara groundnut evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.1.12 Number of branches per stem, printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "at harvest",
+    "anatomy": "stem"
+  },
+  "details": {
+    "procedure": "At harvest, count branches on each of three stems from five healthy plants and record the average number of branches per stem.",
+    "sampling_unit": "three stems of five healthy plants, at harvest",
+    "assumptions": [
+      "Descriptor 8.1.12 says 'average number of three stems of five healthy plants' without stating whether three stems were sampled per plant or across the five plants; declare the stem sampling design and selection criteria.",
+      "The source does not define what constitutes a branch (branch order, minimum length, inclusion of reproductive or damaged branches) or whether branches are counted on the main stem or every sampled stem; declare the counting rule.",
+      "The source reports an average across stems, so the count-derived mean can be fractional; declare precision/rounding and do not treat it as an integer count without a declared rounding rule."
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000100",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "branches-per-stem-2000-variable",
+  "label": "Number of branches per stem (bambara groundnut, descriptors 2000) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Number of branches per stem (bambara groundnut, descriptors 2000).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-022 bambara groundnut evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.1.12 Number of branches per stem, printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "at harvest",
+    "anatomy": "stem"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3660001-0000-4000-8000-000000000097",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3660001-0000-4000-8000-000000000098",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3660001-0000-4000-8000-000000000099",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

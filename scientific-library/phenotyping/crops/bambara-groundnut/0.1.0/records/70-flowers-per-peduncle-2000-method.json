@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000070",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "flowers-per-peduncle-2000-method",
+  "label": "Number of flowers per peduncle (bambara groundnut, descriptors 2000) — method",
+  "definition": "Count flowers on the 10 peduncles at open flower that were used in descriptor 8.1.1 and average (evaluation descriptor 8.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-022 bambara groundnut evaluation descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.1.2 Number of flowers per peduncle, printed p.32. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "open flower",
+    "anatomy": "peduncle"
+  },
+  "details": {
+    "procedure": "At open flower, count the flowers on each of the 10 peduncles measured in descriptor 8.1.1 and record the mean number of flowers per peduncle.",
+    "sampling_unit": "10 peduncles (the sample used in descriptor 8.1.1), open flower",
+    "assumptions": [
+      "Descriptor 8.1.2 is defined only as the average of the 10 peduncles used in 8.1.1; declare the open-flower scoring date, plant/plot selection and whether all 10 peduncles could be scored.",
+      "The source does not define which flower structures count (open flowers versus buds or aborted flowers) or a counting method; declare the counting rule and timing.",
+      "The source reports an average across peduncles, so the count-derived mean can be fractional; declare precision/rounding and do not treat it as an integer per-peduncle count without a declared rounding rule."
+    ]
+  }
+}
