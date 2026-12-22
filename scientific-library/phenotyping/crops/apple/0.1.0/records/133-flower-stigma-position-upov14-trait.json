@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000133",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-apple-wave3",
+  "local_code": "flower-stigma-position-upov14-trait",
+  "label": "Flower stigma position relative to anthers (apple, UPOV TG/14 char. 19)",
+  "definition": "Position of stigmas relative to anthers: below, same level or above (UPOV characteristic 19, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 19 (QN, VG, key (d), stages 60-65), printed p.13; key (d) printed p.26; Ad. 19 printed p.30. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "60-65 (second or subsequent flowers at anther dehiscence)",
+    "anatomy": "flower (stigma position)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "reproductive"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

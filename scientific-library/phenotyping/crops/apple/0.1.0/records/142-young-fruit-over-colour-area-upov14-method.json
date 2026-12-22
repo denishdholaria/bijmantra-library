@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000142",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "young-fruit-over-colour-area-upov14-method",
+  "label": "Young fruit relative area of over colour (apple, UPOV TG/14 char. 21) — method",
+  "definition": "At stages 73-74 on young fruit, classify the relative area of over colour into grouped UPOV states 1-9 from absent or very small to very large (TG characteristic 21; no key is printed).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 21 (QN, VG, stages 73-74), printed p.14; no key printed; no Ad. 21 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "73-74 (young fruit)",
+    "anatomy": "young fruit (relative area of over colour)"
+  },
+  "details": {
+    "procedure": "On young fruit at stages 73-74, assign relative area of over colour state 1 absent or very small, 2 very small to small, 3 small, 4 small to medium, 5 medium, 6 medium to large, 7 large, 8 large to very large or 9 very large.",
+    "sampling_unit": "young fruit at stages 73-74 (VG)",
+    "assumptions": [
+      "Grouped ordinal states 1-9; do not convert states to percent area or dimensions without study measurement.",
+      "The Table of Characteristics prints no key for characteristic 21 and no individual explanation Ad. 21; declare lighting, fruit size/stage, number of fruits and how relative over-colour area is estimated.",
+      "Keep distinct from relative area of over colour on mature fruit (characteristic 32) and from young fruit size; do not algebraically map the two scales."
+    ]
+  }
+}

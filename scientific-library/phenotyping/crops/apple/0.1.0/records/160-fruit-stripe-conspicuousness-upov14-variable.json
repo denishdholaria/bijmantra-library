@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000160",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-apple-wave3",
+  "local_code": "fruit-stripe-conspicuousness-upov14-variable",
+  "label": "Fruit conspicuousness of stripes (apple, UPOV TG/14 char. 34) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Fruit conspicuousness of stripes (apple, UPOV TG/14 char. 34).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 34 (QN, VG, key (e), stage 89), printed p.19; key (e) printed p.26; no Ad. 34 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "89 (ripe for eating)",
+    "anatomy": "fruit (conspicuousness of stripes)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3700001-0000-4000-8000-000000000157",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3700001-0000-4000-8000-000000000158",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3700001-0000-4000-8000-000000000159",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

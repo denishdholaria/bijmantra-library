@@ -1,0 +1,382 @@
+{
+  "mission": "PACK-EXPAND-025",
+  "start_commit": "868dcb81a470f221a54e10ec87ed7cbbecb768af",
+  "foundation": {
+    "branch": "main",
+    "commit": "868dcb81a470f221a54e10ec87ed7cbbecb768af",
+    "pull_request": null,
+    "review_status": "direct-to-main workflow authorized by repository owner on 2026-12-21; no independent review claimed"
+  },
+  "crop": "apple",
+  "before_records": 112,
+  "before_distinct_trait_slugs": 28,
+  "before_trait_records": 28,
+  "after_records": 160,
+  "after_distinct_trait_slugs": 40,
+  "after_trait_records": 40,
+  "before_hashes": {
+    "records/01-tree-vigor-upov14-trait.json": "d2e6a07799cf8970431b74421fc41c435f3ac29cabbb617402fd8622ae283e5e",
+    "records/02-tree-vigor-upov14-method.json": "f7a9acd2c7b7d87a05da1c1b29f946c00d0f0d338c4543a65cb98b0858d9ea3f",
+    "records/03-tree-vigor-upov14-scale.json": "81eb78de1d74fdbe8f46c58040192233b36a1ae575514b6248e8b3c968351786",
+    "records/04-tree-vigor-upov14-variable.json": "d8aa0085173aa4d1ed318da4e6ed6e8143809398cf5c9be747317253125461f7",
+    "records/05-fruit-weight-upov14-trait.json": "8abf5ca8a166b126d33136458a1d55de928fb9b125951ed42c2cbe54785b5ffb",
+    "records/06-fruit-weight-upov14-method.json": "cea10695dd6ec645fc28f6d6ee5f97a9c5993d3cae9459a0f33e1593dbac1bb5",
+    "records/07-fruit-weight-upov14-scale.json": "0907d11dc5878d8ff894a9f0219cc52ec50c1ed1bbedb9b7b1d961c511d5216d",
+    "records/08-fruit-weight-upov14-variable.json": "2b89a076b7fa4d05a5ad80fc8299fb1db20f688bcc047981880bf65d9e1a4ffa",
+    "records/09-fruit-height-upov14-trait.json": "4dba9e7ba876c3a2cf6fc3bbc3f2372c5b389f529d58373a20588c5db1a92762",
+    "records/10-fruit-height-upov14-method.json": "02a8d93ce768837e47847d070df377071ae25c3836dc6fb4385652f804e11b29",
+    "records/11-fruit-height-upov14-scale.json": "e2f6a68ab5c9b9a8a14b745db8e2b37ded94de60a6d0627557bc4cbd2a9b2292",
+    "records/12-fruit-height-upov14-variable.json": "18ef3a50153014063f0b281837bf8e71f25df80f909743de61df697fa23799c7",
+    "records/13-fruit-diameter-upov14-trait.json": "f9fdeba5aa916ae8ca87dc4bdd97d7b067f51d6ee3329b0861d33a359ce392c9",
+    "records/14-fruit-diameter-upov14-method.json": "25fdd0cfce9da57d24a922e61f2169d5112234a43b76199f56001aa533399b29",
+    "records/15-fruit-diameter-upov14-scale.json": "32fab156bd3b522882065b79b82661fb5c6d8a08504ca6bf09ca91740474e444",
+    "records/16-fruit-diameter-upov14-variable.json": "7261ad652b097767916dfab222d7844c1f27dd1e4186ca0d1b0142f23e3410ea",
+    "records/17-tree-type-upov14-trait.json": "0e2273c88674243cba829cee8d42890943252bd65da1f8142ddbe32a6f37c64e",
+    "records/18-tree-type-upov14-method.json": "88d62be9a904eec30f1f7cffc02c075c50e6e5311b01dfc15190e173ad5acfc1",
+    "records/19-tree-type-upov14-scale.json": "5ee3db38a04f29f3a6821f962dbf51fe315e2d86f981fe2ffd32835b58b891c2",
+    "records/20-tree-type-upov14-variable.json": "a9c6134fb1a978afd8eb8d480b310ef5affa365d4ced386be542859a2523a3a9",
+    "records/21-shoot-lenticel-number-upov14-trait.json": "325cce8b7909097f798e22baf1d227fab059fcf5bc24e48fe429003915ae4741",
+    "records/22-shoot-lenticel-number-upov14-method.json": "f6a7d6c9f127491e4495394edb815016b2e672bfb77b8beb9ab3690964d167bd",
+    "records/23-shoot-lenticel-number-upov14-scale.json": "ebc155e1aa37a59710a65858199cfa2986a619738d54c1c816b7a49517c06beb",
+    "records/24-shoot-lenticel-number-upov14-variable.json": "dafcb3a0b266044beb16ba8e249b3fcfdf2289c41b0a1ee7e7607a22866f8c1c",
+    "records/25-leaf-blade-attitude-upov14-trait.json": "fd6ea36707c9f89e458d114ccb4e87b8f98ec2d2f64fe25e36b7c2c63e9be20e",
+    "records/26-leaf-blade-attitude-upov14-method.json": "219d9340df1b02ee75fbc71032ff2fbbc26e69e71fb47a2ba9b9638c5385bc70",
+    "records/27-leaf-blade-attitude-upov14-scale.json": "f1286f475b0a69ebddee66b395d056bdbe8c037386bb36f2f7429b946742e3c8",
+    "records/28-leaf-blade-attitude-upov14-variable.json": "66a3705b5318fdb7874edddbaa75c7ecc6ffff7977ed3e24638fd1f17fc35c69",
+    "records/29-leaf-blade-colour-upov14-trait.json": "60de08b25e4f0aa56f9032d2406c02d8c0c676d76197faeed149fd4e8da4e213",
+    "records/30-leaf-blade-colour-upov14-method.json": "42bab5872dff33d4adc480ad83ab130da4b5f8fa017ab47e4906a555047344d3",
+    "records/31-leaf-blade-colour-upov14-scale.json": "9c87f0e970dbbcb928217f470af8745ee70ddde1def8c4855b9bfaa4d594118a",
+    "records/32-leaf-blade-colour-upov14-variable.json": "7d18a45dde733095aea6b7adc03be72715b2521b55f3e77369e9b5572baf4332",
+    "records/33-flower-diameter-upov14-trait.json": "f19d0526c0de6dbebbee2384ce0854447ec08bb5b0ee79c7da55e105d834a208",
+    "records/34-flower-diameter-upov14-method.json": "7b036f0441ef8ea000b28512eec26ab8cdea9cc2b5e8537e7320d01d423ac0da",
+    "records/35-flower-diameter-upov14-scale.json": "a3b955a11d760471c6802cb2d2a482cad498e69cae9bea917f3fb4c686c44d9d",
+    "records/36-flower-diameter-upov14-variable.json": "326b1b7db5d9f5fd7221ac9b4fc167b509fc668b9a3abbfa9d0327a901df80b8",
+    "records/37-fruit-shape-upov14-trait.json": "877febb61001ea6b7a2ebd4d247a5c7d8d1c1a021422c47e4ddee7d42e240256",
+    "records/38-fruit-shape-upov14-method.json": "162d2a559daad74f3dac09fe286ec74adce21b44a6ad2ce527dbf1d7aba47b1c",
+    "records/39-fruit-shape-upov14-scale.json": "b6322396297581a6f4768536a9ddd30b93ec3937ecad558441f876f0bc0cdecb",
+    "records/40-fruit-shape-upov14-variable.json": "cbeb9e007e511a4bc77eb339e6b84ca74c2fc2439ed291414c1ec32c18c6c047",
+    "records/41-fruit-ground-colour-upov14-trait.json": "ebef32bde37fa5904a197612d1e88aa25c09b9ce188d14e9e4c19ec02c377393",
+    "records/42-fruit-ground-colour-upov14-method.json": "f1952996fab2dc5e1094f07f59e0f29c00ab734d7649040f17c1a516631314ab",
+    "records/43-fruit-ground-colour-upov14-scale.json": "cf4f7d17c353e589a908b914ebb5392c1baf6775861062b4d2e908784816dd74",
+    "records/44-fruit-ground-colour-upov14-variable.json": "7c3664f216e7c45e28f4ac9ba2d5b4a8752458d26806ae9df9fa3103ca018c29",
+    "records/45-fruit-over-colour-area-upov14-trait.json": "b6ce2323aee91c1c9003c76646dd643bc954162cb590f4fb1fcf9fd635e4fc38",
+    "records/46-fruit-over-colour-area-upov14-method.json": "5703519743300358a8f4f101cddba80fad01e0abc15a29b4e0d67dd429033741",
+    "records/47-fruit-over-colour-area-upov14-scale.json": "bb30e13354e7ed9aff30512df158ce5334d0da52eff19c09dd911e3405061885",
+    "records/48-fruit-over-colour-area-upov14-variable.json": "8ee31ee5725dfad2e4a41dff97c54b03e10b31893bc8cc140f365b18bd5ac884",
+    "records/49-fruit-stalk-length-upov14-trait.json": "3a4716a1693f28afd6be1a0711afb7ce0c2222d29a24221ba37fca40bac729b0",
+    "records/50-fruit-stalk-length-upov14-method.json": "6021faabddfaeb1f7af125a06d450c7fd15b43a034dc7205eec55a5fe9c6beee",
+    "records/51-fruit-stalk-length-upov14-scale.json": "a9a9a2f39adb810ad8701d5e7d508fc363645a3f2ff22a4bf795b0fb15b11661",
+    "records/52-fruit-stalk-length-upov14-variable.json": "e4ded3d58981a4348c09abdd31eabff51d0631eb670cb14d78713a800e4d23e4",
+    "records/53-fruit-flesh-main-colour-upov14-trait.json": "9faa42261f0079a5adab4a3b09b13f5d9913daa5fea2fdbac2a7dd2da6555d3c",
+    "records/54-fruit-flesh-main-colour-upov14-method.json": "facb6ef4acf5a5c92ac30d7a3b586ede8683d0b192f23c0d4397be5e18e0b622",
+    "records/55-fruit-flesh-main-colour-upov14-scale.json": "8047f8070acf671c056193c985aa4c00e97a1f53c525465866357077c5e64ec3",
+    "records/56-fruit-flesh-main-colour-upov14-variable.json": "0bde66d79ea79fea70f90e74909d1b6951c9b453f9dbfd1433959d754ab10885",
+    "records/57-time-of-beginning-of-flowering-upov14-trait.json": "24f5f2d5a951ba39a00dafa00772ffbfff7dadc777d5f2e2fd55574ce6fa470d",
+    "records/58-time-of-beginning-of-flowering-upov14-method.json": "d229f241934631f49537ad314009b985edcceab32f64276f6f0c0873bda82587",
+    "records/59-time-of-beginning-of-flowering-upov14-scale.json": "51763023b0370bfce75e1dc9b243f9d3ddac84443b2c1510a2f78ebe04edc6ba",
+    "records/60-time-of-beginning-of-flowering-upov14-variable.json": "751bc399267026c56205cccc30e40da626b4f54b68969ac4d1cb3df59c2c5675",
+    "records/61-time-for-harvest-upov14-trait.json": "9f338047943bdff66795b07759475b22d518431f968de80c21e4ff4115fae4ae",
+    "records/62-time-for-harvest-upov14-method.json": "ecb0485869f61877a9763a6b57a39bf7c342e5e858a21214aaa7a34b3ec639ea",
+    "records/63-time-for-harvest-upov14-scale.json": "3ea9592b8db62301784f583be989f631f3ce96ed90639d8d8fefe852b79dea1d",
+    "records/64-time-for-harvest-upov14-variable.json": "dc30b033be252670c201835e2ec12b3b78e71df14aafea39533491281b14b2dd",
+    "records/65-tree-habit-upov14-trait.json": "8bb479957b6a7e8eed4f82a3a4e29bcb9fb54d4478202408f5adae96fcd99ab4",
+    "records/66-tree-habit-upov14-method.json": "4016871b2d85093816bfc80f839bc1274dba1cc197fcd3adc1b510db3841c3e4",
+    "records/67-tree-habit-upov14-scale.json": "79688b5d300625f45e21f0f3fadc7adeba7a6b6cf6cc4f78cee5169c63903316",
+    "records/68-tree-habit-upov14-variable.json": "396b14ac3a5ce22cbf7a6adb46adeac3407aea9200aff0e87d958945e0f4ad7f",
+    "records/69-shoot-internode-length-upov14-trait.json": "f4647cfdaed6da9a94fcdc81d1752a6c0045e2efe7e766a0e5b37cc7d9ff8821",
+    "records/70-shoot-internode-length-upov14-method.json": "50b7e4daac336cb14ca0405d676fa92bbaf5509889ad57e12911280b4b8f12f6",
+    "records/71-shoot-internode-length-upov14-scale.json": "e1393da0eea02d96daca5115da945e89cc14ea5e9366d2df5908978a51fe144a",
+    "records/72-shoot-internode-length-upov14-variable.json": "0d968276207a516c74d3611184113001de5f26cdb7a8a3de0193aed512f903fe",
+    "records/73-leaf-blade-width-upov14-trait.json": "ddaf0565a7677c501e733ecaa259ee886526f8c74c8b02276ba1f4916886202b",
+    "records/74-leaf-blade-width-upov14-method.json": "a2072c26d8dcd9da1ab518403ac8a8169960c5b406014870e5a515ca6cd9d295",
+    "records/75-leaf-blade-width-upov14-scale.json": "945114193e8b17f9fb6f3a509fca35819dfb756dc656e87b19956c7d8d7c5baf",
+    "records/76-leaf-blade-width-upov14-variable.json": "1499be04563803854c9e3d2420a8a52283cc51e41c1c7b7eaff51ec7a5a7ebc4",
+    "records/77-leaf-margin-incisions-upov14-trait.json": "532486cdd884c7e26403d8253b73cb4e19747ab3c11df06fe7bcdd5e8109a046",
+    "records/78-leaf-margin-incisions-upov14-method.json": "5da9de241dfab2507b005ccca4ee4ebdb29985c86ca2f77bfb528283bd73fb40",
+    "records/79-leaf-margin-incisions-upov14-scale.json": "fd1d410350fc490c3b6580c5afde26883997429cacd29d4c670f6bc644e565c3",
+    "records/80-leaf-margin-incisions-upov14-variable.json": "d902703d39981af245ea61510609ff1177a3990ac026c9ab46b5ca072a2f7568",
+    "records/81-leaf-blade-cross-section-upov14-trait.json": "0c5146fe2690488372108b76b6310034d8ddb3dbfd83d14d3c59f0e3132bce17",
+    "records/82-leaf-blade-cross-section-upov14-method.json": "4ceecf98a50581f9d5f3581d988bb709d38665dd24f17e2426089d7c84ec7806",
+    "records/83-leaf-blade-cross-section-upov14-scale.json": "4ec9cca987bfe416496347e0f85d487877a60a238c63a429890ab03a4f271d62",
+    "records/84-leaf-blade-cross-section-upov14-variable.json": "1927e2fa346a8c8084541b8eb26f43b37540b35b1083aeaee759106f75bb2295",
+    "records/85-petiole-length-upov14-trait.json": "6338048b5114e4289641312629e4fb806c7471e8a551354005758d629f3bea3c",
+    "records/86-petiole-length-upov14-method.json": "2a01627ee755c201f77b3a9d302f5772e3622e0be1700d7d3b23b3a8cd18ffe9",
+    "records/87-petiole-length-upov14-scale.json": "e91317e7109cf429302a5835f105bd68f6a0436486da3808eeef81fd0a5983f4",
+    "records/88-petiole-length-upov14-variable.json": "86f87bdf0aec09fbc2e504b8c915739b478b79d6b4ff40dac01172bc412c1628",
+    "records/89-flower-petal-arrangement-upov14-trait.json": "41cab0f441e31ff9efd572ee78ac8565bbc76a31afa0412d8951ccb91adee4c7",
+    "records/90-flower-petal-arrangement-upov14-method.json": "ca3033f1e1b008a9def29945f1d67c7f66011c820133a6ac8938b6527a1a0a28",
+    "records/91-flower-petal-arrangement-upov14-scale.json": "9c08719196599e3e1d68eefc5061b37ac2e994a80d4930cdb0d0c604421b96f1",
+    "records/92-flower-petal-arrangement-upov14-variable.json": "d299d9e311d71a8e8d7521f2fa030ed94d908abb1d882fc1dc745bb44d8b6fbe",
+    "records/93-fruit-height-diameter-ratio-upov14-trait.json": "c891d307b1dbf031d619e017d6df3aecd20aab18c0676ecfbcd1c8f8f7bcd582",
+    "records/94-fruit-height-diameter-ratio-upov14-method.json": "e6e80d1899de80c94cd45a1d758866669c3d3f2948a6b24b0a5b0324d5dfd80b",
+    "records/95-fruit-height-diameter-ratio-upov14-scale.json": "449bb791ee7245e62989c169f8e03d94bb396e9d00833c5b4bbe7fe145ef92db",
+    "records/96-fruit-height-diameter-ratio-upov14-variable.json": "4f9bfd21e8074250656c8969f83816940a14426ec797341ed259e201413eaf87",
+    "records/97-fruit-over-colour-hue-upov14-trait.json": "6fa689250f6d52a54f80191680965d4295d6b8d2833b3934abc099fcc694edb6",
+    "records/98-fruit-over-colour-hue-upov14-method.json": "160e31d2d4e7d25cf2f606ad535f9278a0a541e34875e7cbce6e649cf6b58256",
+    "records/99-fruit-over-colour-hue-upov14-scale.json": "8da225b6011ea7244955bcd96d3a9716533099a750afa2338cb3e8442581187c",
+    "records/100-fruit-over-colour-hue-upov14-variable.json": "5bd74430ed9ce77bab3144998a14e6dfa37e97295f4f766b761bf4b979250e13",
+    "records/101-fruit-over-colour-pattern-upov14-trait.json": "3d287e4714d941dca5e8cf0770c52687ed2f3b3dbd43315fa5f3aaa47c11b1a2",
+    "records/102-fruit-over-colour-pattern-upov14-method.json": "e97aabb28ac26443b249cdb3ce78369ee6e8b4b9bf678863181e151cd3a7f0ce",
+    "records/103-fruit-over-colour-pattern-upov14-scale.json": "6a87905af7c0d1768677b1f802bd880e951069384654b9adbe1ebede48e8661f",
+    "records/104-fruit-over-colour-pattern-upov14-variable.json": "409aea32bb6ff38eeb1c8ee939d94be7c5c0ea96f661aae9bc20ee70160806e2",
+    "records/105-fruit-flesh-firmness-upov14-trait.json": "e8b3c22bd74adc2ef638e4ef0ad65a60e10839fe70460b57dfca46f4cb1c9641",
+    "records/106-fruit-flesh-firmness-upov14-method.json": "491db59288526c4599ee02cfc9b8e8e83761df986f1cb1cab3897ef645cb5463",
+    "records/107-fruit-flesh-firmness-upov14-scale.json": "fbe4382493d6c3f0ec63b1502f3feb39ef77bbaddbf7097c81fd3ee4f135c563",
+    "records/108-fruit-flesh-firmness-upov14-variable.json": "d54bd6bac38f1f489c2bcb242e04973e6ecf528ea63a0da04d0fdd43945ea6cf",
+    "records/109-time-of-eating-maturity-upov14-trait.json": "75d7b655705e08c9636c046334bf25fb2fca536fea31e9da4fc32e0a88706529",
+    "records/110-time-of-eating-maturity-upov14-method.json": "80e6076b63f0eea88b48c2a5d37e2e34cae8f439d9965fdc297adc7ded0fe0b2",
+    "records/111-time-of-eating-maturity-upov14-scale.json": "75051f0cf214c71290b4b82bdbcfee2fa8878fb7f5e176651efd25c8450c0797",
+    "records/112-time-of-eating-maturity-upov14-variable.json": "97c78aeb301b18cd4c0a1203db685b3683a2782fbd1d12c6b63dffb66b727447"
+  },
+  "source_file_sha256": "c583550a03d9a4c8561f00bddbdcc033a29b2b2d6850e35a3312a4a4dd6cb37d",
+  "added": [
+    {
+      "trait": "leaf-blade-length-upov14",
+      "label": "Leaf blade length (apple, UPOV TG/14 char. 7)",
+      "characteristic": "7",
+      "name": "Leaf blade: length",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 7 (QN, MG/VG, key (c), stages 71-77), printed p.10; key (c) printed p.26; Ad. 7 printed p.28. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "trait": "leaf-blade-length-width-ratio-upov14",
+      "label": "Leaf blade length/width ratio (apple, UPOV TG/14 char. 9)",
+      "characteristic": "9",
+      "name": "Leaf blade: ratio length/width",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 9 (QN, MG/VG, key (c), stages 71-77), printed p.11; key (c) printed p.26; Ad. 9 printed p.28 (refers to Ad. 7). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "trait": "leaf-blade-glossiness-upov14",
+      "label": "Leaf blade glossiness (apple, UPOV TG/14 char. 11)",
+      "characteristic": "11",
+      "name": "Leaf blade: glossiness",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 11 (QN, VG, key (c), stages 71-77), printed p.11; key (c) printed p.26; no Ad. 11 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "leaf-petiole-length-ratio-upov14",
+      "label": "Leaf blade/petiole length ratio (apple, UPOV TG/14 char. 15)",
+      "characteristic": "15",
+      "name": "Leaf: ratio length of leaf blade / length of petiole",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 15 (QN, MG/VG, key (c), stages 71-77), printed p.12; key (c) printed p.26; Ad. 15 printed p.29 (refers to Ad. 7). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "trait": "petiole-anthocyanin-extent-upov14",
+      "label": "Petiole extent of anthocyanin colouration from base (apple, UPOV TG/14 char. 16)",
+      "characteristic": "16",
+      "name": "Petiole: extent of anthocyanin coloration from base",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 16 (QN, VG, key (c), stages 71-77), printed p.13; key (c) printed p.26; no Ad. 16 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "trait": "flower-stigma-position-upov14",
+      "label": "Flower stigma position relative to anthers (apple, UPOV TG/14 char. 19)",
+      "characteristic": "19",
+      "name": "Flower: position of stigmas relative to anthers",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 19 (QN, VG, key (d), stages 60-65), printed p.13; key (d) printed p.26; Ad. 19 printed p.30. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "flower-filament-anthocyanin-upov14",
+      "label": "Flower anthocyanin colouration at base of filament (apple, UPOV TG/14 char. 20)",
+      "characteristic": "20",
+      "name": "Flower: anthocyanin coloration at base of filament",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 20 (QN, VG, key (d), stages 65-69), printed p.14; key (d) printed p.26; Ad. 20 printed p.30. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "trait": "young-fruit-over-colour-area-upov14",
+      "label": "Young fruit relative area of over colour (apple, UPOV TG/14 char. 21)",
+      "characteristic": "21",
+      "name": "Young fruit: relative area of over color",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 21 (QN, VG, stages 73-74), printed p.14; no key printed; no Ad. 21 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "trait": "fruit-ribbing-upov14",
+      "label": "Fruit ribbing (apple, UPOV TG/14 char. 27)",
+      "characteristic": "27",
+      "name": "Fruit: ribbing",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 27 (QN, VG, key (e), stage 89), printed p.16; key (e) printed p.26; no Ad. 27 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "fruit-calyx-crowning-upov14",
+      "label": "Fruit crowning at calyx end (apple, UPOV TG/14 char. 28)",
+      "characteristic": "28",
+      "name": "Fruit: crowning at calyx end",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 28 (QN, VG, key (e), stage 89), printed p.17; key (e) printed p.26; no Ad. 28 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "fruit-over-colour-intensity-upov14",
+      "label": "Fruit intensity of over colour (apple, UPOV TG/14 char. 31)",
+      "characteristic": "31",
+      "name": "Fruit: intensity of over color",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 31 (QN, VG, keys (e)/(f), stage 89), printed p.18; keys (e)/(f) printed p.26; no Ad. 31 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "trait": "fruit-stripe-conspicuousness-upov14",
+      "label": "Fruit conspicuousness of stripes (apple, UPOV TG/14 char. 34)",
+      "characteristic": "34",
+      "name": "Fruit: conspicuousness of stripes",
+      "locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 34 (QN, VG, key (e), stage 89), printed p.19; key (e) printed p.26; no Ad. 34 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+      "source_id": "c3700000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "source": {
+    "id": "c3700000-0000-4000-8000-000000000001",
+    "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Apple TG/14/10",
+    "publisher": "International Union for the Protection of New Varieties of Plants (UPOV)",
+    "release": "TG/14/10 (2023-10-24)",
+    "sha256": "905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16",
+    "retrieved_via": "local 48-page copy re-verified 2026-12-22 against source 01 recorded SHA-256; UPOV TG/14/10 URL retained in source metadata",
+    "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg014.pdf",
+    "sha_match": true
+  },
+  "pre_existing_metadata_note": "Records 01-16 (Wave 3 pending-packs) use short characteristic locators without a PDF SHA and source_release '2010'; records 17-64 (PACK-EXPAND-004) include the full PDF SHA-256 and locators with source_release 'TG/14/10 (2023-10-24)'; records 65-112 (PACK-EXPAND-024) include full SHA-256 locators and '-upov14-' tokens. All 112 remain byte-unchanged. PACK-EXPAND-025 records use full SHA-256 locators, local_code token '-upov14-' and source_release 'TG/14/10 (2023-10-24)'."
+}

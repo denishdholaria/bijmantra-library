@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000122",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-glossiness-upov14-method",
+  "label": "Leaf blade glossiness (apple, UPOV TG/14 char. 11) — method",
+  "definition": "At stages 71-77 on fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)), classify leaf blade glossiness into UPOV states 1 absent or weak, 2 medium or 3 strong (TG characteristic 11).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 11 (QN, VG, key (c), stages 71-77), printed p.11; key (c) printed p.26; no Ad. 11 printed. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade (glossiness)"
+  },
+  "details": {
+    "procedure": "On fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)) at stages 71-77, assign leaf blade glossiness state 1 absent or weak, 2 medium or 3 strong.",
+    "sampling_unit": "fully developed leaves from the middle third of vigorous current-season shoots (VG)",
+    "assumptions": [
+      "Grouped ordinal states 1-3; do not impose gloss units, reflectance scores or dimensions.",
+      "The source prints no individual explanation Ad. 11; declare lighting, viewing angle, leaf position, number of leaves assessed and any reference used for glossiness.",
+      "Key (c) restricts observations to fully developed leaves from the middle third of vigorous vegetative current-season shoots at stages 71-77."
+    ]
+  }
+}

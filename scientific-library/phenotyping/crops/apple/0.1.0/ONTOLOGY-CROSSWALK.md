@@ -58,3 +58,22 @@ mapping accepted. Candidate variable-level observations only:
 - **Fruit pattern of over colour (apple, UPOV TG/14 char. 33, `fruit-over-colour-pattern-upov14`)** — same CO_370 sorter red-colour distribution counts (CO_370:0000868–0000896) are percentage class counts, not flush/stripe/mottle patterns; no colour-pattern variable exists — none-found.
 - **Fruit flesh firmness (apple, UPOV TG/14 char. 44, `fruit-flesh-firmness-upov14`)** — nearest CO_370 variables are quantitative flesh-firmness measurements CO_370:0000984 (`FirmnessAv_Measu_kg/cm2`, firmness average) and CO_370:0001005 (`Firmness_Obser_count`, pimprenelle firmness in kg/cm2). Different scale and method (kg/cm2 instrument readings versus UPOV grouped states 1–5) — incompatible, not a candidate.
 - **Time of eating maturity (apple, UPOV TG/14 char. 51, `time-of-eating-maturity-upov14`)** — nearest CO_370 variables are harvest date CO_370:0000992, GDD time to fruit maternity CO_370:0000934, fruit starch average/content CO_370:0000980 and CO_370:0001002, and eating-quality 1–8 sensory score CO_370:0000998 — each differs in scale and/or concept (dates, GDD index, starch instrument values, sensory quality score vs 13-state UPOV eating-maturity timing); none compatible. No mapping accepted.
+
+## PACK-EXPAND-025 candidate additions (2026-12-22)
+
+Full local CO_370 workbook (53 variables) inspected again on 2026-12-22 for
+all twelve new apple characteristics. No exact or compatible candidate found;
+no mapping accepted. Candidate variable-level observations only:
+
+- **Leaf blade length (apple, UPOV TG/14 char. 7, `leaf-blade-length-upov14`)** — no leaf-dimension trait in CO_370 — none-found.
+- **Leaf blade length/width ratio (apple, UPOV TG/14 char. 9, `leaf-blade-length-width-ratio-upov14`)** — no leaf ratio or leaf-dimension trait in CO_370 — none-found.
+- **Leaf blade glossiness (apple, UPOV TG/14 char. 11, `leaf-blade-glossiness-upov14`)** — no leaf glossiness or surface trait in CO_370 — none-found.
+- **Leaf blade/petiole length ratio (apple, UPOV TG/14 char. 15, `leaf-petiole-length-ratio-upov14`)** — no leaf or petiole ratio trait in CO_370 — none-found.
+- **Petiole extent of anthocyanin colouration from base (apple, UPOV TG/14 char. 16, `petiole-anthocyanin-extent-upov14`)** — no petiole or anthocyanin-extent trait in CO_370 — none-found.
+- **Flower stigma position relative to anthers (apple, UPOV TG/14 char. 19, `flower-stigma-position-upov14`)** — no flower-morphology trait in CO_370 — none-found. CO_370 has flowering dates only (CO_370:0000924, CO_370:0000928 and CO_370:0000931), which are phenology dates, not flower morphology.
+- **Flower anthocyanin colouration at base of filament (apple, UPOV TG/14 char. 20, `flower-filament-anthocyanin-upov14`)** — no flower anthocyanin or filament trait in CO_370 — none-found. The same three flowering-date variables are phenology dates only.
+- **Young fruit relative area of over colour (apple, UPOV TG/14 char. 21, `young-fruit-over-colour-area-upov14`)** — nearest CO_370 terms are mature-fruit sorter red-colour class variables CO_370:0000868–0000896 (ten percent classes from 0–10% to 90–100% red-colour component, measured as percentage counts by sorting machine) and fruit size-class counts CO_370:0000899–0000918; neither measures relative over-colour area on young fruit at stages 73–74 — incompatible, none-found.
+- **Fruit ribbing (apple, UPOV TG/14 char. 27, `fruit-ribbing-upov14`)** — no fruit ribbing or fruit-shape trait in CO_370 — none-found. Fruit size-class count variables CO_370:0000899–0000918 are distribution counts and incompatible with grouped ribbing states.
+- **Fruit crowning at calyx end (apple, UPOV TG/14 char. 28, `fruit-calyx-crowning-upov14`)** — no crowning, calyx-end or fruit-shape trait in CO_370 — none-found. Fruit size-class counts remain incompatible distribution counts.
+- **Fruit intensity of over colour (apple, UPOV TG/14 char. 31, `fruit-over-colour-intensity-upov14`)** — nearest CO_370 terms are sorter red-colour class variables CO_370:0000868–0000896 (percentage-bin fruit counts, not an intensity score) and fruit russeting percentage CO_370:0000921 (a different skin disorder) — incompatible in scale and concept; none-found for intensity.
+- **Fruit conspicuousness of stripes (apple, UPOV TG/14 char. 34, `fruit-stripe-conspicuousness-upov14`)** — same CO_370 sorter red-colour distribution counts CO_370:0000868–0000896 are percentage class counts, not stripe conspicuousness; no stripe or pattern variable exists — none-found.

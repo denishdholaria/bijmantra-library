@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000119",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-length-width-ratio-upov14-scale",
+  "label": "Leaf blade length/width ratio (apple, UPOV TG/14 char. 9) — scale",
+  "definition": "Leaf blade ratio of length to width in grouped UPOV states from very low to very high (UPOV characteristic 9, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 9 (QN, MG/VG, key (c), stages 71-77), printed p.11; key (c) printed p.26; Ad. 9 printed p.28 (refers to Ad. 7). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade (length/width ratio)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 very low; 2 very low to low; 3 low; 4 low to medium; 5 medium; 6 medium to high; 7 high; 8 high to very high; 9 very high.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000118",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-length-width-ratio-upov14-method",
+  "label": "Leaf blade length/width ratio (apple, UPOV TG/14 char. 9) — method",
+  "definition": "At stages 71-77 on fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)), assign leaf blade length/width ratio into grouped UPOV states 1-9 from very low to very high (TG characteristic 9; Ad. 9 referring to Ad. 7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 9 (QN, MG/VG, key (c), stages 71-77), printed p.11; key (c) printed p.26; Ad. 9 printed p.28 (refers to Ad. 7). PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade (length/width ratio)"
+  },
+  "details": {
+    "procedure": "On fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)) at stages 71-77, assign the leaf blade length/width ratio state 1 very low to 9 very high; record measured blade length, width and derived ratio alongside where taken.",
+    "sampling_unit": "fully developed leaves from the middle third of vigorous current-season shoots (MG/VG)",
+    "assumptions": [
+      "Grouped ordinal states 1-9; do not convert states to a numeric ratio without study measurement.",
+      "Ad. 9 refers to Ad. 7 without printing a separate measurement protocol; declare leaf position, instrument, sample size and calculation basis, and retain measured lengths, widths and derived ratios alongside where taken.",
+      "Key (c) restricts observations to fully developed leaves from the middle third of vigorous vegetative current-season shoots at stages 71-77; do not algebraically convert grouped length or width states to this ratio scale."
+    ]
+  }
+}

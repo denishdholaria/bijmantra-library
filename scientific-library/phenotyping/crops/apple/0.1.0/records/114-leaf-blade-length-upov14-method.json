@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3700001-0000-4000-8000-000000000114",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-apple-wave3",
+  "local_code": "leaf-blade-length-upov14-method",
+  "label": "Leaf blade length (apple, UPOV TG/14 char. 7) — method",
+  "definition": "At stages 71-77 on fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)), classify leaf blade length into grouped UPOV states 1-9 from very short to very long (TG characteristic 7; Ad. 7 printed p.28).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3700000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-025 apple leaf, flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/14/10 Apple (2023-10-24), Table of Characteristics characteristic 7 (QN, MG/VG, key (c), stages 71-77), printed p.10; key (c) printed p.26; Ad. 7 printed p.28. PDF sha256 905f829157aee385f6f4caae21d38ee85107fb502f647127a675086458e2cb16.",
+    "source_release": "TG/14/10 (2023-10-24)"
+  },
+  "scope": {
+    "taxon": "Malus domestica (Suckow) Borkh.",
+    "stage": "71-77",
+    "anatomy": "leaf blade (length)"
+  },
+  "details": {
+    "procedure": "On fully developed leaves from the middle third of vigorous vegetative current-season shoots (key (c)) at stages 71-77, assign leaf blade length state 1 very short to 9 very long; record measured leaf blade length alongside where taken.",
+    "sampling_unit": "fully developed leaves from the middle third of vigorous current-season shoots (MG/VG)",
+    "assumptions": [
+      "Grouped ordinal states 1-9; do not convert states to mm or cm without study measurement.",
+      "Ad. 7 is printed at p.28 without numeric cut-offs or a measurement unit; declare leaf position, instrument, sample size and measurement basis, and retain measured lengths alongside where taken.",
+      "Key (c) restricts observations to fully developed leaves from the middle third of vigorous vegetative current-season shoots at stages 71-77; keep this trait distinct from leaf blade width (characteristic 8) and leaf blade ratio (characteristic 9)."
+    ]
+  }
+}
