@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000129",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "petal-upper-side-colour-upov22-trait",
+  "label": "Petal colour of upper side (strawberry, UPOV TG/22 char. 25)",
+  "definition": "Colour of the upper side of the petal in UPOV states greenish white, white, light pink, medium pink, dark pink or red (UPOV characteristic 25, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 25 (PQ, VG, key (b)), printed p.14; key (b) in Explanations 8.1 printed p.20; no Ad. 25 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "full flower",
+    "anatomy": "petal (upper side)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "reproductive"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

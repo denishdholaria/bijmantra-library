@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000166",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-calyx-fruit-diameter-ratio-upov22-method",
+  "label": "Fruit diameter of calyx in relation to diameter of fruit (strawberry, UPOV TG/22 char. 39) — method",
+  "definition": "At picking ripeness (key (d)), excluding terminal fruits of infructescences, classify the calyx diameter in relation to fruit diameter into UPOV states 1 much smaller, 2 slightly smaller, 3 same size, 4 slightly larger or 5 much larger (TG characteristic 39; Ad. 39 printed p.28).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 39 (QN, VG, (+), key (d)), printed p.17; key (d) in Explanations 8.1 printed p.20; Ad. 39 printed p.28. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "picking ripeness",
+    "anatomy": "fruit (calyx diameter in relation to fruit diameter)"
+  },
+  "details": {
+    "procedure": "At picking ripeness (key (d)), excluding terminal fruits of infructescences, hold the sepals flat as directed in Ad. 39 (printed p.28), compare calyx diameter with fruit diameter and assign state 1 much smaller, 2 slightly smaller, 3 same size, 4 slightly larger or 5 much larger.",
+    "sampling_unit": "fruits at picking ripeness with sepals held flat, terminal fruits excluded (VG, key (d))",
+    "assumptions": [
+      "Grouped ordinal states 1-5; do not convert to diameter measurements or ratios without a declared measurement.",
+      "Key (d) printed in Explanations 8.1 p.20 directs observations at picking ripeness, excluding the terminal fruits of infructescences; char. 39 is asterisked (*) in the Table of Characteristics and Ad. 39 printed p.28 directs observations with the sepals held flat. Declare fruit sample number, orientation, how sepals are held and scoring basis.",
+      "Keep distinct from calyx size in relation to corolla (characteristic 21), calyx attachment position (characteristic 37) and sepal attitude (characteristic 38)."
+    ]
+  }
+}

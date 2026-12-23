@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000121",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "petal-shape-upov22-trait",
+  "label": "Petal shape (strawberry, UPOV TG/22 char. 23)",
+  "definition": "Shape of the petal in UPOV states elliptic, circular, transverse elliptic or ovate (UPOV characteristic 23, PQ).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 23 (PQ, VG, (+), key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; Ad. 23 printed p.24. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "full flower",
+    "anatomy": "petal (shape)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "reproductive"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

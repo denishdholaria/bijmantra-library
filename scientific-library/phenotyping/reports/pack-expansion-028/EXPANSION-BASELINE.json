@@ -1,0 +1,447 @@
+{
+  "mission": "PACK-EXPAND-028",
+  "start_commit": "b2e2aeb467035f951204e32076641c730a159b1d",
+  "foundation": {
+    "branch": "main",
+    "commit": "b2e2aeb467035f951204e32076641c730a159b1d",
+    "pull_request": null,
+    "review_status": "direct-to-main workflow authorized by repository owner on 2026-12-21; no independent review claimed"
+  },
+  "crop": "strawberry",
+  "before_records": 112,
+  "before_distinct_trait_slugs": 28,
+  "before_trait_records": 28,
+  "after_records": 176,
+  "after_distinct_trait_slugs": 44,
+  "after_trait_records": 44,
+  "before_hashes": {
+    "records/01-plant-growth-habit-upov22-trait.json": "d85b85cada33cd6e2473231fe59084031ddc9dba66fba6047f5f1c96edbec051",
+    "records/02-plant-growth-habit-upov22-method.json": "bf41cc778f98e180b453d1bec2d3d64925bf0633e6ea1a6dfa254a33045410ba",
+    "records/03-plant-growth-habit-upov22-scale.json": "94e1fbaf0f926fcc5465d526250602c70ad372b7eee127644519b007e164b90b",
+    "records/04-plant-growth-habit-upov22-variable.json": "07321c8ab9cb4bfe4f0f2704c3b9e94bff40db943b0a3195bee9185eb510e0b4",
+    "records/05-plant-vigor-upov22-trait.json": "c72174fa79e49a982ee815fd39af59d208d8124aa285254bacb2f08021375e82",
+    "records/06-plant-vigor-upov22-method.json": "67e8b9e60fb60edc95657d2a13f5e8c9478e8a5c36fa3239f4e8ae3ad3cbcdc3",
+    "records/07-plant-vigor-upov22-scale.json": "7cb832af61977391081c5313d5de8c28e9724af3c617f51a53ff7ff3613cb8e5",
+    "records/08-plant-vigor-upov22-variable.json": "fcf793007d60ba4a3ec8ec5dc598371bc9bad3b34c16c6a331e2fc5ef92feb8b",
+    "records/09-fruit-length-width-ratio-upov22-trait.json": "2010cfdb121d34105f025f6976325c09909b1855b3c025429341121b952f95d8",
+    "records/10-fruit-length-width-ratio-upov22-method.json": "8fbdf16fd7980bc315b0607414c60208d040d772404e69020319c7e1048f970c",
+    "records/11-fruit-length-width-ratio-upov22-scale.json": "5760093f9c075344bac9c8eca0c90ab0e7959bfe0ea3a5a3700ff87102a75de9",
+    "records/12-fruit-length-width-ratio-upov22-variable.json": "ee6ff5ebc25b807027c251e8df61e840a5dba06eb7e009248b4ad1b51b77e196",
+    "records/13-fruit-size-upov22-trait.json": "ed966b7a4aa772cf3598f4c3b56a9cd70722d9d5b756a73fb1c25d9c8b019c6c",
+    "records/14-fruit-size-upov22-method.json": "f61c7f4b566083da26ca944e1f3df72a6b64ee1ddfc93b53e944e671f971db09",
+    "records/15-fruit-size-upov22-scale.json": "fe55fa074635e8970723e72b38692613f1450aa853c175f0927aa94008b3d064",
+    "records/16-fruit-size-upov22-variable.json": "5130bca5e8485ae74511a6222b280ac8e8562125a045f0b2548733822928c495",
+    "records/17-plant-foliage-density-upov22-trait.json": "fc10faa1f1005347d3d04be335d0421c1900c7f173a157a2a366202a4fa6b28c",
+    "records/18-plant-foliage-density-upov22-method.json": "1349328146ce8108d23daf468f1d3ad178ba6d754ac6173cadf67275da6bde12",
+    "records/19-plant-foliage-density-upov22-scale.json": "34bdfadc2bbade11fd4cadb3304f8a868c82d280f18b15d7200b13a534934e42",
+    "records/20-plant-foliage-density-upov22-variable.json": "96a7576337f13300c219e24dcc57b4aa129ed8b02c127b04394ea0c70fa788f3",
+    "records/21-inflorescence-position-upov22-trait.json": "7b04dc5c851493826ac5b63a27cb61e51c7500471a0f830e006cf1f9e5196010",
+    "records/22-inflorescence-position-upov22-method.json": "8be44eb00312acf4b8355a73c97eaf8ab8a1ed411db8db93d02abf22d5f04fb9",
+    "records/23-inflorescence-position-upov22-scale.json": "166438e39cd4ee335ce2bd9b57b7fd68237cc9cbd5edb66d8079fd04983b51ac",
+    "records/24-inflorescence-position-upov22-variable.json": "1fccdc2cdbc22317afbe30cc51859ac6c78d0d39865fc7d54a241707340de931",
+    "records/25-leaf-size-upov22-trait.json": "9da6510bb0078e7f24bfc677c057788ad7e097b258daaee16edf4bdd84e2cced",
+    "records/26-leaf-size-upov22-method.json": "b4beaa2d91b01bcd3c3bc4f9c66771324d92626682c34a401414118b773717d3",
+    "records/27-leaf-size-upov22-scale.json": "b07eb3b59195f0668b5fa31ecd50da97674af054150edd8cd37b9f6a7d91b0a4",
+    "records/28-leaf-size-upov22-variable.json": "fd42e12ac78dfbdf35edcf3d86af7f512392d726d9e3f1daaa35a8a2e766beae",
+    "records/29-leaf-upper-colour-upov22-trait.json": "4cb431093a6d9789e8486935f7fb69132779c52e33141d94ce897a6828c0a866",
+    "records/30-leaf-upper-colour-upov22-method.json": "c51ca53dd8557d0fb5c3490ecefac1a00aef1bfcc7c7294c3953af262eefb5d9",
+    "records/31-leaf-upper-colour-upov22-scale.json": "bde6c89e9b9b32ab4fe6e7e4780ad6df261bf38bd52ea7cee79b707ac15d9622",
+    "records/32-leaf-upper-colour-upov22-variable.json": "e750943c7903a6fd782ca5cf749f87d944616a10c1289bc5892157b797a5ddeb",
+    "records/33-petiole-length-upov22-trait.json": "a7b43926416176eb2d276e543a81ec1a75094bc384273fbcc7437d3cbcd21ef3",
+    "records/34-petiole-length-upov22-method.json": "07629d8a33d2f77a7795276c83ad89369bdeb3009ccf1b956a6475b11e60a11e",
+    "records/35-petiole-length-upov22-scale.json": "8ae5586038f28d1a288dd07f8776417cb93c8b39ca0842ce985b0844c5e51a60",
+    "records/36-petiole-length-upov22-variable.json": "0b00ab14956500340bff2cf5f7e2f283fc787b1442461220827f8a83689749fa",
+    "records/37-flower-diameter-upov22-trait.json": "77b7dc9cde16236538bb7e8934a3855a111604d1a3301ce8aa66d6236e590c53",
+    "records/38-flower-diameter-upov22-method.json": "5c31c93cbb40fd6ba68f6f628277baaec9c2bc83daae744fbd7a09de4d98eaac",
+    "records/39-flower-diameter-upov22-scale.json": "b99a10171bb94ef297e9a9739d5694e65a4d81944733b9f45f3637b1a33bff52",
+    "records/40-flower-diameter-upov22-variable.json": "e60abf0f705f5afd9d4ad44121d4bce1074897a6ad03346d09393f58643cd8b5",
+    "records/41-fruit-shape-upov22-trait.json": "cae492ab948d0792349d247a42a88a46596deb559f89bcdc22262f122cd65d8d",
+    "records/42-fruit-shape-upov22-method.json": "2fd7e4efb57953b6688a0edd2b667567b6f8c21481d08c37cf516f8e6b912de9",
+    "records/43-fruit-shape-upov22-scale.json": "4ff2bb55db58d20bf7c95c02b4e1a18fef13b758cb239007146d1949cb52535a",
+    "records/44-fruit-shape-upov22-variable.json": "5554f48dbb865d259b248229784506badc1adba7f7d8630431dc0341369c5bd9",
+    "records/45-fruit-colour-upov22-trait.json": "3111faead947aa25e212ea46d1b07317790bd03608481a5a461640ac92a33952",
+    "records/46-fruit-colour-upov22-method.json": "3a8438ef90c69735b9de6146102e12faa40e5616ba7b245f920dd3b3d13e2d23",
+    "records/47-fruit-colour-upov22-scale.json": "d346780180d9427cb6beccfa1977562c80b89fac79feeb76cfe2860a40b91886",
+    "records/48-fruit-colour-upov22-variable.json": "6339bdad2fb1d2b91317c87b64447edd844ae75adbc430d85e8ee37f44e827bb",
+    "records/49-fruit-achene-colour-upov22-trait.json": "f5a10f6155042bbe0ce69ab1bf8d55cb985d84cc31a99db099063ea65256d6a6",
+    "records/50-fruit-achene-colour-upov22-method.json": "b02345587e7e455b58a5782ad9cd7142fbb90e7abfb752eeff9ef3ba93ab035e",
+    "records/51-fruit-achene-colour-upov22-scale.json": "8bf4cc9a5ad8c082ba0912fe32c5e00e9b654fbfd206da9a8c286cb62758e9a6",
+    "records/52-fruit-achene-colour-upov22-variable.json": "b4336275a1d0c6fc76a53ed577f6a9e9038465797b19bee73f43c9ac1f954350",
+    "records/53-fruit-flesh-colour-upov22-trait.json": "16a1686f837b69213591eb6f3abfc616443bba267931667c985f8b259833a898",
+    "records/54-fruit-flesh-colour-upov22-method.json": "526ba12a9155f71c1a80edca655ef49bfbf7d9a74a3794b1ebf7da9b565aa504",
+    "records/55-fruit-flesh-colour-upov22-scale.json": "d738e98b86af1dcb3e45e71e0534f5607ddcfe3dbffa50a259a5603523ca379f",
+    "records/56-fruit-flesh-colour-upov22-variable.json": "617d519793e51024514f835829642b2aa83d53165ea6fd2931b34cbdd290e243",
+    "records/57-time-of-beginning-of-flowering-upov22-trait.json": "2e03f7c0af2749e8b4a3a5c8460a3e6b2fd141afb394c01cf0e713f511ad3e84",
+    "records/58-time-of-beginning-of-flowering-upov22-method.json": "f5c7a11b0ca51fab884193f62fc8f878cd089c726decba3ad54fa7fb39e69765",
+    "records/59-time-of-beginning-of-flowering-upov22-scale.json": "53a28fbd01bc361d2f095c4076d127a2ebbc32521208571df4da70024e9ee10b",
+    "records/60-time-of-beginning-of-flowering-upov22-variable.json": "6f0918cc2e137e59ec042bb63b808624cf815ca3060aaed0fd612e1e33c9db85",
+    "records/61-time-of-beginning-of-fruit-ripening-upov22-trait.json": "a8396ad848a3a747e2fb915b707a3b29155fafa6929976345f9563d683f21e78",
+    "records/62-time-of-beginning-of-fruit-ripening-upov22-method.json": "89f9b695dcf2d31adc833d7aa2c1fa077576d33721ce91f991315f8980e9b2d1",
+    "records/63-time-of-beginning-of-fruit-ripening-upov22-scale.json": "78ab43069720dd552cbb758f2d840e3e2a0f8de58ac43e9175282e4a03b88155",
+    "records/64-time-of-beginning-of-fruit-ripening-upov22-variable.json": "02bf64c1bc4c532ab4626a6cc03280482135a89f33869a18b4270e98d539ded6",
+    "records/65-plant-stolon-number-upov22-trait.json": "a397269a7fed94ea1b43720b2be684634e58434a03cdc8a7698acca2ce5c805a",
+    "records/66-plant-stolon-number-upov22-method.json": "569f53b54e431ec45d794bd0f2756b20fb66b172d9c326333a78ecde7c13f59a",
+    "records/67-plant-stolon-number-upov22-scale.json": "512ee391fdc0f3f6228a8332c34b521fe7d0617a83ff254984fc2bc45981252a",
+    "records/68-plant-stolon-number-upov22-variable.json": "8f3afe56c9c507ac2fc7b5a586a35113e6760023f9f5323fca3f8529bb1ab72d",
+    "records/69-stolon-anthocyanin-intensity-upov22-trait.json": "77e90370e640d1bf6d7801b3e029245d6e658077eb4b723d14d2ad4645d612f0",
+    "records/70-stolon-anthocyanin-intensity-upov22-method.json": "76be68e5811c114bcda25306419a3209b9ac28a684344f71eaab6f686331fbe4",
+    "records/71-stolon-anthocyanin-intensity-upov22-scale.json": "fb43fa8a33f213d0b40af161c68724e5ec7ecf990ee40d2ae1bef95a0f65464f",
+    "records/72-stolon-anthocyanin-intensity-upov22-variable.json": "ab5189a208264fb7e1c0e9cf2f6601d809f0637975845b7f24d07eb09556f753",
+    "records/73-leaf-rugosity-upov22-trait.json": "7073dc067c0cf313e2fff1a69f821a2cfc5ab6ff72994defe09920af50e56b33",
+    "records/74-leaf-rugosity-upov22-method.json": "daaf9136f51282035066a034a24a7eefbbc48810f2afe42ed99e4d31addd0ef2",
+    "records/75-leaf-rugosity-upov22-scale.json": "5a9f298ecaed00565290d481fcb5cf8028cb6b2ed8de0ca6bd455aaec8381949",
+    "records/76-leaf-rugosity-upov22-variable.json": "389cfe6d8b554c6b837aee37dd7c000d5d2ad0d9503ceeafc291af339ff7fb21",
+    "records/77-leaf-glossiness-upov22-trait.json": "a6cba08255c4fa4c963a55c414fcb7a43119efa07424f58cd8e21893d7292102",
+    "records/78-leaf-glossiness-upov22-method.json": "14f083f68b97052f99b5adac6c0fa10d27dba3c900f9edb97c8987749ae99547",
+    "records/79-leaf-glossiness-upov22-scale.json": "14ab7ebcced9f5fe1d3023b2f093463975f631c48d29ea5249e8f7311fc1bbf1",
+    "records/80-leaf-glossiness-upov22-variable.json": "61cb4a1d9713b7f10239d5c6330d857593e1a4eaa99874c0375f9ffc2cf39611",
+    "records/81-terminal-leaflet-length-width-ratio-upov22-trait.json": "5fafe5d68ed637d83e22296681a3b078daaa6f772836e850d0c997dc67f8796c",
+    "records/82-terminal-leaflet-length-width-ratio-upov22-method.json": "497abc160301959adfe6b99f7be0a109cbc9893b85c3c1f2e311eeee6f95f249",
+    "records/83-terminal-leaflet-length-width-ratio-upov22-scale.json": "75c7941a250120ef069b1ae078b5f1cfee032afba47a016b64cca4e5e995f3da",
+    "records/84-terminal-leaflet-length-width-ratio-upov22-variable.json": "7efef4bea92403221674233ca31b4ba5b780b8ff9ad3b49d80d600de29f6ce80",
+    "records/85-terminal-leaflet-base-shape-upov22-trait.json": "13d5c89ccd21439adf2397ac3199119213cb8a0b2c90f539024e92d1bb5a51b6",
+    "records/86-terminal-leaflet-base-shape-upov22-method.json": "72f6cfb5352e4fbd2f872a9846415022a8ac429422cb705b17dcb0bbf65582f7",
+    "records/87-terminal-leaflet-base-shape-upov22-scale.json": "531914682bd496fd746f6bf3dc8b598237f60febbf84dff379d3ffc7d5700267",
+    "records/88-terminal-leaflet-base-shape-upov22-variable.json": "57c4f947312d307cd18f771f12299f2ec2907657d54a403e8b6ed0df170090b2",
+    "records/89-terminal-leaflet-margin-upov22-trait.json": "898774d63ef2086946d859245d41dcf05230bb5ac3f21e164b3f21a87fb0e8a4",
+    "records/90-terminal-leaflet-margin-upov22-method.json": "7fcf36cb726adcb39f581504be4645d9c0181ca24ae5cd81fb60f48645282747",
+    "records/91-terminal-leaflet-margin-upov22-scale.json": "00df213d8a5363b26aa2b60c6b78a85762d70d3878d5f29f46b65a2855d40d26",
+    "records/92-terminal-leaflet-margin-upov22-variable.json": "cbe01bb290e6137225fbc503d7f64306913309c7c62f3090cd6944b7fd4244aa",
+    "records/93-terminal-leaflet-margin-incision-depth-upov22-trait.json": "f9876394a3d9ec59ca4efe46145ab5a30bd19c838cde0b9af8f6be8bcb8f83cf",
+    "records/94-terminal-leaflet-margin-incision-depth-upov22-method.json": "cc48fdccfa1b5bad46ecb58ba8e8e48766df973e66a4f5786ed8990d571be981",
+    "records/95-terminal-leaflet-margin-incision-depth-upov22-scale.json": "ff79dd61b605250da84b692831b808b82dae850b1df22a74003922068f17083a",
+    "records/96-terminal-leaflet-margin-incision-depth-upov22-variable.json": "8730e231083ca6ef938402f224225f89e7c62fdbccca00664efa8807ad8e7764",
+    "records/97-leaf-cross-section-profile-upov22-trait.json": "75b76bc6270002688ad3b4865c1840bf2507bde69fe709ae00d4c88872858d41",
+    "records/98-leaf-cross-section-profile-upov22-method.json": "192f779e3e48584c362a928d29aed8978cec56caf6971963fb0345725f71f5ed",
+    "records/99-leaf-cross-section-profile-upov22-scale.json": "9d087e281cf6bf1e3747326738fabc9cd800d540d5675836792fbcbfdc44e8e8",
+    "records/100-leaf-cross-section-profile-upov22-variable.json": "f684a2491d180fa95754ea16da961386881e59aaef078f2a30035456e2a3e67a",
+    "records/101-petiole-hair-attitude-upov22-trait.json": "4463f6d789fa9ad2828f74b952f9727a5bafcb8a73efbdee2a145aed87743732",
+    "records/102-petiole-hair-attitude-upov22-method.json": "50382e153518d9defcf6db4340bc3b5444e9b3cb4bddf8fdecccdd36b6447c11",
+    "records/103-petiole-hair-attitude-upov22-scale.json": "c19d4416f489e0fcd0c0e485b28d2ced5f8026532b1dd907734fdee7ffba6203",
+    "records/104-petiole-hair-attitude-upov22-variable.json": "7c5824b4f8c3a6e05c81a60f4497c994f7ebe7aff2e9ea0d06624da1c8bdf322",
+    "records/105-stipule-anthocyanin-intensity-upov22-trait.json": "5a1a6aff33f8b0cb3e548a71e2dfe97efc8492b16e31eb5e3f8515ed8500fc50",
+    "records/106-stipule-anthocyanin-intensity-upov22-method.json": "830040a7538c312b1ec44a28521d3fa4aa313e3650cd7600f4ed92ac2a62920a",
+    "records/107-stipule-anthocyanin-intensity-upov22-scale.json": "2f5afa2304502549f32df5cf15981b4833a03a5e8cb46ef27ff5e1f359398f21",
+    "records/108-stipule-anthocyanin-intensity-upov22-variable.json": "0f1ab8132fe7869584fb11919434abc36955432ba1786cf34d8e783046ff3abb",
+    "records/109-flower-petal-arrangement-upov22-trait.json": "eccc184f854676464f04afbb04a7857abc968af420139e049de90bb754bead90",
+    "records/110-flower-petal-arrangement-upov22-method.json": "78c9b8c216340cc89f38c704c99dde66a5bf63d3ac64e4ecb88784d0d7e9ece3",
+    "records/111-flower-petal-arrangement-upov22-scale.json": "9f0960ad28b822ed535ef44c1415c23f0caabbc45c355665bcf427d999a7a59d",
+    "records/112-flower-petal-arrangement-upov22-variable.json": "5d810736f528ec8d1a6af0dfcc1c5c3772909c1623bb46c2d85b75ecea4cdf52"
+  },
+  "source_file_sha256": "35154caa939dc63a128d2fe67b4f179e0cd4e22c252eac8cd8f2303e4aa94204",
+  "added": [
+    {
+      "trait": "flower-calyx-size-relative-corolla-upov22",
+      "label": "Flower size of calyx in relation to corolla (strawberry, UPOV TG/22 char. 21)",
+      "characteristic": "21",
+      "name": "Flower: size of calyx in relation to corolla",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 21 (QN, VG, (+), key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; Ad. 21 printed p.24. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "flower-stamen-presence-upov22",
+      "label": "Flower stamen (strawberry, UPOV TG/22 char. 22)",
+      "characteristic": "22",
+      "name": "Flower: stamen",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 22 (QL, VG, key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; no Ad. 22 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        9
+      ]
+    },
+    {
+      "trait": "petal-shape-upov22",
+      "label": "Petal shape (strawberry, UPOV TG/22 char. 23)",
+      "characteristic": "23",
+      "name": "Petal: shape",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 23 (PQ, VG, (+), key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; Ad. 23 printed p.24. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "trait": "petal-length-width-ratio-upov22",
+      "label": "Petal ratio length/width (strawberry, UPOV TG/22 char. 24)",
+      "characteristic": "24",
+      "name": "Petal: ratio length/width",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 24 (QN, MG/VG, key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; no Ad. 24 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "petal-upper-side-colour-upov22",
+      "label": "Petal colour of upper side (strawberry, UPOV TG/22 char. 25)",
+      "characteristic": "25",
+      "name": "Petal: color of upper side",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 25 (PQ, VG, key (b)), printed p.14; key (b) in Explanations 8.1 printed p.20; no Ad. 25 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "trait": "fruit-maximum-width-position-upov22",
+      "label": "Fruit position of maximum width (strawberry, UPOV TG/22 char. 29)",
+      "characteristic": "29",
+      "name": "Fruit: position of maximum width",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 29 (QN, VG, (+), key (d)), printed p.15; key (d) in Explanations 8.1 printed p.20; Ad. 29 printed p.25. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "fruit-apex-shape-upov22",
+      "label": "Fruit shape of apex (strawberry, UPOV TG/22 char. 30)",
+      "characteristic": "30",
+      "name": "Fruit: shape of apex",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 30 (PQ, VG, (+), key (d)), printed p.15; key (d) in Explanations 8.1 printed p.20; Ad. 30 printed p.26. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "trait": "fruit-calyx-end-shape-upov22",
+      "label": "Fruit shape at calyx end (strawberry, UPOV TG/22 char. 31)",
+      "characteristic": "31",
+      "name": "Fruit: shape at calyx end",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 31 (PQ, VG, (+), key (d)), printed p.15; key (d) in Explanations 8.1 printed p.20; Ad. 31 printed p.26. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "trait": "fruit-band-without-achenes-width-upov22",
+      "label": "Fruit width of band without achenes (strawberry, UPOV TG/22 char. 33)",
+      "characteristic": "33",
+      "name": "Fruit: width of band without achenes",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 33 (QN, VG, (+), key (d)), printed p.16; key (d) in Explanations 8.1 printed p.20; Ad. 33 printed p.26. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "trait": "fruit-achene-position-upov22",
+      "label": "Fruit position of achenes (strawberry, UPOV TG/22 char. 34)",
+      "characteristic": "34",
+      "name": "Fruit: position of achenes",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 34 (QN, VG, (+), key (d)), printed p.16; key (d) in Explanations 8.1 printed p.20; Ad. 34 printed p.27. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "trait": "fruit-achene-density-upov22",
+      "label": "Fruit density of achenes (strawberry, UPOV TG/22 char. 36)",
+      "characteristic": "36",
+      "name": "Fruit: density of achenes",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 36 (QN, MG/VG, (+), key (d)), printed p.17; key (d) in Explanations 8.1 printed p.20; Ad. 36 printed p.27. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "fruit-calyx-attachment-position-upov22",
+      "label": "Fruit position of calyx attachment (strawberry, UPOV TG/22 char. 37)",
+      "characteristic": "37",
+      "name": "Fruit: position of calyx attachment",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 37 (QN, VG, (+), key (d)), printed p.17; key (d) in Explanations 8.1 printed p.20; Ad. 37 printed p.27. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "fruit-sepal-attitude-upov22",
+      "label": "Fruit attitude of sepals (strawberry, UPOV TG/22 char. 38)",
+      "characteristic": "38",
+      "name": "Fruit: attitude of sepals",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 38 (QN, VG, (+), key (d)), printed p.17; key (d) in Explanations 8.1 printed p.20; Ad. 38 printed p.27. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "fruit-calyx-fruit-diameter-ratio-upov22",
+      "label": "Fruit diameter of calyx in relation to diameter of fruit (strawberry, UPOV TG/22 char. 39)",
+      "characteristic": "39",
+      "name": "Fruit: diameter of calyx in relation to diameter of fruit",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 39 (QN, VG, (+), key (d)), printed p.17; key (d) in Explanations 8.1 printed p.20; Ad. 39 printed p.28. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "quality"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "trait": "fruit-core-colour-upov22",
+      "label": "Fruit colour of core (strawberry, UPOV TG/22 char. 41)",
+      "characteristic": "41",
+      "name": "Fruit: color of core",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 41 (PQ, VG, (+), key (d)), printed p.18; key (d) in Explanations 8.1 printed p.20; Ad. 41 printed p.28 (See Ad. 40). PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "trait": "flowering-runners-upov22",
+      "label": "Flowering runners (strawberry, UPOV TG/22 char. 44)",
+      "characteristic": "44",
+      "name": "Flowering runners",
+      "locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 44 (QL, VG), printed p.19; no key printed; no Ad. 44 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+      "source_id": "c3720000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology",
+        "reproductive"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        9
+      ]
+    }
+  ],
+  "source": {
+    "id": "c3720000-0000-4000-8000-000000000001",
+    "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Strawberry TG/22/11",
+    "publisher": "International Union for the Protection of New Varieties of Plants (UPOV)",
+    "release": "TG/22/11 (2023-08-31)",
+    "sha256": "f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f",
+    "retrieved_via": "local 40-page copy re-verified 2026-12-22 against source 01 recorded SHA-256; UPOV TG/22/11 URL retained in source metadata",
+    "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg022.pdf",
+    "sha_match": true
+  },
+  "pre_existing_metadata_note": "Records 1-16 (Wave 3 pending-packs) use short locators without a PDF SHA and source_release '2010'; records 17-64 (PACK-EXPAND-004) and 65-112 (PACK-EXPAND-027) include full PDF SHA-256 locators and source_release 'TG/22/11 (2023-08-31)'. All 112 remain byte-unchanged. PACK-EXPAND-028 records use full SHA-256 locators, local_code token '-upov22-', accessed date 2026-12-22 and source_release 'TG/22/11 (2023-08-31)'."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000150",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-achene-position-upov22-method",
+  "label": "Fruit position of achenes (strawberry, UPOV TG/22 char. 34) — method",
+  "definition": "At picking ripeness (key (d)), excluding terminal fruits of infructescences, classify achene position relative to the fruit surface into UPOV states 1 strongly below surface, 2 slightly below surface, 3 level with surface or 4 above surface (TG characteristic 34; Ad. 34 printed p.27).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 34 (QN, VG, (+), key (d)), printed p.16; key (d) in Explanations 8.1 printed p.20; Ad. 34 printed p.27. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "picking ripeness",
+    "anatomy": "fruit (achenes, central part of surface)"
+  },
+  "details": {
+    "procedure": "At picking ripeness (key (d)), excluding terminal fruits of infructescences, observe achenes on the central part of the fruit surface against Ad. 34 (printed p.27) and assign state 1 strongly below surface, 2 slightly below surface, 3 level with surface or 4 above surface.",
+    "sampling_unit": "central part of fruit surface, fruits at picking ripeness, terminal fruits excluded (VG, key (d))",
+    "assumptions": [
+      "Grouped ordinal states 1-4; do not convert to protrusion depths or millimetres without a declared measurement.",
+      "Key (d) printed in Explanations 8.1 p.20 directs observations at picking ripeness, excluding the terminal fruits of infructescences; char. 34 is asterisked (*) in the Table of Characteristics and Ad. 34 printed p.27 directs observations on the central part of the fruit surface. Declare fruit sample number, orientation, lighting, magnification if used and scoring basis.",
+      "Keep distinct from fruit position of maximum width (characteristic 29), fruit width of band without achenes (characteristic 33), fruit density of achenes (characteristic 36) and fruit achene colour (characteristic 35)."
+    ]
+  }
+}

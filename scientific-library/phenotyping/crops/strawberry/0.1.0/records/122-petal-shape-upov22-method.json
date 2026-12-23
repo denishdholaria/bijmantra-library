@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000122",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "petal-shape-upov22-method",
+  "label": "Petal shape (strawberry, UPOV TG/22 char. 23) — method",
+  "definition": "In full flower (key (b)), on non-terminal flowers (first flush for remontant varieties), classify petal shape into UPOV states 1 elliptic, 2 circular, 3 transverse elliptic or 4 ovate (TG characteristic 23; Ad. 23 printed p.24).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 23 (PQ, VG, (+), key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; Ad. 23 printed p.24. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "full flower",
+    "anatomy": "petal (shape)"
+  },
+  "details": {
+    "procedure": "In full flower (key (b)), observe petals of non-terminal flowers, using the first flush for remontant varieties, against Ad. 23 (printed p.24) and assign state 1 elliptic, 2 circular, 3 transverse elliptic or 4 ovate.",
+    "sampling_unit": "petals of flowers in full flower, non-terminal (VG, key (b))",
+    "assumptions": [
+      "PQ pseudo-qualitative states are encoded nominal 1-4 as printed; do not convert to dimensions or length/width ratios without a declared measurement.",
+      "Key (b) printed in Explanations 8.1 p.20 directs observations in full flower, excluding the terminal flower, and on the first flush of flowers for remontant varieties; Ad. 23 printed p.24 diagrams the four petal shapes. Declare flower position, sample number, viewing conditions and scoring basis.",
+      "Keep distinct from petal ratio length/width (characteristic 24), petal colour of upper side (characteristic 25) and petal arrangement (characteristic 20)."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000134",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "fruit-maximum-width-position-upov22-method",
+  "label": "Fruit position of maximum width (strawberry, UPOV TG/22 char. 29) — method",
+  "definition": "At picking ripeness (key (d)), excluding terminal fruits of infructescences, classify fruit position of maximum width into UPOV states 1 strongly towards calyx, 2 moderately towards calyx or 3 at middle (TG characteristic 29; Ad. 29 printed p.25).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 29 (QN, VG, (+), key (d)), printed p.15; key (d) in Explanations 8.1 printed p.20; Ad. 29 printed p.25. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "picking ripeness",
+    "anatomy": "fruit (position of maximum width)"
+  },
+  "details": {
+    "procedure": "At picking ripeness (key (d)), excluding terminal fruits of infructescences, observe fruit against Ad. 29 (printed p.25) and assign state 1 strongly towards calyx, 2 moderately towards calyx or 3 at middle.",
+    "sampling_unit": "fruits at picking ripeness, terminal fruits excluded (VG, key (d))",
+    "assumptions": [
+      "Grouped ordinal states 1-3; do not convert to width measurements, ratios or positions in millimetres without a declared measurement.",
+      "Key (d) printed in Explanations 8.1 p.20 directs observations at picking ripeness, excluding the terminal fruits of infructescences; Ad. 29 printed p.25 diagrams the three positions. Declare fruit sample number, orientation, viewing conditions and scoring basis.",
+      "Keep distinct from fruit shape (characteristic 28), fruit shape of apex (characteristic 30) and fruit shape at calyx end (characteristic 31)."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000118",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "flower-stamen-presence-upov22-method",
+  "label": "Flower stamen (strawberry, UPOV TG/22 char. 22) — method",
+  "definition": "In full flower (key (b)), on non-terminal flowers (first flush for remontant varieties), classify presence of the stamen into UPOV QL states 1 absent or 9 present (TG characteristic 22; no Ad. 22 printed).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 22 (QL, VG, key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; no Ad. 22 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "full flower",
+    "anatomy": "flower (stamen/anthers)"
+  },
+  "details": {
+    "procedure": "In full flower (key (b)), observe non-terminal flowers, using the first flush for remontant varieties, and assign state 1 absent or 9 present for stamens.",
+    "sampling_unit": "flowers in full flower, non-terminal (VG, key (b))",
+    "assumptions": [
+      "QL states encoded exactly as printed 1 absent and 9 present (nominal); do not recode to 0/1 or collapse into other scales in pooling.",
+      "Key (b) printed in Explanations 8.1 p.20 directs observations in full flower, excluding the terminal flower, and on the first flush of flowers for remontant varieties; char. 22 is asterisked (*) in the Table of Characteristics and no individual explanation Ad. 22 is printed. Declare flower position, sample number, dissection or viewing method and scoring basis.",
+      "Keep distinct from stamen height relative to the receptacle (a different trait in other contexts) and from petal traits (characteristics 23-25)."
+    ]
+  }
+}

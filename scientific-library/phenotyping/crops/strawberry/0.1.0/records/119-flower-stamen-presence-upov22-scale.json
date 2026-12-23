@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3720001-0000-4000-8000-000000000119",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-strawberry-wave3",
+  "local_code": "flower-stamen-presence-upov22-scale",
+  "label": "Flower stamen (strawberry, UPOV TG/22 char. 22) — scale",
+  "definition": "Presence of the stamen in the flower, encoded from UPOV QL states absent (1) or present (9) (UPOV characteristic 22, QL; notes 1/9 as printed).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3720000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-028 remaining strawberry flower and fruit descriptors (agent)",
+    "accessed_date": "2026-12-22",
+    "evidence_locator": "UPOV TG/22/11 Strawberry (2023-08-31), Table of Characteristics characteristic 22 (QL, VG, key (b)), printed p.13; key (b) in Explanations 8.1 printed p.20; no Ad. 22 printed. PDF sha256 f8cbe8ff5b598e30e5b105cc2dc70ef02297a4a002c3d104054a1770e5f0539f.",
+    "source_release": "TG/22/11 (2023-08-31)"
+  },
+  "scope": {
+    "taxon": "Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",
+    "stage": "full flower",
+    "anatomy": "flower (stamen/anthers)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "UPOV states: 1 absent; 9 present.",
+      "allowed_values": [
+        1,
+        9
+      ]
+    }
+  }
+}
