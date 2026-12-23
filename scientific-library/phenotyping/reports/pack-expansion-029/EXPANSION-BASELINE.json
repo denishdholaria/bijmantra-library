@@ -1,0 +1,200 @@
+{
+  "mission": "PACK-EXPAND-029",
+  "start_commit": "034f27573698be5513b0e853e016ef0891d545c2",
+  "foundation": {
+    "branch": "main",
+    "commit": "034f27573698be5513b0e853e016ef0891d545c2",
+    "pull_request": null,
+    "review_status": "direct-to-main workflow authorized by repository owner on 2026-12-21; no independent review claimed"
+  },
+  "crop": "oat",
+  "before_records": 64,
+  "before_distinct_trait_slugs": 16,
+  "before_trait_records": 16,
+  "after_records": 88,
+  "after_distinct_trait_slugs": 22,
+  "after_trait_records": 22,
+  "before_hashes": {
+    "records/01-time-of-panicle-emergence-upov20-trait.json": "9233f9673459d51b8a9f15a50ccb4ab927fd17406d1731efd53b1a4f68d1c99a",
+    "records/02-time-of-panicle-emergence-upov20-method.json": "5a7675e650e464037b29d36144bc96166bbdd3aa9d5c03358eb7284534c04e94",
+    "records/03-time-of-panicle-emergence-upov20-scale.json": "176473f3db16122a23f347a5b6ae4b9ffa71a0556b7c810baa15d37a41629f91",
+    "records/04-time-of-panicle-emergence-upov20-variable.json": "0723317cb62daea49a6d7adabc482d4a505d0d03c4a4b6de7117634448fb6708",
+    "records/05-plant-length-upov20-trait.json": "f1a926f85638f67083838e1f043357e637b456b1b7fc6c5f82fbab160e45503d",
+    "records/06-plant-length-upov20-method.json": "97351c10e49fd7fac02fffa973e02ff4e4cdd90d8d7408ab89b0105ed251f340",
+    "records/07-plant-length-upov20-scale.json": "dc6859ef31d1e02fceabc3f1ae6b57dcba580b55e5b75a94daa12abd53220bac",
+    "records/08-plant-length-upov20-variable.json": "e4b2860285a2e4cff939bc535a04c08a4675da732da65c5708723c22518e11bb",
+    "records/09-panicle-length-upov20-trait.json": "c65e68be7ecc102811004e07b0936c2ccfc6e210d1f1ba89bef2fa47b095da16",
+    "records/10-panicle-length-upov20-method.json": "93ef4c9220eb1a5af99050a4beaea80885528275f17247c5ecc453fada15041c",
+    "records/11-panicle-length-upov20-scale.json": "d871143f30c25e4f53ba7ada57f472738d9e963bc2814d704453ae2154047040",
+    "records/12-panicle-length-upov20-variable.json": "56f7eecc481a0d2c1333a2f84aaff8b4d5e1965d13fa1efe6b13cab82dd4f378",
+    "records/13-grain-husk-upov20-trait.json": "d5276419b3250d93dedd95fa4a1dcc9825a823aec3136ecd5062c6faeb81bef5",
+    "records/14-grain-husk-upov20-method.json": "2711c6377b62bbed77e2f9dd57c231dd2514d4efbab09dcf325c3042f32b54d4",
+    "records/15-grain-husk-upov20-scale.json": "ce6ec2bef6c4f572088174285aa74a5d16c910b117000ad413d3a45575ef4144",
+    "records/16-grain-husk-upov20-variable.json": "209aa2041020c573f747d7b347bf999835b77909674b4ee4490cc27958f47127",
+    "records/17-seed-lemma-colour-upov20-trait.json": "923b29ee6951f953cdc95f7adf030d32f765df922f434fdc77f0d9db9e6f7fe9",
+    "records/18-seed-lemma-colour-upov20-method.json": "9253e8c86445a851c5966ce7011ed1fe832ef3e3053471419835b2343cadade3",
+    "records/19-seed-lemma-colour-upov20-scale.json": "bc254681703171cb8c4056c9566547a42dbbc15e803bb4c036a08217a4f49c86",
+    "records/20-seed-lemma-colour-upov20-variable.json": "b179cdcbd843085867bd8059fdd10a1a03b6d4d5682beb6a494ccb7ff376fed7",
+    "records/21-plant-growth-habit-upov20-trait.json": "e0110f6a4ea7ba39ff06897cda764ef9cc355c46ca8498e005ab921800768234",
+    "records/22-plant-growth-habit-upov20-method.json": "f63ba18230fdb4b572f5b20ef453829582dd87826cf15ec4e71b4725547e6f46",
+    "records/23-plant-growth-habit-upov20-scale.json": "942b527ffa32c248772ee587c823842f0981d1390c05da3473e64abc7f11182d",
+    "records/24-plant-growth-habit-upov20-variable.json": "ab1f52bfda9e9eee195267513bdaeadd8f35a818d47e0f38ef6bbaca0eca3820",
+    "records/25-lowest-leaf-sheath-hairiness-upov20-trait.json": "d193ef37c9f3c49594965d15d30bc031687712e45d4ba549ebde32b621b36dad",
+    "records/26-lowest-leaf-sheath-hairiness-upov20-method.json": "a6cf780f256f9b320043d056019d9154d652db6b1008e4c4a0b0ca47ece8048d",
+    "records/27-lowest-leaf-sheath-hairiness-upov20-scale.json": "8d7a717eab90368b59fc62f693221c48a8c88dbed97dc03b70c1b2e72fb1bb5f",
+    "records/28-lowest-leaf-sheath-hairiness-upov20-variable.json": "23196cb9bfcffc49c5eb0c66bfde561f5507ac5127253695b82d0ed599e8672a",
+    "records/29-leaf-blade-margin-hairiness-upov20-trait.json": "056b156f35157468d385b541e21faf680576e7203264c3ac15cfc818c8bc69be",
+    "records/30-leaf-blade-margin-hairiness-upov20-method.json": "d7e2885943e51811661762475d2154fe3233a130b280b152f4fac6f115f30bc0",
+    "records/31-leaf-blade-margin-hairiness-upov20-scale.json": "be01ae73defc5aff9158cf2b4269087939e584d50b9c1eebac24efa488fd93a7",
+    "records/32-leaf-blade-margin-hairiness-upov20-variable.json": "a41754b806619ee8ed7e9355a7538b57cee9fdf9d003fc704530e7f976a784b2",
+    "records/33-recurved-flag-leaf-frequency-upov20-trait.json": "163ca6a5f6da6b10e87d0947d68187dccde27bf141a680c846c3f7f2a2836915",
+    "records/34-recurved-flag-leaf-frequency-upov20-method.json": "9474c98a1bbc14dbcfe9ea1f4f12a6604ca0579b62196bb8db0154d6095acfff",
+    "records/35-recurved-flag-leaf-frequency-upov20-scale.json": "036bf09966125f1ff4123fffd569eaa8f2c28a19aa1984155aacadca0c50cfb1",
+    "records/36-recurved-flag-leaf-frequency-upov20-variable.json": "e8ea097d9074a7668e57d78b7662716111e67d6351224398a97fdde1baf11fa9",
+    "records/37-stem-uppermost-node-hairiness-upov20-trait.json": "f68062fda523b5460a197c64274de7680254d7414e88c5e51426119f8d23a6a0",
+    "records/38-stem-uppermost-node-hairiness-upov20-method.json": "42bad7434801b9d197369d7fec294793102a32e1963efd80ceec8ff45d1f3ce7",
+    "records/39-stem-uppermost-node-hairiness-upov20-scale.json": "0abbb4e20f39232ce4bf65807fa061de475fd7edbca649ae5ab1478cfb701957",
+    "records/40-stem-uppermost-node-hairiness-upov20-variable.json": "a0920fc251130401c03da5c87d9ae5aa40f580e2ebfa0f49cbcdd4a95285a595",
+    "records/41-flag-leaf-sheath-glaucosity-upov20-trait.json": "e33efda71345b35c61c8f9588d95bff282e132eb238cf4ac2beaffdca38f4bb5",
+    "records/42-flag-leaf-sheath-glaucosity-upov20-method.json": "4e068283e1529da2a4271633139401dff235619ca13277e2cf8d873e93579a9a",
+    "records/43-flag-leaf-sheath-glaucosity-upov20-scale.json": "68ecde43c254e8ae7c5c6067d862372dbbf81206ab20f01076686bb74aa650b6",
+    "records/44-flag-leaf-sheath-glaucosity-upov20-variable.json": "2f284ffd16de11dec35b2cdc653a7302d669fdccc52a5d0f129a848a808f72ee",
+    "records/45-glume-glaucosity-upov20-trait.json": "79ec7e12bf1a239691ffcc2a90a5030f3dfb73ef569fd47fc440412a02122a51",
+    "records/46-glume-glaucosity-upov20-method.json": "5d0161ff2fdb978d14b1c07de912d28bb59aaeaba36b706a77611dbc0ce6e286",
+    "records/47-glume-glaucosity-upov20-scale.json": "67564e799a963d6281c4b6a73608ad5938adf14b2543dde4a9cde0cd6726e274",
+    "records/48-glume-glaucosity-upov20-variable.json": "8c849dadd57b2102c13108c50e5283e59a0653fb825cd6a9095c0158cf9646e5",
+    "records/49-panicle-branch-attitude-upov20-trait.json": "3897399d0d84cbf660f455e86b16c4a05ace30681c1866af9fba4370d480aea3",
+    "records/50-panicle-branch-attitude-upov20-method.json": "33cde54fa1521fdaa9dbf8b4de9f85f601d3e27a33ba2a503b2462f80fef1545",
+    "records/51-panicle-branch-attitude-upov20-scale.json": "dcb5e6e3ecb9909b2a818a09c1c18d58dd3ded68ba139f5d8ba77a2697652b91",
+    "records/52-panicle-branch-attitude-upov20-variable.json": "879264ee14fc59f02649091cbf536e89d47b8a40dbb6611f500d0775c04c1a36",
+    "records/53-glume-length-upov20-trait.json": "68ab5bd0a371574550eaee39ff81f727e0184d3253dd7691be7551cc3bf97d92",
+    "records/54-glume-length-upov20-method.json": "87ee7df339d3d93901bd152a943254c2fb083fc8b596fb9f78695fe32fe868da",
+    "records/55-glume-length-upov20-scale.json": "5c328ad19bac4e9d303290b9adeb60cbc16daa42d1ae350e680bd1782a71cef6",
+    "records/56-glume-length-upov20-variable.json": "4460a1ccdbaddcf00ec7811968e29b6a8bdc28a66b0ca1e44cfc265ef5e96310",
+    "records/57-primary-grain-lemma-glaucosity-upov20-trait.json": "fe9d7945cda3f51ff03e3f28d3e9fcbf4cf5d7e9ec7c98bf945c4f3d8fbe6419",
+    "records/58-primary-grain-lemma-glaucosity-upov20-method.json": "927f162faff5d03abfed4b0bdb7d7a43673a6cc1c5b5959bf7bd4a47330e802a",
+    "records/59-primary-grain-lemma-glaucosity-upov20-scale.json": "a532d7efa0f04c0b0d7a18a2b63e47c3513238741fe7cf68b7ced4e94c8e4d0b",
+    "records/60-primary-grain-lemma-glaucosity-upov20-variable.json": "3866943ab052559e42b22b02f4193b833bd90d4c8f18d409e770518db12a5468",
+    "records/61-seasonal-type-upov20-trait.json": "a4be1a01adfc2ac440fd2d26fd3fa545e1c501615e91b35b6b11f5c90e992903",
+    "records/62-seasonal-type-upov20-method.json": "9cd1c0364420ba7a9d3cb2232eb7a376c64ade6b26668837b9904ce19201104a",
+    "records/63-seasonal-type-upov20-scale.json": "d92592ce59cc0f50c08bf3148811fcba939a7096e07724abfb97531848309d68",
+    "records/64-seasonal-type-upov20-variable.json": "edfcab6092d4d94b66e6e6ecd30e7384f67d60812520946dc5398541d8fe8431"
+  },
+  "source_file_sha256": "02038081436ceb2b4ee8bd3761fbc8fa72eaead392d457710ffc9e6db8b5a0c4",
+  "added": [
+    {
+      "trait": "primary-grain-lemma-back-hairiness-upov20",
+      "label": "Primary grain lemma back hairiness (oat, UPOV TG/20/11 char. 16, brown/black lemma only, A. sativa only)",
+      "characteristic": "16",
+      "name": "Primary grain: hairiness of back of lemma",
+      "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 16 (QL, VG|A, (+), key (a) A. sativa only, stages 80-92; conditional only for varieties with Seed colour of lemma brown or black), printed p.13 and Ad. 16 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        9
+      ]
+    },
+    {
+      "trait": "primary-grain-base-hairiness-upov20",
+      "label": "Primary grain base hairiness (oat, UPOV TG/20/11 char. 17, A. sativa only)",
+      "characteristic": "17",
+      "name": "Primary grain: hairiness of base",
+      "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 17 (QN, VG|A, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 17 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "trait": "primary-grain-basal-hair-length-upov20",
+      "label": "Primary grain basal hair length (oat, UPOV TG/20/11 char. 18, A. sativa only)",
+      "characteristic": "18",
+      "name": "Primary grain: length of basal hairs",
+      "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 18 (QN, VG|A, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 18 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "trait": "primary-grain-awn-frequency-upov20",
+      "label": "Primary grain awn frequency (oat, UPOV TG/20/11 char. 19, A. sativa only)",
+      "characteristic": "19",
+      "name": "Primary grain: frequency of awns",
+      "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 19 (QN, VG|B, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 19 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "trait": "primary-grain-lemma-length-upov20",
+      "label": "Primary grain lemma length (oat, UPOV TG/20/11 char. 20, A. sativa only)",
+      "characteristic": "20",
+      "name": "Primary grain: length of lemma",
+      "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 20 (QN, MG|A/MS|A, key (a) A. sativa only, stage 92; no Ad. 20 printed), printed p.14; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "trait": "primary-grain-rachilla-length-upov20",
+      "label": "Primary grain rachilla length (oat, UPOV TG/20/11 char. 21, A. sativa only)",
+      "characteristic": "21",
+      "name": "Primary grain: length of rachilla",
+      "locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 21 (QN, VG|A, (+), key (a) A. sativa only, stage 92), printed p.14 and Ad. 21 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+      "source_id": "c3500000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5
+      ]
+    }
+  ],
+  "source": {
+    "id": "c3500000-0000-4000-8000-000000000001",
+    "title": "Guidelines for the Conduct of Tests for Distinctness, Uniformity and Stability: Oats TG/20/11",
+    "publisher": "International Union for the Protection of New Varieties of Plants (UPOV)",
+    "release": "TG/20/11, 2018-10-30",
+    "sha256": "6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4",
+    "retrieved_via": "local 30-page copy re-verified 2026-12-23 against source 01 recorded SHA-256; UPOV TG/20/11 URL retained in source metadata",
+    "url": "https://www.upov.int/documents/d/upov/tg-documents-en-tg020.pdf",
+    "sha_match": true
+  },
+  "pre_existing_metadata_note": "Records 1-16 (Wave 3 pending-packs) use short locators without a PDF SHA and source_release '2010'; records 17-64 (PACK-EXPAND-003) include full PDF SHA-256 locators and source_release 'TG/20/11, 2018-10-30'. All 64 remain byte-unchanged. PACK-EXPAND-029 records use full SHA-256 locators, local_code token '-upov20-', accessed date 2026-12-23 and source_release 'TG/20/11, 2018-10-30'."
+}

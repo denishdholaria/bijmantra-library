@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000074",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "primary-grain-basal-hair-length-upov20-method",
+  "label": "Primary grain basal hair length (oat, UPOV TG/20/11 char. 18, A. sativa only) — method",
+  "definition": "At stages 80-92 (A. sativa varieties only, key (a)), classify the length of the basal hairs of the primary grain into UPOV states 1 short, 3 medium or 5 long (TG characteristic 18; Ad. 18 printed p.18).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-029 remaining oat primary-grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 18 (QN, VG|A, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 18 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "80-92",
+    "anatomy": "primary grain basal hairs"
+  },
+  "details": {
+    "procedure": "At stages 80-92, on A. sativa varieties only, examine the basal hairs of the primary grain against Ad. 18 (printed p.18) and assign state 1 short, 3 medium or 5 long; record measured hair length alongside where taken.",
+    "sampling_unit": "primary grains at stages 80-92, A. sativa varieties only (VG|A, key (a))",
+    "assumptions": [
+      "Grouped ordinal states 1-3 (printed values 1, 3, 5); no numeric length cut-offs or unit are printed; do not convert to millimetres or micrometres without a declared measurement and sampling basis.",
+      "Key (a) printed in Explanations 8.1 p.15 restricts observations to Avena sativa L. only; the pack taxon also names A. nuda L., so declare species and do not apply this variable to A. nuda without a separate sourced method. Char. 18 is not asterisked (*) in the Table of Characteristics and Ad. 18 p.18 diagrams states 1, 3 and 5. Declare sample number, grain position, viewing conditions, magnification if used and scoring basis.",
+      "Keep distinct from hairiness of the back of the lemma (characteristic 16), hairiness of the base (characteristic 17), primary-grain lemma length (characteristic 20) and rachilla length (characteristic 21)."
+    ]
+  }
+}

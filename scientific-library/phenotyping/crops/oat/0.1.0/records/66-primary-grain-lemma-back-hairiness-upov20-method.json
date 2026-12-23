@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000066",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-oat-wave3",
+  "local_code": "primary-grain-lemma-back-hairiness-upov20-method",
+  "label": "Primary grain lemma back hairiness (oat, UPOV TG/20/11 char. 16, brown/black lemma only, A. sativa only) — method",
+  "definition": "At stages 80-92 (A. sativa varieties only, key (a)), for varieties whose seed lemma colour is brown or black, classify hairiness of the back of the primary-grain lemma into UPOV QL states 1 absent or 9 present (TG characteristic 16; Ad. 16 printed p.18).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-029 remaining oat primary-grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 16 (QL, VG|A, (+), key (a) A. sativa only, stages 80-92; conditional only for varieties with Seed colour of lemma brown or black), printed p.13 and Ad. 16 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "80-92",
+    "anatomy": "primary grain lemma (back)"
+  },
+  "details": {
+    "procedure": "At stages 80-92, on A. sativa varieties only and only for varieties whose seed lemma colour is brown or black (characteristic 1), examine the back of the primary-grain lemma against Ad. 16 (printed p.18) and assign state 1 absent or 9 present.",
+    "sampling_unit": "primary grains at stages 80-92, A. sativa varieties with brown or black seed lemma only (VG|A, key (a))",
+    "assumptions": [
+      "QL states encoded exactly as printed 1 absent and 9 present (nominal); do not recode to 0/1 or collapse into other scales in pooling.",
+      "Conditional descriptor: printed only for varieties with Seed: color of lemma brown or black (TG characteristic 16 and Ad. 16 printed p.18); record the underlying lemma colour (characteristic 1) and do not apply to varieties with white or yellow lemma. Char. 16 is not asterisked (*) in the Table of Characteristics.",
+      "Key (a) printed in Explanations 8.1 p.15 restricts observations to Avena sativa L. only; the pack taxon also names A. nuda L., so declare species and do not apply this variable to A. nuda without a separate sourced method. Ad. 16 p.18 diagrams states 1 absent and 9 present. Declare sample number, grain position, viewing conditions, magnification if used and scoring basis.",
+      "Keep distinct from seed lemma colour (characteristic 1), primary-grain lemma glaucosity (characteristic 12), hairiness of primary-grain base (characteristic 17) and length of basal hairs (characteristic 18)."
+    ]
+  }
+}

@@ -125,8 +125,9 @@ class Expand014Tests(unittest.TestCase):
         # bambara-groundnut vegetative evaluation descriptors; 023 completed
         # sesame evaluation and seed-quality descriptors; 024 completed apple
         # characterization descriptors; 027 completed strawberry stolon/leaf
-        # descriptors); all other packs must match the snapshot.
-        post_014_growth = {"common-bean", "cowpea", "faba-bean", "sweetpotato", "banana", "maize", "grape", "quinoa", "bambara-groundnut", "sesame", "apple", "strawberry"}
+        # descriptors; 029 completed remaining oat primary-grain descriptors);
+        # all other packs must match the snapshot.
+        post_014_growth = {"common-bean", "cowpea", "faba-bean", "sweetpotato", "banana", "maize", "grape", "quinoa", "bambara-groundnut", "sesame", "apple", "strawberry", "oat"}
         audit = load(R2 / "COVERAGE-AUDIT-014.json")
         self.assertEqual(audit["pack_count"], 45)
         self.assertEqual(set(audit["packs"]), {d.name for d in (PHENO / "crops").iterdir() if (d / "0.1.0/manifest.json").exists()})

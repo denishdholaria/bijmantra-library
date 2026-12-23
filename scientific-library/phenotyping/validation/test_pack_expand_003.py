@@ -98,10 +98,11 @@ class Expand003Tests(unittest.TestCase):
             man = load(base / "manifest.json")
             recs = [load(base / rel) for rel in man["record_files"]]
             # Wave-11/021 scoping: barley later gained full-manual traits
-            # (suffix >36) and quinoa later gained evaluation/stress
-            # descriptors (suffix >64); era-003 assertions scope to those
-            # cutoffs.
-            cutoff = {"barley": 36, "quinoa": 64}.get(pack)
+            # (suffix >36); quinoa later gained evaluation/stress
+            # descriptors (suffix >64) and oat later gained remaining
+            # TG/20/11 primary-grain traits (suffix >64); era-003
+            # assertions scope to those cutoffs.
+            cutoff = {"barley": 36, "quinoa": 64, "oat": 64}.get(pack)
             era = [
                 r for r in recs
                 if cutoff is None or int(r["id"].split("-")[-1]) <= cutoff

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000072",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-oat-wave3",
+  "local_code": "primary-grain-base-hairiness-upov20-variable",
+  "label": "Primary grain base hairiness (oat, UPOV TG/20/11 char. 17, A. sativa only) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Primary grain base hairiness (oat, UPOV TG/20/11 char. 17, A. sativa only).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-029 remaining oat primary-grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 17 (QN, VG|A, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 17 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "80-92",
+    "anatomy": "primary grain base"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3500001-0000-4000-8000-000000000069",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3500001-0000-4000-8000-000000000070",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3500001-0000-4000-8000-000000000071",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000075",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-oat-wave3",
+  "local_code": "primary-grain-basal-hair-length-upov20-scale",
+  "label": "Primary grain basal hair length (oat, UPOV TG/20/11 char. 18, A. sativa only) — scale",
+  "definition": "Length of the basal hairs of the primary grain in UPOV states short, medium or long (UPOV characteristic 18, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-029 remaining oat primary-grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 18 (QN, VG|A, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 18 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "80-92",
+    "anatomy": "primary grain basal hairs"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 short; 3 medium; 5 long.",
+      "allowed_values": [
+        1,
+        3,
+        5
+      ]
+    }
+  }
+}

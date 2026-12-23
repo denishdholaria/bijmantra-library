@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000065",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-oat-wave3",
+  "local_code": "primary-grain-lemma-back-hairiness-upov20-trait",
+  "label": "Primary grain lemma back hairiness (oat, UPOV TG/20/11 char. 16, brown/black lemma only, A. sativa only)",
+  "definition": "Hairiness of the back of the lemma of the primary grain, encoded from UPOV QL states absent (1) or present (9), only for varieties with brown or black seed lemma colour (UPOV characteristic 16, QL).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-029 remaining oat primary-grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 16 (QL, VG|A, (+), key (a) A. sativa only, stages 80-92; conditional only for varieties with Seed colour of lemma brown or black), printed p.13 and Ad. 16 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "80-92",
+    "anatomy": "primary grain lemma (back)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

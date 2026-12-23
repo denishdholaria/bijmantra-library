@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3500001-0000-4000-8000-000000000079",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-oat-wave3",
+  "local_code": "primary-grain-awn-frequency-upov20-scale",
+  "label": "Primary grain awn frequency (oat, UPOV TG/20/11 char. 19, A. sativa only) — scale",
+  "definition": "Frequency of awns on the primary grain in UPOV states absent or low, medium or high (UPOV characteristic 19, QN).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3500000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-029 remaining oat primary-grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "UPOV TG/20/11 Oats (2018-10-30), Table of Characteristics characteristic 19 (QN, VG|B, (+), key (a) A. sativa only, stages 80-92), printed p.13 and Ad. 19 p.18; key (a) definition printed p.15. PDF sha256 6ac996e932121334a19803f218c9ff6003ed2a772fcd58d47b70aeb71c766db4.",
+    "source_release": "TG/20/11, 2018-10-30"
+  },
+  "scope": {
+    "taxon": "Avena sativa L.; Avena nuda L.",
+    "stage": "80-92",
+    "anatomy": "primary grain awns"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "UPOV states: 1 absent or low; 3 medium; 5 high.",
+      "allowed_values": [
+        1,
+        3,
+        5
+      ]
+    }
+  }
+}
