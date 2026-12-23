@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000206",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "perigonium-colour-2013-method",
+  "label": "Perigonium colour (quinoa, IPGRI descriptors) — method",
+  "definition": "Inspect the perigonium and score colour 1-15 or 99 other (elaborate in descriptor 7.10 Remarks); declare stage, sample, perigonium part, lighting and colour chart (characterization descriptor 7.9.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.9.3 Perigonium colour, printed p.34. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "perigonium (around grain)"
+  },
+  "details": {
+    "procedure": "Inspect the perigonium and record 1 green, 2 white, 3 cream, 4 yellow, 5 golden yellow, 6 pink, 7 red, 8 orange, 9 light coffee, 10 coffee, 11 dark coffee, 12 reddish coffee, 13 purple, 14 grey, 15 black or 99 other; elaborate 99 in descriptor 7.10 Remarks and declare observation stage (not printed for 7.9.3), sample, perigonium part, lighting and colour chart.",
+    "sampling_unit": "perigonia (observation stage, sample size, grain/panicle scoring unit and colour chart unstated)",
+    "assumptions": [
+      "Source prints states 1-15 plus 99 other, the 99-other elaboration instruction in descriptor 7.10 Remarks, and no observation stage, sample size, perigonium part, lighting or colour chart; declare them. Do not import physiological maturity from adjacent descriptors 7.9.2/7.9.4.",
+      "Nominal colour categories include the coffee shade series (light, coffee, dark, reddish) and 99 other; do not treat them as an ordered scale or average codes as linear values. Keep 99 separate and elaborate it.",
+      "Distinct grain layers: perigonium colour (7.9.3) versus pericarp colour (7.9.10) versus episperm colour (7.9.12); do not merge layer colours. Perigonium handling/removal is not prescribed for this descriptor; declare it per study."
+    ]
+  }
+}

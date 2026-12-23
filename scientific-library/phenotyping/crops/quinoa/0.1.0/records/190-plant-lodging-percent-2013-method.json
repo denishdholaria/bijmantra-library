@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000190",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "plant-lodging-percent-2013-method",
+  "label": "Plant lodging [%] (quinoa, IPGRI descriptors) — method",
+  "definition": "Count the number of lodged plants and total number of plants of the accession, express lodged plants over total plants as a percentage, and indicate the phenological phase when lodging occurred (7.5.7.1); declare sample, lodged definition and assessment protocol (characterization descriptor 7.5.7).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.7 Plant lodging [%], printed p.30. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "accession stand (whole plants, lodging)"
+  },
+  "details": {
+    "procedure": "Count the number of lodged plants and the total number of plants of the accession, compute the lodged-to-total ratio as a percentage and record in %; indicate the phenological phase when lodging occurred per 7.5.7.1; declare sample/plot size, what counts as lodged, single or cumulative assessment, method and timing.",
+    "sampling_unit": "plants of the accession (lodged and total plants counted; sample or plot size and assessment timing unstated)",
+    "assumptions": [
+      "Descriptor 7.5.7 says 'Recorded as the ratio between number of lodged plants over total number of plants of the accession' and the heading prints [%]. Percentage bounds minimum 0 and maximum 100 are definitional, not source-printed thresholds; source prints no lodged definition, sample size, assessment method or timing; declare them.",
+      "Sub-descriptor 7.5.7.1 Phenological phase instructs 'Indicate the phenological phase when it has occurred' but prints no phase states or vocabulary; it is a required qualifier and is not modeled as a separate state scale in this mission. Declare the phase in method/study metadata and do not invent codes.",
+      "Do not substitute ordinal lodging susceptibility scales, stem angle, stem lying/breakage incidence or lodging scores for this percentage ratio; record the lodged/total count ratio and state the denominator.",
+      "Distinct from main stem shape (7.5.1), diameter (7.5.2), colour (7.5.3), pigmented axils (7.5.4) and striae (7.5.5-7.5.6); record separately."
+    ]
+  }
+}

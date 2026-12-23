@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000199",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "panicle-density-2013-scale",
+  "label": "Panicle density (quinoa, IPGRI descriptors) — scale",
+  "definition": "Panicle density, scored 1 lax, 2 intermediate or 3 compact (characterization descriptor 7.8.7, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.8.7 Panicle density (minimum descriptor), printed p.33. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "panicle"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 lax; 2 intermediate; 3 compact (panicle density; minimum descriptor; observation stage not printed).",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

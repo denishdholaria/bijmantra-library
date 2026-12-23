@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000207",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "perigonium-colour-2013-scale",
+  "label": "Perigonium colour (quinoa, IPGRI descriptors) — scale",
+  "definition": "Perigonium colour, scored 1 green, 2 white, 3 cream, 4 yellow, 5 golden yellow, 6 pink, 7 red, 8 orange, 9 light coffee, 10 coffee, 11 dark coffee, 12 reddish coffee, 13 purple, 14 grey, 15 black or 99 other (elaborate in descriptor 7.10 Remarks) (characterization descriptor 7.9.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.9.3 Perigonium colour, printed p.34. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "perigonium (around grain)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 green; 2 white; 3 cream; 4 yellow; 5 golden yellow; 6 pink; 7 red; 8 orange; 9 light coffee; 10 coffee; 11 dark coffee; 12 reddish coffee; 13 purple; 14 grey; 15 black; 99 other (elaborate in descriptor 7.10 Remarks) (perigonium colour).",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        99
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000210",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "grain-thickness-2013-method",
+  "label": "Grain thickness [mm] (quinoa, IPGRI descriptors) — method",
+  "definition": "Measure grain thickness in millimetres on 20 grains excluding the perigonium and average the measurements (characterization descriptor 7.9.5).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.9.5 Grain thickness [mm], printed p.34. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "grain (perigonium excluded)"
+  },
+  "details": {
+    "procedure": "Select 20 grains with perigonium excluded, measure each grain's thickness in mm following a declared orientation/axis, average the measurements and record in mm; declare observation stage (not printed), device, hydration/condition, orientation and rounding.",
+    "sampling_unit": "20 grains, perigonium excluded (observation stage, device, orientation and grain condition unstated)",
+    "assumptions": [
+      "Source requires an average of 20 grains excluding the perigonium; it prints no observation stage, measuring device, grain orientation/axis defining thickness versus width, hydration/moisture condition or rounding. Declare them.",
+      "Record in millimetres [mm]; source prints no numeric minimum, maximum or class thresholds. Minimum 0 is a definitional lower bound for a dimension, not a printed threshold.",
+      "Distinct from grain width (7.9.4, also average of 20 grains excluding perigonium), 1000-grain weight (7.9.6) and grain shape (7.9.13); do not substitute thickness for width or compute volume without a declared geometry."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000186",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "striae-colour-2013-method",
+  "label": "Striae colour (quinoa, IPGRI descriptors) — method",
+  "definition": "At full flowering inspect the striae in the middle part of the mid third and score colour 1 green, 2 yellow, 3 red, 4 purple or 99 other (elaborate in descriptor 7.9, Remarks) (characterization descriptor 7.5.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.6 Striae colour, printed p.30. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "striae in the middle part of the mid third (stem context, section 7.5)"
+  },
+  "details": {
+    "procedure": "At full flowering, inspect striae colour in the middle part of the mid third and record 1 green, 2 yellow, 3 red, 4 purple or 99 other; declare exact stem region, lighting, colour chart if used, magnification and sample. Elaborate state 99 and note the source's printed 'descriptor 7.9, Remarks' cross-reference.",
+    "sampling_unit": "striae in the middle part of the mid third at full flowering (sample size, exact stem region and magnification unstated)",
+    "assumptions": [
+      "Descriptor 7.5.6 says 'Observed in the middle part of mid third at full flowering.' Section 7.5 is Stem; declare the exact stem region observed (and do not substitute mid third leaves from section 7.7).",
+      "State 99 Other is printed with '(elaborate in descriptor 7.9, Remarks)'; the manual prints Collector remarks as 7.10 and has no 7.9 Remarks subsection. Preserve the cross-reference as printed, note the discrepancy and record the elaboration without silently redirecting it.",
+      "Nominal states 1 green, 2 yellow, 3 red, 4 purple and 99 other are categories, not an ordered severity scale; retain 99 separately and do not average codes as linear values.",
+      "Source gives no sample size, magnification, lighting, colour chart or exact portion of the mid third; declare them. Distinct from presence of striae (7.5.5) and main stem colour (7.5.3); record separately."
+    ]
+  }
+}

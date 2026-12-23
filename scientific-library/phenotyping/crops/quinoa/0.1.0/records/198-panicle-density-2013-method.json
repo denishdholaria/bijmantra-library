@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000198",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "panicle-density-2013-method",
+  "label": "Panicle density (quinoa, IPGRI descriptors) — method",
+  "definition": "Inspect the panicle and score density 1 lax, 2 intermediate or 3 compact; declare observation stage, sample and panicle part (characterization descriptor 7.8.7, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.8.7 Panicle density (minimum descriptor), printed p.33. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "panicle"
+  },
+  "details": {
+    "procedure": "Inspect the panicle and record 1 lax, 2 intermediate or 3 compact; declare observation stage (not printed for 7.8.7), sample size, panicle part and any density definition or measurement protocol used.",
+    "sampling_unit": "panicles (observation stage, sample size, panicle part and density definition unstated)",
+    "assumptions": [
+      "Asterisked minimum descriptor in source list; source prints only states 1 lax, 2 intermediate and 3 compact and no observation stage, sample size, panicle part, density definition or measurement protocol. Declare them; do not infer physiological maturity from adjacent panicle length/width descriptors (7.8.5-7.8.6).",
+      "Nominal category states (three classes), not a continuous compactness measurement; do not average codes as linear values or collapse classes across studies without a declared crosswalk.",
+      "Distinct from panicle shape (7.8.4), panicle length (7.8.5), panicle width (7.8.6), panicle colour (7.8.2-7.8.3) and leafiness; record separately."
+    ]
+  }
+}

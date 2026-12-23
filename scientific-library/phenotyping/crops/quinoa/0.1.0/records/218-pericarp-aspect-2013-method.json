@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000218",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "pericarp-aspect-2013-method",
+  "label": "Pericarp aspect (quinoa, IPGRI descriptors) — method",
+  "definition": "Inspect the grain pericarp and score aspect 1 ashen or 2 sucrose (literal printed labels; not a sucrose-content measurement); declare observation stage, sample, lighting and magnification (characterization descriptor 7.9.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-033 quinoa stem/branch/panicle/grain descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.9.9 Pericarp aspect, printed p.35. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "grain pericarp"
+  },
+  "details": {
+    "procedure": "Inspect the grain pericarp and record 1 ashen or 2 sucrose as printed; declare observation stage (not printed for 7.9.9), sample size, lighting, magnification and any interpretation of the state labels.",
+    "sampling_unit": "grains/grain pericarp (observation stage, sample size and scoring unit unstated)",
+    "assumptions": [
+      "Source prints exactly states '1 Ashen' and '2 Sucrose' with no definitions, observation stage, sample size, lighting, magnification or handling. The state 2 label 'Sucrose' is ambiguous and retained verbatim; it must not be interpreted as a sucrose-content measurement or replaced with another term without explicit adjudication.",
+      "Nominal categories, not an ordered severity scale; do not average codes as linear values. State definitions are not printed beyond the labels; declare the scoring criteria used.",
+      "Distinct from pericarp colour (7.9.10), episperm appearance (7.9.11), episperm colour (7.9.12) and grain shape (7.9.13); record separately. Do not confuse pericarp aspect with pericarp colour or seed composition."
+    ]
+  }
+}
