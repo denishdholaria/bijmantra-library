@@ -1,6 +1,6 @@
 # BijMantra Scientific Library — workstream lead board
 
-**Snapshot:** 2026-12-23. **Repository:** `denishdholaria/bijmantra-library`. **Current main:** `c76e17557da4ed9a386b05f1e81054a279a57ffa` (`PACK-EXPAND-032`). **Coordination check:** no open pull requests; four non-main remote branches remain, so recheck their scopes before starting work. Research merges are never publication approvals.
+**Snapshot:** 2026-12-23. **Repository:** `denishdholaria/bijmantra-library`. **Remote main:** `c76e17557da4ed9a386b05f1e81054a279a57ffa` (`PACK-EXPAND-032`). **Working main:** `cd7a199021c4489c03ad4db88dba6221a9599a1b` (one local commit ahead). **Coordination check:** no open pull requests; four non-main remote branches remain, so recheck their scopes before starting work. Research merges are never publication approvals.
 
 ## Executive decision
 
@@ -20,7 +20,7 @@
 - PLANT-002 is implemented: `release-locks.json` pins PO, TO, PECO, and PSO by release, commit, file size, Git blob SHA-1, and SHA-256. Its verifier and 14 offline regression tests pass.
 - On 2026-12-23, the four commit-pinned upstream artifacts were independently fetched and verified against their recorded sizes, Git blob hashes, SHA-256 digests, OBO identifiers, and release data versions. The verified source files were kept outside Git; no ontology text was imported.
 - Byte integrity does **not** establish redistribution rights, scientific correctness, or publication approval. Item-level rights review remains open, including imported third-party ontology content.
-- PLANT-003 is a three-edge groundnut mapping sample pinned to a source commit and Git blob. Its own report says it has not performed byte-level SHA-256 verification; relationships remain hierarchical source evidence, not approved scientific equivalences.
+- PLANT-003's three-edge groundnut mapping artifact was fetched and byte-verified on 2026-12-23. The pinned evidence now includes the SHA-256, and an opt-in verifier plus regression tests cover the byte lock. Relationships remain hierarchical source evidence, not approved scientific equivalences; rights and science review remain open.
 - Current local inventory: 45 crop-pack manifests and locks; 3,826 crop record JSON files; 158 crop source JSON files; 12 GSS mission directories; latest integrated crop expansion is PACK-EXPAND-032.
 
 ## Non-negotiable gates
@@ -33,7 +33,7 @@
 
 ## Proposed next sequence
 
-**Next, not yet allocated:** complete byte-level verification and provenance review for the PLANT-003 CO–TO mapping artifact, then extend the audit by only a small, explicitly selected sample. Preserve source relationship types and unknown/non-equivalent scientific status; use the existing knowledge-operations evidence and comparability paths. Do not assign a mission identifier or begin until the branch/PR preflight confirms a collision-free scope.
+**Next, not yet allocated:** obtain independent scientific and rights review of the existing three-edge PLANT-003 sample before expanding it. Preserve source relationship types and unknown/non-equivalent scientific status; use the existing knowledge-operations evidence and comparability paths. Do not assign a mission identifier or begin until the branch/PR preflight confirms a collision-free scope.
 
 **After that review:** consider a scientist-facing, non-approval demonstration using selected trait/method/scale examples from one crop. Correct candidate records only where source evidence, rights, and scientific review support the change.
 

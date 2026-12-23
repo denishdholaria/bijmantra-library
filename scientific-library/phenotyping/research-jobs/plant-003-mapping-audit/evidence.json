@@ -10,6 +10,10 @@
     "artifact": "groundnut-trait-ontology_withcropname.obo",
     "git_blob_sha1": "ada3b354d522569164061ef743a6e355bccc9e66",
     "size_bytes": 25614,
+    "sha256": "7b87d5cb3ac67010bb56cc26c419ee97840cb9cc6a6100481e72566dca724cbe",
+    "integrity_verified_utc_date": "2026-12-23",
+    "ontology_id": "co_337",
+    "format_version": "1.2",
     "raw_url": "https://raw.githubusercontent.com/Planteome/trait-mappings/7de27e22a59f855d37c8e03eed4e08b5f12d346d/groundnut-trait-ontology_withcropname.obo"
   },
   "sample": [

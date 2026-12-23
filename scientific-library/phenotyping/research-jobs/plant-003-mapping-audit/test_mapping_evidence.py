@@ -1,5 +1,6 @@
 import json
 import pathlib
+import re
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -15,6 +16,10 @@ class MappingEvidenceTests(unittest.TestCase):
         self.assertEqual(source["commit_sha1"], "7de27e22a59f855d37c8e03eed4e08b5f12d346d")
         self.assertEqual(source["git_blob_sha1"], "ada3b354d522569164061ef743a6e355bccc9e66")
         self.assertEqual(source["size_bytes"], 25614)
+        self.assertRegex(source["sha256"], re.compile(r"^[0-9a-f]{64}$"))
+        self.assertEqual(source["integrity_verified_utc_date"], "2026-12-23")
+        self.assertEqual(source["ontology_id"], "co_337")
+        self.assertEqual(source["format_version"], "1.2")
         self.assertIn(source["commit_sha1"], source["raw_url"])
 
     def test_sample_preserves_hierarchy_without_equivalence(self):
