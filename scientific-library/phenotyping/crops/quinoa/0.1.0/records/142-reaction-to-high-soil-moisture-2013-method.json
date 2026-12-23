@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000142",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "reaction-to-high-soil-moisture-2013-method",
+  "label": "Reaction to high soil moisture (quinoa, IPGRI descriptors) — method",
+  "definition": "Under natural conditions, score reaction to high soil moisture on the susceptibility scale 1 very low or no visible sign of susceptibility, 3 low, 5 intermediate, 7 high or 9 very high (evaluation descriptor 9.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 9.4 Reaction to high soil moisture, printed p.39 (section 9 susceptibility scale printed p.38). PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Observe plants under natural high soil moisture conditions and record susceptibility 1 very low or no visible sign, 3 low, 5 intermediate, 7 high or 9 very high; specify the conditions.",
+    "sampling_unit": "plants under natural conditions (sample size and scoring timing unstated)",
+    "assumptions": [
+      "Descriptor 9.4 gives no additional procedure beyond section 9: scored under natural conditions, which should be clearly specified. Declare waterlogging/soil-moisture event, duration, drainage context, location, plant part and scoring timing.",
+      "Lower scores mean lower susceptibility (greater tolerance of high soil moisture): 1 = very low or no visible sign of susceptibility; 9 = very high. Do not invert or rescale without a declared transformation.",
+      "No soil-moisture threshold, symptom definition, sample size or observation interval is printed; declare them and do not pool with managed waterlogging or pot assays."
+    ]
+  }
+}

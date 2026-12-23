@@ -277,7 +277,8 @@ class Expand021Tests(unittest.TestCase):
             self.assertEqual(locks[rel], sha(BASE / rel), rel)
         readme = (BASE / "README.md").read_text(encoding="utf-8")
         self.assertIn("PACK-EXPAND-021", readme)
-        self.assertIn("104 records", readme)
+        # Append-only: later missions may grow the record/trait totals.
+        self.assertRegex(readme, r"holds \d+ records across \d+ trait slugs")
         crosswalk = (BASE / "ONTOLOGY-CROSSWALK.md").read_text(encoding="utf-8")
         self.assertIn("PACK-EXPAND-021 candidate additions", crosswalk)
 

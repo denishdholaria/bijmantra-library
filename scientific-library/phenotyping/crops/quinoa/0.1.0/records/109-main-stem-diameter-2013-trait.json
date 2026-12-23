@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000109",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "main-stem-diameter-2013-trait",
+  "label": "Main stem diameter [mm] (quinoa, IPGRI descriptors)",
+  "definition": "Main stem diameter in millimetres recorded in the middle of the plant bottom third at physiological maturity, average of at least 10 plants (characterization descriptor 7.5.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.2 Main stem diameter [mm], printed p.29. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "main stem (middle of bottom third)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

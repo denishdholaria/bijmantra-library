@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000122",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "branching-presence-2013-method",
+  "label": "Presence of branching (quinoa, IPGRI descriptors) — method",
+  "definition": "Inspect the plant for branching and score 0 absent or 1 present (characterization descriptor 7.6.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.6.1 Presence of branching, printed p.30. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "whole plant (branching)"
+  },
+  "details": {
+    "procedure": "Inspect the plant and record whether branching is absent (0) or present (1); declare growth stage, which nodes or branches were assessed and sample.",
+    "sampling_unit": "whole plants (growth stage, sample size and branch definition unstated)",
+    "assumptions": [
+      "Source prints only 0 absent and 1 present and gives no observation stage, branch-size threshold or plant-part detail. Declare growth stage, what counts as a branch, sample size and protocol.",
+      "Nominal presence/absence is not a branch count or branchiness score; do not equate with number of primary branches (7.6.2), position of primary branches (7.6.3) or ordinal branchiness scoring systems.",
+      "Record separately from other branching descriptors; do not average 0/1 codes as measurements."
+    ]
+  }
+}

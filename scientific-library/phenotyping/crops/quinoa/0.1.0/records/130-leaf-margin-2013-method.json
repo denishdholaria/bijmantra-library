@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000130",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "leaf-margin-2013-method",
+  "label": "Leaf margin (quinoa, IPGRI descriptors) — method",
+  "definition": "At full flowering select mid third leaves of the main stem from at least 10 plants and score leaf margin 1 entire, 2 dentate or 3 serrate (characterization descriptor 7.7.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.2 Leaf margin, printed p.31. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "mid third leaves of main stem"
+  },
+  "details": {
+    "procedure": "At full flowering, select mid third leaves of the main stem from at least 10 plants, inspect the margin and record 1 entire, 2 dentate or 3 serrate; declare leaf position, magnification and sample.",
+    "sampling_unit": "mid third leaves of the main stem from at least 10 plants at full flowering",
+    "assumptions": [
+      "Section 7.7 preamble instructs describing mid third leaves of the main stem, selected from at least 10 plants, at full flowering; source prints no magnification, leaf number per plant or distinction within the mid third. Declare them.",
+      "Nominal states 1 entire, 2 dentate and 3 serrate are printed categorical codes, not an ordered severity scale; do not average codes as linear values or recode to other state numbers.",
+      "Distinct from leaf shape (7.7.1) and number of teeth on leaf blade (7.7.3); record separately."
+    ]
+  }
+}

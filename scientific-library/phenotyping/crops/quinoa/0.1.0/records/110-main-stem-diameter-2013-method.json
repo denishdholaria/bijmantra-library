@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000110",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "main-stem-diameter-2013-method",
+  "label": "Main stem diameter [mm] (quinoa, IPGRI descriptors) — method",
+  "definition": "At physiological maturity measure main stem diameter in millimetres in the middle of the plant bottom third and average at least 10 plants; declare measuring device and sample (characterization descriptor 7.5.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.2 Main stem diameter [mm], printed p.29. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "main stem (middle of bottom third)"
+  },
+  "details": {
+    "procedure": "At physiological maturity, measure the main stem diameter in the middle of the plant bottom third for at least 10 plants, average the measurements and record in mm; declare device, exact height, rounding and whether stems were live or dry.",
+    "sampling_unit": "main stems at physiological maturity; average of at least 10 plants",
+    "assumptions": [
+      "Source requires measurement in the middle of the plant bottom third at physiological maturity and an average of at least 10 plants; it does not name the measuring device, exact height, rounding precision or measurements per stem. Declare them.",
+      "Record in millimetres [mm]; source prints no numeric minimum, maximum or class thresholds. Minimum 0 is a definitional lower bound for a diameter, not a printed threshold.",
+      "Distinct from main stem shape (7.5.1), main stem colour (7.5.3) and plant height (7.4); declare cross-sectional axis and stem condition before pooling studies."
+    ]
+  }
+}

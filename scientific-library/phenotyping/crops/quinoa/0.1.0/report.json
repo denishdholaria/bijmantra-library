@@ -3,7 +3,7 @@
   "crop": "Quinoa",
   "status": "candidate",
   "sources_checked": 1,
-  "records_candidate": 104,
+  "records_candidate": 144,
   "coverage_domains": [
     "morphology",
     "seed",
@@ -11,7 +11,8 @@
     "harvestability",
     "quality",
     "phenology",
-    "abiotic-stress"
+    "abiotic-stress",
+    "reproductive"
   ],
   "unresolved": [
     "Perigonium exclusion is integral to grain width/weight descriptors -- do not pool with perigonium-included values.",
@@ -20,7 +21,12 @@
     "PACK-EXPAND-021 descriptors 8.2, 8.6-8.9, 8.11, 8.13 and 9.5 print no sample size, plot basis, observation interval, assay method or device details; 8.9 prints no physiological-maturity criterion and 9.1/9.3/9.5 are scored under natural conditions only. Declare criteria, conditions and protocols per study; do not pool with controlled-environment results.",
     "PACK-EXPAND-021 section 9 susceptibility scale runs 1 = very low or no visible sign of susceptibility to 9 = very high; lower scores mean lower susceptibility (greater tolerance). Do not invert or rescale without a declared transformation.",
     "PACK-EXPAND-021 descriptor 8.11 is printed 'Eflusion of saponin' (foam after stirring 0.5 g sample in 5 ml distilled water; 0 none, 3 few, 5 intermediate, 7 many); the source gives no stirring time/speed, water temperature or reading time. It is kept distinct from binary saponin presence (8.10).",
-    "Pre-existing quinoa records 01-64 use legacy local_code year token '-2010-' and carry source_release '2010' (records 01-16) or 'IPGRI quinoa descriptors book (descriptor numbering as printed)' (records 17-64) although the manual is dated 2013; preserved byte-unchanged in this append-only mission. New PACK-EXPAND-021 records use local_code token '-2013-' and source_release '2013'."
+    "Pre-existing quinoa records 01-64 use legacy local_code year token '-2010-' and carry source_release '2010' (records 01-16) or 'IPGRI quinoa descriptors book (descriptor numbering as printed)' (records 17-64) although the manual is dated 2013; preserved byte-unchanged in this append-only mission. New PACK-EXPAND-021 records use local_code token '-2013-' and source_release '2013'.",
+    "PACK-EXPAND-031 adds 10 unused quinoa 2013 characterization and abiotic-stress descriptors (7.5.1, 7.5.2, 7.5.4, 7.5.5, 7.6.1, 7.7.1, 7.7.2, 7.8.1, 9.2, 9.4) as 40 candidate records (suffixes 105-144); the pack now has 36 trait slugs / 144 records. Stages/anatomy preserved from printed methods: 7.5.1 and 7.5.2 at physiological maturity on main stem bottom third; 7.5.4 at flowering on main stem/primary branch axils; 7.5.5 at plant flowering on main stem; 7.6.1 prints no stage; 7.7.1 and 7.7.2 at full flowering on mid third main-stem leaves selected from at least 10 plants; 7.8.1 at full flowering on flowers; 9.2 under natural warm-season conditions; 9.4 under natural conditions with no extra printed stage.",
+    "PACK-EXPAND-031 scale semantics: nominal scales 7.5.1 [1,2], 7.5.4 [0,1,2], 7.5.5 [0,1], 7.6.1 [0,1], 7.7.1 [1,2], 7.7.2 [1,2,3], 7.8.1 [0,1]; continuous scale 7.5.2 in mm with minimum 0 (definitional diameter lower bound; source prints no numeric min/max/threshold); ordinal scales 9.2 and 9.4 use [1,3,5,7,9] on the section 9 susceptibility scale. Do not average nominal or ordinal codes as linear values or convert codes to measurements.",
+    "PACK-EXPAND-031 key caveats: 7.5.1 relies on printed Fig. 4 (not reproduced) for cross-sectional orientation; 7.5.2 requires the average of at least 10 plants but names no measuring device, exact height or rounding; 7.5.4 explicitly retains state 2 Undetermined (e.g. red stem/branches where pigmentation cannot be seen) and must not be collapsed; 7.5.5/7.6.1/7.7.1/7.7.2 give no sample size apart from section 7.7's at least 10 plants; 7.7.2 codes 1 entire/2 dentate/3 serrate are categorical not ordered severity; 7.8.1 0 absent (stigma exsertion) / 1 present (absence of anthers) must retain the printed male-sterility parentheticals and is not fertility confirmation; 9.2/9.4 lower scores mean lower susceptibility (greater tolerance), conditions must be clearly specified, and no heat/soil-moisture thresholds or symptom definitions are printed.",
+    "PACK-EXPAND-031 CO_367 lookup: local workbook scientific-library/resources/CO_367.xlsx (sha256 a5d941bcc3b88b5b2d85de26a8b81a4391d3201452e4750ce4b0512e498c6b2c; 40 variable rows) inspected on 2026-12-23; no mapping accepted. Candidates are 7.5.2 CO_367:0000044 StmDiaBse_M_mm (trait CO_367:0000045 Stem diameter near plant base; method CO_367:0000046; scale CO_367:0000047 mm Numerical; stage Maturity (~ BBCH 89)), 7.5.4 CO_367:0000083 AxlPig_E_0to1 (trait CO_367:0000084 Axil pigmentation; method CO_367:0000085; scale CO_367:0000086 0-1 Nominal; stage Flowering (~ BBCH 69); CO has only 0/1, omitting source state 2 Undetermined), 7.5.5 CO_367:0000079 StmStr_E_0to1 (trait CO_367:0000080 Stem striae; method CO_367:0000081; scale CO_367:0000082 0-1 Nominal; stage Flowering (~ BBCH 69)), 7.7.1 CO_367:0000087 StmLfShp_E_1to2 (trait CO_367:0000088 Stem leaf shape; method CO_367:0000089; scale CO_367:0000090 1-2 Nominal; stage Flowering (~ BBCH 69)), 7.7.2 CO_367:0000091 LfMgn_E_1to5 (trait CO_367:0000092 Leaf margin; method CO_367:0000093; scale CO_367:0000094 1-3-5 Nominal; stage Flowering (~ BBCH 69); CO state codes 1/3/5 differ from source 1/2/3). No direct candidate found for 7.5.1, 7.6.1, 7.8.1, 9.2 or 9.4; CO_367:0000009 Brnch_E_1to7 (Plant branchiness, Ordinal 1-3-5-7, Maturity) measures overall branch amount rather than binary branching presence and is not a 7.6.1 match. All candidates require scale/state-code, stage, sampling and method-detail verification.",
+    "PACK-EXPAND-031 legacy and prior-mission metadata: all 104 pre-existing records remain byte-unchanged, including records 01-16 with local_code token '-2010-' and source_release '2010' and records 17-64 with '-2010-' token and source_release 'IPGRI quinoa descriptors book (descriptor numbering as printed)' (PACK-EXPAND-003) plus records 65-104 with '-2013-' token and source_release '2013' (PACK-EXPAND-021). Source 01 remains byte-unchanged (release field legacy; PDF SHA-256 ec435f... matches 2013 manual). New 031 records use local_code token '-2013-', source_release '2013', accessed_date 2026-12-23 and full PDF SHA-256 locators; no new source file was added."
   ],
   "licence_blocks": [
     "Original sources not cleared for redistribution; licence_status=unverified, redistribution_allowed=false. Paraphrases only."
@@ -29,6 +35,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval. PACK-EXPAND-003 (2026-12-14) added 12 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-003/. PACK-EXPAND-021 (2026-12-22) added 10 candidate evaluation/stress descriptors from the 2013 quinoa manual (descriptors 8.2, 8.6-8.9, 8.11, 8.13, 9.1, 9.3, 9.5); pre-existing records unchanged; see reports/pack-expansion-021/."
+    "notes": "Generated candidate pack; validate.py run on main. Structural pass only — NOT scientific approval. PACK-EXPAND-003 (2026-12-14) added 12 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-003/. PACK-EXPAND-021 (2026-12-22) added 10 candidate evaluation/stress descriptors from the 2013 quinoa manual (descriptors 8.2, 8.6-8.9, 8.11, 8.13, 9.1, 9.3, 9.5); pre-existing records unchanged; see reports/pack-expansion-021/. PACK-EXPAND-031 (2026-12-23) added 10 candidate quinoa characterization/abiotic-stress descriptors from the 2013 manual (7.5.1, 7.5.2, 7.5.4, 7.5.5, 7.6.1, 7.7.1, 7.7.2, 7.8.1, 9.2, 9.4); pre-existing 104 records unchanged; quinoa now has 36 trait slugs / 144 records; see reports/pack-expansion-031/."
   }
 }

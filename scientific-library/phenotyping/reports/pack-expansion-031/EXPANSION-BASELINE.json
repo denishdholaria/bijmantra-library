@@ -1,0 +1,303 @@
+{
+  "mission": "PACK-EXPAND-031",
+  "start_commit": "8c3ab13178da45786c47c80f99b54ff38800015e",
+  "foundation": {
+    "branch": "main",
+    "commit": "8c3ab13178da45786c47c80f99b54ff38800015e",
+    "pull_request": null,
+    "review_status": "direct-to-main workflow authorized by repository owner on 2026-12-21; no independent review claimed"
+  },
+  "crop": "quinoa",
+  "before_records": 104,
+  "before_distinct_trait_slugs": 26,
+  "before_trait_records": 26,
+  "after_records": 144,
+  "after_distinct_trait_slugs": 36,
+  "after_trait_records": 36,
+  "before_hashes": {
+    "records/01-plant-height-2010-trait.json": "c11138c6263bb3da57bca41a666e86403fe41ff18445ac5eb063cd1110222a77",
+    "records/02-plant-height-2010-method.json": "b4a7aee54a566892fcbde5622cd9388a842998ebe5fbca041bb1a295da459cc5",
+    "records/03-plant-height-2010-scale.json": "7d62db919d1a1165a2372030f6bdb6cc9592580025b6d525c9c65aa825ada673",
+    "records/04-plant-height-2010-variable.json": "9c9a39c9d04341ac32cd0e96db3dc4611b9ec22aa2c9a578e0558354d02ce3e8",
+    "records/05-grain-width-2010-trait.json": "595bf30b8a76dd83dbd07463fe4faac49143832ce98868c3a51823d8febbaa63",
+    "records/06-grain-width-2010-method.json": "b00e3d75dbd87b6c669f2e610869664a2e255d4b7f0d4ef3eb5ed101865b4038",
+    "records/07-grain-width-2010-scale.json": "6a92728cb0375bcfc2feba1062b0c528bd0179a75bd9eac379f0eec1308813fd",
+    "records/08-grain-width-2010-variable.json": "ff79f91e5be5923810e36825b32bc9bf0b9218731fdc1ebaea33257ce0a7b7df",
+    "records/09-thousand-grain-weight-2010-trait.json": "dc8af4dc4f0c3c9790dcbd79cf31c944f38c073b9257080d3b8d8cc16466c4f8",
+    "records/10-thousand-grain-weight-2010-method.json": "b4dffd64181aa9460a42fe9b73733eecd5b31da916df2dde2f599f8eb50f33e2",
+    "records/11-thousand-grain-weight-2010-scale.json": "5dff296a321c36233cac806a987a0be112775461cff2136556cb2823d45f39ab",
+    "records/12-thousand-grain-weight-2010-variable.json": "9c5e44bf733a0b119987b15ed87d2c33529f881c118da2275cc0b40bfc9dff6e",
+    "records/13-seed-yield-per-plant-2010-trait.json": "1622bf659d21a6c44a3a4ff08d436d9682e4aaa4f14b159d18505fb701113234",
+    "records/14-seed-yield-per-plant-2010-method.json": "57bef61371090223594744a8e492c8fa3745c5604ec4d6158929c8a38b413e11",
+    "records/15-seed-yield-per-plant-2010-scale.json": "65ae782966a327b8c98b7c581588442a83471fc27c53e9e733eb8f22b9a89b57",
+    "records/16-seed-yield-per-plant-2010-variable.json": "c2e54a4002aea994e6d05b2615aa8af03f9232d2c9d842299e1a2d2dd42cfd88",
+    "records/17-growth-habit-2010-trait.json": "2ca276a04a1aa4fb9c6c6aee5ae4f1a876d26d100012a4634b0d5cad3e547fc9",
+    "records/18-growth-habit-2010-method.json": "33e21e7db38880ef796c2d0b5658228255dff80c9642caa0d5d7a518bc8a4d84",
+    "records/19-growth-habit-2010-scale.json": "a5e2376208b31573b509efd7a07638cb39196d76306cdc0d59d00f16e24a9e7f",
+    "records/20-growth-habit-2010-variable.json": "0969c2657d85c84421e39ecf13a49dda974c94e2010c71e361eeb0d062450482",
+    "records/21-main-stem-colour-2010-trait.json": "d1e16e9334003df3a3b07758052093e4788203fadd6fca158aef17e5f4f9ad36",
+    "records/22-main-stem-colour-2010-method.json": "136a42611683ad359fa01d0ee0653f37a917485adcee5281a06c48c1adae72cb",
+    "records/23-main-stem-colour-2010-scale.json": "f0bda360b6b25c84eb18b5bfce817a4500765c1089f04acd4f6bf9cd5d12b223",
+    "records/24-main-stem-colour-2010-variable.json": "2b93359be37b630bd82df68967af10678d40eb2817c70f762519c3c3ccce57d7",
+    "records/25-number-of-primary-branches-2010-trait.json": "6286f8d488dcc91ec62309d001dc724a4d797fc09b051f5ca82fff024c49e8be",
+    "records/26-number-of-primary-branches-2010-method.json": "bb9261d782ba2be409107d2b0f7bfe233b48ecf5fb9df621d51d270e18d27d35",
+    "records/27-number-of-primary-branches-2010-scale.json": "f30ea47c98e22bcd7e55cbf3361ae7bfd6ef3b4e150a152a757ec7b400aeea3d",
+    "records/28-number-of-primary-branches-2010-variable.json": "16aa6eeb5348bdaf39f028f9cc00b8c28be25b93cf536a702de4268a9c6a0c37",
+    "records/29-panicle-shape-2010-trait.json": "90ec84e096de88879fd25f3a8932c6b0a89bff935ba2c3ebb015120caad76f2a",
+    "records/30-panicle-shape-2010-method.json": "560ada0d9f0f0ca206635413f601174d9d0ed8fb7c7f6bf091731a5fde51f8f8",
+    "records/31-panicle-shape-2010-scale.json": "243105d92721411bf00cfdab73944735f1d328f51cc1c43751026fee252bb28c",
+    "records/32-panicle-shape-2010-variable.json": "9b959bb9a636b063b6e2019a5208d838cf70028a1881d6976fc09bd7858c018d",
+    "records/33-panicle-length-2010-trait.json": "4d6106a46394ba8763c5e842a071154bec035df73ada91dd269ab0de8f9b7ed4",
+    "records/34-panicle-length-2010-method.json": "9e478e9f0ed68e3de170053ec139e801d0dc5bb32f545f4a1a446e16473446f3",
+    "records/35-panicle-length-2010-scale.json": "5c61c17bdd6d82e2871370aa6bbc14059ded23adce2a224b6d15c09d100414ac",
+    "records/36-panicle-length-2010-variable.json": "e9acab073983c724ec5c311af4634dbdbc3cbc48410cde45d2c204ede1fc2957",
+    "records/37-dehiscence-degree-2010-trait.json": "5a2128cf6003bbd548ccd47f90d2fd94b8a9a54cfb9662e805baf2ddf4742358",
+    "records/38-dehiscence-degree-2010-method.json": "e3053d94edd58a7cbfdeb0443626bd2378dae6d32ba3c82597dccfd13108f12f",
+    "records/39-dehiscence-degree-2010-scale.json": "dcdb5e05ef858a8ad8ccf06fad82d378f3d19b27d681cfaca04c783d64755704",
+    "records/40-dehiscence-degree-2010-variable.json": "4c3a196a8f874f6c002c8cc704bd21b740c2a7edeaeea8feca102199ee95cd6e",
+    "records/41-pericarp-colour-2010-trait.json": "aff589d19d82397a3004f5016bab918e9933055d811f2dbba1dd7c37d1cdbc33",
+    "records/42-pericarp-colour-2010-method.json": "2c06f499c689bebda5e1016b31af0e5ed53c3e6ee80220f7ab93397fd37c9e77",
+    "records/43-pericarp-colour-2010-scale.json": "85869c3740de09f2dab8bc953b8518402400c33277f2c21a4414b34b57760fb2",
+    "records/44-pericarp-colour-2010-variable.json": "a6d12398b895a1fa3edeeee74523ee27d6c8d1ba8abb27ad76fb5dc3c1e9ee23",
+    "records/45-grain-shape-2010-trait.json": "6ba4d42e3838382188226e0f3f5a7631eadaa279b588d302ca2d9eb0e5f34518",
+    "records/46-grain-shape-2010-method.json": "d5b7d02a5f62e5ef6b986d1ae6881da54ab8f2fc1fb1c2827d89d3041d3d80d4",
+    "records/47-grain-shape-2010-scale.json": "3c3d71fbb18de9516427d792322aed6784d7df140130d8a1929fce0c11566794",
+    "records/48-grain-shape-2010-variable.json": "ddf0af19f6fc687193e7914a9a5ad0520b91b2a1d2189c17050abe4f5eb91ac0",
+    "records/49-days-to-floral-bud-formation-2010-trait.json": "cc0352a12dd3f55bd9408451be34909aa1de6814754fe8ff5ab740c4f1943de5",
+    "records/50-days-to-floral-bud-formation-2010-method.json": "cdfec509bfe229f030d7ea52a2df8a5edcaf2ae5798dc642493009775959df47",
+    "records/51-days-to-floral-bud-formation-2010-scale.json": "9f6308adbaa42229b20cd24a04a32a515dc42ae24bdad25f626a949de4f509ff",
+    "records/52-days-to-floral-bud-formation-2010-variable.json": "fe9c267a8302ccb79a17b65a8fc473feeb86d4ef6a87b5fcabcbfec7d0316744",
+    "records/53-days-to-start-of-flowering-2010-trait.json": "c41c4ab596871e02808d82d7d695705fb9950ca36f8889e51c7e6573a924ed9c",
+    "records/54-days-to-start-of-flowering-2010-method.json": "f805278c2f1109ecdc43b020ffc0c22246569458b26fc9f1f558fc4a83f19d2d",
+    "records/55-days-to-start-of-flowering-2010-scale.json": "ae3c6e01e3ce0d010df4ce70069b41a026ad743bdf1025e0724eaab0f503bf3c",
+    "records/56-days-to-start-of-flowering-2010-variable.json": "acc490128cd66aad7ea90626c35992804114e63dbea882bb51d800f4ad93afc9",
+    "records/57-days-to-50pct-flowering-2010-trait.json": "ed033948903d5cf7386bc4eebdc99bd59ada4b59c585dd9cfd69e55c1448e5c8",
+    "records/58-days-to-50pct-flowering-2010-method.json": "a71f70495e62d1a991098ad144128992dbd6010ef47a1a9069f8fb2a6a2f7f9f",
+    "records/59-days-to-50pct-flowering-2010-scale.json": "5249ecd06230bd6a45b69a934d139e88121743ccf3f7e8449831ae70fc4b7e79",
+    "records/60-days-to-50pct-flowering-2010-variable.json": "57c0a75d553be720fa7a03253d62942c9b5dd3d8d43f6f6e18cbf1b4da625e4b",
+    "records/61-saponin-presence-2010-trait.json": "8697302fb97dc9917ba6b4d28f3b7eb91ce734c52b6c4ac92695812c4c28676b",
+    "records/62-saponin-presence-2010-method.json": "0c80c65e7c8dd69525ad8b90cece71f98b2c0c3d388d70cfa17fd966257a0dc9",
+    "records/63-saponin-presence-2010-scale.json": "516769107229d049ef97fb88fab35b893daa69efcf0aa4d14ddff9b2cf4f994c",
+    "records/64-saponin-presence-2010-variable.json": "d0f66cbd1a8216eccccf4d170c868ff83180e6fd4a01125255aee24822bc895f",
+    "records/65-emergence-vigour-2013-trait.json": "0f3a4434fad032e7a9e7d9134b9ea7d18107d89fd6307bed24d889d379d027ea",
+    "records/66-emergence-vigour-2013-method.json": "9b46fd11f7414bb58eb80f77fdf2a568dbed013fbd110946c2d5d6131b185f4c",
+    "records/67-emergence-vigour-2013-scale.json": "b62e61f6a8e46708c744aa2c80d89118fe65a086743076b9bf13a20b084b4527",
+    "records/68-emergence-vigour-2013-variable.json": "0da5b129941ebba777f0bbcea65b61372ed61ce5bb113d86555c18b2c37a1488",
+    "records/69-days-to-end-of-flowering-2013-trait.json": "ef802df077328243610c28d9ae88d51f9fc27667872ebc170423592c1440eed6",
+    "records/70-days-to-end-of-flowering-2013-method.json": "aa43c25c3ca3c4a4783f99b23c1d47487f05410d1afcb7fdf860caa85d546832",
+    "records/71-days-to-end-of-flowering-2013-scale.json": "ffd0bf0c390d1a156d20ccdc009c359c332774f9e4cf22e39675af62518f2172",
+    "records/72-days-to-end-of-flowering-2013-variable.json": "0c232fd439e7739d43ba120592d708cdfa2bfe1e459bec344130ae4e14a4aba1",
+    "records/73-days-to-milk-stage-2013-trait.json": "fe8dccfbf155fddc2a911212998f6b87bf98611feafec05770d4c44748f0fc79",
+    "records/74-days-to-milk-stage-2013-method.json": "cea4cdbc7a0bcf90bedc21f88ac8729dfa4ee0a9b3bb98753c13a6f5cc92d82b",
+    "records/75-days-to-milk-stage-2013-scale.json": "48a2704e1a02390d56cef7d6b9d607d00318b62ce10126aaaa68cefa2d722e07",
+    "records/76-days-to-milk-stage-2013-variable.json": "794a8e26a58f5ec698434340786abe382f611070fdfa3e07a7b3b3ff3301e4bd",
+    "records/77-days-to-soft-dough-stage-2013-trait.json": "e6c34a4e98f5e7a479bc297f355199f63620b33974f7e544720339a525e41f3e",
+    "records/78-days-to-soft-dough-stage-2013-method.json": "baed06c5d0d62a416ed716bdda66d61c4919f36d6ea356cfb3540ed994e3bd41",
+    "records/79-days-to-soft-dough-stage-2013-scale.json": "49d7b16908609e65042c0b410e2d77b7eab79d5973a9249f9950a35b5d7bdaf5",
+    "records/80-days-to-soft-dough-stage-2013-variable.json": "20d896d6f29dcb0d764807a87455d9f2cff62265974d6e7009ed59699f5289a9",
+    "records/81-days-to-50pct-physiological-maturity-2013-trait.json": "bb8db5abd68b2b164d2acb4c7d688acd0d2c20e26f52782b050a01d281046ca8",
+    "records/82-days-to-50pct-physiological-maturity-2013-method.json": "35b0bddd54919a3b030fa8f57257447474f86b31ed31e7f773f6405c6ddd0b8c",
+    "records/83-days-to-50pct-physiological-maturity-2013-scale.json": "34d0ac44afb0c014505ee9e09e9c1ac55433abd2f504aaf3bc5082b3180b4314",
+    "records/84-days-to-50pct-physiological-maturity-2013-variable.json": "be7785327190d0db7b0b702abb7293b28b710e73349ff3278800ae7b6bd06132",
+    "records/85-saponin-effusion-2013-trait.json": "5c0ce8522f41dc952534b8c71bbfa938680c4310c505b4f81ad3933c507a585d",
+    "records/86-saponin-effusion-2013-method.json": "c904f4479f17a0b837000d5204dd62ca5edb59ba0f78dffee45b94f2baa927d3",
+    "records/87-saponin-effusion-2013-scale.json": "9580632caac7c4caf24f9d6b2bbd4741ab2dc4c6e2c5f54949134df80270ea16",
+    "records/88-saponin-effusion-2013-variable.json": "5476bdc5a5fdea46001d93741511e9c935a3fc21474b687c085f01fa99cf99e2",
+    "records/89-seed-protein-content-2013-trait.json": "3dc06e5aad4343c1e5930ba1159f275cd9a1ce70cce5bb5bf238ff3f55e358ae",
+    "records/90-seed-protein-content-2013-method.json": "821311686787d165bb5c8deaa2c201f3c5a8a6405dfdaf8c09d911dc1995e673",
+    "records/91-seed-protein-content-2013-scale.json": "2a49e50f3d97591dbdcf61be7485f9dfd5e7eda4fa6459630e7a1834333cf7c1",
+    "records/92-seed-protein-content-2013-variable.json": "2cd1d355f7a8b967f78325abd605a7f64c95f44a255df8b10449623a2886e641",
+    "records/93-reaction-to-frost-2013-trait.json": "7b142ea8386204c0ecdc7dd7c72effca998e1e95f2b50a9fd568af8c55ff348d",
+    "records/94-reaction-to-frost-2013-method.json": "956d48ee01fe6a133b065c39639b3a1181f832f56f1dd2be6b4f5cbdc6929803",
+    "records/95-reaction-to-frost-2013-scale.json": "201ef5f4c2a9b71fbb7b87b1e10429228cb206825f20515cee46de9eb60a99d8",
+    "records/96-reaction-to-frost-2013-variable.json": "6271386cfd7c07875aaa977a5afc451dc33289b8601ed891dfd5031d41c841c9",
+    "records/97-reaction-to-drought-2013-trait.json": "dfc22a959d622e9c92779f2d9e255d273c25d875360a083e82d837ac50b8073f",
+    "records/98-reaction-to-drought-2013-method.json": "d2536f533eaecab0d6ce0f6de923e296140706ece9d44cda883ede73e97839a9",
+    "records/99-reaction-to-drought-2013-scale.json": "64f8abb08b3c77208f6b70c0baa3664958bfd4f1a5bca868b89ff89da23c8802",
+    "records/100-reaction-to-drought-2013-variable.json": "86653c77bfa012a955792823466901a6b226d5a7f3155aec45b64d11960bbe53",
+    "records/101-reaction-to-hail-2013-trait.json": "d9451127998d842ef88e8a3e73ea6d358871999748f64dfbec1d3094631affb5",
+    "records/102-reaction-to-hail-2013-method.json": "7d3411f6cce10dddc2cfda839cbddcdfb1ed77d0a6f09af86cc21cc32a975e2b",
+    "records/103-reaction-to-hail-2013-scale.json": "d86576af469548441e94884ac4acaf49f6ed8d02e32dd63949838f098f220be8",
+    "records/104-reaction-to-hail-2013-variable.json": "02eb3baa756528443b349a206627e67b4efd33ea5c149048b2b0f3ad24f4a389"
+  },
+  "source_file_sha256": "40fd2cff7a95166bbac400d7731cee707312ead0a652ade0722241ea577f023f",
+  "added": [
+    {
+      "trait": "main-stem-shape-2013",
+      "label": "Main stem shape (quinoa, IPGRI descriptors)",
+      "descriptor": "7.5.1",
+      "name": "Main stem shape",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.1 Main stem shape, printed p.28. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2
+      ]
+    },
+    {
+      "trait": "main-stem-diameter-2013",
+      "label": "Main stem diameter [mm] (quinoa, IPGRI descriptors)",
+      "descriptor": "7.5.2",
+      "name": "Main stem diameter [mm]",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.2 Main stem diameter [mm], printed p.29. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "continuous",
+      "unit": "mm",
+      "minimum": 0
+    },
+    {
+      "trait": "pigmented-axils-presence-2013",
+      "label": "Presence of pigmented axils (quinoa, IPGRI descriptors)",
+      "descriptor": "7.5.4",
+      "name": "Presence of pigmented axils",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.4 Presence of pigmented axils, printed p.29. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "trait": "stem-striae-presence-2013",
+      "label": "Presence of striae (quinoa, IPGRI descriptors)",
+      "descriptor": "7.5.5",
+      "name": "Presence of striae",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.5 Presence of striae, printed p.30. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "trait": "branching-presence-2013",
+      "label": "Presence of branching (quinoa, IPGRI descriptors)",
+      "descriptor": "7.6.1",
+      "name": "Presence of branching",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.6.1 Presence of branching, printed p.30. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "trait": "leaf-shape-2013",
+      "label": "Leaf shape (quinoa, IPGRI descriptors)",
+      "descriptor": "7.7.1",
+      "name": "Leaf shape",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.1 Leaf shape, printed p.30. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2
+      ]
+    },
+    {
+      "trait": "leaf-margin-2013",
+      "label": "Leaf margin (quinoa, IPGRI descriptors)",
+      "descriptor": "7.7.2",
+      "name": "Leaf margin",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.2 Leaf margin, printed p.31. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "male-sterility-2013",
+      "label": "Male sterility (quinoa, IPGRI descriptors)",
+      "descriptor": "7.8.1",
+      "name": "Male sterility",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.8.1 Male sterility, printed p.32. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "reproductive"
+      ],
+      "scale_type": "nominal",
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "trait": "reaction-to-high-temperatures-2013",
+      "label": "Reaction to high temperatures (quinoa, IPGRI descriptors)",
+      "descriptor": "9.2",
+      "name": "Reaction to high temperatures",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 9.2 Reaction to high temperatures, printed p.39 (section 9 susceptibility scale printed p.38). PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "abiotic-stress"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "trait": "reaction-to-high-soil-moisture-2013",
+      "label": "Reaction to high soil moisture (quinoa, IPGRI descriptors)",
+      "descriptor": "9.4",
+      "name": "Reaction to high soil moisture",
+      "locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), evaluation descriptor 9.4 Reaction to high soil moisture, printed p.39 (section 9 susceptibility scale printed p.38). PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+      "source_id": "c3670000-0000-4000-8000-000000000001",
+      "domains": [
+        "abiotic-stress"
+      ],
+      "scale_type": "ordinal",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  ],
+  "source": {
+    "id": "c3670000-0000-4000-8000-000000000001",
+    "title": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives",
+    "publisher": "Bioversity International, FAO, PROINPA, INIAF and IFAD",
+    "release": "2013",
+    "sha256": "ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d",
+    "retrieved_via": "local copy re-verified 2026-12-23 against source 01 recorded SHA-256 (CGSPACE item 10568/69165)",
+    "url": "https://hdl.handle.net/10568/69165",
+    "sha_match": true
+  },
+  "pre_existing_metadata_note": "Records 01-64 (PACK-EXPAND-003) use legacy local_code token '-2010-'; records 01-16 carry source_release '2010' and records 17-64 carry source_release 'IPGRI quinoa descriptors book (descriptor numbering as printed)' although the manual is dated 2013. Records 65-104 (PACK-EXPAND-021) use '-2013-' and source_release '2013'. All 104 remain byte-unchanged. PACK-EXPAND-031 records (105-144) use '-2013-', source_release '2013', accessed_date 2026-12-23 and full PDF SHA-256 locators; source 01 remains byte-unchanged."
+}

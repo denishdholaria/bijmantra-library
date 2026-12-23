@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000106",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "main-stem-shape-2013-method",
+  "label": "Main stem shape (quinoa, IPGRI descriptors) — method",
+  "definition": "At physiological maturity observe a cross-sectional view of the main stem bottom third and score 1 cylindrical or 2 angular; see printed Fig. 4 (not reproduced) (characterization descriptor 7.5.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.5.1 Main stem shape, printed p.28. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "main stem (bottom third, cross section)"
+  },
+  "details": {
+    "procedure": "At physiological maturity, view or cut the main stem in cross-section in the bottom third and record 1 cylindrical or 2 angular; declare section height, cutting/view method, orientation and sample.",
+    "sampling_unit": "main stem cross-sections at physiological maturity (sample size unstated)",
+    "assumptions": [
+      "Source prints 'Cross sectional view. Observed on the bottom third at physiological maturity. See Fig. 4.' Fig. 4 is not reproduced; declare exact section height within the bottom third, cutting/view method, orientation and sample size.",
+      "Nominal states 1 cylindrical and 2 angular describe shape only; do not convert to diameter or transverse area and do not average codes as linear measurements.",
+      "Distinct from main stem diameter (7.5.2), main stem colour (7.5.3) and plant height (7.4); record alongside measurements without merging states."
+    ]
+  }
+}

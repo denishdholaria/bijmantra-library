@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000134",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "male-sterility-2013-method",
+  "label": "Male sterility (quinoa, IPGRI descriptors) — method",
+  "definition": "At full flowering observe flowers and score male sterility 0 absent (stigma exsertion) or 1 present (absence of anthers) (characterization descriptor 7.8.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-031 quinoa characterization and abiotic-stress descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.8.1 Male sterility, printed p.32. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "flowers (anthers and stigma)"
+  },
+  "details": {
+    "procedure": "At full flowering, inspect flowers for anthers and stigma exsertion and record 0 absent (stigma exsertion) or 1 present (absence of anthers); declare how flowers were sampled, whether bagging or fertility tests were used and whether scoring was per flower or plant.",
+    "sampling_unit": "flowers at full flowering (number of flowers/plants and scoring protocol unstated)",
+    "assumptions": [
+      "Source prints 0 Absent (stigma exsertion) and 1 Present (absence of anthers), observed at full flowering; the absence/presence refers to male sterility (anther absence), not general flower presence. Retain the printed parentheticals.",
+      "Source gives no magnification, number of flowers or plants scored, bagging, pollen viability or seed-set confirmation protocol. Declare them; do not infer male sterility from exserted stigma alone without declaring the criterion.",
+      "Nominal 0/1 class; do not pool with other reproductive traits or infer genetic male sterility status from a single flower."
+    ]
+  }
+}
