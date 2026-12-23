@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000170",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "leaf-granules-colour-2013-method",
+  "label": "Leaf granules colour (quinoa, IPGRI descriptors) — method",
+  "definition": "At full flowering inspect leaves and score leaf granules colour 0 absent, 1 white, 2 white-red (ridged/variegated), 3 purple or 4 red (characterization descriptor 7.7.9).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-032 quinoa remaining leaf and panicle descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.9 Leaf granules colour, printed p.32. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "leaf granules (mid third main-stem leaves per section 7.7 preamble)"
+  },
+  "details": {
+    "procedure": "At full flowering, inspect leaves for granule presence and colour and record 0 absent, 1 white, 2 white-red (ridged/variegated), 3 purple or 4 red; declare leaf surface(s), magnification, lighting, colour chart if used and sample.",
+    "sampling_unit": "leaves at full flowering (sample size beyond section 7.7 preamble unstated; granules per leaf unstated)",
+    "assumptions": [
+      "Descriptor 7.7.9 states observed at full flowering; section 7.7 preamble says mid third leaves of main stem selected from at least 10 plants. Source gives no definition of granules, magnification, leaf surface, number of leaves or granules, or lighting/colour chart. Declare them.",
+      "State 0 absent is distinct from the four colour states 1 white, 2 white-red (ridged/variegated), 3 purple and 4 red; retain 2 as printed. Nominal categories: do not treat 0-4 as an ordered severity scale or average codes.",
+      "Distinct from petiole colour (7.7.7), leaf lamina colour (7.7.8) and main stem colour (7.5.3); score separately."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000146",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "number-of-teeth-on-leaf-blade-2013-method",
+  "label": "Number of teeth on leaf blade (quinoa, IPGRI descriptors) — method",
+  "definition": "At full flowering count the total number of teeth per leaf on at least 10 leaves (one leaf per plant) and average the counts; declare whether sampled leaves were basal (7.7.3 text) or mid third main-stem leaves (section 7.7 preamble), tooth inclusion rule and magnification (characterization descriptor 7.7.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-032 quinoa remaining leaf and panicle descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.3 Number of teeth on leaf blade, printed p.31. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "leaf blade (7.7.3 says basal leaves; section 7.7 preamble says mid third main-stem leaves)"
+  },
+  "details": {
+    "procedure": "At full flowering, select at least 10 leaves (one leaf per plant), count all teeth on each leaf blade, average the counts and record teeth per leaf; declare whether leaf position followed 7.7.3's basal leaves or the section 7.7 preamble's mid third main-stem leaves, tooth inclusion criteria, magnification and sample.",
+    "sampling_unit": "at least 10 leaves, one leaf per plant, at full flowering (leaf position conflict between 7.7.3 text and section 7.7 preamble)",
+    "assumptions": [
+      "Leaf-position conflict is preserved: section 7.7 preamble says 'Description of the mid third leaves of main stem, selected from at least 10 plants. At full flowering.' but descriptor 7.7.3 says 'Total number of teeth per leaf, average of at least 10 basal leaves (one leaf per plant).' Declare which position was sampled; do not silently equate basal and mid third leaves.",
+      "Source requires one leaf per plant and an average of at least 10 leaves but prints no tooth counting rule (for example whether small basal lobes or serrations count), magnification or rounding. Declare them.",
+      "Average teeth per leaf is a non-negative continuous quantity because means of counts can be fractional; do not classify it as an ordinal margin score or equate it with leaf margin (7.7.2).",
+      "Distinct from leaf margin (7.7.2) and leaf dimensions (7.7.4-7.7.6); record separately."
+    ]
+  }
+}

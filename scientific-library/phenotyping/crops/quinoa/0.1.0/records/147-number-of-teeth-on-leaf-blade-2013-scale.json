@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000147",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "number-of-teeth-on-leaf-blade-2013-scale",
+  "label": "Number of teeth on leaf blade (quinoa, IPGRI descriptors) — scale",
+  "definition": "Total number of teeth per leaf blade averaged over at least 10 leaves (one leaf per plant) at full flowering; descriptor 7.7.3 text says basal leaves while the section 7.7 preamble says mid third leaves of the main stem (characterization descriptor 7.7.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-032 quinoa remaining leaf and panicle descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.3 Number of teeth on leaf blade, printed p.31. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "leaf blade (7.7.3 says basal leaves; section 7.7 preamble says mid third main-stem leaves)"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Average total number of teeth per leaf blade over at least 10 leaves (one leaf per plant) at full flowering; minimum 0; source prints no maximum or thresholds. Leaf-position conflict preserved between 7.7.3 basal leaves text and section 7.7 mid third main-stem preamble.",
+      "minimum": 0
+    },
+    "unit": "teeth per leaf"
+  }
+}

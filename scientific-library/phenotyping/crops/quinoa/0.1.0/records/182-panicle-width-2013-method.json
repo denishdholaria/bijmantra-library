@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000182",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "panicle-width-2013-method",
+  "label": "Panicle width [cm] (quinoa, IPGRI descriptors) — method",
+  "definition": "At physiological maturity measure the maximum width of the main panicle in centimetres on at least 10 plants and average; declare device, exact width plane and rounding (characterization descriptor 7.8.6, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-032 quinoa remaining leaf and panicle descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.8.6 Panicle width [cm] (minimum descriptor), printed p.33. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "physiological maturity",
+    "anatomy": "main panicle (maximum width)"
+  },
+  "details": {
+    "procedure": "At physiological maturity, measure the maximum width of the main panicle in cm for at least 10 plants, average the measurements and record in cm; declare device, exact measurement plane, whether branches or leaf tips were included, rounding and sample.",
+    "sampling_unit": "main panicles at physiological maturity; average of at least 10 plants",
+    "assumptions": [
+      "Asterisked minimum descriptor in source list; source requires maximum width of the main panicle at physiological maturity and average of at least 10 plants. It prints no measuring device, exact width plane, whether branches or leaf tips are included, or rounding; declare them.",
+      "Record in centimetres [cm]; source prints no numeric minimum, maximum or class thresholds. Minimum 0 is a definitional lower bound for width, not a printed threshold.",
+      "Distinct from main panicle length (7.8.5), panicle density (7.8.7), panicle shape (7.8.4) and leaf width (7.7.6); do not merge width with length or density."
+    ]
+  }
+}

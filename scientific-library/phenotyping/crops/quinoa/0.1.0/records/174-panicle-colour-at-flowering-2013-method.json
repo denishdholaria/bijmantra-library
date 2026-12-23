@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000174",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "panicle-colour-at-flowering-2013-method",
+  "label": "Panicle colour at flowering (quinoa, IPGRI descriptors) — method",
+  "definition": "At flowering observe the panicle and score colour 1 green, 2 purple, 3 red or 4 mixture (purple and red) (characterization descriptor 7.8.2, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-032 quinoa remaining leaf and panicle descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.8.2 Panicle colour at flowering (minimum descriptor), printed p.32. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "flowering",
+    "anatomy": "panicle"
+  },
+  "details": {
+    "procedure": "At flowering, inspect the panicle and record 1 green, 2 purple, 3 red or 4 mixture (purple and red); declare panicle part(s), sample size, lighting and colour chart if used.",
+    "sampling_unit": "panicles at flowering (sample size, number of panicles per plant and panicle part unstated)",
+    "assumptions": [
+      "Asterisked minimum descriptor in the source list; observed at flowering. Source gives no sample size, panicle part, lighting or colour chart. Declare them.",
+      "State 4 is printed as 'Mixture (purple and red)' only; do not generalize to arbitrary bicolour or collapse it into purple or red. Nominal states 1-4 are categories, not an ordered severity scale; do not average codes as linear values.",
+      "Distinct from panicle colour at physiological maturity (7.8.3), main stem colour (7.5.3) and other panicle traits (shape 7.8.4, length 7.8.5, width 7.8.6, density 7.8.7)."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000150",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "petiole-length-2013-method",
+  "label": "Petiole length [cm] (quinoa, IPGRI descriptors) — method",
+  "definition": "At full flowering select mid third leaves of the main stem from at least 10 plants (one leaf per plant), measure petiole length in centimetres following printed Fig. 5 (not reproduced) and average; declare endpoints, device and rounding (characterization descriptor 7.7.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-032 quinoa remaining leaf and panicle descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.7.4 Petiole length [cm], printed p.31. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "stage": "full flowering",
+    "anatomy": "petiole of mid third leaves of main stem"
+  },
+  "details": {
+    "procedure": "At full flowering, select one mid third main-stem leaf from each of at least 10 plants, measure petiole length in cm using the endpoints illustrated in printed Fig. 5 (not reproduced), average the measurements and record in cm; declare device, exact endpoints, rounding and orientation.",
+    "sampling_unit": "mid third main-stem leaves from at least 10 plants, one leaf per plant, at full flowering",
+    "assumptions": [
+      "Section 7.7 preamble instructs describing mid third leaves of main stem, selected from at least 10 plants, at full flowering; 7.7.4 requires average of at least 10 plants (one leaf per plant) and refers to printed Fig. 5 for the measurement. Fig. 5 is not reproduced; declare exact petiole endpoints (attachment to lamina base versus stem), device, rounding and orientation.",
+      "Record in centimetres [cm]; source prints no numeric minimum, maximum or class thresholds. Minimum 0 is a definitional lower bound for length, not a printed threshold.",
+      "Distinct from leaf length (7.7.5), leaf width (7.7.6) and petiole colour (7.7.7); do not sum petiole and blade into leaf length unless a declared protocol says so."
+    ]
+  }
+}
