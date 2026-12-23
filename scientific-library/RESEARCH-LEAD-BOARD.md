@@ -1,35 +1,44 @@
 # BijMantra Scientific Library — workstream lead board
 
-**Snapshot:** 2026-12-11. **Repository:** `denishdholaria/bijmantra-library`. **Current reviewed head:** `e10f45d48fc32f9d3f7d4f99fb5ded457aa3be81` (check live GitHub before acting). **Working policy:** one active integration-focused candidate mission at a time; research merges are never publication approvals.
+**Snapshot:** 2026-12-23. **Repository:** `denishdholaria/bijmantra-library`. **Current main:** `c76e17557da4ed9a386b05f1e81054a279a57ffa` (`PACK-EXPAND-032`). **Coordination check:** no open pull requests; four non-main remote branches remain, so recheck their scopes before starting work. Research merges are never publication approvals.
 
 ## Executive decision
 
-**Consolidate the existing scientific library before increasing crop count or initiating more independent streams.** The next bottleneck is not absence of terminology; it is evidence, release fidelity, and lack of independent scientific/licensing approval. One active work package is `PLANT-002`, which creates provenance-locked reference ontology artifacts **without importing their content**.
+**Consolidate and verify the existing scientific library before increasing crop coverage or starting another independent stream.** Candidate volume has grown substantially, but source rights, scientific review, and publication gates remain the limiting factors.
 
-| Track | Evidence in merged repository | State | Decision / next action |
+| Track | Current evidence | State | Decision / next action |
 |---|---|---|---|
-| Shared Planteome/Crop Ontology sources | PLANT-001 source inventory; four core reference ontologies; CO–TO mapping discovery | `PLANT-002` candidate active | Verify tagged release artifacts and create a reusable source-integrity boundary first. Then a narrowly scoped mapping audit. |
-| Phenotyping knowledge operations | Missions 035–044: 18 packs, 619 records, 122 sources, 132 variable quality profiles | Engineering work integrated; **0 accepted scientific equivalences** | Reuse source/evidence index and existing scientific comparison engine; no competing catalogue. |
-| Crop source reconciliation | Cotton CO358-001/002: 561 source variables, 19 local trait candidates, 9 complete variable candidates; **0 exact equivalences approved** | Candidate research integrated | Retain all differences in methods, denominators and stage definitions. Extend only through reviewed mappings. |
-| Bayesian tissue-culture optimisation | BTO-001…006 contracts, benchmarks and scientific caveats | Research integrated; not a production inference capability | Hold application integration until biological-unit, correlated uncertainty and statistical review gates close. |
-| Global Seed Standards | GSS research and regulatory evidence, including GSS-010 integration gates | Research integrated; authoritative publication blocked | Do not treat crop seed threshold candidates as current law. Rights and regulatory reviews are prerequisites. |
-| AuMatiKaya and REEVU | Separate runtime and specialist application development repositories | **Out of scope** here | No application schema, server, API, or AI agent runtime edits through an ontology research mission. |
+| Shared Planteome/Crop Ontology sources | 45 independent phenotyping crop packs, 3,826 `records/*.json` files, 158 `sources/*.json` files, and 45 record-lock files. PLANT-002 locks four upstream Planteome releases; PLANT-003 audits three groundnut CO–TO mapping edges. | Candidate research; rights and scientific approvals remain pending. | Continue narrowly with the PLANT-003 evidence path. Verify the mapping artifact bytes and provenance before extending the sample; reuse the existing comparison and evidence tools. |
+| Phenotyping knowledge operations | Missions 035–044 provide indexing, evidence, quality, semantics, and catalogue tooling. The crop-pack validator and its regression suite pass on the current tree. | Structural validation is healthy; this is not scientific approval. | Reuse existing knowledge operations. Do not create a competing catalogue or turn lexical similarity into equivalence. |
+| Crop source reconciliation | Cotton CO358 source intake, reconciliation, release-drift, and P0 evidence-gate work are present under `phenotyping/external-sources/cotton-co358/`. | Candidate reconciliation; exact scientific equivalence and publication still require human review. | Preserve differences in methods, denominators, and stages; extend only with source-backed evidence and review. |
+| Bayesian tissue-culture optimisation | BTO-001…006 contracts, prototypes, benchmarks, and validation are present. | Research only; not a production inference capability. | Hold application integration until biological-unit, correlated-uncertainty, statistical, and independent-review gates close. |
+| Global Seed Standards | GSS missions through GSS-013 are represented in the research stream. | Regulatory and rights reviews remain prerequisites; candidate research is not current law. | Keep requirements jurisdiction- and version-specific; do not publish thresholds as authoritative without revalidation and independent review. |
+| AuMatiKaya and REEVU | Separate runtime and specialist application repositories. | **Out of scope** for this library workstream. | No application schema, server, API, or agent-runtime changes through a scientific-library mission. |
+
+## Source integrity and review status
+
+- PLANT-002 is implemented: `release-locks.json` pins PO, TO, PECO, and PSO by release, commit, file size, Git blob SHA-1, and SHA-256. Its verifier and 14 offline regression tests pass.
+- On 2026-12-23, the four commit-pinned upstream artifacts were independently fetched and verified against their recorded sizes, Git blob hashes, SHA-256 digests, OBO identifiers, and release data versions. The verified source files were kept outside Git; no ontology text was imported.
+- Byte integrity does **not** establish redistribution rights, scientific correctness, or publication approval. Item-level rights review remains open, including imported third-party ontology content.
+- PLANT-003 is a three-edge groundnut mapping sample pinned to a source commit and Git blob. Its own report says it has not performed byte-level SHA-256 verification; relationships remain hierarchical source evidence, not approved scientific equivalences.
+- Current local inventory: 45 crop-pack manifests and locks; 3,826 crop record JSON files; 158 crop source JSON files; 12 GSS mission directories; latest integrated crop expansion is PACK-EXPAND-032.
 
 ## Non-negotiable gates
 
-1. **Source integrity:** a versioned upstream release with immutable commit/blob identities, SHA-256 and header checks (current PLANT-002 scope).
-2. **Evidence and rights:** source-specific licensing, correct attribution, obsolete status, and review of any third-party ontology dependencies; unresolved sources remain research candidates.
-3. **Scientific semantics:** exact crop method, unit, denominator, biological stage and experimental unit before any approved cross-crop equivalence. Broad-class or same-label associations are not exact identity.
-4. **Scientific and regulatory reviewers:** independent signatures on concrete versions; a merged pull request or passing test is insufficient.
-5. **Publication:** a separate protected, signed release pipeline; this repo's `main` remains candidate research, not an automatically approved reference set.
+1. **Source integrity:** verify immutable upstream identity and exact artifact bytes before relying on a source; preserve source version and provenance.
+2. **Evidence and rights:** assess source-specific licensing, attribution, obsolete status, and third-party ontology dependencies. Unresolved sources remain research candidates.
+3. **Scientific semantics:** establish crop, method, unit, denominator, biological stage, and experimental unit before claiming exact cross-crop equivalence. Shared labels or broad ontology classes are not exact identity.
+4. **Independent reviewers:** require scientific, regulatory (where applicable), and rights review on concrete versions. A merged PR or passing test is insufficient.
+5. **Publication:** keep candidate research separate from any protected, signed publication process. `main` is not an approved reference release.
 
-## Single-threaded next sequence
+## Proposed next sequence
 
-**Now:** complete PLANT-002 release metadata locking and a tested verification utility without importing source text.  
-**Next, once reviewed:** examine a **small** sample of Crop Ontology to Plant Trait Ontology relationships under the existing comparability engine; use source mapping release provenance and preserve unknown/non-equivalent statuses.  
-**Then:** run a scientist-facing, non-approval demonstration on selected trait/method/scale examples from one crop. Choose corrections only where evidence and rights are sufficiently established.  
-**Not now:** more crop dictionaries by default, simultaneous seed-standard and Bayesian algorithm expansion, unattended production integrations, or blanket global vocabulary publication.
+**Next, not yet allocated:** complete byte-level verification and provenance review for the PLANT-003 CO–TO mapping artifact, then extend the audit by only a small, explicitly selected sample. Preserve source relationship types and unknown/non-equivalent scientific status; use the existing knowledge-operations evidence and comparability paths. Do not assign a mission identifier or begin until the branch/PR preflight confirms a collision-free scope.
+
+**After that review:** consider a scientist-facing, non-approval demonstration using selected trait/method/scale examples from one crop. Correct candidate records only where source evidence, rights, and scientific review support the change.
+
+**Not now:** bulk crop-dictionary expansion by default, parallel seed-standard and Bayesian algorithm expansion, unattended production integration, or blanket global-vocabulary publication.
 
 ## How to use this board
 
-This is a **coordination proposal**, not an allocation of permanent mission identifiers or approval to merge. Refresh branch, pull request, and mission reservations before each next action under `AGENTS.md`. Only one new branch should be owned by this workstream at a time. Keep the lead board short; do not turn it into another independent scientific database.
+This is a coordination proposal, not a mission allocation or approval to merge. Before any new mission, follow [`AGENTS.md`](../AGENTS.md): refresh the default branch, pull requests, remote branches, mission reservations, ancestry, and changed-file scopes; choose a unique mission identity; and isolate work on its dedicated branch. A direct change to `main` requires an explicit repository-owner instruction scoped to that change and does not authorize unrelated edits.
