@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000119",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-grape-wave3",
+  "local_code": "must-sugar-content-1997-scale",
+  "label": "Sugar content of must (grapevine, IPGRI descriptors) — scale",
+  "definition": "Sugar content of must at stage 89, grouped as 3 low (about 15% sugar), 5 medium (about 18% sugar) or 7 high (about 21% sugar), with cluster yield and method to be specified in descriptor 7.2 Notes (evaluation descriptor 7.1.17).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.17 Sugar content of must [%] [O-505] [89] (printed reference 6.2.28), printed p.42. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "must",
+    "stage": "89"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 3 low (~15% sugar); 5 medium (~18% sugar); 7 high (~21% sugar). Printed percentages are approximate labels, not exact thresholds.",
+      "allowed_values": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+}

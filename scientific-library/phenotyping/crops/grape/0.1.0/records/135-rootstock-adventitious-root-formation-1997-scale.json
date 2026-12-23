@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000135",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-grape-wave3",
+  "local_code": "rootstock-adventitious-root-formation-1997-scale",
+  "label": "Rootstock adventitious root formation (grapevine, IPGRI descriptors) — scale",
+  "definition": "Capability of rootstock to form adventitious roots under normal propagation conditions, assessed on woody cuttings and grouped from 1 very low to 9 very high, with method to be specified in descriptor 7.2 Notes (evaluation descriptor 7.1.21).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.21 Rootstock: adventitious root formation [O-553] (printed reference 6.1.57; no stage bracket printed), printed p.43. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "rootstock adventitious roots (woody cuttings)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source states: 1 very low (example Vitis berlandieri); 3 low; 5 medium (example Kober 5BB); 7 high; 9 very high (example Vitis riparia 'Gloire de Montpellier'). No numeric thresholds printed.",
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  }
+}

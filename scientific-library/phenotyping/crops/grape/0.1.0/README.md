@@ -1,12 +1,23 @@
 # Grapevine scientific knowledge pack — Wave 3 pending-packs
 
-**Taxon:** *Vitis spp.*  **Date:** 2026-12-12 (updated 2026-12-22)  **Version:** 0.1.0, candidate only.
+**Taxon:** *Vitis spp.*  **Date:** 2026-12-12 (expanded 2026-12-14, 2026-12-22, 2026-12-23)  **Version:** 0.1.0, candidate only.
 
-Candidate pack holds 104 records across 26 trait slugs, authored from the IPGRI
-1997 *Descriptors for grapevine (Vitis spp.)* read directly (see sources/).
-The original 16 records (4 concepts) were expanded by PACK-EXPAND-004
-(12 characterization/evaluation traits, suffixes 17-64) and PACK-EXPAND-020
-(10 evaluation descriptors 7.1.5-7.1.14, suffixes 65-104). CO_356 candidates
-are cross-referenced in ONTOLOGY-CROSSWALK.md only; no CO text copied and no
-mapping approved. Structural validation is not scientific correctness or
-redistribution rights.
+Desk-research candidate pack from the original IPGRI 1997 *Descriptors for grapevine (Vitis spp.)* manual read directly (see `sources/01-source.json`). **136 records = 34 source-specific trait→method→scale→variable tuples** (all candidate research; no field trials, independent review, licence determination or approval). Passing structural validation is NOT scientific correctness or redistribution rights.
+
+## Expansion history
+- **Wave 3 pending-packs (2026-12-12):** initial minimum viable pack, 16 records / 4 traits from the 1997 manual: bunch size (6.2.2), bunch density (6.2.3), berry size (6.2.5) and bunch peduncle length (6.2.4).
+- **PACK-EXPAND-004 (2026-12-14):** added 12 traits / 48 records from the same source (characterization and evaluation descriptors); total at that stage 64 records / 16 traits, with the 16 pre-existing records byte-unchanged.
+- **PACK-EXPAND-020 (2026-12-22):** added 10 evaluation descriptors 7.1.5–7.1.14 / 40 records on printed pp.39–41; total 104 records / 26 traits, with all 64 earlier records byte-unchanged.
+- **PACK-EXPAND-030 (2026-12-23):** added 8 remaining unused evaluation/rootstock descriptors / 32 records on printed pp.39–43: 7.1.2 time of bud burst (non-fruit varieties only), 7.1.3 inflorescences per shoot, 7.1.16 bunch weight [kg/ha], 7.1.17 sugar content of must, 7.1.18 total acid content of must, 7.1.19 rootstock yield of canes/ha, 7.1.20 rootstock callus formation (upper end) and 7.1.21 rootstock adventitious root formation. Total: 136 records / 34 trait slugs; all 104 pre-existing records, their earlier lock values and source 01 remain byte-unchanged.
+
+## Unresolved gates and caveats
+- **Stages as printed, never invented.** 7.1.2 uses BBCH [5-9] and is restricted to varieties not for fruit production; 7.1.3 uses [61-68]; 7.1.16–7.1.18 use [89]; 7.1.19 uses [00]; 7.1.20 and 7.1.21 print no stage bracket, so no scope stage is declared. The pre-existing 7.1.1 method record (suffix 54) states that 7.1.2 was not encoded; it remains byte-unchanged and PACK-EXPAND-030 prospectively encodes 7.1.2 separately. Do not pool 7.1.1 (fruit-production varieties) and 7.1.2 (non-fruit varieties) without explicit labelling.
+- **Grouped states only.** All 34 traits use grouped ordinal or nominal states as printed; no continuous unit is invented. 7.1.2 is starred (★) as a minimum/highly discriminating descriptor and has no day/calendar thresholds; 7.1.3 prints fractional count classes 1 up to 1 / 1.1 to 2 / 2.1 to 3 / more than 3 with no averaging rule; 7.1.16 prints only 3 low / 5 medium / 7 high with no numeric thresholds and a printed conversion factor of 1.3 from hl/ha to kg/ha; 7.1.17 prints approximate ~15 / ~18 / ~21% sugar labels (not exact cut-offs) and requires cluster yield and method in 7.2 Notes.
+- **7.1.18 acid columns.** Total acid of must is expressed in milliequivalents with printed tartaric acid [g/L] and sulphuric acid [g/L] columns for classes 1/3/5/7/9; only state 1 prints ≤ for the acid columns. The sampling rule averages healthy fully turgescent berries from all bunches of 10 shoots. Preserve the chosen acid basis and do not silently convert between tartaric and sulphuric expressions or interpolate classes.
+- **Rootstock descriptors.** 7.1.19 prints only headings 7.1.19.1 Number of vines per hectare and 7.1.19.2 Total length of rootstocks [m/ha] below it, with no states or methods (do not merge or invent); examples Rupestris du Lot, 3309 Couderc and Kober 5BB illustrate states 1/5/9 and are not numeric limits. 7.1.20 specifies 25–30°C, woody cuttings, the upper end and method in 7.2 Notes; 7.1.21 specifies normal propagation conditions, woody cuttings and method in 7.2 Notes; both print no stage bracket. Callus formation and adventitious root formation remain distinct outcomes.
+- **Sampling and method caveats.** General manual rule: observations on 10 plants or parts of plants (shoots in the middle third of the shoot). The source leaves day basis, counting/aggregation rules, yield area basis, must method details, propagation substrates and scoring timing unstated; declare them per study and retain measured values alongside classes.
+- **CO_356 crosswalk candidates only.** The tracked local workbook `scientific-library/resources/CO_356.xlsx` (sha256 `28eae3dc6dec259730fb818c41e634a3a60ef3271869d512204953bef8d9406f`) was inspected on 2026-12-23; no mapping was accepted and no equivalence is claimed. Candidate variables are listed in `ONTOLOGY-CROSSWALK.md`; all have scale-class (CO Nominal vs source ordered), state-range, unit, growth-stage or method-detail conflicts needing human review. `CO_356:1000226` is linked to 7.1.1 (fruit scope) and is not a 7.1.2 candidate; `CO_356:1000153` is pH, not total acid.
+- **Legacy metadata.** Records 01–16 (Wave 3 pending-packs) use short locators without a PDF SHA and `source_release: "2010"`; records 17–64 (PACK-EXPAND-004) and 65–104 (PACK-EXPAND-020) use full PDF SHA-256 locators and `source_release: "1997"`; records 105–136 (PACK-EXPAND-030) use full PDF SHA-256 locators, `source_release: "1997"` and accessed date `2026-12-23`. All pre-existing records, earlier lock values and source 01 remain byte-unchanged.
+- **Source rights.** `licence_status: unverified`, `redistribution_allowed: false`. Local full-manual PDF SHA-256 `9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a` re-verified 2026-12-23 against source 01. Only paraphrases with descriptor and page locators are recorded; no PDF, table, figure or long quotation is committed.
+
+Sources are cited, not reproduced. Independently authored summaries only.

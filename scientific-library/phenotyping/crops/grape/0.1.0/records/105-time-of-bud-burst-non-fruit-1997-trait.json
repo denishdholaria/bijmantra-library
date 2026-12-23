@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000105",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-grape-wave3",
+  "local_code": "time-of-bud-burst-non-fruit-1997-trait",
+  "label": "Time of bud burst, non-fruit varieties (grapevine, IPGRI descriptors)",
+  "definition": "Time of bud burst at BBCH 5-9 for varieties not used for fruit production, grouped from very early (1) to very late (9) (evaluation descriptor 7.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.2 Time of bud burst [U-2] [5-9] (only varieties not for fruit production; starred minimum/highly discriminating descriptor), printed p.39. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "whole vine (buds)",
+    "stage": "BBCH 5-9 (bud burst)"
+  },
+  "details": {
+    "trait_domains": [
+      "phenology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

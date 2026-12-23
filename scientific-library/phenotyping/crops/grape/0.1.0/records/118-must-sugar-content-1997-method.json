@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000118",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "must-sugar-content-1997-method",
+  "label": "Sugar content of must (grapevine, IPGRI descriptors) — method",
+  "definition": "At stage 89, determine must sugar content using the declared method and cluster-yield basis, score 3 low (about 15% sugar), 5 medium (about 18% sugar) or 7 high (about 21% sugar), and record cluster yield and method in descriptor 7.2 Notes (evaluation descriptor 7.1.17).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.17 Sugar content of must [%] [O-505] [89] (printed reference 6.2.28), printed p.42. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "must",
+    "stage": "89"
+  },
+  "details": {
+    "procedure": "At stage 89, specify cluster yield and the method used in descriptor 7.2 Notes; measure or estimate must sugar content and record 3 low (about 15% sugar), 5 medium (about 18% sugar) or 7 high (about 21% sugar) with the measured value and method alongside.",
+    "sampling_unit": "must from berries at stage 89 (manual general rule: 10 plants or parts of plants); declare cluster yield and sampling",
+    "assumptions": [
+      "Printed percentages are approximate (source uses `~`): 3 low (~15% sugar), 5 medium (~18% sugar), 7 high (~21% sugar). Only these three states exist; do not treat the percentages as exact cut-offs or interpolate intermediate states. Record measured sugar and units alongside the class.",
+      "Source explicitly requires specifying cluster yield and method used in descriptor 7.2 Notes; declare how must was obtained, the cluster-yield basis, measurement technique and any sampling or temperature detail.",
+      "Unit [%] appears in the descriptor title; the grouped classes do not establish a continuous scale or conversion rule. Distinct from physiological stage of full maturity (7.1.10) and from total acid content of must (7.1.18); do not pool measurement methods without alignment.",
+      "The manual's general rule requires observations on 10 plants or parts of plants; declare the actual sample."
+    ]
+  }
+}

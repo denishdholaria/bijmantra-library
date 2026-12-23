@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000116",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-grape-wave3",
+  "local_code": "bunch-weight-per-hectare-1997-variable",
+  "label": "Bunch weight per hectare (grapevine, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Bunch weight per hectare (grapevine, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.16 Bunch weight [kg/ha] [O-504] [89] (printed reference 6.2.27), printed p.42. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "bunch yield per hectare",
+    "stage": "89"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3560001-0000-4000-8000-000000000113",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3560001-0000-4000-8000-000000000114",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3560001-0000-4000-8000-000000000115",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

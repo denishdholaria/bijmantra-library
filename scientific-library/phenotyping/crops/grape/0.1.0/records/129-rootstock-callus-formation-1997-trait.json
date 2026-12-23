@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000129",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-grape-wave3",
+  "local_code": "rootstock-callus-formation-1997-trait",
+  "label": "Rootstock callus formation at upper end (grapevine, IPGRI descriptors)",
+  "definition": "Formation of callus at the upper end of rootstock woody cuttings at 25-30°C, grouped from 1 very low to 9 very high, with method to be specified in descriptor 7.2 Notes (evaluation descriptor 7.1.20).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.20 Rootstock: formation of callus (upper end) [O-552] (printed reference 6.1.56; no stage bracket printed), printed p.43. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "rootstock upper end (woody cuttings)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

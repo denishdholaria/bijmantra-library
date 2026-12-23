@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3560001-0000-4000-8000-000000000106",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-grape-wave3",
+  "local_code": "time-of-bud-burst-non-fruit-1997-method",
+  "label": "Time of bud burst, non-fruit varieties (grapevine, IPGRI descriptors) — method",
+  "definition": "At BBCH 5-9, score the time of bud burst for varieties not used for fruit production using source states 1 very early, 3 early, 5 medium, 7 late and 9 very late, and declare variety-use scope (evaluation descriptor 7.1.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3560000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-030 grape evaluation and rootstock descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "IPGRI Descriptors for Grapevine (1997), evaluation descriptor 7.1.2 Time of bud burst [U-2] [5-9] (only varieties not for fruit production; starred minimum/highly discriminating descriptor), printed p.39. PDF sha256 9015771bcfb270f0bdcc3493de6d70741d4d5ca65bb1ea52782f910b427cf74a.",
+    "source_release": "1997"
+  },
+  "scope": {
+    "taxon": "Vitis spp.",
+    "anatomy": "whole vine (buds)",
+    "stage": "BBCH 5-9 (bud burst)"
+  },
+  "details": {
+    "procedure": "At BBCH 5-9, on varieties not used for fruit production, record bud burst timing as 1 very early, 3 early, 5 medium, 7 late or 9 very late; declare the scoring date basis and any forcing or field conditions alongside.",
+    "sampling_unit": "whole vines at BBCH 5-9 (manual general rule: 10 plants or parts of plants)",
+    "assumptions": [
+      "Parallel descriptor to 7.1.1 (fruit-production varieties), but source 7.1.2 is restricted to varieties not for fruit production; record variety use/scope and do not pool 7.1.1 and 7.1.2 observations without explicit labelling.",
+      "Grouped ordinal timing classes use printed values 1, 3, 5, 7, 9; no day thresholds, calendar anchor, forcing conditions or scoring interval are printed. Declare these and record actual dates alongside classes where taken.",
+      "Descriptor is starred (★) in the source as a minimum/highly discriminating descriptor; the star is a curation priority, not an extra state. Source prints UPOV code [U-2] with no OIV code and BBCH stage bracket [5-9].",
+      "The manual's general rule requires observations on 10 plants or parts of plants; declare the actual sample."
+    ]
+  }
+}
