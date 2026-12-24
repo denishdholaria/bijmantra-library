@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000410",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "reaction-to-low-temperature-2004-method",
+  "label": "Reaction to low temperature (sesame, IPGRI descriptors) — method",
+  "definition": "Expose plants to low-temperature stress under artificial and/or natural conditions that are clearly specified and score accession susceptibility on the section 9 ordinal scale 1 very low or no visible sign of susceptibility, 3 low, 5 intermediate, 7 high or 9 very high; declare conditions, temperature and duration, plant stage, symptoms or plant part, sample size, replication and scoring timing; the printed cross-reference (7.1) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 9.1 Reaction to low temperature (section 9 abiotic stress susceptibility scale on p.47), printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "whole plant"
+  },
+  "details": {
+    "procedure": "Under declared artificial and/or natural low-temperature conditions, expose a declared sample of plants, inspect the declared plant part or whole plant for visible susceptibility symptoms, and record the section 9 ordinal score 1, 3, 5, 7 or 9; declare stress intensity and duration, stage, timing, sample size, replication and observer rule.",
+    "sampling_unit": "plants under specified artificial and/or natural low-temperature conditions (stage, sample size, replication and scoring timing unstated)",
+    "assumptions": [
+      "Evaluation descriptor 9.1 prints 'Reaction to low temperature' with printed cross-reference '(7.1)' on printed p.47; section 9 states scoring is under artificial and/or natural conditions, which should be clearly specified, on the section 9 abiotic stress susceptibility scale and prints states 1 very low or no visible sign of susceptibility, 3 low, 5 intermediate, 7 high and 9 very high. No temperature threshold or duration, plant stage, symptom or plant part, sample size, replication, recovery period or scoring timing is printed; declare them. The printed cross-reference (7.1) is retained as printed only and not interpreted.",
+      "Ordinal scale with printed states [1,3,5,7,9]; lower score means lower susceptibility (greater tolerance) and 9 means very high susceptibility. Section 9 says coded on a susceptibility scale from 1 to 9 with printed states 1,3,5,7,9; no intermediate even codes are printed and do not interpolate, invert, average or treat codes as interval measurements without a declared transformation.",
+      "Do not pool artificial and natural low-temperature assessments, or different temperatures, durations, plant stages or scoring times, without a declared design; no plant stage is printed, so no stage is asserted.",
+      "Distinct from reaction to higher temperature (9.2), reaction to drought (9.3), reaction to high soil moisture (9.4), lodging susceptibility (8.1.5) and biotic stress susceptibility (section 10); score low-temperature reaction only."
+    ]
+  }
+}

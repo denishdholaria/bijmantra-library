@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000398",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "oil-composition-2004-method",
+  "label": "Oil composition (sesame, IPGRI descriptors) — method",
+  "definition": "Determine the ratio of oleic-linoleic fatty acids from a seed or seed-oil sample by a declared analytical method and report the dimensionless ratio; declare the numerator/denominator order and fatty-acid convention, extraction and derivatisation, chromatographic or other method, quantification basis, sample preparation, replication and calculation; the printed cross-reference (6.3.2) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.2.4 Oil composition, printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Extract or measure seed oil by a declared method, quantify oleic and linoleic fatty acids on a declared basis, calculate their ratio using a declared numerator/denominator convention, and report the dimensionless ratio; declare sample preparation, method, replication, precision and basis.",
+    "sampling_unit": "seed or seed-oil sample (sample size, sampling and analytical protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.4 prints 'Oil composition', printed cross-reference '(6.3.2)', and 'Ratio of oleic-linoleic fatty acids' (printed p.47); no unit, numerator/denominator order, fatty-acid or lipid convention, extraction, derivatisation, chromatographic or other method, quantification basis, sample size, seed preparation, replication, rounding or calculation rule is printed; declare them. The printed cross-reference (6.3.2) is retained as printed only and not interpreted.",
+      "Continuous dimensionless ratio with definitional minimum 0 and no maximum printed; the denominator (linoleic fatty acid if oleic:linoleic orientation is declared) must be nonzero. Preserve the printed phrase 'oleic-linoleic' and declare the numerator/denominator orientation explicitly; do not silently invert the ratio or convert it to a percentage.",
+      "No plant stage is printed, so no stage is asserted; declare seed lot, maturity and whether the ratio is computed from fatty-acid mass, peak area or another quantity.",
+      "Distinct from oil content (8.2.3), oil stability (8.2.5), amino acid composition (8.2.2), 1000-seed weight (7.7.5) and seed coat percentage (7.7.4); report only the declared fatty-acid ratio and do not substitute total oil content or a single fatty-acid concentration."
+    ]
+  }
+}

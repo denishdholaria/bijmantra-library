@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000402",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "oil-stability-2004-method",
+  "label": "Oil stability (sesame, IPGRI descriptors) — method",
+  "definition": "Quantify the anti-oxidants (sesamin, sesamolin, lignans) in a seed or seed-oil sample by a declared method and calculate their percentage using a declared denominator; declare which compounds are included, extraction and analytical method, calibration, sample preparation, dry or fresh basis, replication and calculation; the printed cross-reference (6.3.3) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.2.5 Oil stability [%], printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Extract and quantify the declared antioxidant compounds (sesamin, sesamolin, lignans) in a seed or seed-oil sample by a declared analytical method, calculate their percentage in the declared denominator, and report the percentage; declare analytes included, method, basis, replication and precision.",
+    "sampling_unit": "seed or seed-oil sample (antioxidant analytes, sample size, sampling and analytical protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.5 prints 'Oil stability [%]', printed cross-reference '(6.3.3)', and 'Percentage of anti-oxidants (sesamin, sesamolin, lignans)' (printed p.47); no extraction or analytical method, calibration, sample size, seed preparation, denominator (oil or seed), dry or fresh basis, replication, rounding or calculation rule is printed; declare them. The printed cross-reference (6.3.3) is retained as printed only and not interpreted.",
+      "Continuous percentage in the printed unit % with definitional minimum 0 and no maximum printed; declare whether the value is a percentage of oil, seed or another denominator and whether the listed lignans are summed; do not assume a 0-100 ceiling unless declared.",
+      "The descriptor heading is 'Oil stability' but the printed definition is percentage of anti-oxidants (sesamin, sesamolin, lignans); no accelerated oxidation, shelf-life or stability assay protocol is printed. Record the antioxidant percentage only and do not present it as a direct shelf-life measurement.",
+      "No plant stage is printed, so no stage is asserted; declare seed lot, maturity and basis. Distinct from oil content (8.2.3), oil composition (8.2.4), amino acid composition (8.2.2), seed crude protein content (8.2.1), micronutrients content (8.3.2) and anti-nutritional factors (8.3.3)."
+    ]
+  }
+}

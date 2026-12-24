@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000386",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seeds-per-capsule-2004-method",
+  "label": "Seeds per capsule (sesame, IPGRI descriptors) — method",
+  "definition": "Count seeds in five randomly selected capsules from five different plants taken from the middle of the main stem and record the mean number of seeds per capsule; declare the boundaries of the middle of the main stem, capsule maturity, random-selection method, seed-counting rule (including aborted or immature seeds), replication and rounding; the printed cross-reference (4.2.20) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.16 Seeds per capsule, printed p.44. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (seeds)"
+  },
+  "details": {
+    "procedure": "Select five random capsules each from a different plant from the declared middle portion of the main stem, open each capsule, count its seeds under a declared counting rule, and record the mean number of seeds per capsule; declare capsule stage or maturity, sampling frame, replication and rounding.",
+    "sampling_unit": "5 capsules from five different plants from the middle of the main stem (stage, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.16 prints 'Seeds per capsule', printed cross-reference '(4.2.20)', and 'Mean number of seeds from five randomly selected capsules from five different plants taken from the middle of the main stem' (printed p.44); no plant stage or capsule maturity, definition of the middle of the main stem, random-selection method, capsule orientation, opening/counting method, treatment of aborted or immature seeds, replication or rounding is printed; declare them. The printed cross-reference (4.2.20) is retained as printed only and not interpreted.",
+      "Continuous mean in seeds per capsule with definitional minimum 0 and no maximum printed; each capsule contributes an integer seed count but the five-capsule mean may be fractional, so record the mean as continuous and do not round to an integer unless declared. Reconcile the five-capsule mean with the section 7 preamble's mean of at least five measurements per accession and declare accession-level replication.",
+      "No plant stage is printed for 7.6.16, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified); declare capsule maturity and whether capsules are fresh or dried.",
+      "Distinct from number of locules per capsule (7.6.2), capsules per plant (7.6.1), 1000-seed weight (7.7.5), seed yield per plant (8.1.7), mean capsule dimensions (7.6.8-7.6.10) and seed dormancy (7.6.17); record seeds per capsule only and do not substitute locules, carpels or seed mass."
+    ]
+  }
+}

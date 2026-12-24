@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000387",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seeds-per-capsule-2004-scale",
+  "label": "Seeds per capsule (sesame, IPGRI descriptors) — scale",
+  "definition": "Mean number of seeds per capsule printed as the mean number of seeds from five randomly selected capsules from five different plants taken from the middle of the main stem, with printed cross-reference (4.2.20) (characterization descriptor 7.6.16).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.16 Seeds per capsule, printed p.44. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (seeds)"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean number of seeds per capsule from five randomly selected capsules from five different plants taken from the middle of the main stem (characterization descriptor 7.6.16, printed p.44; printed cross-reference (4.2.20)); continuous mean in seeds per capsule with minimum 0 and no maximum printed (count-derived mean may be fractional); stage, middle-stem boundaries, random selection, seed-counting rule, sample replication and rounding unstated.",
+      "minimum": 0
+    },
+    "unit": "seeds per capsule"
+  }
+}

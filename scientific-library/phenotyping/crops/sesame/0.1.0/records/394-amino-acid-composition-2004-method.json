@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000394",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "amino-acid-composition-2004-method",
+  "label": "Amino acid composition (sesame, IPGRI descriptors) — method",
+  "definition": "Estimate essential amino acids in a seed sample using the method and criteria of the cited FAO 1991 reference and report values in µg/g DW for each named amino acid; declare the specific amino acids, hydrolysis or derivatisation and analytical method, calibration, sample preparation, replication, dry-weight determination and any aggregation; no method details beyond the citation are printed and no cross-reference is printed for descriptor 8.2.2.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.2.2 Amino acid composition [µg/g DW], printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Prepare a declared seed sample, determine essential amino acids by a declared analytical method citing FAO 1991, report each named amino acid separately in µg/g dry weight, and declare sample size, replication, dry-weight determination, calibration and precision.",
+    "sampling_unit": "seed sample (essential amino acids defined by cited FAO 1991; sample size, sampling and laboratory protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.2 prints 'Amino acid composition [µg/g DW]' and 'Estimate essential amino acids in seed sample [FAO 1991]' (printed p.47), with no printed cross-reference; no list of essential amino acids, hydrolysis or derivatisation, chromatographic or other analytical method, calibration, sample size, seed preparation, replication, dry-weight determination or aggregation rule is printed; declare them and retain the FAO 1991 citation as printed only without imputing its contents.",
+      "Continuous values in the printed unit µg/g DW with definitional minimum 0 and no maximum printed. This is a multi-analyte composition, not one scalar: report each named amino acid separately in µg/g DW and do not sum or average across amino acids unless a declared calculation is reported alongside.",
+      "No plant stage is printed, so no stage is asserted; declare seed lot, maturity, sample preparation and the dry-weight basis indicated by DW.",
+      "Distinct from seed crude protein content (8.2.1), seed oil content (8.2.3), oil composition (8.2.4), oil stability (8.2.5), micronutrients content (8.3.2) and anti-nutritional factors (8.3.3); record amino acid values only and do not convert total amino acids into crude protein without a declared calculation."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000390",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-dormancy-2004-method",
+  "label": "Seed dormancy (sesame, IPGRI descriptors) — method",
+  "definition": "After harvest of physiologically matured seeds/capsules, record the number of days required for germination to commence; declare the physiological-maturity criterion, harvest and seed handling, post-harvest storage conditions and duration, germination substrate, moisture, temperature, light, sample size, replication, observation interval and definition of germination commencement. No cross-reference is printed for descriptor 7.6.17.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.17 Seed dormancy, printed p.44. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "physiologically matured seeds/capsules",
+    "anatomy": "seed (dormancy)"
+  },
+  "details": {
+    "procedure": "Harvest physiologically matured seeds/capsules, handle and store them under declared conditions, place a declared sample in a declared germination test, observe at declared intervals, and record the number of days from harvest until germination commences; declare all conditions and the germination criterion.",
+    "sampling_unit": "seeds/capsules harvested at physiological maturity (sample size, replication and germination test conditions unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.17 prints 'Seed dormancy' and 'Number of days required for germination to commence after harvest of physiologically matured seeds/capsules' (printed p.44), with no printed cross-reference; no definition of physiological maturity, harvest method, post-harvest handling or storage, germination substrate, moisture, temperature, light, sample size, replication, observation interval, germination-commencement criterion or dormancy-breaking treatment is printed; declare them.",
+      "Continuous duration in days (unit inferred from printed phrase 'Number of days'; no bracketed unit printed) with definitional minimum 0 and no maximum printed. Time zero is harvest of physiologically matured seeds/capsules; declare the harvest date and how days are counted.",
+      "The printed stage phrase 'physiologically matured seeds/capsules' is retained in scope; no separate observation stage, germination temperature or dormancy test is prescribed.",
+      "Distinct from days to emergence (8.1.1), days to physiological maturity (8.1.2/13), seed germination percentage, seed viability and dormancy-class descriptors; a longer duration indicates greater dormancy under the declared test and does not by itself establish viability or dormancy mechanism."
+    ]
+  }
+}

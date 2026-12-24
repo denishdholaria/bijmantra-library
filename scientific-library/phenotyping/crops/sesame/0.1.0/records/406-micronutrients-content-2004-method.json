@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000406",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "micronutrients-content-2004-method",
+  "label": "Micronutrients content (sesame, IPGRI descriptors) — method",
+  "definition": "Analyze a seed sample for micronutrient concentrations by a declared analytical method and report each element separately with its declared unit and basis; declare the elements assayed, digestion or extraction, instrument and calibration, sample preparation, dry or fresh basis, replication and detection limits; no method or unit is printed and no cross-reference is printed for descriptor 8.3.2.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-044 sesame capsule, evaluation and stress descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), evaluation descriptor 8.3.2 Micronutrients content, printed p.47. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Prepare a declared seed sample, determine concentrations of declared micronutrient elements (for example manganese, zinc or copper) by a declared analytical method, report each element separately with a declared concentration unit and basis, and declare sample size, preparation, calibration, replication and precision.",
+    "sampling_unit": "seed sample (elements, sample size, sampling and laboratory protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.3.2 prints 'Micronutrients content' and '(e.g. Manganese, Zinc, Copper, etc.)' (printed p.47), with no printed cross-reference, no unit, no closed element list, no analytical method, no sample size, seed preparation, replication or detection-limit rule; declare them. The examples are illustrative only and do not restrict the elements assayed.",
+      "No unit is printed; record values in the concentration unit declared by the study (for example mg/kg, µg/g or ppm) with an explicit dry or fresh basis. Scale is continuous with definitional minimum 0 and no maximum printed, but no single unit is embedded because the source prints none; do not pool or compare values across different units or bases without conversion.",
+      "This is a multi-analyte profile: report each named element separately and do not sum or average across elements to create an unprinted aggregate; declare any aggregate calculation separately.",
+      "No plant stage is printed, so no stage is asserted. Distinct from seed crude protein content (8.2.1), amino acid composition (8.2.2), oil content (8.2.3), oil composition (8.2.4), oil stability (8.2.5), dry matter content (8.3.1) and anti-nutritional factors (8.3.3)."
+    ]
+  }
+}
