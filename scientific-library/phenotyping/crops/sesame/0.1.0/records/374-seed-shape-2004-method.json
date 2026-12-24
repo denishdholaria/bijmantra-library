@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000374",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-shape-2004-method",
+  "label": "Seed shape (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect seeds and classify shape as 1 oval with convex side, 2 oval with concave side, 3 elongated, 4 winged or 99 other (specify in descriptor 7.8 Remarks) using Fig. 22; declare seed source and maturity, orientation, lighting, magnification, shape definitions and thresholds, sample size and observer rule (characterization descriptor 7.7.3 prints only the states, remarks instruction and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.7.3 Seed shape + Fig. 22, printed p.45. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed (shape)"
+  },
+  "details": {
+    "procedure": "Select seeds from a declared source and maturity, view them in a declared orientation under declared lighting and magnification, classify shape as states 1-4 or 99 using Fig. 22, record 99 descriptions in descriptor 7.8 Remarks, and declare orientation, thresholds, number of seeds scored and observer replication.",
+    "sampling_unit": "seeds at declared source and maturity (orientation, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.7.3 prints 'Seed shape', '(See Fig. 22)', and states 1 oval with convex side, 2 oval with concave side, 3 elongated, 4 winged, 99 other (specify in descriptor 7.8 Remarks) (Fig. 22 printed p.45); no seed source or maturity, seed orientation, lighting, magnification, definitions or thresholds for oval, elongated or winged, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3,4,99] for seed shape classes; codes are not measurements or an ordered size scale; do not rank or average codes, and 99 is an other category not a quantity.",
+      "No plant stage is printed, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified); declare seed source and maturity.",
+      "Distinct from seed coat texture (7.7.1), seed coat colour (7.7.2), seed coat percentage (7.7.4), 1000-seed weight (7.7.5), seed shape in other taxa and bicarpellate capsule shape (7.6.4); record sesame seed shape only and retain the other specification rule."
+    ]
+  }
+}

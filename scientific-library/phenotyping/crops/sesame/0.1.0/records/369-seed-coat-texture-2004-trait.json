@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000369",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-coat-texture-2004-trait",
+  "label": "Seed coat texture (sesame, IPGRI descriptors)",
+  "definition": "Seed coat texture classified as 1 smooth, 2 partially rough, 3 radially rough, 4 partially radially rough, 5 reticulately rough, 6 partially reticulately rough or 99 other (specified in descriptor 7.8 Remarks), with printed cross-reference (4.3.2) and reference to Fig. 21 (characterization descriptor 7.7.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.7.1 Seed coat texture + Fig. 21, printed p.44. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed coat (texture)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "seed"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000357",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sesame-m030",
+  "local_code": "colour-of-dry-capsules-2004-trait",
+  "label": "Colour of dry capsules (sesame, IPGRI descriptors)",
+  "definition": "Colour of dry capsules, printed for sun-dried capsules, classified as 1 green, 2 straw/yellow, 3 brown/tan or 4 purple (characterization descriptor 7.6.12).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.12 Colour of dry capsules, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (dry colour)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology",
+      "reproductive"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

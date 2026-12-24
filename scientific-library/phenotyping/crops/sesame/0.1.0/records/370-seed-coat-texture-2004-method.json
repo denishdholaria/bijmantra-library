@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000370",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-coat-texture-2004-method",
+  "label": "Seed coat texture (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the seed coat and classify texture as 1 smooth, 2 partially rough, 3 radially rough, 4 partially radially rough, 5 reticulately rough, 6 partially reticulately rough or 99 other (specify in descriptor 7.8 Remarks) using Fig. 21; declare seed source and maturity, seed surface region, lighting, magnification, texture thresholds, sample size and observer rule; the printed cross-reference (4.3.2) is retained as printed only and not interpreted (characterization descriptor 7.7.1 prints only the states, remarks instruction and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.7.1 Seed coat texture + Fig. 21, printed p.44. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed coat (texture)"
+  },
+  "details": {
+    "procedure": "Select seeds from a declared source and maturity, inspect the declared seed coat surface under declared lighting and magnification, classify texture as states 1-6 or 99 using Fig. 21, record 99 descriptions in descriptor 7.8 Remarks, and declare surface region, thresholds, number of seeds scored and observer replication.",
+    "sampling_unit": "seed coats of seeds at declared source and maturity (surface region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.7.1 prints 'Seed coat texture', printed cross-reference '(4.3.2)', '(See Fig. 21)', and states 1 smooth, 2 partially rough, 3 radially rough, 4 partially radially rough, 5 reticulately rough, 6 partially reticulately rough, 99 other (specify in descriptor 7.8 Remarks) (Fig. 21 printed p.44); no seed source or maturity, seed surface region, lighting, magnification, texture thresholds, sample size or replication is printed; declare them. The printed cross-reference (4.3.2) is retained as printed only and not interpreted.",
+      "Nominal scale [1,2,3,4,5,6,99] for texture pattern classes; partial and non-partial and radial or reticulate patterns are not one ordered severity scale; do not rank or average codes, and 99 is an other category not a quantity.",
+      "No plant stage is printed, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified); declare seed source and maturity.",
+      "Distinct from seed coat colour (7.7.2), seed shape (7.7.3), seed coat percentage (7.7.4), 1000-seed weight (7.7.5) and leaf, stem, petiole or flower hair-texture descriptors; score seed coat surface texture only and retain the other specification rule."
+    ]
+  }
+}

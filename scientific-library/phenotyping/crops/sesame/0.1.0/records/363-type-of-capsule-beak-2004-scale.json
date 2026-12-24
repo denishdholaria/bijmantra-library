@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000363",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "type-of-capsule-beak-2004-scale",
+  "label": "Type of capsule beak (sesame, IPGRI descriptors) — scale",
+  "definition": "Type of capsule beak classified as 1 short, 2 long, 3 curved, 4 cleft or 99 other (specified in descriptor 7.8 Remarks) (characterization descriptor 7.6.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.14 Type of capsule beak, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (beak)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 short; 2 long; 3 curved; 4 cleft; 99 other (specify in descriptor 7.8 Remarks) (characterization descriptor 7.6.14, printed p.43). Nominal mixed shape/length classes; 99 is an other category, not a quantity.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        99
+      ]
+    }
+  }
+}

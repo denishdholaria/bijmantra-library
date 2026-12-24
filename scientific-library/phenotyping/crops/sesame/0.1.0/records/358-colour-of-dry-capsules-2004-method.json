@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000358",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "colour-of-dry-capsules-2004-method",
+  "label": "Colour of dry capsules (sesame, IPGRI descriptors) — method",
+  "definition": "Observe sun-dried capsules and classify dry capsule colour as 1 green, 2 straw/yellow, 3 brown/tan or 4 purple; declare the sun-drying protocol and duration, capsule maturity and post-harvest interval, lighting, colour reference, sample size and observer rule (characterization descriptor 7.6.12 prints only the states and '(Sun dried)').",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.12 Colour of dry capsules, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (dry colour)"
+  },
+  "details": {
+    "procedure": "Dry capsules under a declared sun-drying protocol, inspect them under declared lighting and colour reference, classify dry capsule colour as 1 green, 2 straw/yellow, 3 brown/tan or 4 purple, and declare drying duration, sample size and observer replication.",
+    "sampling_unit": "sun-dried capsules (drying protocol, maturity, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.12 prints 'Colour of dry capsules', '(Sun dried)', and states 1 green, 2 straw/yellow, 3 brown/tan, 4 purple (printed p.43); no sun-drying protocol or duration, capsule maturity, post-harvest interval, lighting, colour reference, colour threshold, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3,4] for colour classes; codes are labels, not an ordered maturity or severity scale; do not rank, average or infer moisture content from the states.",
+      "No plant stage is printed; '(Sun dried)' is a sample condition, not a plant stage, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified).",
+      "Distinct from anthocyanin coloration of capsule in the immature stage (7.6.11), capsule hairiness (7.6.6), capsule dehiscence (7.6.13), seed coat colour (7.7.2) and other colour descriptors; record dry capsule colour only and retain the sun-dried condition."
+    ]
+  }
+}

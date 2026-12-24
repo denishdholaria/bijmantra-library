@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000367",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "thickness-of-capsule-mesocarp-2004-scale",
+  "label": "Thickness of capsule mesocarp (sesame, IPGRI descriptors) — scale",
+  "definition": "Thickness of capsule mesocarp classified as 1 thin or 2 thick, with printed cross-reference (4.2.19) (characterization descriptor 7.6.15).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.15 Thickness of capsule mesocarp, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (mesocarp)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source ordinal states: 1 thin; 2 thick for capsule mesocarp (characterization descriptor 7.6.15, printed p.43; printed cross-reference (4.2.19)); ordinal two-state scale with no intermediate classes or thresholds.",
+      "allowed_values": [
+        1,
+        2
+      ],
+      "value_meanings": [
+        "1 = Thin",
+        "2 = Thick"
+      ]
+    }
+  }
+}

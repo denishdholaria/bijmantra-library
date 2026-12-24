@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000346",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "mean-capsule-width-2004-method",
+  "label": "Mean capsule width (sesame, IPGRI descriptors) — method",
+  "definition": "At physiological maturity, measure width in mm of five randomly selected capsules from the middle of the main stem, each from a different plant, and record the mean; declare the boundaries of the middle of the main stem, capsule orientation and width endpoints, random-selection method, instrument, rounding and replication; the printed cross-reference (4.2.13) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.9 Mean capsule width [mm], printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "physiological maturity",
+    "anatomy": "capsule (width)"
+  },
+  "details": {
+    "procedure": "At physiological maturity, select five capsules from the declared middle portion of the main stem, each from a different plant, measure each capsule width in mm using declared orientation and endpoints, and record the mean; declare sampling frame, replication, instrument and rounding.",
+    "sampling_unit": "5 capsules from the middle of the main stem, each from a different plant, at physiological maturity",
+    "assumptions": [
+      "Characterization descriptor 7.6.9 prints 'Mean capsule width [mm]', printed cross-reference '(4.2.13)', and 'Measured on five randomly selected capsules from the middle of main stem, each from a different plant at physiological maturity' (printed p.43); no definition of the middle of the main stem, capsule orientation, width endpoints, random-selection method, instrument, rounding or accession-level replication beyond the five plants is printed; declare them. The printed cross-reference (4.2.13) is retained as printed only and not interpreted.",
+      "Continuous width in mm with definitional lower bound 0 and no maximum printed. The printed mean is based on five capsules from five different plants, consistent with the section 7 preamble mean of at least five measurements per accession, but the accession-level plant count and plot sampling frame are not printed; reconcile and declare them.",
+      "Stage physiological maturity is printed and retained in scope; the descriptor does not define the maturity criterion or whether capsules are fresh or dried at measurement.",
+      "Distinct from mean capsule length (7.6.8), mean capsule thickness (7.6.10), bicarpellate capsule shape (7.6.4), thickness of capsule mesocarp (7.6.15), capsules per plant (7.6.1), carpels per capsule (7.6.3), locules per capsule (7.6.2) and capsule dehiscence (7.6.13); measure width only and do not substitute another dimension or count."
+    ]
+  }
+}

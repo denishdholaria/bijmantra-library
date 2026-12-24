@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000382",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "1000-seed-weight-2004-method",
+  "label": "1000-seed weight (sesame, IPGRI descriptors) — method",
+  "definition": "Take 1000 random seeds from the bulk harvest, weigh them in grams and record the 1000-seed weight; declare the bulk harvest or seed lot, random-sampling method, seed cleaning, moisture or dry-weight basis, replicate thousand-seed samples and averaging, instrument and rounding; the printed cross-reference (4.3.4) is retained as printed only and not interpreted (characterization descriptor 7.7.5 prints only the definition and no method).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.7.5 1000-seed weight [g], printed p.45. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed (1000-seed weight)"
+  },
+  "details": {
+    "procedure": "Draw 1000 random seeds from the declared bulk harvest, weigh them in grams on a declared instrument, record the sample weight and any replicate sample basis, and declare seed lot, random-sampling method, cleaning, moisture basis and rounding.",
+    "sampling_unit": "1000 random seeds taken from the bulk harvest (seed lot, random-sampling method, replication and moisture basis unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.7.5 prints '1000-seed weight [g]', printed cross-reference '(4.3.4)', and 'Weight in grams of 1000 random seeds taken from the bulk harvest' (printed p.45); no definition of the bulk harvest or seed lot, random-sampling method, seed cleaning, moisture or dry-weight basis, replicate samples or averaging, instrument or rounding is printed; declare them. The printed cross-reference (4.3.4) is retained as printed only and not interpreted.",
+      "Continuous weight in g with definitional minimum 0 and no maximum printed; one printed sample of 1000 random seeds defines the measurement basis; if replicates or multiple thousand-seed samples are averaged, declare the number and averaging method and reconcile with the section 7 preamble mean of at least five measurements per accession.",
+      "No plant stage is printed, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified); 'taken from the bulk harvest' is a sample source, not a plant stage.",
+      "Distinct from seed yield per plant (8.1.7), biomass yield per plant (8.1.6), seed coat percentage (7.7.4), seed coat texture (7.7.1), seed shape (7.7.3) and seed quality chemistry; record 1000-seed weight only and do not substitute seed yield or seed number."
+    ]
+  }
+}

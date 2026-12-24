@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000366",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "thickness-of-capsule-mesocarp-2004-method",
+  "label": "Thickness of capsule mesocarp (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the capsule mesocarp and classify thickness as 1 thin or 2 thick; declare capsule position and maturity, mesocarp boundaries, whether thickness is judged visually or measured and any thresholds, lighting, magnification, sample size and observer rule; the printed cross-reference (4.2.19) is retained as printed only and not interpreted (characterization descriptor 7.6.15 prints only the states and cross-reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.15 Thickness of capsule mesocarp, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (mesocarp)"
+  },
+  "details": {
+    "procedure": "Select capsules at declared positions and maturity, expose or inspect the declared mesocarp region under declared lighting and magnification, classify thickness as 1 thin or 2 thick, and declare mesocarp boundaries, thresholds, number of capsules scored and observer replication.",
+    "sampling_unit": "capsule mesocarp of capsules at declared positions and maturity (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.15 prints 'Thickness of capsule mesocarp', printed cross-reference '(4.2.19)', and states 1 thin, 2 thick (printed p.43); no capsule position or maturity, definition or boundaries of the mesocarp, thickness thresholds or measurement method, lighting, magnification, sample size or replication is printed; declare them. The printed cross-reference (4.2.19) is retained as printed only and not interpreted.",
+      "Ordinal two-state scale [1,2] (thin, thick) reflecting ordered qualitative thickness; no intermediate classes are printed and no thresholds are given; do not average codes or convert to millimetres without a declared calibration and ordinal treatment.",
+      "No plant stage is printed, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified); declare capsule position and maturity.",
+      "Distinct from overall mean capsule thickness (7.6.10), which measures whole-capsule thickness in mm, bicarpellate capsule shape (7.6.4), type of capsule beak (7.6.14), capsule dehiscence (7.6.13) and capsule hairiness (7.6.6); score the mesocarp layer only."
+    ]
+  }
+}

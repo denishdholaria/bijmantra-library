@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000354",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "anthocyanin-coloration-of-capsule-2004-method",
+  "label": "Anthocyanin coloration of capsule (sesame, IPGRI descriptors) — method",
+  "definition": "Record anthocyanin coloration of the capsule in the printed immature stage of the capsule as 0 absent or 1 present; declare what defines the immature stage, capsule position, lighting, colour reference, threshold for anthocyanin coloration, sample size and observer rule; the printed cross-reference (4.2.17) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.11 Anthocyanin coloration of capsule, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "immature stage of the capsule",
+    "anatomy": "capsule (anthocyanin coloration)"
+  },
+  "details": {
+    "procedure": "Select capsules at the declared immature stage and positions, inspect the capsule surface under declared lighting and a declared colour reference, score anthocyanin coloration as 0 absent or 1 present, and declare stage criteria, number of capsules or plants scored and observer replication.",
+    "sampling_unit": "capsules in the printed immature stage of the capsule (position, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.11 prints 'Anthocyanin coloration of capsule', printed cross-reference '(4.2.17)', 'Recorded in immature stage of the capsule', and states 0 absent, 1 present (printed p.43); no definition of immature stage, capsule position, lighting, colour reference, threshold for anthocyanin coloration, sample size or replication is printed; declare them. The printed cross-reference (4.2.17) is retained as printed only and not interpreted.",
+      "Nominal binary scale [0,1] records absence or presence of anthocyanin coloration only; 0 and 1 are class codes, not quantities or severity; do not rank, average or treat as intensity without a declared extension.",
+      "The printed stage 'immature stage of the capsule' is retained in scope; the descriptor does not define how immaturity is judged or whether colour is scored on a particular capsule surface or region.",
+      "Distinct from capsule colour of dry capsules (7.6.12), capsule hairiness (7.6.6), bicarpellate capsule shape (7.6.4), main stem colour (7.3.1) and leaf, petiole or flower colour descriptors; score anthocyanin coloration only and do not merge it with colour of dry capsules."
+    ]
+  }
+}

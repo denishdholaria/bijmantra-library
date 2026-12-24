@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000362",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "type-of-capsule-beak-2004-method",
+  "label": "Type of capsule beak (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the capsule beak and classify type as 1 short, 2 long, 3 curved, 4 cleft or 99 other (specify in descriptor 7.8 Remarks); declare capsule position and maturity, definitions and boundaries of the beak, length thresholds for short or long and definitions of curved or cleft, orientation, lighting, sample size and observer rule (characterization descriptor 7.6.14 prints only the states and remarks instruction).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.14 Type of capsule beak, printed p.43. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (beak)"
+  },
+  "details": {
+    "procedure": "Select capsules at declared positions and maturity, inspect the beak under declared conditions, classify type as 1 short, 2 long, 3 curved, 4 cleft or 99 other, record any 99 description in descriptor 7.8 Remarks, and declare beak boundaries, thresholds, number of capsules scored and observer replication.",
+    "sampling_unit": "capsule beaks at declared positions and maturity (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.14 prints 'Type of capsule beak' and states 1 short, 2 long, 3 curved, 4 cleft, 99 other (specify in descriptor 7.8 Remarks) (printed p.43); no capsule position or maturity, definition or boundaries of the beak, length thresholds for short or long, definitions of curved or cleft, orientation, lighting, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3,4,99]; short and long are length words mixed with curved and cleft shape classes, so the states are not an ordered scale; do not rank or average codes, and 99 is an other category not a quantity.",
+      "No plant stage is printed, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified); declare capsule position and maturity.",
+      "Distinct from bicarpellate capsule shape (7.6.4), capsule arrangement (7.6.5), mean capsule length, width and thickness (7.6.8-7.6.10), capsule dehiscence (7.6.13) and thickness of capsule mesocarp (7.6.15); record beak type only and retain the other specification rule."
+    ]
+  }
+}

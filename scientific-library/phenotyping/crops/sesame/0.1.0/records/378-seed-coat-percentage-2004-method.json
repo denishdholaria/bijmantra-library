@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000378",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "seed-coat-percentage-2004-method",
+  "label": "Seed coat percentage (sesame, IPGRI descriptors) — method",
+  "definition": "Determine seed coat percentage as the weight of the seed coat expressed as a percentage of seed weight on a dry weight basis; declare seed source and lot, sample size, seed coat separation method, drying method, whether seed coat and seed weights are both on the same dry-weight basis, replication, calculation and rounding; the printed cross-reference (4.3.3) is retained as printed only and not interpreted (characterization descriptor 7.7.4 prints only the definition and no method).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-043 sesame capsule/seed descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.7.4 Seed coat percentage, printed p.45. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "seed coat (percentage)"
+  },
+  "details": {
+    "procedure": "Take a declared seed sample, separate seed coat and seed, determine their dry weights using a declared drying method, compute seed coat weight as a percentage of seed weight on a dry-weight basis, and record the result with the sample basis, replication and rounding; for any deviation from the printed wording declare the calculation.",
+    "sampling_unit": "seed sample for seed coat and seed dry-weight determination (sample size, seed lot, separation and drying methods unstated; replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.7.4 prints 'Seed coat percentage', printed cross-reference '(4.3.3)', and 'Weight of seed coat as a percentage of seed weight on dry weight basis' (printed p.45); no seed source or lot, sample size, seed coat separation method, drying method, replication, instrument or rounding is printed; declare them. The printed cross-reference (4.3.3) is retained as printed only and not interpreted.",
+      "Continuous percentage with definitional minimum 0 and no maximum printed; the unit '%' is inferred from the printed phrase 'as a percentage' because no bracketed unit is printed. Record the dry-weight basis explicitly and do not report a fresh-weight percentage without a declared conversion.",
+      "The descriptor does not state whether seed coat weight and seed weight are dried by the same method or whether the percentage denominator includes the seed coat; declare the weighing convention and calculation.",
+      "No plant stage is printed, so no stage is asserted (the section 7 preamble notes most observations at 50% flowering unless otherwise specified and quantitative descriptors record the mean of at least five measurements per accession); declare seed lot, sampling and averaging.",
+      "Distinct from seed coat colour (7.7.2), seed coat texture (7.7.1), 1000-seed weight (7.7.5), seed yield per plant (8.1.7), seed crude protein content (8.2.1), oil content (8.2.3) and seed dry matter content (8.3.1); record seed coat proportion only and do not derive it from another trait without a declared formula."
+    ]
+  }
+}
