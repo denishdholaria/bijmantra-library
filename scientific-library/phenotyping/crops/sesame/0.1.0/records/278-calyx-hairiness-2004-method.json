@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000278",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "calyx-hairiness-2004-method",
+  "label": "Calyx hairiness (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the calyx and score hairiness on source states 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse with reference to Fig. 6 and Fig. 10; declare flower position and age, plant stage, lighting, magnification, calyx region evaluated, density thresholds, sample size and observer rule (characterization descriptor 7.5.10 prints only the states and figure references).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.10 Calyx hairiness + Fig. 6 and Fig. 10, printed p.39 (Fig. 6 printed p.31; Fig. 10 printed p.33). PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "calyx (hairiness)"
+  },
+  "details": {
+    "procedure": "Inspect declared calyx regions of flowers at a declared position and stage under declared lighting and magnification and score hairiness as 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse using Fig. 6 and Fig. 10; declare calyx region, how density classes are separated, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "calyces of flowers at a declared position and stage (region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.10 prints 'Calyx hairiness', '(See Fig. 6 and 10)', and states 0 glabrous (hair absent), 3 weak or sparse, 5 medium, 7 strong or profuse (Fig. 6 printed p.31; Fig. 10 printed p.33; heading printed p.39); no flower position or age, plant stage, lighting, magnification, calyx region, density thresholds, sample size or replication is printed; declare them.",
+      "Ordinal four-state source scale [0,3,5,7]; codes are not hair counts or densities; do not interpolate missing codes (1, 2, 4, 6), convert to density without calibration, or average codes unless the analysis declares an ordinal treatment.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from corolla hairiness (7.5.12), shape of calyx hair (7.5.11), shape of corolla hair (7.5.13), leaf hairiness (7.4.2), stem hairiness (7.3.3) and petiole hairiness (7.4.21); do not merge organ or amount/shape records."
+    ]
+  }
+}

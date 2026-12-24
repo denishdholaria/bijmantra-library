@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000267",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "days-to-flower-initiation-2004-scale",
+  "label": "Days to flower initiation (sesame, IPGRI descriptors) — scale",
+  "definition": "Number of days from sowing or first irrigation to first flower initiation, printed in days [d] (characterization descriptor 7.5.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.1 Days to flower initiation [d], printed p.37. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L."
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Number of days from sowing or first irrigation to first flower initiation (characterization descriptor 7.5.1, printed p.37; printed unit [d]); continuous days with minimum 0 and no maximum printed; day-zero origin, first-flower-initiation definition, sampling frame, observation timing and averaging unstated.",
+      "minimum": 0
+    },
+    "unit": "days"
+  }
+}

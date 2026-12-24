@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000302",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "lower-lip-colour-2004-method",
+  "label": "Lower lip colour (sesame, IPGRI descriptors) — method",
+  "definition": "Observe the lower lip and classify colour as 0 colourless or 1 coloured; declare how the lower lip is delimited, flower position and age, plant stage, lighting, colour reference, threshold for coloured versus colourless, sample size and observer rule (characterization descriptor 7.5.17 prints only the states and printed cross-reference (4.2.3)).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.17 Lower lip colour, printed p.40. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla lower lip (colour)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, inspect the declared lower lip region under declared lighting, and classify as 0 colourless or 1 coloured; declare lower lip boundaries, colour reference, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "lower lips of flowers at a declared position and stage (region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.17 prints 'Lower lip colour', printed cross-reference '(4.2.3)', and states 0 colourless, 1 coloured; no definition or boundary of lower lip, flower position or age, plant stage, lighting, colour reference, threshold for coloured versus colourless, sample size or replication is printed; declare them. The printed cross-reference (4.2.3) is retained as printed only and not interpreted.",
+      "Nominal binary scale [0,1]; 0 and 1 are colour class codes, not quantities; do not rank, average or treat as pigmentation intensity without a declared extension.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from exterior corolla colour (7.5.14), interior corolla colour (7.5.15), corolla interior pigmentation (7.5.16), calyx tip colour (7.5.8) and petiole or leaf colours; record the lower lip colour class only."
+    ]
+  }
+}

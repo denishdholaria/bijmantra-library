@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000290",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "corolla-hair-shape-2004-method",
+  "label": "Shape of corolla hair (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect corolla hairs and classify shape as short and straight (1), medium and straight (2) or long and bent (3) with reference to Fig. 7; declare flower position and age, plant stage, corolla region or surface, magnification, length thresholds, definition of bent, sample size and observer rule (characterization descriptor 7.5.13 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.13 Shape of corolla hair + Fig. 7, printed p.39 (Fig. 7 printed p.31). PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla (hair)"
+  },
+  "details": {
+    "procedure": "Inspect hairs on declared corolla regions under declared magnification and classify shape as short and straight (1), medium and straight (2) or long and bent (3) using Fig. 7; declare corolla region or surface, length thresholds for short, medium and long, how bent is defined, number of corollas or hairs scored and observer replication.",
+    "sampling_unit": "corolla hairs at a declared flower position and stage (region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.13 prints 'Shape of corolla hair', states 1 short and straight, 2 medium and straight, 3 long and bent, and '(See Fig. 7)' (Fig. 7 printed p.31; heading printed p.39); no flower position or age, plant stage, corolla region or surface, magnification, length thresholds, definition of bent, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3]; do not treat codes as length measurements or average them. The heading 'Shape of corolla hair' is distinct from leaf hair shape (7.4.3), stem hair shape (7.3.4), petiole hair shape (7.4.22) and shape of calyx hair (7.5.11).",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from corolla hairiness (7.5.12), which scores amount rather than shape; do not merge amount and shape or organ records."
+    ]
+  }
+}

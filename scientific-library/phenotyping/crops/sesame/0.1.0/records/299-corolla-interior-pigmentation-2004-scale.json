@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000299",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "corolla-interior-pigmentation-2004-scale",
+  "label": "Corolla interior pigmentation (sesame, IPGRI descriptors) — scale",
+  "definition": "Corolla interior pigmentation classified as 0 absent, 1 pigmented throughout, 2 pigmentation along the lip region of corolla tube, 3 pigmentation in the supra foveolate region, 4 pigmentation in the infra foveolate region or 99 other (specify in descriptor 7.8 Remarks), with source note dark violet/purple/red flakes (characterization descriptor 7.5.16).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.16 Corolla interior pigmentation, printed p.40. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla (interior, pigmentation)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 0 absent; 1 pigmented throughout; 2 pigmentation along the lip region of corolla tube; 3 pigmentation in the supra foveolate region; 4 pigmentation in the infra foveolate region; 99 other (specify in descriptor 7.8 Remarks); source note '(Dark violet/purple/red flakes)' (characterization descriptor 7.5.16, printed p.40). Pattern and location categories, not ordered severity.",
+      "allowed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        99
+      ]
+    }
+  }
+}

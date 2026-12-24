@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000270",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "calyx-tip-colour-2004-method",
+  "label": "Calyx tip colour (sesame, IPGRI descriptors) — method",
+  "definition": "Observe the calyx tip and classify colour as 1 green, 2 purple or 99 other (specify in descriptor 7.8 Remarks); declare how the calyx tip is delimited, flower position and age, plant stage, lighting, colour chart or reference, how purple is distinguished from green, sample size and observer rule (characterization descriptor 7.5.8 prints only the three states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.8 Calyx tip colour, printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "calyx (tip, colour)"
+  },
+  "details": {
+    "procedure": "Select flowers at a declared position and stage, inspect the declared calyx tip region under declared lighting, classify as 1 green, 2 purple or 99 other, and for 99 record the observed colour in descriptor 7.8 Remarks; declare the tip boundary, colour reference, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "calyx tips of flowers at a declared position and stage (flower selection, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.8 prints 'Calyx tip colour' and states 1 green, 2 purple, 99 other (specify in descriptor 7.8 Remarks); no definition or boundary for calyx tip, flower position or age, plant stage, lighting, colour chart or reference, colour threshold between green and purple, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,99]; 99 is an other category and not a quantity; do not rank or average codes and do not treat codes as colour measurements.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from exterior corolla colour (7.5.14), interior corolla colour (7.5.15), lower lip colour (7.5.17), calyx lobe length (7.5.9), calyx hairiness (7.5.10) and shape of calyx hair (7.5.11); record the calyx tip colour only."
+    ]
+  }
+}

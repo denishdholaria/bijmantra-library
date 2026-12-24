@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000266",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "days-to-flower-initiation-2004-method",
+  "label": "Days to flower initiation (sesame, IPGRI descriptors) — method",
+  "definition": "Record the number of days from sowing or first irrigation to first flower initiation as printed in descriptor 7.5.1; declare whether day zero is sowing or first irrigation, how first flower initiation is identified, which plants, row or plot are observed, observation frequency and time of day, whether the value is per plant, plot or accession, averaging basis, calendar convention and observer rule.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.1 Days to flower initiation [d], printed p.37. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L."
+  },
+  "details": {
+    "procedure": "Declare the day-zero origin (sowing or first irrigation), observe the declared plants, row or plot at declared intervals until first flower initiation, count elapsed days and record the value; declare how first flower initiation is recognized, sampling frame, observation frequency, whether counts are per plant, plot or accession and averaged, and observer replication.",
+    "sampling_unit": "declared plants, row or plot observed from sowing or first irrigation to first flower initiation (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.1 prints 'Days to flower initiation [d]' and 'Number of days from sowing or first irrigation to first flower initiation'; no definition of first flower initiation, sampling row or plants, observation frequency or time, per-plant versus plot or accession count, averaging basis or observer rule is printed; declare them.",
+      "Continuous days with definitional lower bound 0 and no maximum printed; unit is recorded as 'days' although the printed symbol is [d], following existing sesame 7.5.2 days conventions; preserve the dual sowing/first-irrigation day-zero origin and do not silently choose one.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified and quantitative descriptors record the mean of at least five measurements per accession; the descriptor's event is first flower initiation and no separate stage key is asserted, so declare the actual observation protocol and reconcile quantitative sampling with the preamble default.",
+      "Distinct from days to 50% flowering (7.5.2), number of nodes to first flower (7.5.6), flowers per leaf axil (7.5.3) and plant height at flower initiation (7.3.1); do not substitute a 50% flowering date, node count or height measurement."
+    ]
+  }
+}

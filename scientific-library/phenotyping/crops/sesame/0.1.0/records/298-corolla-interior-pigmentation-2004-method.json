@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000298",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "corolla-interior-pigmentation-2004-method",
+  "label": "Corolla interior pigmentation (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the interior corolla surface for dark violet, purple or red flakes and classify pigmentation as 0 absent, 1 pigmented throughout, 2 pigmentation along the lip region of corolla tube, 3 pigmentation in the supra foveolate region, 4 pigmentation in the infra foveolate region or 99 other (specify in descriptor 7.8 Remarks); declare flower position and age, plant stage, definitions of lip region and supra and infra foveolate regions, lighting, colour reference, flake threshold, sample size and observer rule (characterization descriptor 7.5.16 prints only the state list and source note).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.16 Corolla interior pigmentation, printed p.40. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla (interior, pigmentation)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, inspect the declared interior corolla regions under declared lighting, and classify pigmentation as 0-4 or 99 other; for 99 record observations in descriptor 7.8 Remarks; declare the lip and supra and infra foveolate boundaries, flake colour reference and size threshold, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "interior corolla surfaces of flowers at a declared position and stage (region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.16 prints 'Corolla interior pigmentation', source note '(Dark violet/purple/red flakes)', and states 0 absent, 1 pigmented throughout, 2 pigmentation along the lip region of corolla tube, 3 pigmentation in the supra foveolate region, 4 pigmentation in the infra foveolate region, 99 other (specify in descriptor 7.8 Remarks); no flower position or age, plant stage, definitions of lip or supra and infra foveolate regions, lighting, colour reference, flake size or density threshold, sample size or replication is printed; declare them.",
+      "Nominal scale [0,1,2,3,4,99]: states 1-4 are pattern or location categories, not an ordered severity scale; 0 is absent and 99 is other, not a quantity; do not rank, average or interpolate codes.",
+      "Descriptor 7.5.19 later defines foveola as a small V or W shaped depression in the interior middle of the corolla below the lower lip, but descriptor 7.5.16 itself prints no anatomical definition of the lip or supra and infra foveolate regions; declare the anatomical reference used and do not assume undocumented boundaries.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from exterior corolla colour (7.5.14), interior corolla colour (7.5.15), lower lip colour (7.5.17) and absence/presence of foveola (7.5.19); do not merge pigmentation pattern with background corolla colour or foveola presence."
+    ]
+  }
+}

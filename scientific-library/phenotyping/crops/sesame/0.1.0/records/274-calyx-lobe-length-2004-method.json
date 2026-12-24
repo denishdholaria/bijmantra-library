@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000274",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "calyx-lobe-length-2004-method",
+  "label": "Length of calyx lobe (sesame, IPGRI descriptors) — method",
+  "definition": "Measure calyx lobe length in mm on five fully developed flowers and record their average as printed in descriptor 7.5.9; declare what counts as fully developed, flower position and age, whether flowers come from one or several plants, calyx lobe endpoints (base to tip), which lobe is measured if unequal, whether the calyx tube is included, fresh or dried state, plant stage, instrument and rounding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-041 sesame inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.9 Length of calyx lobe [mm], printed p.39. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "calyx lobe"
+  },
+  "details": {
+    "procedure": "Select five fully developed flowers at declared positions and stage and measure each calyx lobe length in mm using declared endpoints; record the average; declare how fully developed is defined, which calyx lobe is measured when unequal, flower source, endpoints, whether calyx tube is included, treatment of damaged or split lobes, stage, instrument, hydration condition and rounding.",
+    "sampling_unit": "five fully developed flowers at a declared position and stage (whether from one or several plants, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.9 prints 'Length of calyx lobe [mm]' and 'Average of five fully developed flowers'; no definition of fully developed, flower position or age, whether five flowers come from one or multiple plants, calyx lobe endpoints or which lobe if unequal, whether calyx tube is included, fresh or dried state, plant stage, instrument or rounding is printed; declare them.",
+      "Continuous length in mm with definitional lower bound 0 and no maximum printed; the descriptor's specific average of five fully developed flowers is retained and should be reconciled explicitly with the section 7 preamble's mean of at least five measurements per accession in the study protocol.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from corolla length (7.5.7), length of the longest lip (7.5.18), calyx tip colour (7.5.8), calyx hairiness (7.5.10) and shape of calyx hair (7.5.11); do not substitute another floral dimension or unit."
+    ]
+  }
+}
