@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000158",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-testa-pure-colour-eye-pattern-2000-method",
+  "label": "Seed testa pure colour with eye pattern around hilum (bambara groundnut, descriptors 2000) — method",
+  "definition": "Classify seeds with pure testa colour and an eye pattern around the hilum into source states 1-12 or 99 other, treating background colour as in 7.4.2.1 and eye pattern as illustrated in Fig. 5; declare timing, colour chart, lighting, seed sample, observer replication and boundary rules (descriptor 7.4.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.2 Testa with pure colour with an eye pattern around hilum, printed p.29. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Within a declared timing, examine the seed testa background colour together with the eye pattern around the hilum and assign state 1-12 or 99 other; use the 7.4.2.1 background colour descriptions and the Fig. 5 eye pattern illustrations as reference; declare seed sample and number, seed age or moisture condition, illumination, colour chart or code used, observer replication, and rules for separating butterfly-like, triangular, irregular, double-line and circular eyes and for other (99).",
+    "sampling_unit": "seeds with pure testa colour and an eye pattern around the hilum (timing, sample size and seed condition unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.2.2 prints only the subgroup heading, the 12 states plus 99 other, and a note that background colour follows 7.4.2.1 and eye pattern follows Fig. 5; unlike 7.4.2.1 and 7.4.2.3 it prints no 'Recorded within ...' timing line, and it prints no Munsell codes, sample size, seed age, illumination, colour chart, replication or boundary rules; declare them.",
+      "Nominal 12-state scale plus 99 other; do not rank codes, average them, or collapse the subgroup into the pure/no-eye subgroup 7.4.2.1 or the mixed-colour subgroup 7.4.2.3 without a declared mapping.",
+      "State combinations jointly encode testa background colour and eye pattern; do not split them into independent colour and eye variables without a declared recoding crosswalk.",
+      "Distinct from 7.4.2.1 pure colour without eye pattern and 7.4.2.3 mixed colour with or without eye pattern."
+    ]
+  }
+}

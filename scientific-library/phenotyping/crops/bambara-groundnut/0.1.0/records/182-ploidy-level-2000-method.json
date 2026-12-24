@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000182",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "ploidy-level-2000-method",
+  "label": "Ploidy level (bambara groundnut, descriptors 2000) — method",
+  "definition": "Record ploidy level as a positive integer multiple of the basic chromosome set x (for example 2x, 3x, 4x); no cytological assay, tissue, chromosome count or stage is printed in descriptor 13.2.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), cytological descriptor 13.2 Ploidy level, printed p.37. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "chromosomes (ploidy)"
+  },
+  "details": {
+    "procedure": "Determine and record the ploidy level of the accession as a positive integer multiple of the basic chromosome set x (for example 2x, 3x, 4x), recording the unit x; declare the cytological method and tissue, mitotic or meiotic stage, number of cells counted, reference basic chromosome number, observer replication and any confirmation method (none printed for 13.2).",
+    "sampling_unit": "accession ploidy level (tissue, cell sample and cytological protocol unstated)",
+    "assumptions": [
+      "Cytological descriptor 13.2 prints only the heading 'Ploidy level' and the parenthetical examples '(2x, 3x, 4x, etc.)'; it prints no cytological or molecular method, tissue, cell stage, sample size, replication, reference basic chromosome number, assay or bounds; declare them.",
+      "Represented as a positive integer multiple of x with definitional minimum 1 and no stored maximum because the source gives open examples ('etc.') rather than a closed state list; no numeric bounds are printed. If nominal labels such as 2x are recorded, declare the mapping to the stored integer and unit x.",
+      "Distinct from chromosome number (13.1), meiosis chromosome associations (13.3, average of 50 microspore mother cells at metaphase 1) and identified genes (section 14); do not store 2n chromosome counts or a closed diploid/tetraploid code list as ploidy level without a declared conversion.",
+      "Scope anatomy is recorded as chromosomes (ploidy); the source prints no tissue, plant organ or growth stage."
+    ]
+  }
+}

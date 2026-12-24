@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000159",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-testa-pure-colour-eye-pattern-2000-scale",
+  "label": "Seed testa pure colour with eye pattern around hilum (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Testa with pure background colour combined with an eye pattern around the hilum, classified into the 12 source states plus 99 other (characterization descriptor 7.4.2.2); the source prints no timing for this subgroup.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.2 Testa with pure colour with an eye pattern around hilum, printed p.29. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states for pure-colour testa with an eye pattern around hilum (descriptor 7.4.2.2): 1 cream testa with black butterfly-like eye; 2 cream with dark red butterfly-like eye; 3 cream with grey butterfly-like eye; 4 cream with black triangular eye; 5 cream with brown triangular eye; 6 cream with grey triangular eye; 7 cream with black irregular eye; 8 cream with grey double thick lines on both sides of the eye; 9 cream with brown circular eye; 10 light brown testa with grey butterfly-like eye; 11 light brownish red testa with dark brown triangular eye; 12 grey testa with black triangular eye; 99 other.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        99
+      ]
+    }
+  }
+}

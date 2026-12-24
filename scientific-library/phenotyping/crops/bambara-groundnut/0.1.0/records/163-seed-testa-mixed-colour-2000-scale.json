@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000163",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-testa-mixed-colour-2000-scale",
+  "label": "Seed testa mixed colour with or without eye pattern around hilum (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Testa with mixed colour, with or without an eye pattern around the hilum, classified into the 19 source states plus 99 other by combining testa background colour, eye pattern and testa pattern (characterization descriptor 7.4.2.3); source records within two months.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.3 Testa with mixed colour, with or without eye pattern around hilum, printed p.30. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "seed"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states for mixed-colour testa with or without an eye pattern around hilum (descriptor 7.4.2.3): 1 black small dotted spots on brown background without eye; 2 dark brown small dotted spots on cream background without eye; 3 black and grey mottles on cream background without eye; 4 black and brown mottles on cream background with grey butterfly-like eye; 5 black marbled spots on cream background with grey butterfly-like eye; 6 dark brown marbled spots on cream background with grey butterfly-like eye; 7 black rhomboid spots on cream background at the micropylar end with grey butterfly-like eye; 8 dark brown rhomboid spots on cream background at the micropylar end with grey butterfly-like eye; 9 black rhomboid spots on cream background at both micropylar and non-micropylar ends with grey butterfly-like eye; 10 dark brown rhomboid spots on cream background at both micropylar and non-micropylar ends with grey butterfly-like eye; 11 black stripes on cream background with black butterfly-like eye; 12 black stripes on cream background with black irregular eye; 13 brown stripes on cream background with brown butterfly-like eye; 14 brown stripes on cream background with grey butterfly-like eye; 15 brown stripes on cream background with brown irregular eye; 16 cream rhomboid on black background on both sides of hilum with grey triangular eye; 17 cream rhomboid on dark brown background on both sides of hilum with grey triangular eye; 18 black Holstein on cream background; 19 dark brown Holstein on cream background; 99 other.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        99
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000162",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-testa-mixed-colour-2000-method",
+  "label": "Seed testa mixed colour with or without eye pattern around hilum (bambara groundnut, descriptors 2000) — method",
+  "definition": "Within two months, classify seeds with mixed-colour testa, with or without an eye pattern around the hilum, into states 1-19 or 99 other using testa background colour (as in 7.4.2.1), eye pattern (Fig. 5) and testa pattern (Fig. 6); declare timing start, colour reference, seed sample and observer rules (descriptor 7.4.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.3 Testa with mixed colour, with or without eye pattern around hilum, printed p.30. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Within a declared two-month window, examine seed testa background colour, eye pattern and testa pattern and assign state 1-19 or 99 other; use the 7.4.2.1 background colours, Fig. 5 eye patterns and Fig. 6 testa patterns as reference; declare whether the window runs from harvest, seed age and moisture condition, sample size, illumination, colour chart or code used, observer replication, and rules separating dotted, mottled, marbled, rhomboid, striped and Holstein patterns and for other (99).",
+    "sampling_unit": "seeds with mixed-colour testa within two months (start point, sample size and seed condition unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.2.3 prints the 19 states plus 99 other and 'Recorded within two months'; it prints no Munsell codes for mixed states, no definition of the two-month start point, sample size, seed age or moisture condition, illumination, colour chart, replication or boundary rules among dotted, mottled, marbled, rhomboid, striped and Holstein patterns; declare them.",
+      "Scope stage follows the sibling 7.4.2.1 record's 'within two months after harvest' convention; the source line itself says only 'Recorded within two months' — declare the actual start point.",
+      "Nominal 19-state scale plus 99 other; do not rank or average codes, and do not split or merge with 7.4.2.1 or 7.4.2.2 without a declared crosswalk. The subgroup combines background colour, eye pattern and testa pattern; a single component variable is not equivalent.",
+      "Distinct from 7.4.2.1 pure colour without eye pattern, 7.4.2.2 pure colour with eye pattern, pod colour (7.3.2) and seed shape (7.4.1)."
+    ]
+  }
+}

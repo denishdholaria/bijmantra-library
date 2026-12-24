@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000147",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "photoperiodic-reaction-type-2000-scale",
+  "label": "Photoperiodic reaction type (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Photoperiodic reaction type classified as short-day (1), day-neutral (2) or long-day (3) (characterization descriptor 7.1.5); the source prints no testing protocol, stage or timing.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.1.5 Photoperiodic reaction type, printed p.27. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant (photoperiodic reaction)"
+  },
+  "details": {
+    "scale_type": "nominal",
+    "value_domain": {
+      "description": "Source states: 1 short-day; 2 day-neutral; 3 long-day (characterization descriptor 7.1.5, printed p.27). No other states or 'other' code printed.",
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

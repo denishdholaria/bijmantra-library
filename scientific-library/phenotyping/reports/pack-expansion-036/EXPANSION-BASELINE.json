@@ -1,0 +1,405 @@
+{
+  "mission": "PACK-EXPAND-036",
+  "start_commit": "25ca3dddb8477b391168d678a87f65a6a53f1497",
+  "foundation": {
+    "branch": "main",
+    "commit": "25ca3dddb8477b391168d678a87f65a6a53f1497",
+    "pull_request": null,
+    "direct_to_main": true
+  },
+  "crop": "bambara-groundnut",
+  "before_records": 144,
+  "before_distinct_trait_slugs": 36,
+  "before_trait_records": 36,
+  "after_records": 184,
+  "after_distinct_trait_slugs": 46,
+  "after_trait_records": 46,
+  "before_hashes": {
+    "records/01-growth-habit-2000-trait.json": "e96f73ce640b120b3131c3106cedacb803726d064f94531ae806e1634857b3ce",
+    "records/02-growth-habit-2000-method.json": "e219e0dc9cc493c6f4c7f3e60231d68e3594cc493343bbb9891eb20acc2b8f21",
+    "records/03-growth-habit-2000-scale.json": "d6156dea1de9f786bee12d7ec673e826a7345112ed9cfe941ac152aedf5f796b",
+    "records/04-growth-habit-2000-variable.json": "a26bb831a90731bf8df433364fc9989b8a4956847d0ce2f3a8a28a6a9997846d",
+    "records/05-days-sowing-to-50pct-flowering-2000-trait.json": "5c1cc033cdb9a1e96f261a23474925d84dc70516d65e7b61d4891e19c09c58ff",
+    "records/06-days-sowing-to-50pct-flowering-2000-method.json": "2379e82b1a6eda399f8f3a521be28bf9510ddea4f199d64fba58d175998f3549",
+    "records/07-days-sowing-to-50pct-flowering-2000-scale.json": "e7a528ee848116e55621c140c0d8ebe7bcd09a9deeecd872531d859d74a969bb",
+    "records/08-days-sowing-to-50pct-flowering-2000-variable.json": "3326ae1e850efaf6dc68870be05e03feb6d84cb38e4ebf03b9710db56a36f1dc",
+    "records/09-plant-height-2000-trait.json": "ea3b403a2b310993c72f37af8fef132cdb4dd74168c0d225f96b214ef9fad3a7",
+    "records/10-plant-height-2000-method.json": "3aa3f6d4243a466f6eb831b3a3b63bddaa9f0951eb281363a42b49e9d3179ab7",
+    "records/11-plant-height-2000-scale.json": "7b7359df681f2bc279ed7c83efb8800a01c145a731172221b765392177e33477",
+    "records/12-plant-height-2000-variable.json": "c01b270837e49e31bcfcc270d99cbaea8274275811556d6a76f74d5870f386e8",
+    "records/13-hundred-seed-weight-2000-trait.json": "60381f907b56bef5a24cd57ff27891ad28fbef80f1df281c2c580de881155673",
+    "records/14-hundred-seed-weight-2000-method.json": "c6c10adc3a18becd9b8374a0e36c741d6b9d18f46474099a7da708292ecc6c9b",
+    "records/15-hundred-seed-weight-2000-scale.json": "6a29fabbced3b21463e85a2616529d47725968885cf14a33a06409acc0dbcd14",
+    "records/16-hundred-seed-weight-2000-variable.json": "ca7cd482654af6e4a1eef9f876364f8dbb081d3b45bebf27f1b4d3f17ef3a182",
+    "records/17-terminal-leaflet-shape-2000-trait.json": "ebcf754de92f24bcfdf1708bd501a3c3fb24ab6eca0176f5b3d37e70a79369f1",
+    "records/18-terminal-leaflet-shape-2000-method.json": "794b961de569d6ef01e706efd572a2caa6ba2eb9207f5883f5c3f9ad2e52490b",
+    "records/19-terminal-leaflet-shape-2000-scale.json": "6817cd3c58744d0e22d11fe579ce1289dd28cdc3c3dc5a323e8b9593d650d6fd",
+    "records/20-terminal-leaflet-shape-2000-variable.json": "35104cc73b41bd911688e2fb72297128c166789f1a5e82134c4c2d278668aa19",
+    "records/21-terminal-leaflet-colour-2000-trait.json": "dd16e55f047a128793fd4dd5d2bea92b8ba6153af8ef4dbff586b0d04fef0b21",
+    "records/22-terminal-leaflet-colour-2000-method.json": "1e8344e7b934ea5fed169a689c4a808c3ce51f2a20b09a34aa481d070bc810bb",
+    "records/23-terminal-leaflet-colour-2000-scale.json": "c68db364a211c74f35add690a51cf4be0b6e29d1f4f39552cb155133f25c1600",
+    "records/24-terminal-leaflet-colour-2000-variable.json": "8a7ac718b8cb7dd0945f2e308abf4fdcbdb5c354b91ff65b0ce4c24f7725f772",
+    "records/25-stem-hairiness-2000-trait.json": "6f5668ebf2a77736d28cbe50983a5cf31c19aa842e02fccad1c12be9ab5756c7",
+    "records/26-stem-hairiness-2000-method.json": "06f3128ec4e7370bc76844fae3ce02f20f59599b12a994b88a35cf932e860c61",
+    "records/27-stem-hairiness-2000-scale.json": "0128cfc9855916abd4900d61529b8b4eaefedfbc8ef9e869e5b78cbc9583675b",
+    "records/28-stem-hairiness-2000-variable.json": "62094306981aa15abbd7f0a203bb3ddf4456c0eec39b4f9e296d2bc36854d9ca",
+    "records/29-days-to-first-flowering-2000-trait.json": "b41cd83c07f2668a3b2bc8920a7ea1a289042eace9b2e830ad3a7c482889bd0f",
+    "records/30-days-to-first-flowering-2000-method.json": "b09160c96dc45598ce16077dff354479f691ec5902fec7f5894beeb0f5115845",
+    "records/31-days-to-first-flowering-2000-scale.json": "71bed6b0d85ed5a788c59496ac4537d399e99ff24a33e6969dcf98010a04bd29",
+    "records/32-days-to-first-flowering-2000-variable.json": "7e7ccc046d4e7e34ea4a9b3049c21b56782c26794633a3a75f67ec427c95e165",
+    "records/33-pod-shape-2000-trait.json": "37f25c3e8dbda15c702b85af592253c316b13ed400ceee7bac7834059e8eb7ba",
+    "records/34-pod-shape-2000-method.json": "2b6ace02f28d7454f6e64d7b6690fefe0e9f5bfd8933af2eae089511d993f534",
+    "records/35-pod-shape-2000-scale.json": "38663e39c4b3b12a9886196ebfe7f0e34075c5a358cd43d60a9180b7c993d623",
+    "records/36-pod-shape-2000-variable.json": "8418c65242fa2716ef3b432465efdb9207bdf4254dbde64a7a45d38034b71a46",
+    "records/37-pod-colour-2000-trait.json": "ccf0023ce697146ffb6c5cea9d75d95a4daa0bb743c9fbf5de9dfaf9961d1ed3",
+    "records/38-pod-colour-2000-method.json": "f84348df6ec138f7e9802dada216bb0717a61655d8f8c41be32623c71350370b",
+    "records/39-pod-colour-2000-scale.json": "b88ffd62b79b17a66aa7fee47ff9537787ed9980d7dd49c3106eba3b5cef9ddf",
+    "records/40-pod-colour-2000-variable.json": "cc633439582021062d1675e33c6341b39e78bf8f64e16d570f622047a876c824",
+    "records/41-pod-texture-2000-trait.json": "32c7517bab28a8fb033bacaa3ea2afc66bb9d29cd9eccba0fcc5f2b51044f94b",
+    "records/42-pod-texture-2000-method.json": "0e739cd4c78634df7ef6c3296385ed4246a469e13a6724f1fde42bb6235f7cec",
+    "records/43-pod-texture-2000-scale.json": "c990a30dec28688896404b9674c7a525f2b514a1a6dcb34c340ffbda7c87533c",
+    "records/44-pod-texture-2000-variable.json": "e6f605f6c84f2c070c5ea1e8f380c8c6866c34530e4a39c3a95eddba56de6fe2",
+    "records/45-seed-shape-2000-trait.json": "5872c1712b44fe870af900f4478b173a7e14224d1b93b6396b525e085b649ad8",
+    "records/46-seed-shape-2000-method.json": "d75f05732808a6d80341104b92a45b0fb09a29ac9744fb2562870f0cd59f8bb4",
+    "records/47-seed-shape-2000-scale.json": "1bc6f263ebe0e151f9de3ccc2142fee00b1e5a0f27fd55fd2bb50bb477b69027",
+    "records/48-seed-shape-2000-variable.json": "8a89f162d7bbdd8934168097b5d277aebe5035cc8c6191298713ea2002dfdf3d",
+    "records/49-seed-testa-pure-colour-2000-trait.json": "87715382627c8bea2412ae662b5067771ce48ecc458795a2212fef856ecf988c",
+    "records/50-seed-testa-pure-colour-2000-method.json": "3ef100214ab78e0ff45a02d602cbfa4a849e59f1b098a1701bcc7fd1884ccdd6",
+    "records/51-seed-testa-pure-colour-2000-scale.json": "8cb2928380a56dc35b72085557aa11d9e1561dd0ccab62e5786d4b6a7f8e98a7",
+    "records/52-seed-testa-pure-colour-2000-variable.json": "3e737e117922ac858c86951e766ac7cbbd84d99c1ecbe31f9c367d6c0386642d",
+    "records/53-plant-spread-2000-trait.json": "2cae997d0aceaa61b4b191a24d14551a92c5738199a3df6c2287f8c8e7b94057",
+    "records/54-plant-spread-2000-method.json": "06d37184a832d31739610ca587c6a7c27eb0eebbb13575475a672a1b96b22c3a",
+    "records/55-plant-spread-2000-scale.json": "740592936df9b9a0416bdeb240a38bee75e6108e1e1cd745878dc96564857661",
+    "records/56-plant-spread-2000-variable.json": "4af1598295f7501bb7cb8a374c2d80aa41e58b4ee51392e714ce3b86135bd6bf",
+    "records/57-nodulation-capacity-2000-trait.json": "06714fd6ac57c936172f5d99a803bcc3d70401647e6a0e76670b8f08dd18e618",
+    "records/58-nodulation-capacity-2000-method.json": "c2ba63b6b06b4a86f915a9175812f04d35869659708efca12d2ae3e9e289dccd",
+    "records/59-nodulation-capacity-2000-scale.json": "319065ea4c4ed914654fe8754398eb04671057f473115bd09e5650be4d2825b6",
+    "records/60-nodulation-capacity-2000-variable.json": "0db40e5b1c13fb48d82effc12d5cbb8d491f48161812792a4831afb688ecd510",
+    "records/61-pods-per-plant-2000-trait.json": "793eabcba77b7f742b08560929f4d1547dd9ab9bd85a2c27cf17133c70aa302c",
+    "records/62-pods-per-plant-2000-method.json": "1470d573d56c1ad6d4762102119c06dd8738bc5aab53d63d6b6eb35b97b40f34",
+    "records/63-pods-per-plant-2000-scale.json": "125618f2bbd0e7451ec6364184ebf3e7a98b6ef510c4003484ef2c667ebdeb7b",
+    "records/64-pods-per-plant-2000-variable.json": "24c1c2bb87ea9a62768b670c88aab804c3e6a367abf1265ef521978403b99343",
+    "records/65-peduncle-length-2000-trait.json": "02d24f24fd2048ecbb1045e286fe0095c1eb6583e6a76556de124b77bbfbf09b",
+    "records/66-peduncle-length-2000-method.json": "699afd2a79efdace3e2a525e891990dd64991154f4cf502f629e7e4f78e6fe39",
+    "records/67-peduncle-length-2000-scale.json": "f308fb1824735e4f6c984ca8104af652efad26dedb0808963cd88e6b39178b6f",
+    "records/68-peduncle-length-2000-variable.json": "bea766bd2d9593fd370a25321967824d7386d5249b28e117084658d3de87ee25",
+    "records/69-flowers-per-peduncle-2000-trait.json": "7734e2a25cb44cb5fb09d26054b76bb7c00c549b840688026e41aa5868fc6198",
+    "records/70-flowers-per-peduncle-2000-method.json": "ac987444c3a789390e09cfdb5556dfaa36b4dce253916f6cfe63445d07c66a42",
+    "records/71-flowers-per-peduncle-2000-scale.json": "4be644e2d3ab988f09b67ed4c0676b732ba188a0950553927059ef19b7523343",
+    "records/72-flowers-per-peduncle-2000-variable.json": "736b71e4cb8ccb725ac5781946cebdc92210a27ab235596cacec87f5a4837754",
+    "records/73-number-of-leaves-2000-trait.json": "cdb4233ec31c7c1c7688b85d5f1476f7cf89fe721049cae877b273a009686be6",
+    "records/74-number-of-leaves-2000-method.json": "1e882777b0adc8d76de6ab4846c3d315bcebfcf93dc51b8e9e497dac8a2ac8b5",
+    "records/75-number-of-leaves-2000-scale.json": "dede53f57d671f48983554bd59f07ccee4dce5ee1357a683bc940abf7bd7edd5",
+    "records/76-number-of-leaves-2000-variable.json": "7684ca8daecbd928e10f5caeff10421f347cfffa464c302e1f8c52dd9e8521f1",
+    "records/77-terminal-leaflet-length-2000-trait.json": "a1906910507b2cfb72919d4ce5ca2347b91998120ca94cb4fd8cbb3e7e05636c",
+    "records/78-terminal-leaflet-length-2000-method.json": "00711e94defc426b6c379d890cf02805e4d7765cba719fd58ac14f43baf4fdd5",
+    "records/79-terminal-leaflet-length-2000-scale.json": "e48a584bd40d7d4a8a8e71e61a7fa9d0133c52ba23f77d2e734548a0676eded1",
+    "records/80-terminal-leaflet-length-2000-variable.json": "33b9d14a82ebbbfd4ca1fa8e96b908747b9b3c55d302955c19eb7a352e84ad5d",
+    "records/81-terminal-leaflet-width-2000-trait.json": "608db04e442c37fb8977619f723ef76e80cea126e8408f86de0ebad774395843",
+    "records/82-terminal-leaflet-width-2000-method.json": "2ad8fc43af7d681ed12483a506a6c97b1d13fd9fd867166dc4ea62a1471aea8a",
+    "records/83-terminal-leaflet-width-2000-scale.json": "d784e8eea0e437d7f576962dc3032ab9c78c0db587e9c106ee7d9f14e7ccb5a3",
+    "records/84-terminal-leaflet-width-2000-variable.json": "ff933f0587cefbfffcfd78a50ac5d142c3d9704ab7a5c705f0403ad213818bc8",
+    "records/85-petiole-length-2000-trait.json": "f1b042f2b70ad3332c7cdadcdf8cff0e7fbb4686b2283e8c7a79c8313be09737",
+    "records/86-petiole-length-2000-method.json": "322644c4b2da927ec6a82e1743e0212af1028c5d2aeccb4623b165bebe8faf13",
+    "records/87-petiole-length-2000-scale.json": "0ba507c58c7833f8b6a4efd0766c0a2af6a0c223584b9f359c2c2e1c454abca3",
+    "records/88-petiole-length-2000-variable.json": "12c87183009c3942ca2ec16abe2a2bf3d828f3e4b37e4f29998207d5da8108ff",
+    "records/89-internode-length-2000-trait.json": "859aedbbfb8f2b5cafcee04ba3b185b8c61c81033512a32274b560dd121781e7",
+    "records/90-internode-length-2000-method.json": "c3b42e625c496c55f20396d3934201d7ed1eb032116d97972803c5f63056aa55",
+    "records/91-internode-length-2000-scale.json": "ddc705cb989143cccb3ff6bd963a72bc6e3f1772799bf62bd9649d3830a372c1",
+    "records/92-internode-length-2000-variable.json": "f5a01560c561e63f8be5ac867bc0457229c48e91d91d90c01c6943f53aef6e83",
+    "records/93-nodes-per-stem-2000-trait.json": "2095c82388cd85efa3c9f3a1f741ccfaca6703e12b7599116a69ca56508c8478",
+    "records/94-nodes-per-stem-2000-method.json": "e5a969160dd98a794cdece747fc71c1e26d441e46fb561e1a5f0f20d857bb9c0",
+    "records/95-nodes-per-stem-2000-scale.json": "8f68533931e2f76f7d441a7f5fd259272b5ac0d92242f763ffd7ae9121bad741",
+    "records/96-nodes-per-stem-2000-variable.json": "f387664ec1fe8a16d0a308b65afe28ad2316d41c074cdefca7e223969322f928",
+    "records/97-branches-per-stem-2000-trait.json": "7cc55caf5f71cec7480c9ef299efe34262b700941bba2afb83965b297eff1741",
+    "records/98-branches-per-stem-2000-method.json": "29622aa6a52499a5cd9dbe1965ec2867280644a5511d3786a7ba0bf8d8a928f7",
+    "records/99-branches-per-stem-2000-scale.json": "55f6b6f7bbf31e4c8a9de86ad4e43effac939f54894e7bfdb33119e8410ec161",
+    "records/100-branches-per-stem-2000-variable.json": "3ed6670572aea6d878f687c45e8d79b0effbada04009ec43497ec2ea85a45aec",
+    "records/101-stems-per-plant-2000-trait.json": "fba0e9f4f3f3d746c11acf5648171658b886d39e5b5992a8bc6e219fbbc28160",
+    "records/102-stems-per-plant-2000-method.json": "5b73b4a31bab5cc94b32d3f3a7bd24f25e8367e01033ecd5f5a8c2e3f7d588eb",
+    "records/103-stems-per-plant-2000-scale.json": "bfbcf5aebabb076674212d0c1930cf14c5c7d3cef0d549064161cbfe56780664",
+    "records/104-stems-per-plant-2000-variable.json": "29b30968ae072d86c6bc6e55b9a66479639924989c5bbeb1a1428e4692976e01",
+    "records/105-days-planting-to-maturity-2000-trait.json": "1f4bacdcf08c75c036bb3554b89e8c53127c8dfb6a1098a2118803d06bbb4380",
+    "records/106-days-planting-to-maturity-2000-method.json": "20197242ad3f1b26c8775a13040ab49ae755932f7307e9b49a87651abf7e099d",
+    "records/107-days-planting-to-maturity-2000-scale.json": "5e2924de55a5a75c0934f11e2da4afa0234594f8221a699c531ce141d012d17a",
+    "records/108-days-planting-to-maturity-2000-variable.json": "bcf7e6b631410201a28e3d2a890771e0f6a08c31317afe3f93ec3386e995624d",
+    "records/109-pod-length-2000-trait.json": "275b987b8c3891df5b5bca7da91d29bdf8cdf9264a407d1ea0f7c050a7df7f8f",
+    "records/110-pod-length-2000-method.json": "e9a8f8e0326054b98fb39b4571ec9ef16f342be070b92164a9dae8d8bbb0d5fc",
+    "records/111-pod-length-2000-scale.json": "69b2f9de45a7ee6118e8f3ec0472f9b47c482fdc579fbc5b811dc04a9d5e2d66",
+    "records/112-pod-length-2000-variable.json": "901d756d4b1da7aba06955226692bd44244c93b02474e22c3a232ec6b78aa898",
+    "records/113-pod-width-2000-trait.json": "0f1e6c0fdd421a9118ca87db2024abb9d0211d95853358ae07d3f7922c39c12e",
+    "records/114-pod-width-2000-method.json": "e478afc1c81c05a6b34c177147f06e4a36378d00b5030d7d3b63398cf29860df",
+    "records/115-pod-width-2000-scale.json": "7822eba27b64193bcf14bf363a52c88ac0654b50f24be8f7797613ae4b113ad4",
+    "records/116-pod-width-2000-variable.json": "87b1344554c55d706370cf7d32c7302ba61c85f7716cc09fe3ebef713ba2609b",
+    "records/117-shell-thickness-2000-trait.json": "2e90540c3805beb86c71faa65b120067cbe66f95b0bcf28586fd16722b94ba0f",
+    "records/118-shell-thickness-2000-method.json": "e8d434a0d33075081a3d012e83b714f4fac953b35da0bb6139ec4de78f98845d",
+    "records/119-shell-thickness-2000-scale.json": "fe60719f54f0cfc470166c6ebea602ea890351f7ef8c10523b7ac56dd07f3195",
+    "records/120-shell-thickness-2000-variable.json": "769cdf826c5c6843fcd2017296b6a3c815a34333ce6df7317460d8e9a322b90c",
+    "records/121-shelling-percentage-2000-trait.json": "30edcd61acd906534a2ada4960e47cb935ea8554cccbb73795656292d2b33e2a",
+    "records/122-shelling-percentage-2000-method.json": "cfb6bc4585f20f85bead5836cb605ceef8e74182ede19631b2db8675f0d21451",
+    "records/123-shelling-percentage-2000-scale.json": "26df0c45dfeaf16da4fd7c841ee21d2829e1eb7557754460ba42263e7cdd6bf5",
+    "records/124-shelling-percentage-2000-variable.json": "fa98a971869be696705fd5e97376a1a723c586b962f14a020ae01b6ba3939f75",
+    "records/125-seeds-per-pod-2000-trait.json": "2e5546623560b8253ca52492bb9c8cbf2bac9acdffca21559e05896443dc0ac1",
+    "records/126-seeds-per-pod-2000-method.json": "6ff2401d08f4cff3225238436a682fae3400e7d63f94e45bba2d8a0a8ad7ad59",
+    "records/127-seeds-per-pod-2000-scale.json": "46cc5d0892af18fb7a28f6779f3795edec265b0ff6299326bba0054454b10741",
+    "records/128-seeds-per-pod-2000-variable.json": "29efa552fe7d6666ce4e654ec86f9521926d580eca68b80c03d4e92622ef4fcd",
+    "records/129-seed-yield-per-area-2000-trait.json": "871b64c1db9dba56aa3a759f4ec1d275a18dac237eee288ed7a8335e568c2fa7",
+    "records/130-seed-yield-per-area-2000-method.json": "5c8fbb37d5042b3ed6779fdd35f3c35f9115e12dcb4316f662d38cb97574b658",
+    "records/131-seed-yield-per-area-2000-scale.json": "d42d5ee5798186818f019956f81727b8d93c62a2ce904ceebb670b938c322a85",
+    "records/132-seed-yield-per-area-2000-variable.json": "cdd4a1ee2472f63f4fde9e735d184d4657412f78c539fb4a426cc842d5ec722b",
+    "records/133-seed-length-2000-trait.json": "8eed2e189334a50233f2cd684e6edbf8bd8f04b4ec2c10d88904c07347860315",
+    "records/134-seed-length-2000-method.json": "8a10510f058749700954a93d2b15a6a556e091a346af1a7c1ac25e49cd6a1e2a",
+    "records/135-seed-length-2000-scale.json": "4349092067ea79fb4bcaf82dec0e9a7be9d9dbb6e1e98004f41398c9cc2e05a2",
+    "records/136-seed-length-2000-variable.json": "bb5b92c52c97e65476053537b49313aa47c20ed465ca199805aa2d29e908f409",
+    "records/137-seed-width-2000-trait.json": "cdfbf63e9331e971487eff40032f016851744317c5059da070e09175668fc7a1",
+    "records/138-seed-width-2000-method.json": "c20fc939de9636c0cc7a9da1c5f1ebde8c26a0ea77f8a0ae43ea6e8d9b537c55",
+    "records/139-seed-width-2000-scale.json": "ca2870143c214868410ed92295e596e05e1be272026a119f5376109a5fc8aa5e",
+    "records/140-seed-width-2000-variable.json": "7879a7708e97ec4f63330d36389e204985b070eef20a1ec213b6249aeb614568",
+    "records/141-protein-content-2000-trait.json": "419bec1c8bf921117e68a665525ee67ce0c4532c9010ab9e5b1e3a88a17f5b70",
+    "records/142-protein-content-2000-method.json": "2c94417a56331d050cc9cd48f90040a6a759a91ec268bb5a5a808db40f6fff0b",
+    "records/143-protein-content-2000-scale.json": "0cd55ab7f565871db208683ac6160ad3070d93ad94da5dfbed2c8160a2e2b86f",
+    "records/144-protein-content-2000-variable.json": "70ef02d56a6c83696dbb63806b051ae602cced2c0bd3e70e217789c24b104a9c"
+  },
+  "source_file_sha256": "d9557400c7559710ff5768cbfdf685742b8833a0c164e8769c07fac4c97fac68",
+  "added": [
+    {
+      "trait": "photoperiodic-reaction-type-2000",
+      "label": "Photoperiodic reaction type (bambara groundnut, descriptors 2000)",
+      "descriptor": "7.1.5",
+      "name": "Photoperiodic reaction type",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.1.5 Photoperiodic reaction type, printed p.27. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "physiology"
+      ],
+      "scale_type": "nominal",
+      "scope": {
+        "anatomy": "whole plant (photoperiodic reaction)"
+      },
+      "allowed_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "trait": "banner-length-2000",
+      "label": "Banner length (bambara groundnut, descriptors 2000)",
+      "descriptor": "7.2.3",
+      "name": "Banner length [mm]",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.2.3 Banner length [mm], printed p.27. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "continuous",
+      "scope": {
+        "anatomy": "flower (banner)"
+      },
+      "unit": "mm",
+      "minimum": 0
+    },
+    {
+      "trait": "dark-pigmentation-wings-banner-2000",
+      "label": "Dark pigmentation on wings and banner (bambara groundnut, descriptors 2000)",
+      "descriptor": "7.2.4",
+      "name": "Dark pigmentation on wings and banner",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.2.4 Dark pigmentation on wings and banner, printed p.27. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "nominal",
+      "scope": {
+        "anatomy": "flower (wings and banner)"
+      },
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "trait": "seed-testa-pure-colour-eye-pattern-2000",
+      "label": "Seed testa pure colour with eye pattern around hilum (bambara groundnut, descriptors 2000)",
+      "descriptor": "7.4.2.2",
+      "name": "Testa with pure colour with an eye pattern around hilum",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.2 Testa with pure colour with an eye pattern around hilum, printed p.29. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "seed",
+        "quality"
+      ],
+      "scale_type": "nominal",
+      "scope": {
+        "anatomy": "seed"
+      },
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        99
+      ]
+    },
+    {
+      "trait": "seed-testa-mixed-colour-2000",
+      "label": "Seed testa mixed colour with or without eye pattern around hilum (bambara groundnut, descriptors 2000)",
+      "descriptor": "7.4.2.3",
+      "name": "Testa with mixed colour, with or without eye pattern around hilum",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.3 Testa with mixed colour, with or without eye pattern around hilum, printed p.30. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "seed",
+        "quality"
+      ],
+      "scale_type": "nominal",
+      "scope": {
+        "stage": "within two months after harvest",
+        "anatomy": "seed"
+      },
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        99
+      ]
+    },
+    {
+      "trait": "fat-content-2000",
+      "label": "Fat content (bambara groundnut, descriptors 2000)",
+      "descriptor": "8.3.2",
+      "name": "Fat content [% DW]",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.3.2 Fat content [% DW], printed p.34. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality",
+        "seed"
+      ],
+      "scale_type": "continuous",
+      "scope": {
+        "anatomy": "seed"
+      },
+      "unit": "% DW",
+      "minimum": 0
+    },
+    {
+      "trait": "carbohydrate-content-2000",
+      "label": "Carbohydrate content (bambara groundnut, descriptors 2000)",
+      "descriptor": "8.3.3",
+      "name": "Carbohydrate content [% DW]",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.3.3 Carbohydrate content [% DW], printed p.34. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "quality",
+        "seed"
+      ],
+      "scale_type": "continuous",
+      "scope": {
+        "anatomy": "seed"
+      },
+      "unit": "% DW",
+      "minimum": 0
+    },
+    {
+      "trait": "reaction-to-low-temperature-2000",
+      "label": "Reaction to low temperature (bambara groundnut, descriptors 2000)",
+      "descriptor": "9.1",
+      "name": "Reaction to low temperature",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 9.1 Reaction to low temperature, printed p.34. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "abiotic-stress"
+      ],
+      "scale_type": "ordinal",
+      "scope": {
+        "anatomy": "whole plant"
+      },
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "trait": "reaction-to-drought-2000",
+      "label": "Reaction to drought (bambara groundnut, descriptors 2000)",
+      "descriptor": "9.2",
+      "name": "Reaction to drought",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 9.2 Reaction to drought, printed p.34. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "abiotic-stress"
+      ],
+      "scale_type": "ordinal",
+      "scope": {
+        "anatomy": "whole plant"
+      },
+      "allowed_values": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "trait": "ploidy-level-2000",
+      "label": "Ploidy level (bambara groundnut, descriptors 2000)",
+      "descriptor": "13.2",
+      "name": "Ploidy level",
+      "locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), cytological descriptor 13.2 Ploidy level, printed p.37. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+      "source_id": "c3660000-0000-4000-8000-000000000001",
+      "domains": [
+        "morphology"
+      ],
+      "scale_type": "integer",
+      "scope": {
+        "anatomy": "chromosomes (ploidy)"
+      },
+      "unit": "x (ploidy level)",
+      "minimum": 1
+    }
+  ],
+  "source": {
+    "id": "c3660000-0000-4000-8000-000000000001",
+    "title": "Descriptors for bambara groundnut (Vigna subterranea)",
+    "publisher": "International Plant Genetic Resources Institute (IPGRI); International Institute of Tropical Agriculture (IITA); International Bambara Groundnut Network (BAMNET)",
+    "release": "2000 (revision of IBPGR/IITA/GTZ 1987)",
+    "sha256": "711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9",
+    "retrieved_via": "local copy re-verified 2026-12-24 against source 01 recorded SHA-256 (CGSPACE item 10568/72704)",
+    "url": "https://hdl.handle.net/10568/72704",
+    "sha_match": true
+  },
+  "co_workbook": {
+    "path": "scientific-library/resources/CO_366.xlsx",
+    "sha256": "94e7bb427c42a53b5b6b4a356e837c660eb56ffa4a129310e3a028b9a0194afe",
+    "data_rows": 163
+  },
+  "pre_existing_metadata_note": "Records 01-16 (initial pack) use source_release '2000' and short locators without a PDF SHA; records 17-64 (PACK-EXPAND-001) use source_release '2000 (revision of IBPGR/IITA/GTZ 1987)' and truncated PDF SHA locators; records 65-104 (PACK-EXPAND-022) use that same release, full PDF SHA-256 locators and accessed_date 2026-12-22; records 105-144 (PACK-EXPAND-035) use local_code '-2000-', that same release, accessed_date 2026-12-24 and full PDF SHA-256 locators; all 144 remain byte-unchanged. PACK-EXPAND-036 records (145-184) use local_code '-2000-', source_release '2000 (revision of IBPGR/IITA/GTZ 1987)', accessed_date 2026-12-24 and full PDF SHA-256 locators; source 01 remains byte-unchanged."
+}

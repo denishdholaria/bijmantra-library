@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000150",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "banner-length-2000-method",
+  "label": "Banner length (bambara groundnut, descriptors 2000) — method",
+  "definition": "Measure banner length in mm on two flowers of five plants and record the average; declare whether two flowers are measured per plant or pooled across five plants, banner endpoints, flower age or stage, instrument, hydration and rounding (characterization descriptor 7.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.2.3 Banner length [mm], printed p.27. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "flower (banner)"
+  },
+  "details": {
+    "procedure": "Measure banner length in mm for two flowers of five plants and record the average; declare whether the sample is two flowers per plant (ten total) or another interpretation of the printed wording, which petal part defines banner endpoints (for example base to tip or whether claw is included), flower age and opening stage, instrument, flower hydration or moisture condition, plant selection, and rounding.",
+    "sampling_unit": "two flowers of five plants (whether two per plant or pooled and flower stage unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.2.3 prints only the heading 'Banner length [mm]' and 'Average length of two flowers of five plants'; it prints no observation stage, whether two flowers are taken per plant (ten total) or pooled across five plants, banner endpoints or included parts, instrument, hydration, selection rule or rounding; declare them.",
+      "Continuous length in mm with definitional lower bound 0; the source prints no maximum or thresholds.",
+      "Distinct from peduncle length (8.1.1), terminal leaflet dimensions (8.1.4/8.1.5), pod length (8.2.1) and seed length (8.2.9); do not substitute another floral dimension or infer shape without declared geometry.",
+      "Section 7.2 is Flower; no explicit observation stage or timing phrase is printed for 7.2.3, so no stage is asserted."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000170",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "carbohydrate-content-2000-method",
+  "label": "Carbohydrate content (bambara groundnut, descriptors 2000) — method",
+  "definition": "Estimate seed carbohydrate content in % DW using a declared analytical method and sample protocol; no assay, hydrolysis, by-difference basis, conversion or stage is printed in evaluation descriptor 8.3.3.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.3.3 Carbohydrate content [% DW], printed p.34. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "seed"
+  },
+  "details": {
+    "procedure": "Estimate seed carbohydrate content in % DW using a declared analytical method and record the result; declare the seed sample and preparation, assay or computation method (for example by difference or direct carbohydrate determination), monosaccharide or available-carbohydrate basis, dry-weight determination, sample size, replication and rounding (not printed for 8.3.3).",
+    "sampling_unit": "seed sample (sampling, preparation and laboratory protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.3.3 prints only the heading 'Carbohydrate content [% DW]' with no analytical method, hydrolysis or assay procedure, whether carbohydrate is determined by difference or directly, monosaccharide basis, sample preparation, sample size, replication, dry-weight determination or observation stage; declare them.",
+      "Unit is literal printed % DW (percent dry weight); continuous minimum 0 with no maximum printed. Do not substitute fresh-weight %, g/100g available carbohydrate or nitrogen-free extract without a declared conversion.",
+      "Distinct from protein content (8.3.1), fat content (8.3.2) and yield components; do not infer a standard chemical assay or reference method from the heading.",
+      "No observation stage is printed; seed anatomy is the seed, and sampling timing relative to harvest or storage must be declared per study."
+    ]
+  }
+}

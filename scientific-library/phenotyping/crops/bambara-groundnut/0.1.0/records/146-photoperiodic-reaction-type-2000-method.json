@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000146",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "photoperiodic-reaction-type-2000-method",
+  "label": "Photoperiodic reaction type (bambara groundnut, descriptors 2000) — method",
+  "definition": "Classify the accession's photoperiodic reaction as short-day (1), day-neutral (2) or long-day (3); declare the daylength treatment, photoperiod and induction conditions, plant stage, replication and scoring rule (characterization descriptor 7.1.5 prints only the three states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.1.5 Photoperiodic reaction type, printed p.27. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant (photoperiodic reaction)"
+  },
+  "details": {
+    "procedure": "Determine whether the accession responds as short-day (1), day-neutral (2) or long-day (3) to photoperiod; declare the photoperiod treatments (daylength values and duration), plant stage and age, replication, light quality and temperature conditions, scoring criterion and whether response is based on flowering or another development event (none printed for 7.1.5).",
+    "sampling_unit": "accession response under declared photoperiod treatments (sample, stage, treatments and protocol unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.1.5 prints only the heading 'Photoperiodic reaction type' and states 1 short-day, 2 day-neutral and 3 long-day; it prints no daylength values, treatment duration, light quality, temperature, plant stage, sample size, replication, scoring event or classification rules; declare them.",
+      "Nominal three-state scale [1,2,3]; do not treat state codes as linear measurements or average them as a continuous response. No 'other' code is printed.",
+      "Distinct from days from sowing to first flowering (7.2.1) and days from sowing to 50% flowering (7.2.2); a flowering-time record alone does not establish photoperiodic reaction type without a declared photoperiod experiment.",
+      "Scope anatomy is recorded as whole plant (photoperiodic reaction); the source prints no organ or tissue."
+    ]
+  }
+}

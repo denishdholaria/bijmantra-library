@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000164",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-testa-mixed-colour-2000-variable",
+  "label": "Seed testa mixed colour with or without eye pattern around hilum (bambara groundnut, descriptors 2000) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Seed testa mixed colour with or without eye pattern around hilum (bambara groundnut, descriptors 2000).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-036 bambara groundnut characterization, quality, stress and ploidy descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), characterization descriptor 7.4.2.3 Testa with mixed colour, with or without eye pattern around hilum, printed p.30. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "seed"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3660001-0000-4000-8000-000000000161",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3660001-0000-4000-8000-000000000162",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3660001-0000-4000-8000-000000000163",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}
