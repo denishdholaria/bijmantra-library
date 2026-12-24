@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000250",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "extra-floral-nectary-development-2004-method",
+  "label": "Extra-floral nectary development (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect extra-floral nectaries and score development on source states 1 rudimentary, 2 small, 3 medium or 4 large with reference to Fig. 17; declare which organs or positions are inspected, plant stage, lighting, magnification, size-class thresholds, sample size and observer rule (characterization descriptor 7.5.4 prints only the states, printed cross-reference and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.4 Extra-floral nectary development + Fig. 17, printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "extra-floral nectary (development)"
+  },
+  "details": {
+    "procedure": "Inspect extra-floral nectaries on declared organs or positions under declared lighting and magnification and score development as 1 rudimentary, 2 small, 3 medium or 4 large using Fig. 17; declare nectary location, plant stage, how size classes are separated, number of nectaries or plants scored and observer replication.",
+    "sampling_unit": "extra-floral nectaries at a declared organ or position and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.4 prints 'Extra-floral nectary development', '(4.2.7)', '(See Fig. 17)', and states 1 rudimentary, 2 small, 3 medium, 4 large (Fig. 17 printed p.38); no nectary location or organ, plant stage, lighting, magnification, size thresholds, sample size or replication is printed; declare them. The printed cross-reference (4.2.7) is retained as printed only and not interpreted.",
+      "Ordinal four-state source scale [1,2,3,4] reflecting ordered development or size classes; codes are not linear measurements, counts or equal intervals; do not average codes or infer dimensions from Fig. 17 without declared calibration and ordinal treatment.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from extra-floral nectar colour (7.5.5) and leaf glands (7.4.15); record nectary development rather than gland presence or colour."
+    ]
+  }
+}

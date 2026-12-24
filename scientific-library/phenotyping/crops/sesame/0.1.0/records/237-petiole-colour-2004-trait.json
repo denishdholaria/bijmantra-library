@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000237",
+  "version": 1,
+  "kind": "trait",
+  "namespace": "bm-sesame-m030",
+  "local_code": "petiole-colour-2004-trait",
+  "label": "Petiole colour (sesame, IPGRI descriptors)",
+  "definition": "Petiole colour classified as green (1), greenish purple (2), purple (3), pink (4) or other (99, specified in descriptor 7.8 Remarks), observed on fully-formed, mature leaves (characterization descriptor 7.4.20).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.20 Petiole colour, printed p.37. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "petiole (colour, fully-formed mature leaves)"
+  },
+  "details": {
+    "trait_domains": [
+      "morphology"
+    ],
+    "research_purposes": [
+      "source-specific fingerprinting and experimental phenotyping"
+    ],
+    "documentation_level": "D2"
+  }
+}

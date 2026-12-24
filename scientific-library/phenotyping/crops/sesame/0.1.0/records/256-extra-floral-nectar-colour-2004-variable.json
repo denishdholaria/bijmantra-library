@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000256",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sesame-m030",
+  "local_code": "extra-floral-nectar-colour-2004-variable",
+  "label": "Extra-floral nectar colour (sesame, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Extra-floral nectar colour (sesame, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.5 Extra-floral nectar colour, printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "extra-floral nectar (colour)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0300001-0000-4000-8000-000000000253",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0300001-0000-4000-8000-000000000254",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0300001-0000-4000-8000-000000000255",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

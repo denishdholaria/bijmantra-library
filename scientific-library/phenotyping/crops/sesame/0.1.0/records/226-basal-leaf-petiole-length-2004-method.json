@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000226",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "basal-leaf-petiole-length-2004-method",
+  "label": "Petiole length of basal leaf (sesame, IPGRI descriptors) — method",
+  "definition": "Measure petiole length in cm for five leaves from the basal portion of the main stem and record their mean as printed in descriptor 7.4.17; declare the basal-portion boundary, whether five leaves come from one or several plants, leaf positions and ages, petiole endpoints (stem attachment to blade junction), whether the petiole or lamina base is included, fresh or dried state, plant stage, instrument and rounding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.17 Petiole length of basal leaf [cm], printed p.37. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "basal leaf petiole"
+  },
+  "details": {
+    "procedure": "Select five leaves from a declared basal portion of the main stem and measure each petiole length in cm using declared endpoints; record the mean; declare how the basal portion is delimited, whether leaves come from one or several plants, leaf positions and ages, petiole endpoint definition, handling of curved petioles, stage, instrument, hydration condition and rounding.",
+    "sampling_unit": "five leaves from the basal portion of the main stem (whether from the same plant, leaf positions and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.17 prints 'Petiole length of basal leaf [cm]' and 'Mean of five leaves from the basal portion of the main stem'; no basal-portion boundary, leaf positions or ages, whether five leaves come from one or multiple plants, petiole endpoints, fresh or dried state, plant stage, instrument or rounding is printed; declare them.",
+      "Continuous petiole length in cm with definitional lower bound 0 and no maximum printed; the descriptor's specific mean of five leaves is retained and should be reconciled explicitly with the section 7 preamble's mean of at least five measurements per accession in the study protocol.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from petiole length at middle leaf (7.4.18), petiole length of top leaf (7.4.19) and basal leaf blade length (7.4.9); do not substitute leaf blade length or another leaf position."
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000251",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "extra-floral-nectary-development-2004-scale",
+  "label": "Extra-floral nectary development (sesame, IPGRI descriptors) — scale",
+  "definition": "Extra-floral nectary development scored on source states 1 rudimentary, 2 small, 3 medium or 4 large with reference to Fig. 17 (characterization descriptor 7.5.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.4 Extra-floral nectary development + Fig. 17, printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "extra-floral nectary (development)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source ordinal states: 1 rudimentary; 2 small; 3 medium; 4 large (characterization descriptor 7.5.4, Fig. 17, printed p.38). Ordered development or size classes, not linear measurements.",
+      "allowed_values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "value_meanings": [
+        "1 = Rudimentary",
+        "2 = Small",
+        "3 = Medium",
+        "4 = Large"
+      ]
+    }
+  }
+}

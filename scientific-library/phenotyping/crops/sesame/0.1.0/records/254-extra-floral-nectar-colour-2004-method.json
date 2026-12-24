@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000254",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "extra-floral-nectar-colour-2004-method",
+  "label": "Extra-floral nectar colour (sesame, IPGRI descriptors) — method",
+  "definition": "Observe extra-floral nectar and classify colour as light yellow (1), yellow (2) or purple (3); declare nectary location and organ, plant stage, whether nectar is present or at a declared secretion stage, lighting, colour reference, sample size and observer rule (characterization descriptor 7.5.5 prints only the three states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.5 Extra-floral nectar colour, printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "extra-floral nectar (colour)"
+  },
+  "details": {
+    "procedure": "Inspect extra-floral nectaries at declared organs or positions and classify nectar colour as light yellow (1), yellow (2) or purple (3); declare nectary location, plant stage, whether nectar is visible or sampled, lighting, colour reference, number of nectaries or plants and observer replication.",
+    "sampling_unit": "extra-floral nectar at a declared nectary location and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.5 prints the heading 'Extra-floral nectar colour' and states 1 light yellow, 2 yellow, 3 purple; no nectary location or organ, plant stage, nectar presence or secretion stage, lighting, colour reference, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3]; do not rank or average codes or treat them as a colour measurement.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from extra-floral nectary development (7.5.4), petiole colour (7.4.20), leaf colour (7.4.1) and corolla colours; do not record other colours under the three printed states without a declared extension."
+    ]
+  }
+}

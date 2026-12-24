@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000258",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "nodes-to-first-flower-2004-method",
+  "label": "Number of nodes to first flower (sesame, IPGRI descriptors) — method",
+  "definition": "Count nodes on the main stem to the first flower and record the count; declare starting node (base, cotyledonary node or first true leaf), node-counting convention, how the first flower is identified, whether branches are excluded, plant stage, whether counts are per plant or averaged, sample size and observer rule (characterization descriptor 7.5.6 prints only the heading, printed cross-reference and main-stem scope).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.6 Number of nodes to first flower, printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "main stem (nodes to first flower)"
+  },
+  "details": {
+    "procedure": "Count nodes along the main stem from a declared starting point to the first flower at a declared stage; record the count; declare starting node, which structures count as nodes, how the first flower is identified, whether branches are excluded, number of plants, whether counts are per plant or averaged, and observer replication.",
+    "sampling_unit": "main stems at a declared stage (starting node, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.6 prints 'Number of nodes to first flower', '(4.2.10)', and 'Observed on the main stem'; no starting node, node-counting rule, first-flower definition, plant stage, sample size, per-plant versus averaged count, replication or observer rule is printed; declare them. The printed cross-reference (4.2.10) is retained as printed only and not interpreted.",
+      "Integer count scale with definitional lower bound 0 and no maximum printed; unit is recorded as 'nodes' although no unit is printed; do not confuse nodes with days to first flower or with flower counts.",
+      "The section 7 preamble says quantitative descriptors record the mean of at least five measurements per accession and most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage and averaging basis must be declared.",
+      "Distinct from days to 50% flowering (7.5.2), flowers per leaf axil (7.5.3), number of primary branches (7.3.10) and number of secondary branches (7.3.11); count nodes on the main stem only."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000262",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "corolla-length-2004-method",
+  "label": "Corolla length (sesame, IPGRI descriptors) — method",
+  "definition": "Measure corolla length in mm on five fully developed flowers and record their average as printed in descriptor 7.5.7; declare flower position and age, whether flowers come from one or several plants, corolla endpoints (base of corolla tube to lobe tip or longest lip), whether the calyx is included, fresh or dried state, plant stage, instrument and rounding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-040 sesame petiole and inflorescence descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.7 Corolla length [mm], printed p.38. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla"
+  },
+  "details": {
+    "procedure": "Select five fully developed flowers in a declared position and stage and measure each corolla length in mm using declared endpoints; record the average; declare flower position and age, whether flowers come from one or several plants, how fully developed is defined, whether corolla tube, lobes or longest lip define endpoints, treatment of closed or damaged flowers, stage, instrument, hydration condition and rounding.",
+    "sampling_unit": "five fully developed flowers (flower position, whether from the same plant, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.7 prints 'Corolla length [mm]' and 'Average of five fully developed flowers'; no definition of fully developed, flower position or age, whether five flowers come from one or multiple plants, corolla endpoints (tube base to lobe tip or longest lip), calyx inclusion, fresh or dried state, plant stage, instrument or rounding is printed; declare them.",
+      "Continuous length in mm with definitional lower bound 0 and no maximum printed; the descriptor's specific average of five fully developed flowers is retained and should be reconciled explicitly with the section 7 preamble's mean of at least five measurements per accession in the study protocol.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from exterior corolla colour (7.5.14), interior corolla colour (7.5.15), length of the longest lip (7.5.18) and calyx lobe length (7.5.9); do not substitute another floral dimension or unit."
+    ]
+  }
+}
