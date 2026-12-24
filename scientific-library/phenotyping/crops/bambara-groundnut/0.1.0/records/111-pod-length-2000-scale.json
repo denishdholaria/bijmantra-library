@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000111",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "pod-length-2000-scale",
+  "label": "Pod length (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Pod length in mm, recorded within two months after harvest as the average length of 10 pods (evaluation descriptor 8.2.1).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.2.1 Pod length [mm], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "pod"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Average pod length in mm over 10 pods recorded within two months after harvest (minimum 0; no maximum printed).",
+      "minimum": 0
+    },
+    "unit": "mm"
+  }
+}

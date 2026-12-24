@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000106",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "days-planting-to-maturity-2000-method",
+  "label": "Number of days from planting to maturity (bambara groundnut, descriptors 2000) — method",
+  "definition": "Record the number of days from planting to maturity in days [d]; declare the maturity criterion, plant proportion, planting baseline and observation protocol (evaluation descriptor 8.1.14 prints none).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.1.14 Number of days from planting to maturity [d], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant (phenology)"
+  },
+  "details": {
+    "procedure": "Record the number of days from planting to maturity; declare the planting baseline (sowing or emergence), maturity definition and plant proportion, assessment method, sample size and rounding (not printed for 8.1.14).",
+    "sampling_unit": "days from planting to maturity (maturity criterion, sample size and assessment protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.1.14 prints only the name 'Number of days from planting to maturity [d]' with no method text, maturity definition, plant proportion threshold, planting or emergence baseline, sample size, assessment schedule or rounding rule; declare them.",
+      "Continuous duration in days with definitional lower bound 0; the source prints no maximum or thresholds. Do not substitute another crop's maturity definition, a sowing-to-full-maturity definition or a calendar date without a declared conversion.",
+      "Distinct from days from sowing to first flowering (7.2.1) and days from sowing to 50% flowering (7.2.2); do not merge phenological events."
+    ]
+  }
+}

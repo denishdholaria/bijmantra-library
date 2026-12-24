@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000126",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seeds-per-pod-2000-method",
+  "label": "Number of seeds per pod (bambara groundnut, descriptors 2000) — method",
+  "definition": "Within two months after harvest, count seeds in 10 pods and record the average number of seeds per pod; declare seed definition, pod selection, shelling method and rounding (evaluation descriptor 8.2.6).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.2.6 Number of seeds per pod, printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Within two months after harvest, count the seeds in each of 10 pods and record the average number of seeds per pod; declare whether filled, aborted or damaged seeds are included, pod selection, shelling procedure and rounding.",
+    "sampling_unit": "10 pods recorded within two months after harvest (pod selection and seed definition unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.6 gives only 'average number of 10 pods recorded within two months after harvest'; it prints no pod selection, shelling method, seed definition (filled/aborted/immature) or rounding; declare them.",
+      "Represented as a continuous minimum-0 scale because the reported value is a mean over pods; count-derived means may be fractional, so do not round or store as an integer unless a rounding rule is declared.",
+      "Distinct from pods per plant (8.2.5), yield (8.2.8) and 100-seed weight (8.2.7); do not convert counts across units without a declared sample basis."
+    ]
+  }
+}

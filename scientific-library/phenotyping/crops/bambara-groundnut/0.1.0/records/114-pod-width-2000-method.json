@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000114",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "pod-width-2000-method",
+  "label": "Pod width (bambara groundnut, descriptors 2000) — method",
+  "definition": "Within two months after harvest, measure pod width of 10 pods in mm and record the average; declare the width axis and widest point, instrument, hydration and rounding (evaluation descriptor 8.2.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.2.2 Pod width [mm], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "pod"
+  },
+  "details": {
+    "procedure": "Within two months after harvest, measure the width of 10 pods in mm and record the average; declare the axis perpendicular to pod length, whether the widest point or another position is used, instrument, pod maturity and hydration condition, selection rule and rounding.",
+    "sampling_unit": "10 pods within two months after harvest (pod selection and measurement protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.2 prints the timing (within two months after harvest), sample of 10 pods and average width in mm, but no width axis or position on the pod, instrument, pod hydration or moisture condition, pod selection rule or rounding; declare them.",
+      "Continuous length in mm with definitional lower bound 0; the source prints no maximum or thresholds.",
+      "Distinct from pod length (8.2.1), shell thickness (8.2.3), pod shape (7.3.1) and seed width (8.2.10); do not treat pod width as pod length or infer volume without declared geometry."
+    ]
+  }
+}

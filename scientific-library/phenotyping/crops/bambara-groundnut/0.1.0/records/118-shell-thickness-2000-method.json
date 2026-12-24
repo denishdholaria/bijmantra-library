@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000118",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "shell-thickness-2000-method",
+  "label": "Shell thickness (bambara groundnut, descriptors 2000) — method",
+  "definition": "Within two months after harvest, measure shell thickness of 10 pods in 1/100 mm and record the average; declare shell location and part, instrument, hydration and rounding (evaluation descriptor 8.2.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.2.3 Shell thickness [1/100 mm], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "pod shell"
+  },
+  "details": {
+    "procedure": "Within two months after harvest, measure the shell thickness of 10 pods in units of 1/100 mm and record the average; declare whether thickness is measured at one or several shell positions, which pod wall or part is measured, instrument and scale unit, pod hydration or moisture condition, selection rule and rounding; do not convert 1/100 mm to mm or micrometres without a declared conversion.",
+    "sampling_unit": "10 pods within two months after harvest (shell measurement location, instrument and protocol unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.3 prints heading unit '[1/100 mm]' and only 'recorded within two months after harvest; average thickness of 10 pods'; it prints no shell location or position, which shell wall or side, instrument, scale precision, pod hydration or moisture condition, selection rule or rounding; declare them.",
+      "Continuous thickness in the literal printed unit 1/100 mm; 1/100 mm equals 10 micrometres, but no conversion is applied in the stored unit. Definitional lower bound 0; no maximum or thresholds printed.",
+      "Distinct from pod length (8.2.1), pod width (8.2.2) and shelling percentage (8.2.4); do not substitute shell weight or thickness from another organ."
+    ]
+  }
+}

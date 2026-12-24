@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000108",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "days-planting-to-maturity-2000-variable",
+  "label": "Number of days from planting to maturity (bambara groundnut, descriptors 2000) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Number of days from planting to maturity (bambara groundnut, descriptors 2000).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.1.14 Number of days from planting to maturity [d], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "whole plant (phenology)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "c3660001-0000-4000-8000-000000000105",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "c3660001-0000-4000-8000-000000000106",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "c3660001-0000-4000-8000-000000000107",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

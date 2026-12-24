@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000123",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "shelling-percentage-2000-scale",
+  "label": "Shelling percentage (bambara groundnut, descriptors 2000) — scale",
+  "definition": "Shelling percentage in percent, recorded within two months after harvest as the average percentage of 10 pods based on weight of mature seed at 12% moisture content (evaluation descriptor 8.2.4).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.2.4 Shelling percentage [%], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "stage": "within two months after harvest",
+    "anatomy": "pod (shelling percentage; mature seed weight at 12% moisture content)"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Average shelling percentage of 10 pods based on weight of mature seed at 12% moisture content, recorded within two months after harvest (minimum 0; no maximum printed; formula and moisture protocol unstated).",
+      "minimum": 0
+    },
+    "unit": "%"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3660001-0000-4000-8000-000000000130",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-bambara-wave3",
+  "local_code": "seed-yield-per-area-2000-method",
+  "label": "Yield (bambara groundnut, descriptors 2000) — method",
+  "definition": "Record yield as weight of dried seed at 12% moisture content in g/m2; declare harvest area and sampling frame, plot size, drying protocol, shelling status, cleaning and replication (evaluation descriptor 8.2.8).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3660000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-035 bambara groundnut evaluation yield, dimension and quality descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "Descriptors for bambara groundnut (Vigna subterranea) (IPGRI/IITA/BAMNET, 2000), evaluation descriptor 8.2.8 Yield [g/m2], printed p.33. PDF sha256 711190de7ae139defa0264585384fd559673a5d66935d6bc28343e95994da3e9.",
+    "source_release": "2000 (revision of IBPGR/IITA/GTZ 1987)"
+  },
+  "scope": {
+    "taxon": "Vigna subterranea (L.) Verdc.",
+    "anatomy": "seed (dried, per unit area)"
+  },
+  "details": {
+    "procedure": "Determine the weight of dried seed at 12% moisture content and express yield per square metre in literal units g/m2; declare harvest area and plot or sampling frame, number of plants or rows harvested, border or edge handling, drying or moisture-adjustment protocol for 12% moisture, shelling status (seed in shell or shelled), cleaning and impurity handling, replication and rounding.",
+    "sampling_unit": "weight of dried seed at 12% moisture content per unit area (harvest area, plot size, shelling status and sampling frame unstated)",
+    "assumptions": [
+      "Evaluation descriptor 8.2.8 prints only the heading 'Yield [g/m2]' and 'Weight of dried seed (at 12% moisture content)'; it prints no observation stage, harvest area or plot size, sampling frame, plant density, border or edge handling, drying method, shelling status (in-shell or shelled), cleaning or impurity handling, replication or rounding; declare them.",
+      "Continuous yield in the literal printed unit g/m2; definitional lower bound 0; no maximum or thresholds printed. Do not silently convert g/m2 to kg/ha or another area basis.",
+      "Distinct from 100-seed weight (8.2.7), number of seeds per pod (8.2.6), pods per plant (8.2.5) and shelling percentage (8.2.4); do not present per-plant yield or another crop's plot yield as this descriptor."
+    ]
+  }
+}
