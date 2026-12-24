@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000226",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "type-of-growth-2013-method",
+  "label": "Type of growth (quinoa, IPGRI descriptors) — method",
+  "definition": "Inspect the whole plant and score type of growth as 1 herbaceous or 2 shrubby; declare observation stage, sample size and plant basis (characterization descriptor 7.2).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-034 quinoa remaining characterization descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.2 Type of growth, printed p.28. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "whole plant (type of growth)"
+  },
+  "details": {
+    "procedure": "Inspect the whole plant and record 1 herbaceous or 2 shrubby; declare observation stage (not printed for 7.2), sample size, plant basis and any criteria used to distinguish herbaceous from shrubby growth.",
+    "sampling_unit": "whole plants (observation stage, sample size and plant basis unstated)",
+    "assumptions": [
+      "Source prints only states 1 herbaceous and 2 shrubby for descriptor 7.2 and gives no observation stage, sample size, plant basis, height/woodiness threshold or measurement method; declare them. Section 7 preamble sampling instructions are printed for quantitative descriptors, while 7.2 is nominal; do not assume they apply silently.",
+      "States are nominal categories, not an ordered severity scale; do not average codes as linear values or convert them to measurements.",
+      "Distinct from growth habit (7.3, simple/branched to bottom third/second third/main panicle undefined); do not merge type of growth with branching architecture. Sowing density (7.1) is a trial-management descriptor and is not modeled here."
+    ]
+  }
+}

@@ -224,6 +224,14 @@
     "records/221-episperm-appearance-2013-trait.json": "8985f06f174a6687963096f0aa1f5165cc0fc624b7e6709397aa77efb69fa898",
     "records/222-episperm-appearance-2013-method.json": "47e4ea1ec20254fcbedd606399e43701607d0c1d26298e625fa0159cdb64a8ab",
     "records/223-episperm-appearance-2013-scale.json": "abf4d8b5ef2fba7d41d5fb896ef53b7d33612a2ecbf74745996bd1611b843db7",
-    "records/224-episperm-appearance-2013-variable.json": "a1a19c9e9979caf8a9656aae1db27b555610be97d9704eec9d79203e0ae27d04"
+    "records/224-episperm-appearance-2013-variable.json": "a1a19c9e9979caf8a9656aae1db27b555610be97d9704eec9d79203e0ae27d04",
+    "records/225-type-of-growth-2013-trait.json": "29f96ab16dc05e46be0dbf2c27a9aac1c58466554f2806b8106f7a034d061541",
+    "records/226-type-of-growth-2013-method.json": "eac98ac6ba6b19af6ba0e63ece94e283b0c8e762775c8154ca9b66c4b5275250",
+    "records/227-type-of-growth-2013-scale.json": "7203740720681b42da4837a1ed2d4daba98097b0abe3e93321bab7ae8b65e0a5",
+    "records/228-type-of-growth-2013-variable.json": "7490e149f727f7316dd5511b30f700456139ba435c0040e53816aa04420ab2f7",
+    "records/229-episperm-colour-2013-trait.json": "bfcb5a0fdfae5e42d8a92e41ffb16e6cd3cbc7dd0a1741a778cc1da0ff6e7883",
+    "records/230-episperm-colour-2013-method.json": "35472195bffcd6a3705962e24fbebec3222a8aed0b7a8e057466ca92f875014a",
+    "records/231-episperm-colour-2013-scale.json": "ff5ca8a27b3e083f202301f1ddcaf7093782edccba59bb649148d5c4da45d22a",
+    "records/232-episperm-colour-2013-variable.json": "b84f2bd14230147822ee037a6dfe0439e72d834c32255cd82fa5c5492285505a"
   }
 }

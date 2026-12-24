@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "id": "c3670001-0000-4000-8000-000000000230",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-quinoa-wave3",
+  "local_code": "episperm-colour-2013-method",
+  "label": "Episperm colour (quinoa, IPGRI descriptors) — method",
+  "definition": "Inspect the grain episperm and score colour 1 transparent, 2 white, 3 cream, 4 light coffee, 5 coffee, 6 dark coffee, 7 reddish coffee, 8 black or 99 other (elaborate in descriptor 7.10 Remarks); declare observation stage, sample, lighting, magnification, grain preparation and colour chart (characterization descriptor 7.9.12, minimum descriptor).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "c3670000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-034 quinoa remaining characterization descriptors (agent)",
+    "accessed_date": "2026-12-23",
+    "evidence_locator": "Descriptors for quinoa (Chenopodium quinoa Willd.) and wild relatives (Bioversity International/FAO/PROINPA/INIAF/IFAD, 2013), characterization descriptor 7.9.12 Episperm colour (minimum descriptor), printed p.35. PDF sha256 ec435f5a979446a68b014d76b77caaf3fa9ea1b29a44e57f977a0ac85d185f2d.",
+    "source_release": "2013"
+  },
+  "scope": {
+    "taxon": "Chenopodium quinoa Willd.",
+    "anatomy": "grain episperm"
+  },
+  "details": {
+    "procedure": "Inspect the grain episperm and record 1 transparent, 2 white, 3 cream, 4 light coffee, 5 coffee, 6 dark coffee, 7 reddish coffee, 8 black or 99 other; elaborate 99 in descriptor 7.10 Remarks and declare observation stage (not printed for 7.9.12), sample size, lighting, magnification, grain preparation/removal and colour chart.",
+    "sampling_unit": "grains/grain episperm (observation stage, sample size, preparation and colour chart unstated)",
+    "assumptions": [
+      "Asterisked minimum descriptor in the source list; source prints states 1-8 plus 99 other (elaborate in descriptor 7.10 Remarks) and no observation stage, sample size, lighting, magnification, grain preparation or colour chart; declare them. Do not import physiological maturity from adjacent grain descriptors.",
+      "Nominal colour categories include the coffee shade series (light, coffee, dark, reddish) and 99 other; do not treat them as an ordered scale or average codes as linear values. Keep 99 separate and elaborate it in descriptor 7.10 Remarks.",
+      "Distinct grain layers/aspects: episperm colour (7.9.12) versus pericarp colour (7.9.10), perigonium colour (7.9.3), episperm appearance (7.9.11) and pericarp aspect (7.9.9); do not merge layer colours or substitute appearance for colour. Grain preparation/removal is not prescribed for this descriptor; declare it per study."
+    ]
+  }
+}

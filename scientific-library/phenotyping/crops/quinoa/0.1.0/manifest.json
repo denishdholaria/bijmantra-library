@@ -231,7 +231,15 @@
     "records/221-episperm-appearance-2013-trait.json",
     "records/222-episperm-appearance-2013-method.json",
     "records/223-episperm-appearance-2013-scale.json",
-    "records/224-episperm-appearance-2013-variable.json"
+    "records/224-episperm-appearance-2013-variable.json",
+    "records/225-type-of-growth-2013-trait.json",
+    "records/226-type-of-growth-2013-method.json",
+    "records/227-type-of-growth-2013-scale.json",
+    "records/228-type-of-growth-2013-variable.json",
+    "records/229-episperm-colour-2013-trait.json",
+    "records/230-episperm-colour-2013-method.json",
+    "records/231-episperm-colour-2013-scale.json",
+    "records/232-episperm-colour-2013-variable.json"
   ],
   "source_files": [
     "sources/01-source.json"
