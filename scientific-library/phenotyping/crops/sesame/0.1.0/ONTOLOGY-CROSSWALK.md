@@ -45,3 +45,18 @@ Candidate variable-level references for ten characterization descriptors from se
 - **Root system (sesame, IPGRI descriptors, 7.2.3)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3]` with Fig. 5 reference, no stage printed
 - **Stem hairiness (sesame, IPGRI descriptors, 7.3.3)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); ordinal `[0, 3, 5, 7]` with no intermediate codes, no stage printed
 - **Shape of hair (stem hair shape, sesame, IPGRI descriptors, 7.3.4)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3]` with Fig. 7 reference, no stage printed
+
+## PACK-EXPAND-038 candidate additions (2026-12-24)
+
+Candidate variable-level references for ten characterization descriptors from section 7.3–7.4. No local sesame crop-ontology workbook exists in the tracked workbook registry (checked 2026-12-24: no Sesamum workbook among CO_320–CO_374); entries below record index absent (not searched). No mapping is accepted and no equivalence is claimed.
+
+- **Stem shape in cross section (sesame, IPGRI descriptors, 7.3.5)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2]` with Fig. 8 reference, no stage printed
+- **Stem fasciation (sesame, IPGRI descriptors, 7.3.6)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[0, 1]`, no stage printed
+- **Stem branching (sesame, IPGRI descriptors, 7.3.7)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3, 4]` with Fig. 9 reference, no stage printed
+- **Internode length (sesame, IPGRI descriptors, 7.3.9)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); continuous cm minimum 0, no maximum printed, printed 10-distance/5-branch average, no stage printed
+- **Number of secondary branches (sesame, IPGRI descriptors, 7.3.11)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); integer count minimum 0, unit secondary branches per plant, heading only
+- **Leaf colour (sesame, IPGRI descriptors, 7.4.1)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3, 4, 99]` (99 other in descriptor 7.8 Remarks), recorded at onset of flowering on fully formed functional leaf
+- **Leaf hairiness (sesame, IPGRI descriptors, 7.4.2)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); ordinal `[0, 3, 5, 7]` on ventral surface of bottom leaves with no intermediate codes, no stage printed
+- **Shape of hair (leaf hair shape, sesame, IPGRI descriptors, 7.4.3)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3]` with Fig. 7 reference (p.31), heading shared with 7.3.4, no stage printed
+- **Leaf arrangement (sesame, IPGRI descriptors, 7.4.4)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3, 4]` with Fig. 11 reference, recorded on upper half of main stem at beginning of flowering
+- **Basal leaf profile (sesame, IPGRI descriptors, 7.4.6)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3]` from blade mid cross-section with Fig. 13 reference, no stage printed

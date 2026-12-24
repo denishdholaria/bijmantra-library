@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000182",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "basal-leaf-profile-2004-method",
+  "label": "Basal leaf profile (sesame, IPGRI descriptors) — method",
+  "definition": "Cut or view a cross-section at the middle of the basal leaf blade and classify profile as flat (1), cup shaped (concave) (2) or reverse cup shaped (convex) (3) with reference to Fig. 13; declare which basal leaf, plane of section relative to midrib, adaxial or abaxial orientation for concavity, fresh or dried state, plant stage, sample size and observer rule (characterization descriptor 7.4.6 prints only the states, section location and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-038 sesame stem, branching, internode and leaf descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.6 Basal leaf profile + Fig. 13, printed p.34. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "basal leaf (blade cross-section at middle)"
+  },
+  "details": {
+    "procedure": "Take a cross-section at the middle of the blade of a basal leaf in a declared plane and classify profile as flat (1), cup shaped (concave) (2) or reverse cup shaped (convex) (3) using Fig. 13; declare how concavity or convexity is oriented relative to the adaxial surface, whether the midrib is included, leaf hydration state, number of leaves or plants and observer replication.",
+    "sampling_unit": "basal leaf blades cross-sectioned at the middle (leaf selection, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.6 prints 'Cross-section at the middle of the leaf blade. (See Fig. 13)' and states 1 flat, 2 cup shaped (concave), 3 reverse cup shaped (convex) (Fig. 13 printed p.34); no definition of basal leaf selection, section plane relative to midrib, adaxial or abaxial orientation for concave or convex, fresh or dried state, plant stage, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3]; do not rank or average codes; concavity direction must be declared relative to a stated leaf surface.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from cotyledon shape (7.1.3), leaf shape (7.4.5) and leaf arrangement (7.4.4); do not merge two-dimensional outline shape with cross-sectional profile."
+    ]
+  }
+}

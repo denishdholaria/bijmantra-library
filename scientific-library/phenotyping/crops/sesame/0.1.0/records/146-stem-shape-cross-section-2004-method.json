@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000146",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "stem-shape-cross-section-2004-method",
+  "label": "Stem shape in cross section (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect a stem cross section and classify shape as round (1) or square (2) with reference to Fig. 8; declare stem region and age, section height and plane, plant stage, fresh or dried state, sample size and observer rule (characterization descriptor 7.3.5 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-038 sesame stem, branching, internode and leaf descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.3.5 Stem shape in cross section + Fig. 8, printed p.31. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "stem (cross section)"
+  },
+  "details": {
+    "procedure": "Inspect the stem at a declared region and stage, cut a cross section in a declared plane and classify it as round (1) or square (2) using Fig. 8; declare whether roundness is judged by outline or dimension ratio, how ridges or angles are treated, number of stems and sections, and observer replication.",
+    "sampling_unit": "stem cross sections at a declared region and stage (stem position, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.3.5 prints the heading 'Stem shape in cross section', states 1 round and 2 square, and '(See Fig. 8)' (Fig. 8 printed p.31); no stem region or age, section height or plane, plant stage, fresh or dried condition, angular tolerance, sample size, replication or observer rule is printed; declare them.",
+      "Nominal two-state scale [1,2]; do not treat the codes as an ordering or a geometric measurement.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from stem fasciation (7.3.6) and stem hairiness (7.3.3); do not infer cross-section shape from gross stem outline without a declared section."
+    ]
+  }
+}

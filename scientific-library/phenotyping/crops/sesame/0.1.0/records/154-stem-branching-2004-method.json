@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000154",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "stem-branching-2004-method",
+  "label": "Stem branching (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect branch arrangement on the stem and classify it as opposite (1), alternate (2), ternate (3) or mixed (4) with reference to Fig. 9; declare which stem region or node series is inspected, plant stage, treatment of mixed patterns, sample size and observer rule (characterization descriptor 7.3.7 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-038 sesame stem, branching, internode and leaf descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.3.7 Stem branching + Fig. 9, printed p.32. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "stem (branching arrangement)"
+  },
+  "details": {
+    "procedure": "Inspect branch positions on the stem at a declared region and stage and classify as opposite (1), alternate (2), ternate (3) or mixed (4) using Fig. 9; declare whether the main stem or a branch is graded, how many consecutive nodes are inspected, the rule for assigning mixed, whether a predominant pattern may be recorded, sample size and observer replication.",
+    "sampling_unit": "stem nodes at a declared region and stage (stem position, node count, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.3.7 prints the heading 'Stem branching', states 1 opposite, 2 alternate, 3 ternate, 4 mixed, and '(See Fig. 9)' (Fig. 9 printed p.32); no stem region, node series, plant stage, mixed rule, sample size, replication or observer rule is printed; declare them.",
+      "Nominal scale [1,2,3,4]; do not rank states or average codes; 'mixed' is a distinct category, not a mixture of numeric values.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from branching pattern by position (7.3.8) and leaf arrangement (7.4.4); record branch arrangement on the stem, not leaf arrangement at nodes."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000178",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "leaf-arrangement-2004-method",
+  "label": "Leaf arrangement (sesame, IPGRI descriptors) — method",
+  "definition": "At beginning of flowering inspect the upper half of the main stem and classify leaf arrangement as opposite (1), alternate (2), ternate (3) or mixed (4) with reference to Fig. 11; declare the exact stem segment, how many consecutive nodes are inspected, mixed-pattern rule, plant stage boundary for beginning of flowering, sample size and observer rule (characterization descriptor 7.4.4 prints only the states, stem region, timing and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-038 sesame stem, branching, internode and leaf descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.4 Leaf arrangement + Fig. 11, printed p.33. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "beginning of flowering",
+    "anatomy": "upper half of main stem (leaf arrangement)"
+  },
+  "details": {
+    "procedure": "At beginning of flowering inspect leaf positions along the upper half of the main stem and classify arrangement as opposite (1), alternate (2), ternate (3) or mixed (4) using Fig. 11; declare how the upper half is delimited, number of nodes assessed, whether a predominant pattern may be recorded, rule for mixed, number of plants and observer replication.",
+    "sampling_unit": "upper half of the main stem at beginning of flowering (node count, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.4 prints 'Recorded on the upper half of the main stem at beginning of flowering. (See Fig. 11)' and states 1 opposite, 2 alternate, 3 ternate, 4 mixed (Fig. 11 printed p.33); no exact stem segment boundaries, number of nodes, definition of beginning of flowering, mixed rule, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3,4]; do not rank or average codes; mixed is a category.",
+      "Scope stage is 'beginning of flowering' and anatomy is upper half of main stem (leaf arrangement) as printed; do not substitute 50% flowering or whole-plant assessment.",
+      "Distinct from stem branching (7.3.7) and branching pattern (7.3.8); record leaf arrangement at nodes on the specified stem half."
+    ]
+  }
+}

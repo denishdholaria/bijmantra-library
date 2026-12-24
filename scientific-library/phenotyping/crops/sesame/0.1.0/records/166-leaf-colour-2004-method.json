@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000166",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "leaf-colour-2004-method",
+  "label": "Leaf colour (sesame, IPGRI descriptors) — method",
+  "definition": "At onset of flowering inspect a fully formed functional leaf, explicitly not at the apex and not at physiological maturity, and classify leaf colour as 1 green, 2 green with yellowish cast, 3 green with blue-gray cast, 4 green with purple cast or 99 other (specify in descriptor 7.8 Remarks); declare leaf position sampled, lighting, colour chart or reference, whether the upper or lower surface is viewed, cast boundary criteria, sample size and observer rule (characterization descriptor 7.4.1 prints only the states and timing).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-038 sesame stem, branching, internode and leaf descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.1 Leaf colour, printed p.32. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "onset of flowering",
+    "anatomy": "leaf (fully formed functional leaf)"
+  },
+  "details": {
+    "procedure": "At onset of flowering select fully formed functional leaves (excluding the apex and not at physiological maturity) in a declared position and lighting, and classify colour as 1, 2, 3, 4 or 99; for 99 record the observed colour in descriptor 7.8 Remarks; declare the colour reference, surface viewed, how a colour cast is distinguished from healthy green, number of leaves or plants and observer replication.",
+    "sampling_unit": "fully formed functional leaves at onset of flowering (leaf position, number of leaves and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.1 prints 'Recorded at onset of flowering on fully formed functional leaf (not at apex and not at physiological maturity)' and states 1 green, 2 green with yellowish cast, 3 green with blue-gray cast, 4 green with purple cast, 99 other (specify in descriptor 7.8 Remarks); no leaf position or age among functional leaves, lighting, colour chart or reference, upper or lower surface, colour-cast threshold, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3,4,99]; 99 is an other category and not a quantity; do not rank or average codes.",
+      "The section 7 preamble notes that only main colours are listed; no other colour casts are printed and any other colour must use 99 with descriptor 7.8 Remarks under a declared extension.",
+      "Scope stage is 'onset of flowering' and anatomy is leaf (fully formed functional leaf) as printed; do not pool with physiological maturity or apex colour."
+    ]
+  }
+}
