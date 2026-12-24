@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000132",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sesame-m030",
+  "local_code": "hypocotyl-length-2004-variable",
+  "label": "Length of hypocotyl (sesame, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Length of hypocotyl (sesame, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.1.7 Length of hypocotyl [mm], printed p.28. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "within 7 to 15 days after germination",
+    "anatomy": "hypocotyl"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0300001-0000-4000-8000-000000000129",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0300001-0000-4000-8000-000000000130",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0300001-0000-4000-8000-000000000131",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000110",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "cotyledon-colour-2004-method",
+  "label": "Colour of cotyledons (sesame, IPGRI descriptors) — method",
+  "definition": "At 7 to 15 days after germination, inspect seedling cotyledons and classify colour as green (1) or green with white margin (2); declare lighting, colour reference, cotyledon age, sample size and observer rule (characterization descriptor 7.1.2 prints only the two states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.1.2 Colour of cotyledons, printed p.28. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "within 7 to 15 days after germination",
+    "anatomy": "cotyledons"
+  },
+  "details": {
+    "procedure": "Within 7 to 15 days after germination, inspect cotyledons under declared lighting and classify colour as green (1) or green with white margin (2); declare whether the margin must be visible on one or both cotyledons, colour chart or reference, sample size and observer replication.",
+    "sampling_unit": "seedling cotyledons observed within 7 to 15 days after germination (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.1.2 prints the heading 'Colour of cotyledons' and states 1 green, 2 green with white margin; section 7.1 states observations are made within 7 to 15 days after germination, and the section 7 preamble notes that only main colours are listed; no lighting, colour chart, margin width threshold, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2]; do not rank, average or interpolate states or treat the codes as quantities.",
+      "No intermediate colour categories or 'other' state are printed for 7.1.2; record other forms only under a declared extension and descriptor 7.8 Remarks.",
+      "Scope anatomy is recorded as cotyledons and stage as within 7 to 15 days after germination."
+    ]
+  }
+}

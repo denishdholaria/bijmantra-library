@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000134",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "root-system-2004-method",
+  "label": "Root system (sesame, IPGRI descriptors) — method",
+  "definition": "Classify the root system as shallow fibrous (1), deep thin taproot (2) or tuberous thick taproot (3) with reference to Fig. 5; declare plant stage, excavation and washing method, substrate and moisture conditions, depth and thickness criteria, sample size and observer rule (characterization descriptor 7.2.3 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.2.3 Root system + Fig. 5, printed p.30. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "root system"
+  },
+  "details": {
+    "procedure": "Expose and inspect the root system of plants at a declared stage and classify it as shallow fibrous (1), deep thin taproot (2) or tuberous thick taproot (3) using Fig. 5; declare the excavation and washing protocol, pot or field substrate and moisture status, thresholds for shallow/deep and thin/thick, sample size, replication and observer rule.",
+    "sampling_unit": "root systems of plants (plant stage, excavation method, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.2.3 prints the heading 'Root system', the states 1 shallow fibrous, 2 deep thin taproot, 3 tuberous thick taproot, and '(See Fig. 5)'; no plant stage, root excavation or washing protocol, soil/substrate or pot conditions, depth or thickness thresholds, sample size, replication or boundary rules are printed; declare them.",
+      "Nominal three-state scale [1,2,3]; do not treat codes as ordered depth classes or average them.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Scope anatomy is recorded as root system; distinct from aerial growth habit (7.2.2) and from biotic root-stress descriptors; do not infer root system from shoot phenotype."
+    ]
+  }
+}

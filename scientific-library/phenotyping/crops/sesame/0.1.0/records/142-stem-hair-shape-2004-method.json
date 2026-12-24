@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000142",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "stem-hair-shape-2004-method",
+  "label": "Stem hair shape (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect stem hairs and classify shape as short and straight (1), medium and straight (2) or long and bent (3) with reference to Fig. 7; declare stem region, plant stage, magnification, length thresholds, sample size and observer rule (characterization descriptor 7.3.4 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.3.4 Shape of hair + Fig. 7, printed p.31. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "stem (hair)"
+  },
+  "details": {
+    "procedure": "Inspect hairs on the stem at a declared region and stage under declared magnification and classify shape as short and straight (1), medium and straight (2) or long and bent (3) using Fig. 7; declare length thresholds separating short, medium and long, how bent is defined, number of plants or hairs scored and observer replication.",
+    "sampling_unit": "stem hairs at a declared region and stage (stem position, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.3.4 prints the heading 'Shape of hair', states 1 short and straight, 2 medium and straight and 3 long and bent, and '(See Fig. 7)' (figure printed p.31); no stem region, plant stage, magnification, length thresholds, definition of bent, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3]; do not treat codes as length measurements or average them. The heading is shared with leaf hair shape (7.4.3, same Fig. 7), so record the organ scored; this record is scoped to stem hair under section 7.3.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from stem hairiness (7.3.3), which scores amount rather than shape; do not merge amount and shape or extend scoring to leaf hairs."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000114",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "cotyledon-shape-2004-method",
+  "label": "Shape of cotyledons (sesame, IPGRI descriptors) — method",
+  "definition": "At 7 to 15 days after germination, inspect seedling cotyledons and classify shape as flat (1), cup shaped (2) or other (99); specify an other shape in descriptor 7.8 Remarks and declare the shape criterion, viewing orientation, sample size and observer rule (characterization descriptor 7.1.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.1.3 Shape of cotyledons, printed p.28. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "within 7 to 15 days after germination",
+    "anatomy": "cotyledons"
+  },
+  "details": {
+    "procedure": "Within 7 to 15 days after germination, inspect cotyledons in a declared orientation and classify shape as flat (1), cup shaped (2) or other (99); for other, record the observed form in descriptor 7.8 Remarks; declare the boundary between flat and cup shaped, sample size and observer replication.",
+    "sampling_unit": "seedling cotyledons observed within 7 to 15 days after germination (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.1.3 prints the heading 'Shape of cotyledons', states 1 flat, 2 cup shaped and 99 other (specify in descriptor 7.8 Remarks), and section 7.1 states observations are made within 7 to 15 days after germination; no shape definition, flat/cup boundary, viewing orientation, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,99]; 99 is an other category and must not be treated as a quantity or ordered with 1 and 2; describe the other form in descriptor 7.8 Remarks.",
+      "No intermediate shape categories are printed; do not add states without a declared extension.",
+      "Scope anatomy is recorded as cotyledons and stage as within 7 to 15 days after germination."
+    ]
+  }
+}

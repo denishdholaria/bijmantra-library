@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000138",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "stem-hairiness-2004-method",
+  "label": "Stem hairiness (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the stem and score hairiness on source states 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse with reference to Fig. 6; declare stem region and age, plant stage, lighting, magnification, sample size and observer rule (characterization descriptor 7.3.3 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.3.3 Stem hairiness + Fig. 6, printed p.30 (Fig. 6 printed p.31). PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "stem (hairiness)"
+  },
+  "details": {
+    "procedure": "Inspect the stem at a declared region and plant stage and score hairiness as 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse using Fig. 6; declare whether upper, middle or lower stem is scored, plant age, lighting, magnification, number of plants scored and observer replication.",
+    "sampling_unit": "stems at a declared region and stage (stem position, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.3.3 prints the heading 'Stem hairiness', states 0 glabrous (hair absent), 3 weak or sparse, 5 medium and 7 strong or profuse, and '(See Fig. 6)' (figure printed p.31); no stem region or age, plant stage, lighting, magnification, sample size, replication or scoring thresholds are printed; declare them.",
+      "Ordinal four-state source scale [0,3,5,7]; codes are not hair counts or densities, so do not interpolate missing codes (1, 2, 4, 6), convert to density without calibration, or average codes unless the analysis declares an ordinal treatment.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from stem hair shape (7.3.4), cotyledon hairiness (7.1.4) and leaf hairiness; do not extend scoring to other organs without a declared descriptor."
+    ]
+  }
+}

@@ -3,7 +3,7 @@
   "crop": "Sesame",
   "status": "candidate",
   "sources_checked": 1,
-  "records_candidate": 104,
+  "records_candidate": 144,
   "coverage_domains": [
     "phenology",
     "morphology",
@@ -12,7 +12,9 @@
     "yield-components",
     "seed",
     "harvestability",
-    "biomass"
+    "biomass",
+    "seedling",
+    "roots"
   ],
   "unresolved": [
     "Capsule dehiscence kept strictly as phenotype class; seed-loss percentages depend on genotype/environment/maturity/threshing and are not encoded.",
@@ -23,7 +25,13 @@
     "PACK-EXPAND-023 quality descriptors 8.2.1 seed crude protein content, 8.2.3 oil content and 8.3.1 dry matter content print no analytical or drying method (8.2.3 requires the recorder to briefly indicate the estimation method and references). Recorded units are verbatim [g/100g DW], [% DW] and [g/100g DW]; do not impute an assay, conversion factor, extraction method or moisture-basis formula from another crop.",
     "PACK-EXPAND-023 source metadata limits and legacy records: records 01-16 from Mission 030 use short descriptor locators without a PDF SHA-256; records 17-64 from PACK-EXPAND-007 include the full PDF SHA-256 and locators. All 64 pre-existing records remain byte-unchanged. New 023 records carry full SHA-256 locators and source_release '2004'.",
     "PACK-EXPAND-023 found no local sesame crop-ontology workbook in the tracked workbook registry (no Sesamum workbook among CO_320-CO_374); crosswalk entries record index absent (not searched) rather than asserting an external CO absence. No CO mapping is accepted.",
-    "PACK-EXPAND-023 partially supersedes the earlier note that no oil records were created: oil content (8.2.3) is now recorded as a candidate alone, while oil composition (8.2.4) and oil stability (8.2.5) remain absent and no assay method is printed for oil content."
+    "PACK-EXPAND-023 partially supersedes the earlier note that no oil records were created: oil content (8.2.3) is now recorded as a candidate alone, while oil composition (8.2.4) and oil stability (8.2.5) remain absent and no assay method is printed for oil content.",
+    "PACK-EXPAND-037 adds ten unused 2004 sesame characterization descriptors from section 7.1-7.3 (7.1.1 Leaf enations; 7.1.2 Colour of cotyledons; 7.1.3 Shape of cotyledons; 7.1.4 Cotyledon hairiness; 7.1.5 Insertion of cotyledons; 7.1.6 Length of cotyledon [mm]; 7.1.7 Length of hypocotyl [mm]; 7.2.3 Root system; 7.3.3 Stem hairiness; 7.3.4 Shape of hair) as 40 candidate records (suffixes/files 105-144); the pack now has 36 trait slugs / 144 records. Pre-existing 104 records are byte-unchanged.",
+    "PACK-EXPAND-037 scale semantics: nominal scales preserve printed state lists: 7.1.1 [0,1]; 7.1.2 [1,2]; 7.1.3 [1,2,99] with 99 other (specify in descriptor 7.8 Remarks); 7.1.4 [0,1]; 7.1.5 [1,2]; 7.2.3 [1,2,3]; 7.3.4 [1,2,3]. 7.3.3 Stem hairiness is ordinal [0,3,5,7] with states 0 glabrous (hair absent), 3 weak or sparse, 5 medium and 7 strong or profuse; no intermediate codes are printed and codes must not be interpolated or treated as counts. 7.1.6 Length of cotyledon and 7.1.7 Length of hypocotyl are continuous mm with minimum 0 and no maximum printed. No unit is attached to categorical scales; code 99 is an other category, not a quantity.",
+    "PACK-EXPAND-037 methods and timing not printed: section 7.1 states seedling characters are observed within 7 to 15 days after germination, and the section 7 preamble says quantitative descriptors are recorded as the mean of at least five measurements per individual accession and most observations made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified. 7.1.1-7.1.5 print only headings and states with no leaf/cotyledon detail, sample size, lighting, colour reference or observer rule; 7.1.6/7.1.7 print only headings and unit with no endpoints, orientation, whether five different seedlings are required, instrument or rounding; 7.2.3 prints only states and Fig. 5 (p.30) with no stage, excavation/substrate/depth-thickness criteria or sample rule; 7.3.3 prints only states and Fig. 6 (p.31) with no stem region, stage, lighting or magnification; 7.3.4 prints only states and Fig. 7 (p.31) with no stage, length thresholds or hair sampling. No stage is asserted for 7.2.3, 7.3.3 or 7.3.4 because none is printed; declare protocols and stage per study.",
+    "PACK-EXPAND-037 legacy metadata and append-only record: records 01-16 (Mission 030) use short descriptor locators without a PDF SHA-256; records 17-64 (PACK-EXPAND-007) include the full PDF SHA-256 and locators, accessed_date 2026-12-14; records 65-104 (PACK-EXPAND-023) use full SHA-256 locators, source_release '2004' and accessed_date 2026-12-22; all 104 remain byte-unchanged. PACK-EXPAND-037 records (105-144) use full SHA-256 locators, local_code token '-2004-', source_release '2004' and accessed_date 2026-12-24. Source ipgri2004.json remains byte-unchanged.",
+    "PACK-EXPAND-037 ontology crosswalk: no local sesame crop-ontology workbook exists in the tracked workbook registry (no Sesamum workbook among CO_320-CO_374); crosswalk entries record index absent (not searched) rather than asserting an external CO absence. No CO mapping is accepted.",
+    "PACK-EXPAND-037 remaining manual descriptors not started: 7.3.5 stem shape in cross section, 7.3.6 stem fasciation, 7.3.7 stem branching, 7.3.9 internode length, 7.3.11 secondary branches; section 7.4 leaf characters 7.4.1-7.4.22; section 7.5 inflorescence 7.5.1 and 7.5.4-7.5.22; section 7.6 capsule descriptors other than those already encoded; 7.7.1 seed coat texture, 7.7.3 seed shape, 7.7.4 seed coat percentage and 7.7.5 1000-seed weight; evaluation 8.2.2 amino acid composition, 8.2.4 oil composition, 8.2.5 oil stability, 8.3.2 micronutrients content and 8.3.3 anti-nutritional factors; sections 9-14 stress, marker and cytological descriptors."
   ],
   "licence_blocks": [
     "Original sources not cleared for full-text/figure redistribution; all sources licence_status=unverified, redistribution_allowed=false."
@@ -32,6 +40,6 @@
   "validation": {
     "schema_passed": true,
     "semantic_passed": true,
-    "notes": "Generated candidate pack; validate.py run on branch (see PR). Structural pass only — NOT scientific approval. PACK-EXPAND-007 (2026-12-14) added 12 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-007/. PACK-EXPAND-023 (2026-12-22) added 10 candidate evaluation and seed-quality descriptors from the 2004 sesame manual (8.1.1, 8.1.3-8.1.8, 8.2.1, 8.2.3, 8.3.1); pre-existing 64 records unchanged; see reports/pack-expansion-023/."
+    "notes": "Generated candidate pack; validate.py run on branch (see PR). Structural pass only — NOT scientific approval. PACK-EXPAND-007 (2026-12-14) added 12 candidate traits from pack sources (v1 records unchanged); see reports/pack-expansion-007/. PACK-EXPAND-023 (2026-12-22) added 10 candidate evaluation and seed-quality descriptors from the 2004 sesame manual (8.1.1, 8.1.3-8.1.8, 8.2.1, 8.2.3, 8.3.1); pre-existing 64 records unchanged; see reports/pack-expansion-023/. PACK-EXPAND-037 (2026-12-24) added 10 candidate sesame characterization descriptors from the 2004 manual section 7.1-7.3 (7.1.1-7.1.7, 7.2.3, 7.3.3, 7.3.4); pre-existing 104 records unchanged; sesame now has 36 trait slugs / 144 records; see reports/pack-expansion-037/."
   }
 }

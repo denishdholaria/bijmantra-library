@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000139",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "stem-hairiness-2004-scale",
+  "label": "Stem hairiness (sesame, IPGRI descriptors) — scale",
+  "definition": "Stem hairiness scored on source states 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse with reference to Fig. 6 (characterization descriptor 7.3.3).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.3.3 Stem hairiness + Fig. 6, printed p.30 (Fig. 6 printed p.31). PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "stem (hairiness)"
+  },
+  "details": {
+    "scale_type": "ordinal",
+    "value_domain": {
+      "description": "Source ordinal states: 0 glabrous (hair absent); 3 weak or sparse; 5 medium; 7 strong or profuse (characterization descriptor 7.3.3, Fig. 6 printed p.31). No intermediate codes are printed.",
+      "allowed_values": [
+        0,
+        3,
+        5,
+        7
+      ],
+      "value_meanings": [
+        "0 = Glabrous (hair absent)",
+        "3 = Weak or sparse",
+        "5 = Medium",
+        "7 = Strong or profuse"
+      ]
+    }
+  }
+}

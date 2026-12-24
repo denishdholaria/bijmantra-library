@@ -30,3 +30,18 @@ Candidate variable-level references for evaluation and seed-quality descriptors.
 - **Seed crude protein content (sesame, IPGRI descriptors, 8.2.1)** — no local CO index for sesame (2026-12-22) — none-found recorded (index absent, not searched)
 - **Oil content (sesame, IPGRI descriptors, 8.2.3)** — no local CO index for sesame (2026-12-22) — none-found recorded (index absent, not searched)
 - **Dry matter content (sesame, IPGRI descriptors, 8.3.1)** — no local CO index for sesame (2026-12-22) — none-found recorded (index absent, not searched)
+
+## PACK-EXPAND-037 candidate additions (2026-12-24)
+
+Candidate variable-level references for ten characterization descriptors from section 7.1–7.3. No local sesame crop-ontology workbook exists in the tracked workbook registry (checked 2026-12-24: no Sesamum workbook among CO_320–CO_374); entries below record index absent (not searched). No mapping is accepted and no equivalence is claimed.
+
+- **Leaf enations (sesame, IPGRI descriptors, 7.1.1)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched)
+- **Colour of cotyledons (sesame, IPGRI descriptors, 7.1.2)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched)
+- **Shape of cotyledons (sesame, IPGRI descriptors, 7.1.3)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); state 99 is other (specify in descriptor 7.8 Remarks)
+- **Cotyledon hairiness (sesame, IPGRI descriptors, 7.1.4)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched)
+- **Insertion of cotyledons (sesame, IPGRI descriptors, 7.1.5)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched)
+- **Length of cotyledon (sesame, IPGRI descriptors, 7.1.6)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); continuous mm minimum 0, no maximum printed
+- **Length of hypocotyl (sesame, IPGRI descriptors, 7.1.7)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); continuous mm minimum 0, no maximum printed
+- **Root system (sesame, IPGRI descriptors, 7.2.3)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3]` with Fig. 5 reference, no stage printed
+- **Stem hairiness (sesame, IPGRI descriptors, 7.3.3)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); ordinal `[0, 3, 5, 7]` with no intermediate codes, no stage printed
+- **Shape of hair (stem hair shape, sesame, IPGRI descriptors, 7.3.4)** — no local CO index for sesame (2026-12-24) — none-found recorded (index absent, not searched); nominal `[1, 2, 3]` with Fig. 7 reference, no stage printed

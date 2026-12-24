@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000122",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "cotyledon-insertion-2004-method",
+  "label": "Insertion of cotyledons (sesame, IPGRI descriptors) — method",
+  "definition": "At 7 to 15 days after germination, inspect the cotyledon base and classify insertion as sessile (1) or pedicellate (2); declare the petiole threshold for pedicellate, viewing orientation, sample size and observer rule (characterization descriptor 7.1.5 prints only the two states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-037 sesame seedling, root, stem-hairiness and hair-shape descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.1.5 Insertion of cotyledons, printed p.28. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "stage": "within 7 to 15 days after germination",
+    "anatomy": "cotyledons"
+  },
+  "details": {
+    "procedure": "Within 7 to 15 days after germination, inspect where each cotyledon attaches to the hypocotyl or stem axis and classify insertion as sessile (1) or pedicellate (2); declare the minimum petiole length or visibility required for pedicellate, sample size and observer replication.",
+    "sampling_unit": "seedling cotyledons observed within 7 to 15 days after germination (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.1.5 prints the heading 'Insertion of cotyledons' and states 1 sessile, 2 pedicellate; section 7.1 states observations are made within 7 to 15 days after germination, but no petiole threshold, viewing orientation, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2]; do not treat the codes as a petiole-length measurement or average them.",
+      "A visible petiole length threshold separating sessile from pedicellate is not printed; declare the criterion used rather than assuming one.",
+      "Scope anatomy is recorded as cotyledons and stage as within 7 to 15 days after germination."
+    ]
+  }
+}
