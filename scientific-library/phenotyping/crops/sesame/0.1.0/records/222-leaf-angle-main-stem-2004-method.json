@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000222",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "leaf-angle-main-stem-2004-method",
+  "label": "Leaf angle to main stem (sesame, IPGRI descriptors) — method",
+  "definition": "Measure leaf angle on the main stem and not on branches and classify it as acute (<90°) (1), horizontal (=90°) (2) or drooping (>90°) (3) with reference to Fig. 16; declare leaf position and age, which side or leaf is measured, angle reference line (petiole/blade and stem axis), measurement instrument or visual rule, boundary handling near 90°, plant stage, sample size and observer rule (characterization descriptor 7.4.16 prints only the states, main-stem restriction and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-039 sesame leaf margin, dimensions, glands and angle descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.16 Leaf angle to main stem + Fig. 16, printed p.36. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "leaf angle to main stem"
+  },
+  "details": {
+    "procedure": "On the main stem (not branches), select leaves at a declared position and stage, measure or visually classify the angle to the stem as acute (<90°) (1), horizontal (=90°) (2) or drooping (>90°) (3) using Fig. 16; declare how the angle is defined, whether protractor or inclinometer is used, how near-90° boundaries are assigned, number of leaves or plants, whether both sides of the stem are assessed, and observer replication.",
+    "sampling_unit": "leaves on the main stem (not branches) at a declared position and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.16 prints 'Measured on the main stem and not on the branches. (See Fig. 16)' and states 1 acute (<90°), 2 horizontal (=90°), 3 drooping (>90°) (Fig. 16 printed p.36); no leaf position or age, angle reference line, instrument, near-90° boundary rule, plant stage, sample size or replication is printed; declare them.",
+      "Ordinal three-class scale [1,2,3] reflecting ordered printed angle classes (<90°, =90°, >90°); do not convert codes to continuous degree values, treat the class midpoint as a measurement, or average codes unless the analysis declares an ordinal treatment; grouped threshold states are not raw angles.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Main-stem restriction is printed and must be preserved; distinct from leaf arrangement (7.4.4), stem branching (7.3.7) and petiole angle/curvature; do not measure branch leaves under this descriptor."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000214",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "top-leaf-width-2004-method",
+  "label": "Width of top leaf (sesame, IPGRI descriptors) — method",
+  "definition": "Measure the width in cm at the widest point of five leaves from the top of the main stem at five cm below the apex and record their mean as printed in descriptor 7.4.14; declare whether five-cm-below-apex is a position or zone, whether five leaves come from one or several plants, how widest point is identified, blade flattening, fresh or dried state, plant stage, instrument and rounding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-039 sesame leaf margin, dimensions, glands and angle descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.14 Width of top leaf [cm], printed p.36. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "top leaf"
+  },
+  "details": {
+    "procedure": "Select five leaves from the top of the main stem at a declared position five cm below the apex and measure each leaf width in cm at its widest point; record the mean; declare how the five-cm position is located, whether leaves come from one or several plants, how widest point is located and measured, blade flattening, stage, instrument, hydration condition and rounding.",
+    "sampling_unit": "five leaves from the top of the main stem at five cm below the apex (whether from the same plant, leaf positions and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.14 prints 'Mean width measured at the widest point of five leaves from the top of the main stem (five cm below the apex)'; whether 'five cm below the apex' denotes a single sampling position or a zone boundary, whether five leaves are from one or multiple plants, how the widest point is located, blade flattening, fresh or dried state, stage, instrument or rounding is not printed; declare them and preserve the printed five-cm and widest-point wording.",
+      "Continuous width in cm with definitional lower bound 0 and no maximum printed; the descriptor's specific mean of five leaves should be reconciled explicitly with the section 7 preamble's mean of at least five measurements per accession in the study protocol.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from width of basal leaf (7.4.10), width of middle leaf (7.4.12), length of top leaf (7.4.13) and plant height (7.3.1); do not substitute another leaf position or dimension."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000198",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "basal-leaf-width-2004-method",
+  "label": "Width of basal leaf (sesame, IPGRI descriptors) — method",
+  "definition": "Measure the width in cm of five leaves from the basal portion of the main stem and record their mean as printed in descriptor 7.4.10; declare the basal-portion boundary, whether five leaves come from one or several plants, where along the blade width is measured (no widest-point wording is printed here), measurement axis, blade flattening, fresh or dried state, plant stage, instrument and rounding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-039 sesame leaf margin, dimensions, glands and angle descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.10 Width of basal leaf [cm], printed p.36. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "basal leaf"
+  },
+  "details": {
+    "procedure": "Select five leaves from a declared basal portion of the main stem and measure each leaf width in cm perpendicular to the midrib at a declared position; record the mean; declare the basal-portion boundary, whether leaves are from one or several plants, whether width is taken at the widest point or another position, blade flattening, stage, instrument, hydration condition and rounding.",
+    "sampling_unit": "five leaves from the basal portion of the main stem (whether from the same plant, leaf positions and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.10 prints 'Mean width of five leaves from the basal portion of the main stem'; unlike 7.4.12 and 7.4.14 it does not state 'measured at the widest point', and it prints no basal-portion boundary, leaf positions, whether five leaves come from one or multiple plants, width location, blade flattening, fresh or dried state, stage, instrument or rounding; declare the width measurement position and all protocol details.",
+      "Continuous width in cm with definitional lower bound 0 and no maximum printed; the descriptor's specific mean of five leaves is retained and should be reconciled explicitly with the section 7 preamble's mean of at least five measurements per accession in the study protocol.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from length of basal leaf (7.4.9), width of middle leaf (7.4.12), width of top leaf (7.4.14) and petiole dimension descriptors; do not assume widest-point measurement from sibling descriptors without declaring it."
+    ]
+  }
+}

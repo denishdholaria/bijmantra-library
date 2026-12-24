@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000186",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "basal-leaf-margin-2004-method",
+  "label": "Basal leaf margin (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the margin of basal leaves and classify it as entire (1), serrate (2) or dentate (3) with reference to Fig. 14; declare which leaves count as basal, leaf age and position, viewing magnification, whether margin teeth point forward or outward, handling of mixed margins, sample size and observer rule (characterization descriptor 7.4.7 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-039 sesame leaf margin, dimensions, glands and angle descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.7 Basal leaf margin + Fig. 14, printed p.35. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "basal leaf (margin)"
+  },
+  "details": {
+    "procedure": "Inspect the margin of declared basal leaves under declared magnification and classify it as entire (1), serrate (2) or dentate (3) using Fig. 14; declare basal-leaf selection, how serrate and dentate tooth orientation are distinguished, whether the whole margin or a sector is examined, treatment of leaves with mixed margin types, number of leaves or plants and observer replication.",
+    "sampling_unit": "basal leaves at a declared position (leaf selection, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.4.7 prints the heading 'Basal leaf margin', states 1 entire, 2 serrate, 3 dentate, and '(See Fig. 14)' (Fig. 14 printed p.35); no definition of basal leaves, leaf age or position, magnification, tooth orientation criteria, mixed-margin rule, sample size or replication is printed; declare them.",
+      "Nominal three-state scale [1,2,3]; do not rank or average codes.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from lobe incision of basal leaf (7.4.8) and basal leaf profile (7.4.6); margin type does not encode lobe depth or cross-sectional curvature."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000188",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sesame-m030",
+  "local_code": "basal-leaf-margin-2004-variable",
+  "label": "Basal leaf margin (sesame, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Basal leaf margin (sesame, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-039 sesame leaf margin, dimensions, glands and angle descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.7 Basal leaf margin + Fig. 14, printed p.35. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "basal leaf (margin)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0300001-0000-4000-8000-000000000185",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0300001-0000-4000-8000-000000000186",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0300001-0000-4000-8000-000000000187",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000215",
+  "version": 1,
+  "kind": "scale",
+  "namespace": "bm-sesame-m030",
+  "local_code": "top-leaf-width-2004-scale",
+  "label": "Width of top leaf (sesame, IPGRI descriptors) — scale",
+  "definition": "Mean width in cm measured at the widest point of five leaves from the top of the main stem at five cm below the apex (characterization descriptor 7.4.14).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-039 sesame leaf margin, dimensions, glands and angle descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.4.14 Width of top leaf [cm], printed p.36. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "top leaf"
+  },
+  "details": {
+    "scale_type": "continuous",
+    "value_domain": {
+      "description": "Mean width in cm measured at the widest point of five leaves from the top of the main stem at five cm below the apex (characterization descriptor 7.4.14, printed p.36); continuous cm with minimum 0 and no maximum printed; sample source, five-cm interpretation, widest-point protocol, stage and instrument unstated.",
+      "minimum": 0
+    },
+    "unit": "cm"
+  }
+}
