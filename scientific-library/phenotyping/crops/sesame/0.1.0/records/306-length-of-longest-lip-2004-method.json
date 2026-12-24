@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000306",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "length-of-longest-lip-2004-method",
+  "label": "Length of the longest lip (sesame, IPGRI descriptors) — method",
+  "definition": "Measure the longest lip of the corolla in mm as printed in descriptor 7.5.18; declare flower position and age, how the longest lip is identified when lips differ, lip endpoints, whether the corolla tube is included, fresh or dried state, plant stage, sample size and averaging, instrument and rounding.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.18 Length of the longest lip [mm], printed p.40. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla (longest lip)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, identify the longest lip, measure it in mm using declared endpoints and record the value; declare flower source, how the longest lip is identified, whether the tube is included, hydration condition, number of flowers measured, averaging basis, instrument and rounding.",
+    "sampling_unit": "longest corolla lips of flowers at a declared position and stage (sample size, averaging and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.18 prints 'Length of the longest lip [mm]' and 'Length of the longest lip measured in mm' (printed p.40); no flower position or age, rule for choosing the longest lip when lips differ, lip endpoints, whether the corolla tube is included, fresh or dried state, plant stage, sample size, averaging basis, instrument or rounding is printed; declare them.",
+      "Continuous length in mm with definitional lower bound 0 and no maximum printed. The section 7 preamble says quantitative descriptors record the mean of at least five measurements per accession; disclose the actual sampling and averaging basis and reconcile it with the preamble default (also noted for 7.5.7 and 7.5.9).",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from overall corolla length (7.5.7), length of calyx lobe (7.5.9), style length (7.5.22) and lower lip colour (7.5.17); measure the longest corolla lip only and do not substitute another floral dimension or unit."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000322",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "style-length-2004-method",
+  "label": "Style length (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the style and stigma position relative to the anthers and classify 1 short (stigma terminating below the position of anthers), 2 medium (stigma at anther level) or 3 long (stigma protruding outside the position of anthers); declare flower position and age, plant stage, its own flower's anthers as reference, how anther level is judged, sample size and observer rule; the printed cross-reference (4.2.6) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.22 Style length, printed p.41. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "style (stigma position relative to anthers)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, compare the stigma position with the anthers of the same flower, classify style length as 1 short, 2 medium or 3 long per the printed definitions, and declare reference anthers, judgement criteria, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "styles of flowers at a declared position and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.22 prints 'Style length', printed cross-reference '(4.2.6)', and states 1 short (stigma terminating below the position of anthers), 2 medium (stigma position at anther's level), 3 long (stigma protruding outside the position of anthers) (printed p.41); no flower position or age, plant stage, how anther level is judged, sample size or replication is printed; declare them. The printed cross-reference (4.2.6) is retained as printed only and not interpreted.",
+      "Ordinal three-state scale [1,2,3] reflecting ordered relative stigma position; codes are not millimetre measurements and intervals are not equal; do not treat codes as measured style length, average them or convert to mm without declared calibration and ordinal treatment.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from corolla length (7.5.7), length of the longest lip (7.5.18), anther filament colour (7.5.20), anther connective tip gland (7.5.21) and calyx lobe length (7.5.9); record the printed style-length class only, not a millimetre measurement."
+    ]
+  }
+}

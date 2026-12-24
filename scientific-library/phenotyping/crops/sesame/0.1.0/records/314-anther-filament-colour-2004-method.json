@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000314",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "anther-filament-colour-2004-method",
+  "label": "Anther filament colour (sesame, IPGRI descriptors) — method",
+  "definition": "Observe the anther filament and classify colour as 1 white, 2 white with violet dots, or 99 other (specify in descriptor 7.8 Remarks); declare flower position and age, plant stage, lighting, colour chart or reference, how violet dots are identified or thresholded, sample size and observer rule (characterization descriptor 7.5.20 prints only the three states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.20 Anther filament colour, printed p.41. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "anther filament (colour)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, inspect the anther filament under declared lighting, classify colour as 1 white, 2 white with violet dots or 99 other, and for 99 record the observed colour in descriptor 7.8 Remarks; declare colour reference, dot threshold, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "anther filaments of flowers at a declared position and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.20 prints 'Anther filament colour' and states 1 white, 2 white with violet dots, 99 other (specify in descriptor 7.8 Remarks) (printed p.41); no flower position or age, plant stage, lighting, colour chart or reference, threshold for presence of violet dots, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,99]; 99 is an other category and not a quantity; do not rank or average codes and do not treat codes as measured colours.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from anther connective tip gland (7.5.21), exterior corolla colour (7.5.14), interior corolla colour (7.5.15), lower lip colour (7.5.17), calyx tip colour (7.5.8) and style length (7.5.22); record anther filament colour only and retain the other-colour specification rule."
+    ]
+  }
+}

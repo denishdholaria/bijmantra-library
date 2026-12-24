@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000318",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "anther-connective-tip-gland-2004-method",
+  "label": "Anther connective tip gland (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the anther connective tip and score 0 absent or 1 present; declare flower position and age, plant stage, lighting, magnification, how the connective tip and gland are delimited and distinguished from surrounding anther tissue, sample size and observer rule (characterization descriptor 7.5.21 prints only the two states).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.21 Anther connective tip gland, printed p.41. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "anther connective tip (gland)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, inspect the declared anther connective tip under declared lighting and magnification, classify the gland as 0 absent or 1 present, and declare tip boundaries, tissue distinction criteria, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "anther connective tips of flowers at a declared position and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.21 prints 'Anther connective tip gland' and states 0 absent, 1 present (printed p.41); no flower position or age, plant stage, lighting, magnification, definition or boundary of the connective tip or gland, criteria for distinguishing a gland from surrounding anther tissue, sample size or replication is printed; declare them.",
+      "Nominal binary scale [0,1] records absence or presence only; 0 and 1 are class codes, not quantities or counts; do not rank, average or treat as number of glands without a declared extension.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from anther filament colour (7.5.20), extra-floral nectary development (7.5.4), leaf glands (7.4.15) and style length (7.5.22); inspect the anther connective tip only and do not merge gland presence with filament colour or nectary development."
+    ]
+  }
+}

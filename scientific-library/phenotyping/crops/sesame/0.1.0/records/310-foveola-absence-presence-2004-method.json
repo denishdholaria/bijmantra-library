@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000310",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "foveola-absence-presence-2004-method",
+  "label": "Absence/presence of foveola (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the interior middle of the corolla below the lower lip and record 0 absent or 1 present for the foveola using Fig. 18; declare flower position and age, plant stage, lighting, magnification, how the V- or W-shaped depression is delimited and distinguished from other folds, any depth or size threshold, sample size and observer rule.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.19 Absence/presence of foveola + Fig. 18, printed p.40. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla (interior foveola)"
+  },
+  "details": {
+    "procedure": "Select flowers at declared positions and stage, inspect the declared interior region below the lower lip under declared lighting and magnification, classify the foveola as 0 absent or 1 present using Fig. 18, and declare region boundaries, thresholds, number of flowers or plants scored and observer replication.",
+    "sampling_unit": "interior middle corolla region below the lower lip of flowers at a declared position and stage (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.5.19 prints 'Absence/presence of foveola', 'Small V or W shaped depression in the interior middle of the corolla below the lower lip', '(See Fig. 18)' and states 0 absent, 1 present (Fig. 18 printed p.40); no flower position or age, plant stage, lighting, magnification, size or depth threshold distinguishing a foveola from another fold, sample size or replication is printed; declare them.",
+      "Nominal binary scale [0,1] records presence or absence only; 0 and 1 are class codes, not quantities or severity; do not rank, average or interpolate codes and do not infer depth or area from Fig. 18 without declared calibration.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from corolla interior pigmentation (7.5.16), which records pigmentation pattern including supra/infra foveolate regions but not foveola presence, and from lower lip colour (7.5.17), interior corolla colour (7.5.15) and calyx tip colour (7.5.8); do not merge foveola presence with pigmentation or colour."
+    ]
+  }
+}

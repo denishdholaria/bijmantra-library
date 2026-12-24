@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000342",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "capsule-hair-shape-2004-method",
+  "label": "Shape of capsule hair (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect capsule hairs under declared magnification and classify shape as 1 short and straight, 2 medium and straight or 3 long and bent with reference to Fig. 7; declare capsule position and maturity, plant stage, capsule surface or region, magnification, length thresholds for short/medium/long, definition of bent, sample size and observer rule (characterization descriptor 7.6.7 prints only the states and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.7 Shape of capsule hair + Fig. 7, printed p.43 (Fig. 7 printed p.31). PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (hair)"
+  },
+  "details": {
+    "procedure": "Inspect hairs on declared capsule regions at declared positions and maturity under declared magnification, classify shape as 1 short and straight, 2 medium and straight or 3 long and bent using Fig. 7, and declare region, length thresholds, definition of bent, number of capsules or hairs scored and observer replication.",
+    "sampling_unit": "capsule hairs at a declared position and maturity (region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.7 prints 'Shape of capsule hair', '(See Fig. 7)', and states 1 short and straight, 2 medium and straight, 3 long and bent (Fig. 7 printed p.31; heading printed p.43); no capsule position or maturity, plant stage, capsule surface or region, magnification, length thresholds for short/medium/long, definition of bent, sample size or replication is printed; declare them.",
+      "Nominal scale [1,2,3]; do not treat codes as length measurements or average them. The heading 'Shape of capsule hair' is distinct from leaf hair shape (7.4.3), stem hair shape (7.3.4), petiole hair shape (7.4.22), shape of calyx hair (7.5.11) and shape of corolla hair (7.5.13).",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from capsule hairiness (7.6.6), which scores amount rather than shape; do not merge amount and shape or organ records."
+    ]
+  }
+}

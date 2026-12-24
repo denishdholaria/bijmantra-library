@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000330",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "bicarpellate-capsule-shape-2004-method",
+  "label": "Bicarpellate capsule shape (sesame, IPGRI descriptors) — method",
+  "definition": "Select a bicarpellate capsule from the middle of the main stem and classify shape as 1 tapered at apex, 2 narrow oblong, 3 broad oblong or 4 square using Fig. 19; declare plant stage and capsule maturity, definition of the middle of the main stem, how bicarpellary is confirmed, capsule orientation, lighting, any size or proportion thresholds separating states, sample size and observer rule; the printed cross-reference (4.2.14) is retained as printed only and not interpreted (characterization descriptor 7.6.4 prints only states, cross-reference, scope and figure reference).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.4 Bicarpellate capsule shape + Fig. 19, printed p.42. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (bicarpellate, shape)"
+  },
+  "details": {
+    "procedure": "Select capsules from the declared middle portion of the main stem, confirm bicarpellate status, view in the declared orientation and lighting, classify shape as 1 tapered at apex, 2 narrow oblong, 3 broad oblong or 4 square using Fig. 19, and declare stem boundaries, orientation, sample size and observer replication.",
+    "sampling_unit": "bicarpellate capsules from the middle of the main stem at a declared stage or maturity (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.4 prints 'Bicarpellate capsule shape', printed cross-reference '(4.2.14)', scope 'Capsule from the middle of main stem', '(See Fig. 19)', and states 1 tapered at apex, 2 narrow oblong, 3 broad oblong, 4 square (Fig. 19 printed p.42); no plant stage or capsule maturity, definition of middle of the main stem, method for confirming bicarpellary, orientation, lighting, dimensional or proportional thresholds separating states, sample size or replication is printed; declare them. The printed cross-reference (4.2.14) is retained as printed only and not interpreted.",
+      "Nominal scale [1,2,3,4] describing shape classes; codes are not an ordered size scale, measurements or equal intervals; do not rank, average or convert codes to dimensions without a declared extension.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage and capsule maturity must be declared.",
+      "Applies to bicarpellate capsules from the middle of the main stem only; do not apply to tetracarpellate capsules or infer carpel number from shape without independent confirmation.",
+      "Distinct from number of carpels per capsule (7.6.3), capsule arrangement (7.6.5), capsule hairiness (7.6.6), shape of capsule hair (7.6.7), number of locules per capsule (7.6.2), mean capsule length (7.6.8), mean capsule width (7.6.9) and mean capsule thickness (7.6.10); record the printed shape class only."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000312",
+  "version": 1,
+  "kind": "variable",
+  "namespace": "bm-sesame-m030",
+  "local_code": "foveola-absence-presence-2004-variable",
+  "label": "Absence/presence of foveola (sesame, IPGRI descriptors) — variable",
+  "definition": "Source-specific combination of trait, method and scale: Absence/presence of foveola (sesame, IPGRI descriptors).",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.5.19 Absence/presence of foveola + Fig. 18, printed p.40. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "corolla (interior foveola)"
+  },
+  "details": {
+    "trait_ref": {
+      "id": "f0300001-0000-4000-8000-000000000309",
+      "version": 1
+    },
+    "method_ref": {
+      "id": "f0300001-0000-4000-8000-000000000310",
+      "version": 1
+    },
+    "scale_ref": {
+      "id": "f0300001-0000-4000-8000-000000000311",
+      "version": 1
+    },
+    "documentation_level": "D2",
+    "experimental_verification": "none",
+    "comparability": "insufficient evidence"
+  }
+}

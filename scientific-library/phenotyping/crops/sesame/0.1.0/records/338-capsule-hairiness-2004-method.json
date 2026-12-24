@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000338",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "capsule-hairiness-2004-method",
+  "label": "Capsule hairiness (sesame, IPGRI descriptors) — method",
+  "definition": "Inspect the capsule surface and score hairiness on source states 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse with reference to Fig. 6 and Fig. 10; declare capsule position and maturity, plant stage, lighting, magnification, capsule surface or region evaluated, density thresholds, sample size and observer rule; printed cross-reference (4.2.16) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.6 Capsule hairiness + Fig. 6 and Fig. 10, printed p.42 (Fig. 6 printed p.31; Fig. 10 printed p.33). PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (hairiness)"
+  },
+  "details": {
+    "procedure": "Inspect declared capsule regions at declared positions and maturity under declared lighting and magnification, score hairiness as 0 glabrous (hair absent), 3 weak or sparse, 5 medium or 7 strong or profuse using Fig. 6 and Fig. 10, and declare region boundaries, density thresholds, number of capsules or plants scored and observer replication.",
+    "sampling_unit": "capsules at a declared position and maturity (surface region, sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.6 prints 'Capsule hairiness', printed cross-reference '(4.2.16)', '(See Fig. 6 and 10)', and states 0 glabrous (hair absent), 3 weak or sparse, 5 medium, 7 strong or profuse (Fig. 6 printed p.31; Fig. 10 printed p.33; heading printed p.42); no capsule position or maturity, plant stage, lighting, magnification, capsule surface or region, density thresholds, sample size or replication is printed; declare them. The printed cross-reference (4.2.16) is retained as printed only and not interpreted.",
+      "Ordinal four-state source scale [0,3,5,7]; codes are not hair counts or densities; do not interpolate missing codes (1, 2, 4, 6), convert to density without calibration, or average codes unless the analysis declares an ordinal treatment.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual stage must be declared.",
+      "Distinct from shape of capsule hair (7.6.7), stem hairiness (7.3.3), leaf hairiness (7.4.2), petiole hairiness (7.4.21), calyx hairiness (7.5.10) and corolla hairiness (7.5.12); do not merge organ or amount/shape records."
+    ]
+  }
+}

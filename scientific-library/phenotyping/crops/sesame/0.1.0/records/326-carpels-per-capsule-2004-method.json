@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "id": "f0300001-0000-4000-8000-000000000326",
+  "version": 1,
+  "kind": "method",
+  "namespace": "bm-sesame-m030",
+  "local_code": "carpels-per-capsule-2004-method",
+  "label": "Number of carpels per capsule (sesame, IPGRI descriptors) — method",
+  "definition": "Examine capsules and classify carpel number as 1 bicarpellate or 2 tetracarpellate; declare capsule position on the plant, stage/maturity, how carpels are observed or counted (for example external sutures, cross-section or dehiscence), sample size and observer rule; the printed cross-reference (4.2.15) is retained as printed only and not interpreted.",
+  "status": "candidate",
+  "origin": "bijmantra",
+  "evidence_class": "verified-primary",
+  "source_ids": [
+    "f0300000-0000-4000-8000-000000000001"
+  ],
+  "provenance": {
+    "created_by_type": "agent",
+    "created_by": "PACK-EXPAND-042 sesame inflorescence/capsule descriptors (agent)",
+    "accessed_date": "2026-12-24",
+    "evidence_locator": "IPGRI Descriptors for sesame (Sesamum spp.) (2004), characterization descriptor 7.6.3 Number of carpels per capsule, printed p.41. PDF sha256 b7d5d8da8e7dc1c21b2e4667fb4b61649df901822cdac8d12facfb91e95affe9.",
+    "source_release": "2004"
+  },
+  "scope": {
+    "taxon": "Sesamum indicum L.",
+    "anatomy": "capsule (carpels)"
+  },
+  "details": {
+    "procedure": "Select capsules at declared positions and maturity, examine the declared carpel features under declared conditions, classify as 1 bicarpellate or 2 tetracarpellate, and declare capsule source, counting or sectioning method, number of capsules scored and observer replication.",
+    "sampling_unit": "capsules at a declared position and maturity (sample size and replication unstated)",
+    "assumptions": [
+      "Characterization descriptor 7.6.3 prints 'Number of carpels per capsule', printed cross-reference '(4.2.15)', and states 1 bicarpellate, 2 tetracarpellate (printed p.41); no capsule position, plant stage/maturity, method for observing or counting carpels, sample size or replication is printed; declare them. The printed cross-reference (4.2.15) is retained as printed only and not interpreted.",
+      "Nominal scale [1,2]: 1 bicarpellate and 2 tetracarpellate are class labels, not direct numeric carpel counts; do not average codes or treat codes as counts without a declared mapping, and note that bicarpellate corresponds to two carpels and tetracarpellate to four in the printed state meanings.",
+      "The section 7 preamble says most observations should be made at maximum vegetative growth stage (at 50% flowering) unless otherwise specified; the descriptor prints no stage, so no stage is asserted and the actual capsule maturity must be declared.",
+      "Distinct from number of locules per capsule (7.6.2), bicarpellate capsule shape (7.6.4), capsule arrangement (7.6.5), capsule dehiscence at ripening (7.6.13) and capsule length (7.6.8); do not substitute locule counts or shape classes for carpel number, and apply the bicarpellate shape descriptor (7.6.4) only to bicarpellate capsules."
+    ]
+  }
+}
